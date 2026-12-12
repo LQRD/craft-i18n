@@ -4134,3 +4134,86 @@ smartSvg	Updates wait while another document or an editing dialog is active.	வ
 	Curve	வளைவுக்கோடு
 	Curves	வளைவுக்கோடுகள்
 	Curves…	வளைவுக்கோடுகள்…
+	Adobe-rgb-compat	Adobe RGB இணக்கமானது
+shape	Appearance	தோற்றம்
+	Ask On Mismatch	பொருந்தாதபோது கேள்
+	Ask On Missing	இல்லாதபோது கேள்
+	Ask On Paste	ஒட்டும்போது கேள்
+cameraRaw	Balance	சமநிலை
+	Based On	இதன் அடிப்படையில்
+	Blend Text Gamma	உரைக் கலப்புக் காமா
+	blue	நீலம்
+	Bpc	கருப்புப் புள்ளி ஈடுசெய்தல்
+	Ccw	இடஞ்சுழி
+	Change Find	மாற்றிக் கண்டறி
+smartSvg	Choose executable…	இயக்கக்கூடிய கோப்பைத் தேர்ந்தெடு…
+cameraRaw	Clarity	தெளிவு
+	Coated-cmyk	பூசிய CMYK
+cameraRaw	Color Mixer	நிறக் கலப்பி
+cameraRaw	Contrast	மாறுபாடு
+	Copyright Url	பதிப்புரிமை URL
+cameraRaw	Curve	வளைவுக்கோடு
+	Cw	வலஞ்சுழி
+cameraRaw	Dehaze	மூடுபனி நீக்கு
+cameraRaw	Detail	விவரம்
+	Display-p3	Display P3
+	Dont Enlarge	பெரிதாக்காதே
+	Drag a crop box · drag inside to move · edges resize ({ratio} ratio, {centre} centre) · Space moves while drawing · {commit} commits · Esc cancels	வெட்டிச் சுருக்குப் பெட்டியை இழுக்கவும் · நகர்த்த உள்ளே இழுக்கவும் · விளிம்புகள் அளவை மாற்றும் ({ratio} விகிதம், {centre} மையம்) · வரையும்போது Space நகர்த்தும் · {commit} உறுதிசெய்யும் · Esc ரத்துசெய்யும்
+	Drag: draw freehand · Release on the start point: close	இழு: கையால் வரை · தொடக்கப் புள்ளியில் விடு: மூடு
+@id	edit.clear	அழி
+cameraRaw	Effects	விளைவுகள்
+cameraRaw	Exposure	வெளிப்பாடு
+cameraRaw	Feather	இறகு
+layers	Fill	நிரப்பு
+layers	Fill:	நிரப்பு:
+	gray	சாம்பல்
+	Gray-gamma-2.2	சாம்பல் (காமா 2.2)
+	green	பச்சை
+cameraRaw	Highlights	ஒளிர்வுகள்
+	Horizontal Distortion	கிடைமட்டத் திரிபு
+	Import Brushes… (.abr)	தூரிகைகளை இறக்குமதி செய்… (.abr)
+	Import Photoshop brushes (.abr)	Photoshop தூரிகைகளை இறக்குமதி செய் (.abr)
+colorRange	Invert	தலைகீழாக்கு
+	It has been preserved. Editing panels or resetting the workspace will replace it.	அது தக்கவைக்கப்பட்டுள்ளது. பலகங்களைத் திருத்தினாலோ பணியிடத்தை மீட்டமைத்தாலோ அது மாற்றப்படும்.
+@id	layer.layerMask.apply	அடுக்கு மறைப்பைப் பயன்படுத்து
+	Linear-srgb	நேர்கோட்டு sRGB
+layerLabel	Magenta	கருஞ்சிவப்பு
+	Mask Channel	மறைப்புச் சேனல்
+cameraRaw	Midpoint	நடுப்புள்ளி
+cameraRaw	Midtones	நடுத்தொனிகள்
+	Monitor Profile	திரை சுயவிவரம்
+	Nearest	அருகிலுள்ள அண்டை
+	none	எதுவுமில்லை
+	orange	ஆரஞ்சு
+document	Orientation	திசையமைவு
+	Policy Cmyk	CMYK கொள்கை
+	Policy Gray	சாம்பல் கொள்கை
+	Policy Rgb	RGB கொள்கை
+	Prophoto-compat	ProPhoto இணக்கமானது
+	R G B	RGB
+	R g b	RGB
+cameraRaw	Radius	ஆரம்
+	Rec2020	Rec. 2020
+	red	சிவப்பு
+layerLabel	Red	சிவப்பு
+cameraRaw	Roundness	வட்டத்தன்மை
+cameraRaw	Saturation	செறிவு
+	Sgray	sGray
+cameraRaw	Shadows	நிழல்கள்
+	Simulate Paper	காகிதத்தை உருவகப்படுத்து
+cameraRaw	Size	பருமன்
+	Source Channel	மூலச் சேனல்
+	Source Invert	மூலத்தைத் தலைகீழாக்கு
+	Source1 Channel	மூலம் 1 சேனல்
+	Source1 Invert	மூலம் 1 ஐத் தலைகீழாக்கு
+	Source2 Channel	மூலம் 2 சேனல்
+	Source2 Invert	மூலம் 2 ஐத் தலைகீழாக்கு
+cameraRaw	Texture	பரப்பமைப்பு
+	The saved panel layout could not be restored.	சேமித்த பலக அமைப்பை மீட்டமைக்க முடியவில்லை.
+	Vertical Distortion	செங்குத்துத் திரிபு
+	violet	ஊதா
+	Whole Word	முழுச் சொல்
+	Working Cmyk	பணி CMYK
+	Working Rgb	பணி RGB
+	Working-cmyk	பணி CMYK
+	yellow	மஞ்சள்

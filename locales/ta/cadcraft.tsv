@@ -1132,3 +1132,48 @@
 	Window selection color:	சாளரத் தேர்வு நிறம்:
 	Xrefs	வெளிப்புறக் குறிப்பீடுகள்
 	contains authoring elements. Open in Block Editor?	வடிவமைப்புக் கூறுகளைக் கொண்டுள்ளது. தொகுதித் திருத்தியில் திறக்கவா?
+	  Cancel  	  ரத்துசெய்  
+	  OK  	  சரி  
+	(select)	(தேர்ந்தெடு)
+	A file path is required.	கோப்புப் பாதை தேவை.
+	Add…	சேர்…
+	Alias	புனைப்பெயர்
+	Alias file: {file}	புனைப்பெயர்க் கோப்பு: {file}
+	Base point	அடிப்புள்ளி
+	Break-line Symbol	உடைகோட்டுக் குறியீடு
+	built-in	உள்ளமைந்தது
+	Choose the command the alias starts.	புனைப்பெயர் தொடங்கும் கட்டளையைத் தேர்ந்தெடுக்கவும்.
+	Clip Xref	வெளிப்புறக் குறிப்பீட்டைக் கத்தரி
+	Convert Text to Mtext	உரையைப் பல்வரி உரையாக மாற்று
+	Customize	தனிப்பயனாக்கு
+	Define each corner of the selection window with a separate click.	தேர்வுச் சாளரத்தின் ஒவ்வொரு மூலையையும் தனிச் சொடுக்கால் வரையறுக்கவும்.
+menu	Dimension	பரிமாணம்
+menu	Draw	வரை
+	Edit Command Aliases (PGP)...	கட்டளைப் புனைப்பெயர்களைத் திருத்து (PGP)...
+	Explode Attributes to Text	பண்புக்கூறுகளை உரையாகப் பிரித்தெடு
+	Express Tools	விரைவுக் கருவிகள்
+	File name and path	கோப்புப் பெயரும் பாதையும்
+	Import GIS Data...	GIS தரவை இறக்குமதி செய்...
+	Interface scale	இடைமுக அளவு
+	Invalid base X coordinate.	அடிப்புள்ளியின் X ஆயத்தொலைவு தவறானது.
+	Invalid base Y coordinate.	அடிப்புள்ளியின் Y ஆயத்தொலைவு தவறானது.
+	Island	தீவு
+menu	Modify	திருத்தியமை
+	More than {n} aliases.	{n}-க்கும் மேற்பட்ட புனைப்பெயர்கள்.
+	Move/Copy/Rotate	நகர்த்து/நகலெடு/சுழற்று
+	No alias file loaded. REINIT replaces these aliases with a file's.	புனைப்பெயர்க் கோப்பு எதுவும் ஏற்றப்படவில்லை. REINIT இந்தப் புனைப்பெயர்களை ஒரு கோப்பிலுள்ளவற்றால் மாற்றும்.
+	No objects selected	பொருட்கள் எதுவும் தேர்ந்தெடுக்கப்படவில்லை
+	Objects	பொருட்கள்
+	overrides built-in	உள்ளமைந்ததை மீறுகிறது
+	Pick point	புள்ளியைத் தேர்ந்தெடு
+	Save alias	புனைப்பெயரைச் சேமி
+	Select a block.	ஒரு தொகுதியைத் தேர்ந்தெடுக்கவும்.
+	Select boundaries to remove	நீக்க வேண்டிய எல்லைகளைத் தேர்ந்தெடுக்கவும்
+	Select using two clicks only	இரண்டு சொடுக்குகளால் மட்டும் தேர்ந்தெடு
+	Type an alias name.	ஒரு புனைப்பெயரைத் தட்டச்சிடவும்.
+menu	View	பார்வை
+	Write Block Pick	தொகுதியை எழுது: தேர்ந்தெடுத்தல்
+	Write Block was opened on another drawing; open it again.	தொகுதியை எழுது உரையாடல் வேறொரு வரைபடத்தில் திறக்கப்பட்டது; அதை மீண்டும் திறக்கவும்.
+	Xref Clip Frame	வெளிப்புறக் குறிப்பீட்டுக் கத்தரிச் சட்டகம்
+	{alias} is already defined; select it and use Edit.	{alias} ஏற்கெனவே வரையறுக்கப்பட்டுள்ளது; அதைத் தேர்ந்தெடுத்து திருத்து என்பதைப் பயன்படுத்தவும்.
+	{command} is an unknown command.	{command} அறியப்படாத கட்டளை.

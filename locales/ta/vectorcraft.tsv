@@ -4214,3 +4214,363 @@ file-filter	VectorCraft Template	VectorCraft வார்ப்புரு
 	Arc	வில்வளைவு
 	Curve	வளைவுக்கோடு
 	Curves…	வளைவுக்கோடுகள்…
+	 on the canvas to create one (	 வரைபரப்பில் ஒன்றை உருவாக்க (
+	 selects several, or draws one inside an artboard)	 பலவற்றைத் தேர்ந்தெடுக்கும், அல்லது ஒரு கலைப்பலகைக்குள் ஒன்றை வரையும்)
+	1 Layer	1 அடுக்கு
+	3D Lighting Preset	3D ஒளியமைப்பு முன்னமைவு
+	[1P-High View]	[1P-உயர் காட்சி]
+	[1P-Low View]	[1P-தாழ் காட்சி]
+	[1P-Normal View]	[1P-இயல்புக் காட்சி]
+	[2P-High View]	[2P-உயர் காட்சி]
+	[2P-Low View]	[2P-தாழ் காட்சி]
+	[2P-Normal View]	[2P-இயல்புக் காட்சி]
+	[3P-Low View]	[3P-தாழ் காட்சி]
+	[3P-Normal View]	[3P-இயல்புக் காட்சி]
+	[High Quality Print]	[உயர்தர அச்சு]
+	[High Resolution]	[உயர் தெளிவுத்திறன்]
+	[Low Resolution]	[குறைந்த தெளிவுத்திறன்]
+	[Medium Resolution]	[நடுத்தர தெளிவுத்திறன்]
+swatch	[None]	[எதுவுமில்லை]
+	[Press Quality]	[அச்சகத் தரம்]
+swatch	[Registration]	[பதிவு]
+	[Smallest File Size]	[மிகச்சிறிய கோப்பு அளவு]
+	[VectorCraft Default]	[VectorCraft இயல்புநிலை]
+@msg	`dither` applies to gradient fills (paint.setFill)	`dither` சாய்வு நிரப்புகளுக்குப் பொருந்தும் (paint.setFill)
+@msg	`dither` applies to gradient fills (stroke: false)	`dither` சாய்வு நிரப்புகளுக்கு மட்டுமே பொருந்தும் (stroke: false)
+@msg	`dither` must be true or false	`dither` true அல்லது false ஆக இருக்க வேண்டும்
+@msg	`method` must be classic or perceptual	`method` classic அல்லது perceptual ஆக இருக்க வேண்டும்
+@msg	a calculation has no result, as in a division by zero	ஒரு கணக்கீட்டுக்கு முடிவு இல்லை (பூஜ்ஜியத்தால் வகுத்தல் போல)
+@msg	a clipping path can't be attached to a path	வெட்டி எடுத்தல் பாதையை ஒரு பாதையுடன் இணைக்க முடியாது
+@msg	a clipping path can't take objects	வெட்டி எடுத்தல் பாதை பொருட்களை ஏற்க முடியாது
+@msg	a path inside a compound path, blend, envelope, repeat or Intertwine group can't take objects	கூட்டுப் பாதை, கலப்பு, உறை, மீள்செய்கை அல்லது பின்னிப்பிணைப்புக் குழுவுக்குள் உள்ள பாதை பொருட்களை ஏற்க முடியாது
+@msg	a PostScript error ({name} in `{op}`: {at}; {meaning})	ஒரு PostScript பிழை ({name}, `{op}` இல்: {at}; {meaning})
+@msg	a PostScript error ({name} in `{op}`: {at}; {meaning}), in {procs}	ஒரு PostScript பிழை ({name}, `{op}` இல்: {at}; {meaning}), {procs} இல்
+@msg	a PostScript error ({name} in `{op}`; {meaning})	ஒரு PostScript பிழை ({name}, `{op}` இல்; {meaning})
+@msg	a PostScript error ({name} in `{op}`; {meaning}), in {procs}	ஒரு PostScript பிழை ({name}, `{op}` இல்; {meaning}), {procs} இல்
+@msg	a PostScript error ({name}; {meaning})	ஒரு PostScript பிழை ({name}; {meaning})
+@msg	a value has the wrong type for the operator	செயற்குறிக்கு ஒரு மதிப்பின் வகை தவறாக உள்ளது
+@msg	a value is outside the range the operator takes	செயற்குறி ஏற்கும் வரம்புக்கு வெளியே ஒரு மதிப்பு உள்ளது
+	Add filters from the list above	மேலே உள்ள பட்டியலிலிருந்து வடிகட்டிகளைச் சேர்க்கவும்
+	Add to Stack	குவியலில் சேர்
+	Alt key toggles to Smooth Tool	Alt விசை மென்மையாக்கும் கருவிக்கு மாற்றும்
+swatch	Amber	அம்பர்
+@msg	an image has no pixels and was left out	பிக்சல்கள் இல்லாத ஒரு படம் விடப்பட்டது
+	Applied Filters	பயன்படுத்திய வடிகட்டிகள்
+swatch	Aqua	அக்வா
+	Arc Segment Tool Options	வில்வளைவுப் பகுதிக் கருவி விருப்பங்கள்
+	Art and Bright Colors	ஓவியம் மற்றும் பிரகாசமான நிறங்கள்
+	Art Brush	ஓவியத் தூரிகை
+	Artboard Options: edit with the Artboard tool	கலைப்பலகை விருப்பங்கள்: கலைப்பலகைக் கருவி மூலம் திருத்தவும்
+	Artwork	ஓவியம்
+	Attach	இணை
+	Attach Objects on Path	பாதையில் பொருட்களை இணை
+	Auto-Simplify	தானாக எளிமையாக்கு
+	Automation	தானியக்கம்
+@msg	automation path rejected: outside the read roots {roots}: {path}	தானியக்கப் பாதை நிராகரிக்கப்பட்டது: படிக்க அனுமதிக்கப்பட்ட மூலக் கோப்புறைகளுக்கு ({roots}) வெளியே உள்ளது: {path}
+@msg	automation path rejected: outside the write roots {roots}: {path}	தானியக்கப் பாதை நிராகரிக்கப்பட்டது: எழுத அனுமதிக்கப்பட்ட மூலக் கோப்புறைகளுக்கு ({roots}) வெளியே உள்ளது: {path}
+swatch	Azure	வான்நீலம்
+	Background Level	பின்னணி நிலை
+	Bas Relief	தாழ் புடைப்புச் சிற்பம்
+	Bas Relief…	தாழ் புடைப்புச்சிற்பம்…
+	Base Along:	அடிப்படை அச்சு:
+swatch	Black	கருப்பு
+	Black and white stay as they are. Dark colors become shades of the stroke color and light colors become tints of it.	கருப்பும் வெள்ளையும் அப்படியே இருக்கும். இருண்ட நிறங்கள் தீற்று நிறத்தின் அடர் நிழல்களாகவும், வெளிர் நிறங்கள் அதன் வெளிர் நிழல்களாகவும் மாறும்.
+	Black becomes the stroke color and white stays white. Other colors become tints of the stroke color by their lightness.	கருப்பு தீற்று நிறமாக மாறும், வெள்ளை வெள்ளையாகவே இருக்கும். பிற நிறங்கள் அவற்றின் வெளிர்த்தன்மைக்கு ஏற்ப தீற்று நிறத்தின் வெளிர் நிழல்களாக மாறும்.
+swatch	Blue	நீலம்
+axis	Both	இரண்டும்
+	Bottom-Justified Tab	கீழ் சீரமைக்கப்பட்ட தாவல்
+swatch	Bright Blue	பிரகாசமான நீலம்
+swatch	Bright Green	பிரகாசமான பச்சை
+swatch	Bright Red	பிரகாசமான சிவப்பு
+swatch	Bright Violet	பிரகாசமான வயலட்
+swatch	Bright Yellow	பிரகாசமான மஞ்சள்
+swatch	Brights	பிரகாசமானவை
+	Bristle Brush	முட்கள் தூரிகை
+swatch	Brown	பழுப்பு
+	Brush Art	தூரிகை ஓவியம்
+	Brush Detail	தூரிகை விவரம்
+@msg	brushes move only within their type	தூரிகைகள் அவற்றின் வகைக்குள் மட்டுமே நகரும்
+	Calligraphic Brush	அழகெழுத்துத் தூரிகை
+	Categories	வகைகள்
+	Chalk & Charcoal	சுண்ணாம்பு & கரி
+	Chalk & Charcoal…	சுண்ணக்கட்டி & கரி…
+	Character Direction	எழுத்துத் திசை
+	Charcoal	கரி
+	Charcoal…	கரி…
+swatch	Chocolate	சாக்லேட்
+	Choose a filter	ஒரு வடிகட்டியைத் தேர்ந்தெடுக்கவும்
+	Chrome	குரோம்
+	Chrome…	குரோம்…
+	Clockwise	கடிகாரச் சுழற்சித் திசையில்
+	Closed	மூடியது
+swatch	Coffee	காபி
+	Collapse Panel Group	பலகக் குழுவைச் சுருக்கு
+	Color Table (4 colors)	நிற அட்டவணை (4 நிறங்கள்)
+	Colored Pencil	வண்ணப் பென்சில்
+	Colored Pencil…	வண்ணப் பென்சில்…
+	Colorization Tips	நிறமூட்டல் உதவிக்குறிப்புகள்
+@msg	column docks a set as a dock column, with no anchor or icon	column ஒரு பலகத் தொகுப்பை, anchor அல்லது icon இல்லாமல், ஒரு நிலைநிறுத்த நெடுவரிசையாக நிலைநிறுத்தும்
+	Consider Open Filled Paths as Closed	நிரப்பப்பட்ட திறந்த பாதைகளை மூடியவையாகக் கருது
+	Conté Crayon	கோன்டே க்ரேயான்
+	Conté Crayon…	கொன்டே வண்ணக்குச்சி…
+	Convex	குவிவான
+swatch	Copper	செம்பு
+	Create PDF layers from top-level layers	மேல்நிலை அடுக்குகளிலிருந்து PDF அடுக்குகளை உருவாக்கு
+	Current Colors (0)	தற்போதைய நிறங்கள் (0)
+	Cursor Swatch Preview	சுட்டி வண்ண மாதிரி முன்காட்சி
+swatch	Cyan	சியான்
+swatch	Cyan Green	சியான் பச்சை
+	Dark Rough	கருமை கரடுமுரடு
+@msg	data the program reads is damaged or cut short, or the program asks for a position in a file that has none	நிரல் படிக்கும் தரவு சேதமடைந்துள்ளது அல்லது இடையில் துண்டிக்கப்பட்டுள்ளது, அல்லது நிலை எதுவும் இல்லாத ஒரு கோப்பில் நிரல் ஒரு நிலையைக் கேட்கிறது
+	Definition	தெளிவுநிலை
+	Detail	விவரம்
+	Differences from [Default]:	[இயல்புநிலை] இலிருந்து வேறுபாடுகள்:
+	Differences from VectorCraft Default:	VectorCraft இயல்புநிலையிலிருந்து வேறுபாடுகள்:
+	Diffuse	பரப்பு
+	Dither	நிறக் கலப்பு
+	Dot Gain 15%	புள்ளிப் பெருக்கம் 15%
+	Drag an item here, or right-click one, to put it in this group.	ஒரு உருப்படியை இந்தக் குழுவில் சேர்க்க, அதை இங்கே இழுக்கவும் அல்லது அதன் மீது வலது சொடுக்கவும்.
+	Drag art, colors and text styles here to reuse them across documents. Libraries are stored on this machine — no account required.	ஓவியம், நிறங்கள், உரைப் பாணிகள் ஆகியவற்றை ஆவணங்கள் முழுவதும் மீண்டும் பயன்படுத்த இங்கே இழுக்கவும். திரட்டுகள் இந்தக் கணினியிலேயே சேமிக்கப்படுகின்றன — கணக்கு தேவையில்லை.
+	Drop Artwork	ஓவியத்தை இழுத்து விடு
+	Drop here to take it out of its group	அதன் குழுவிலிருந்து வெளியே எடுக்க இங்கே விடவும்
+	Dry Brush	உலர் தூரிகை
+	Dry Brush…	உலர் தூரிகை…
+	Ease In	உள்வருகையை மென்மையாக்கு
+	Ease In Out	மென்மையான தொடக்கமும் முடிவும்
+	Ease Out	வெளியேற்றத்தை மென்மையாக்கு
+	Ease Out In	வெளியேற்றத்தையும் உள்வருகையையும் மென்மையாக்கு
+	Effect Gallery	விளைவுக் காட்சியகம்
+	Effect Gallery Dialog	விளைவுக் காட்சியக உரையாடல் பெட்டி
+	Effect Gallery…	விளைவுக் காட்சியகம்…
+swatch	Emerald	மரகதம்
+swatch	Espresso	எஸ்பிரெசோ
+	Essentials Classic	பாரம்பரிய அடிப்படைகள்
+	Expand 1 Selected	தேர்ந்த 1 பொருளை விரிவாக்கு
+	Expand Object	பொருளை விரிவாக்கு
+	Expand Objects on Path	பாதையில் பொருட்களை விரிவாக்கு
+	Eyedropper: click the art to sample the key color	நிறமெடுப்பான்: முக்கிய நிறத்தை மாதிரி எடுக்க ஓவியத்தில் சொடுக்கவும்
+	Fill Arc	வில்வளைவை நிரப்பு
+	Filters	வடிகட்டிகள்
+	Fine noise hides banding in the gradient fill	நுண்ணிய இரைச்சல், சாய்வு நிரப்பில் தெரியும் பட்டைகளை மறைக்கும்
+	Foreground Level	முன்புற நிலை
+	Fresco	ஃப்ரெஸ்கோ
+	Fresco…	சுதை ஓவியம்…
+	Gap Length:	இடைவெளி நீளம்:
+	Geometric Guides	வடிவியல் வழிகாட்டிகள்
+@msg	give corners of the path: anchors between two straight sides	பாதையின் மூலைகளைக் கொடுக்கவும்: இரண்டு நேரான பக்கங்களுக்கு இடையிலான நங்கூரங்கள்
+	Graphic Pen	வரைகலைப் பேனா
+	Graphic Pen…	வரைகலைப் பேனா…
+	Graphic Styles (4)	வரைகலை பாணிகள் (4)
+swatch	Grays	சாம்பல்கள்
+swatch	Green	பச்சை
+	Gutter	இடைவெளிப்பட்டை
+	Gutter:	இடைவெளிப்பட்டை:
+	Hide Live Paint Gaps	நேரடி வண்ண இடைவெளிகளை மறை
+	High Quality Print	உயர் தர அச்சு
+	Highlight:	முன்னிலைப்படுத்தல்:
+3d	Hollow	உள்ளீடற்ற
+axis	Horizontal	கிடைமட்டம்
+effect	Horizontal	கிடைமட்டம்
+@msg	icon must be true or false	icon என்பது true அல்லது false ஆக இருக்க வேண்டும்
+@msg	icon only docks a panel in the icon column, with no anchor	icon ஒரு பலகத்தை, anchor இல்லாமல், படவுரு நெடுவரிசையில் மட்டுமே நிலைநிறுத்தும்
+@msg	ids must contain 1–10000 object ids	ids இல் 1–10000 பொருள் idகள் இருக்க வேண்டும்
+	In Merge Mode, Clicking Stroke Splits the Path	ஒன்றிணைப்புப் பயன்முறையில், தீற்றைச் சொடுக்கினால் பாதை பிரியும்
+	Include All Subdirectories	அனைத்து துணைக் கோப்புறைகளையும் சேர்
+swatch	Indigo	அவுரிநீலம்
+	Insert Kashidas	காஷிதாக்களைச் செருகு
+@msg	invalid object id {value}: expected a non-negative integer	தவறான பொருள் அடையாளம் {value}: எதிர்மறையற்ற முழு எண் எதிர்பார்க்கப்பட்டது
+	Length X-Axis:	X-அச்சு நீளம்:
+	Length Y-Axis:	Y-அச்சு நீளம்:
+@msg	library panel `{given}` isn't missing its library	நூலகப் பலகம் `{given}` இன் நூலகம் காணாமல் போகவில்லை
+	Light Rough	வெளிர் கரடுமுரடு
+	Light/Dark Balance	ஒளி/இருள் சமநிலை
+swatch	Lime	எலுமிச்சை
+	Load Variable Library…	மாறி நூலகத்தை ஏற்று…
+	Locate Library…	நூலகத்தின் இருப்பிடத்தைக் கண்டறி…
+	Locate Selected Objects	தேர்ந்த பொருட்களின் இருப்பிடத்தைக் கண்டறி
+	Long	நீண்ட
+swatch	Magenta	மெஜந்தா
+@msg	missing integer `{key}`	முழு எண் `{key}` இல்லை
+	Move Anchor Point	நங்கூரப் புள்ளியை நகர்த்து
+	Move Brush	தூரிகையை நகர்த்து
+	Move Library Group	நூலகக் குழுவை நகர்த்து
+	New Brush	புதிய தூரிகை
+	New Without Dialog	உரையாடல் பெட்டி இல்லாமல் புதியது
+@msg	no such object id {value}	{value} என்ற பொருள் அடையாளம் இல்லை
+	Note Paper	குறிப்புத் தாள்
+	Note Paper…	குறிப்புத் தாள்…
+@msg	nothing in data set {name} was applied: no object is bound to a variable it has a value for	தரவுத் தொகுப்பு {name} இலிருந்து எதுவும் பயன்படுத்தப்படவில்லை: அதில் மதிப்புள்ள எந்த மாறியுடனும் எந்தப் பொருளும் இணைக்கப்படவில்லை
+@msg	objects inside a blend, envelope, repeat or Intertwine group can't be attached to a path	கலப்பு, உறை, மீள்செய்கை அல்லது பின்னிப்பிணைப்புக் குழுவுக்குள் உள்ள பொருட்களை ஒரு பாதையுடன் இணைக்க முடியாது
+	Objects on Path	பாதையிலுள்ள பொருட்கள்
+	Objects on Path Options	பாதையில் பொருட்கள் விருப்பங்கள்
+	Objects on Path Tool	பாதையில் பொருட்கள் கருவி
+swatch	Ocean	கடல்
+@msg	only a dock group above or below others collapses, not one beside another	மற்றவற்றுக்கு மேலே அல்லது கீழே உள்ள நிலைநிறுத்தக் குழு மட்டுமே சுருங்கும்; இன்னொன்றின் பக்கத்தில் உள்ளது சுருங்காது
+	Open this dialog with these settings next time	அடுத்த முறை இந்த அமைப்புகளுடன் இந்த உரையாடல் பெட்டியைத் திற
+	Open this setting's help page	இந்த அமைப்பின் உதவிப் பக்கத்தைத் திற
+swatch	Orange	ஆரஞ்சு
+swatch	Orange Red	ஆரஞ்சு சிவப்பு
+	Overlap	மேற்பொருந்தல்
+	Override Action "Export" Commands	செயலின் "ஏற்றுமதி" கட்டளைகளை மேலெழுது
+	Override Action "Open" Commands	செயலின் "திற" கட்டளைகளை மேலெழுது
+	Override Action "Save" Commands	செயல் "சேமி" கட்டளைகளை மேலெழுது
+	Packaged {n} file(s)	{n} கோப்பு(கள்) தொகுக்கப்பட்டன
+@msg	Packaged {n} file(s)	{n} கோப்பு(கள்) தொகுக்கப்பட்டன
+	Packaged {n} file(s) in {folder}	{folder} இல் {n} கோப்பு(கள்) தொகுக்கப்பட்டன
+@msg	Packaged {n} file(s) in {folder}	{folder} இல் {n} கோப்பு(கள்) தொகுக்கப்பட்டன
+	Packaged {n} file(s) in {folder} {note}	{folder} இல் {n} கோப்பு(கள்) தொகுக்கப்பட்டன {note}
+@msg	Packaged {n} file(s) in {folder} {note}	{folder} இல் {n} கோப்பு(கள்) தொகுக்கப்பட்டன {note}
+	Packaged {n} file(s) {note}	{n} கோப்பு(கள்) தொகுக்கப்பட்டன {note}
+@msg	Packaged {n} file(s) {note}	{n} கோப்பு(கள்) தொகுக்கப்பட்டன {note}
+@msg	Packaging {_1}	{_1} தொகுப்பாக்கப்படுகிறது
+	Paint Daubs	வண்ணத் தீற்றல்கள்
+	Paint Daubs…	வண்ணத் திட்டுகள்…
+	Palette Knife	வண்ணக் கத்தி
+	Palette Knife…	வண்ணக் கத்தி…
+@msg	panel floats; collapse its group with window.panel.float {panel, collapsed}	பலகம் மிதக்கிறது; window.panel.float {panel, collapsed} மூலம் அதன் குழுவைச் சுருக்கவும்
+@msg	panel is not in a dock group	panel எந்த நிலைநிறுத்தக் குழுவிலும் இல்லை
+	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	ArtCraft இன் ஒரு பகுதி. MIT OR Apache-2.0. எழுத்துருக்கள்: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). படவுருக்கள்: Lucide (ISC) + VectorCraft.
+@msg	part of the program isn't valid PostScript text	நிரலின் ஒரு பகுதி செல்லுபடியான PostScript உரை அல்ல
+	Pattern Brush	வடிவமாதிரித் தூரிகை
+	Phone 375×812	தொலைபேசி 375×812
+	Photo Low Fidelity	புகைப்படம் (குறைந்த நம்பகத்தன்மை)
+	Photocopy…	நகலச்சு…
+	Pick Color From:	நிறத்தை எடுக்கும் இடம்:
+swatch	Pink	இளஞ்சிவப்பு
+	Plaster	சாந்து
+	Plaster…	சாந்து…
+	Plastic Wrap	பிளாஸ்டிக் உறை
+	Plastic Wrap…	பிளாஸ்டிக் உறை…
+	Play:	இயக்கு:
+	Plug-ins & Scratch Disks	செருகுநிரல்கள் & தற்காலிக வட்டுகள்
+effect	Points	புள்ளிகள்
+	Press Quality	அச்சகத் தரம்
+	Printing and Proofing	அச்சிடுதலும் சரிபார்ப்பும்
+swatch	Purple	ஊதா
+swatch	Radial White, Black	ஆரவடிவ வெள்ளை, கருப்பு
+	Ramp:	ஏற்றம்:
+	RECENT (1)	சமீபத்தியவை (1)
+swatch	Red	சிவப்பு
+effect	Regular	வழக்கமான
+	Repeat Objects	மீள்செய்கைப் பொருட்கள்
+	Reset Automation	Automation ஐ மீட்டமை
+	Reset Essentials Classic	Essentials Classic ஐ மீட்டமை
+	Reset Layout	Layout ஐ மீட்டமை
+	Reset Painting	Painting ஐ மீட்டமை
+	Reset Printing and Proofing	Printing and Proofing ஐ மீட்டமை
+	Reset Tracing	Tracing ஐ மீட்டமை
+	Reset Typography	Typography ஐ மீட்டமை
+	Reset Web	Web ஐ மீட்டமை
+	Restricted Colors	கட்டுப்படுத்தப்பட்ட நிறங்கள்
+	Reticulation	வலைப்பின்னல்
+	Reticulation…	வலைப்பின்னல்…
+swatch	Rose	ரோஜா
+	Rough Pastels	கரடுமுரடான பேஸ்டல்கள்
+	Rough Pastels…	கரடுமுரடான பேஸ்டல்கள்…
+	Ruby	ஒலிப்பு உரை
+	Ruby…	ஒலிப்பு உரை…
+swatch	Rust	துரு
+swatch	Sand	மணல்
+	Save and Close	சேமித்து மூடு
+	Scale Text Attributes	உரைப் பண்புகளை அளவிடு
+@msg	Scale Text Attributes: selected type has no scale to bake	உரைப் பண்புகளை அளவிடு: தேர்ந்தெடுத்த உரையில் எழுத்து அளவுகளில் சேர்க்க அளவாக்கம் எதுவும் இல்லை
+	Scale X	X அளவு விகிதம்
+	Scale X:	X அளவு விகிதம்:
+	Scale Y	Y அளவு விகிதம்
+	Scale Y:	Y அளவு விகிதம்:
+	Scatter Brush	சிதறல் தூரிகை
+@msg	select an Objects on Path group	ஒரு பாதையில் பொருட்கள் குழுவைத் தேர்ந்தெடுக்கவும்
+	Select art to make a scatter, art or pattern brush.	சிதறல், ஓவிய அல்லது வடிவமாதிரித் தூரிகையை உருவாக்க ஓவியத்தைத் தேர்ந்தெடுக்கவும்.
+	Select artwork to apply effects	விளைவுகளைப் பயன்படுத்த ஓவியத்தைத் தேர்ந்தெடுக்கவும்
+	Select by Color	நிறத்தின்படி தேர்ந்தெடு
+	Select Fills	நிரப்புகளைத் தேர்ந்தெடு
+	Select Strokes	தீற்றுகளைத் தேர்ந்தெடு
+	Selected Styles Only (0)	தேர்ந்த பாணிகள் மட்டும் (0)
+	Selected Swatches Only (0)	தேர்ந்த வண்ண மாதிரிகள் மட்டும் (0)
+	Selection:	தேர்வு:
+	Shadow Intensity	நிழல் தீவிரம்
+	Shift:	நகர்வு:
+	Show Live Paint Gaps	நேரடி வண்ண இடைவெளிகளைக் காட்டு
+	Simple	எளிய
+	Simplified Chinese	எளிமையாக்கப்பட்ட சீனம்
+	Slope:	சரிவு:
+	Smallest File Size	மிகச் சிறிய கோப்பு அளவு
+	Smudge Stick	தேய்ப்புக் குச்சி
+	Smudge Stick…	தேய்ப்புக் குச்சி…
+	Snap to Perpendicular	செங்குத்துடன் பொருத்து
+	Snap to Tangent	தொடுகோட்டுடன் பொருத்து
+	Snap to Unit	அலகுடன் பொருத்து
+	Snapping	ஒட்டுதல்
+effect	Soft	மென்மையான
+	Soft Mix	மென் கலவை
+	Sparkle	மின்னல்
+	Sponge	கடற்பாசி
+	Sponge…	கடற்பஞ்சு…
+	Spot Colors (0)	புள்ளி நிறங்கள் (0)
+	Stamp…	முத்திரை…
+	Stop on Errors	பிழைகளில் நிறுத்து
+	Straight Line	நேர் கோடு
+	Stroke When Editable	திருத்தக்கூடியதாக இருக்கும்போது தீற்று
+	Stylistic	பாணிசார்ந்த
+swatch	Sunset	அந்தி வானம்
+	Tablet 1024×768	டேப்லெட் 1024×768
+swatch	Tan	வெளிர் பழுப்பு
+swatch	Teal	நீலப்பச்சை
+file-filter	Templates	வார்ப்புருக்கள்
+	Texture Coverage	பரப்பமைப்பு மூடல்
+	The art keeps its own colors.	ஓவியம் அதன் சொந்த நிறங்களையே வைத்திருக்கும்.
+@msg	the artboard is locked	கலைப்பலகை பூட்டப்பட்டுள்ளது
+@msg	the file's variables and data sets weren't read (variables: {variables}, data sets: {data_sets}): the Variables panel doesn't list them	கோப்பின் மாறிகளும் தரவுத் தொகுப்புகளும் படிக்கப்படவில்லை (மாறிகள்: {variables}, தரவுத் தொகுப்புகள்: {data_sets}): மாறிகள் பலகம் அவற்றைப் பட்டியலிடாது
+	The key color becomes the stroke color. The other colors shift their hue by the same amount and keep their saturation and brightness.	முக்கிய நிறம் தீற்று நிறமாக மாறும். பிற நிறங்கள் தங்கள் சாயலை அதே அளவு மாற்றிக்கொண்டு, தங்கள் செறிவையும் பிரகாசத்தையும் தக்கவைக்கும்.
+@msg	the operator looks for a mark on the stack and finds none	செயற்குறி ஸ்டாக்கில் ஒரு குறியைத் தேடுகிறது, ஆனால் எதுவும் கிடைக்கவில்லை
+@msg	the operator needs more values than the stack holds	ஸ்டாக்கில் உள்ளதை விட அதிக மதிப்புகள் செயற்குறிக்குத் தேவை
+@msg	the path has no point to continue from	பாதையைத் தொடர எந்தப் புள்ளியும் இல்லை
+	The plug-in writes the whole document.	செருகுநிரல் முழு ஆவணத்தையும் எழுதுகிறது.
+@msg	the program asks for a resource that isn't defined	வரையறுக்கப்படாத ஒரு வளத்தை நிரல் கேட்கிறது
+@msg	the program ends a dictionary it didn't begin	தான் தொடங்காத ஓர் அகராதியை நிரல் முடிக்கிறது
+@msg	the program goes past one of the reader's limits	நிரல் படிப்பானின் வரம்புகளில் ஒன்றைத் தாண்டுகிறது
+@msg	the program opens a file, which the reader can't do	நிரல் ஒரு கோப்பைத் திறக்கிறது; அதைப் படிப்பானால் செய்ய முடியாது
+@msg	the program restores a saved state that was already restored	ஏற்கெனவே மீட்டமைக்கப்பட்ட சேமித்த நிலையை நிரல் மீண்டும் மீட்டமைக்கிறது
+@msg	the program runs, deletes or renames a file, which the reader can't do	நிரல் ஒரு கோப்பை இயக்குகிறது, நீக்குகிறது அல்லது அதன் பெயரை மாற்றுகிறது; அதைப் படிப்பானால் செய்ய முடியாது
+	The samples show this brush on a blue stroke.	மாதிரிகள் இந்தத் தூரிகையை ஒரு நீலக் தீற்றில் காட்டுகின்றன.
+@msg	the Simplify slider is not open	எளிமையாக்கு வழுக்கி திறந்திருக்கவில்லை
+@msg	this is a PostScript file (an .ai saved in an older format or without PDF compatibility, or an EPS file), which can't be opened yet: save it as PDF, PDF-compatible .ai or SVG	இது ஒரு PostScript கோப்பு (பழைய வடிவத்தில் அல்லது PDF இணக்கத்தன்மை இல்லாமல் சேமிக்கப்பட்ட .ai, அல்லது EPS கோப்பு), இதை இன்னும் திறக்க முடியாது: இதை PDF, PDF-இணக்கமான .ai அல்லது SVG ஆகச் சேமிக்கவும்
+@msg	this kind of brush has no options dialog yet	இந்த வகைத் தூரிகைக்கு இன்னும் விருப்பங்கள் உரையாடல் பெட்டி இல்லை
+@msg	thumbnail: no page {n} (the file has 1)	thumbnail: பக்கம் {n} இல்லை (கோப்பில் 1 பக்கம் மட்டுமே உள்ளது)
+	Tips	உதவிக்குறிப்புகள்
+	Top-Justified Tab	மேல் சீரமைக்கப்பட்ட தாவல்
+	Torn Edges	கிழிந்த விளிம்புகள்
+	Torn Edges…	கிழிந்த விளிம்புகள்…
+	Tracing	தடமறிதல்
+	Typography	அச்சுக்கலை
+	Underpainting	அடிவண்ணம்
+	Underpainting…	அடிவண்ணம்…
+@msg	unknown snap option `{key}` (use {options})	தெரியாத பொருத்தும் விருப்பம் `{key}` ({options} ஐப் பயன்படுத்தவும்)
+@msg	variables that aren't text were left out: {kinds}	உரை அல்லாத மாறிகள் சேர்க்கப்படவில்லை: {kinds}
+axis	Vertical	செங்குத்து
+effect	Vertical	செங்குத்து
+	Video 1920×1080	காணொளி 1920×1080
+	Video 3840×2160	காணொளி 3840×2160
+swatch	Violet	வயலட்
+swatch	Walnut	அக்ரூட்
+	Water Paper	நீர்த் தாள்
+	Water Paper…	நீர்த் தாள்…
+	Watercolor	நீர்வண்ணம்
+	Watercolor…	நீர்வண்ணம்…
+	Web 1280×720	இணையம் 1280×720
+swatch	White	வெள்ளை
+swatch	White, Black	வெள்ளை, கருப்பு
+	Wide Blurry	அகலமான மங்கல்
+	Wide Sharp	அகலமான கூர்மை
+axis	X Axis	X அச்சு
+axis	Y Axis	Y அச்சு
+swatch	Yellow	மஞ்சள்
+swatch	Yellow Green	மஞ்சள் பச்சை
+@msg	{_1} is an exporter (File › Export › Export As…)	{_1} ஓர் ஏற்றுமதிச் செருகுநிரல் (கோப்பு › ஏற்றுமதி செய் › இவ்வாறு ஏற்றுமதி செய்…)
+	{count} file(s) in {folder} {note}. Show the package folder?	{folder} இல் {count} கோப்பு(கள்) {note}. தொகுப்புக் கோப்புறையைக் காட்டவா?
+	{count} file(s) in {folder}. Show the package folder?	{folder} இல் {count} கோப்பு(கள்). தொகுப்புக் கோப்புறையைக் காட்டவா?
+@msg	{key} must be [x, y] with finite coordinates	{key} ஆனது முடிவுள்ள ஆயத்தொலைவுகளுடன் [x, y] ஆக இருக்க வேண்டும்
+@msg	{key} must be an array of non-negative integer object ids	{key} எதிர்மறையற்ற முழு எண்ணான பொருள் அடையாளங்களின் அணியாக இருக்க வேண்டும்
+@msg	{key} must be Unix seconds (an integer) or null	{key} Unix வினாடிகளாக (ஒரு முழு எண்) அல்லது null ஆக இருக்க வேண்டும்
+@msg	{label} keeps 1 of the document's {n} artboards: the file reopens with one. Turn on Preserve Editing Capabilities to keep them all.	{label} ஆவணத்தின் {n} கலைப்பலகைகளில் 1 ஐ மட்டுமே வைத்திருக்கும்: கோப்பு ஒரே ஒரு கலைப்பலகையுடன் மீண்டும் திறக்கும். அனைத்தையும் வைத்திருக்க ‘திருத்தும் திறன்களைப் பாதுகாக்கவும்’ என்பதை இயக்கவும்.
+	▾ Default Actions	▾ இயல்புநிலைச் செயல்கள்

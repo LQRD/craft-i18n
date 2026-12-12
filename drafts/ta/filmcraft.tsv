@@ -1,0 +1,84 @@
+# Draft rows in locales/ta/filmcraft.tsv. Not read by the apps.
+	   Angle
+	   Blur
+	   Corner Radius
+	   Distance
+	   Opacity
+	   Size
+	   Template: {name}
+	  (none)
+	 (removed from {list})
+	 (unavailable)
+	 ({ch} output channels)
+	 and 
+	 frames
+	 seconds
+	 · {time} left
+	Add a mark at the Source playhead; cues the selected candle's source if needed
+	Add Another Candle
+	Add or edit Page on the selected line
+	Add or edit Scene on the selected line
+	Add Script Mark
+	Cancel relink
+	Candle Color
+	Candle color
+	Cannot read script as UTF-8 text: {error}
+	Cannot read script: {error}
+	Choose a script
+	Choose linked take ({count})
+	Clear Offscreen
+	Click to cue Source; Command/Ctrl-drag to move this mark to another script line
+	Command-drag (Mac) or Ctrl-drag (Windows) to adjust candle length
+	Confirm Same Footage and Relink
+	Create a script or import a plain-text script.
+	Delete Line
+	Delete Mark
+	Double-click to edit Page
+	Double-click to edit Scene
+	Drag to change script wrapping
+	Drag to change the script's left margin
+	Edit Line
+	FilmCraft cannot confirm this is the same footage used by linked Script takes.
+	Find in Project
+	Find in Script
+	If it is the same footage, confirm the relink to preserve their marks. Otherwise cancel and replace the takes in Script.
+	Import Text…
+	Insert Line Below
+	Jump to {caption} label
+	Left margin
+	Line {current} of {total}
+	Mark Offscreen
+	Mark or clear the selected candle rows as off-screen
+	Move Left
+	Move Right
+	Next match (Enter)
+	No matches
+	Open Script
+	Plain text .txt supported.
+	Plain-text script
+	Previous match (Shift+Enter)
+	Relink canceled; Script marks were preserved.
+	Replace and Clear Marks
+	Replace take?
+	Replace the take and clear its marks?
+	Review Script marks
+	Script
+	Script section copied
+	Script settings
+	Script text exceeds the 4 MiB import limit
+	Script text needs room for five leading setup lines
+	Script Thumbnail Back
+	Script Thumbnail Forward
+	Search text
+	Set selected candle rows to the current color; right-click for palette
+	Show line numbers
+	Show row colors
+	Take
+	Text size
+	This replacement could be different footage. Old script marks would point to the wrong frames.
+	Thumbnail size
+	Toggle Script Offscreen
+	Untitled Script
+	Wrap margin
+	{current} of {count}
+	{n} Script-linked clip(s) still need review. Select each remaining source to relink.

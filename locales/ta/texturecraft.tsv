@@ -993,3 +993,21 @@
 	{key} + LMB drag	{key} + LMB இழுப்பு
 	{key} + MMB drag	{key} + MMB இழுப்பு
 	{key} + RMB drag	{key} + RMB இழுப்பு
+	Colors the procedural or anchor from dark to light through color stops	செயல்முறை வடிவத்தையோ நங்கூரத்தையோ நிற நிறுத்தங்கள் வழியாக இருளிலிருந்து வெளிர் வரை நிறமிடும்
+	Ctrl+Shift+right-drag: size and hardness in fine steps.	Ctrl+Shift+வலது இழுப்பு: அளவும் கடினத்தன்மையும் நுண்ணிய படிகளில்.
+	Delete template	வார்ப்புருவை நீக்கு
+	Drop an image from the Assets panel here to use it as the stencil	இதைத் துளைத்தகடாகப் பயன்படுத்த, சொத்துகள் பலகத்திலிருந்து ஒரு படத்தை இங்கே விடவும்
+	Flip the copy's image	நகலின் படத்தைப் புரட்டு
+	Layouts	அமைப்பு வகைகள்
+	Manage layouts	தளவமைப்புகளை நிர்வகி
+	Mirror across	இதன் குறுக்கே கண்ணாடிப் பிம்பமாக்கு
+	Projection: move the stencil	வீழ்ப்பு: துளைத்தகட்டை நகர்த்து
+	Projection: rotate the stencil	வீழ்ப்பு: துளைத்தகட்டைச் சுழற்று
+	Projection: scale the stencil	வீழ்ப்பு: துளைத்தகட்டின் அளவை மாற்று
+	Put the stencil back in the middle of the view at its starting size and rotation	துளைத்தகட்டை அதன் தொடக்க அளவிலும் சுழற்சியிலும் காட்சியின் நடுவில் மீண்டும் வை
+	Replace layout	தளவமைப்பை மாற்று
+	Reset stencil	துளைத்தகட்டை மீட்டமை
+	Reset the panels, view layout, zoom and every other view setting to their defaults? Settings and shortcuts stay. To reset only the panels, use Reset panel layout.	பலகங்கள், காட்சித் தளவமைப்பு, பெரிதாக்கம் மற்றும் பிற அனைத்துக் காட்சி அமைப்புகளையும் இயல்புநிலைக்கு மீட்டமைக்கவா? அமைப்புகளும் குறுக்குவழிகளும் அப்படியே இருக்கும். பலகங்களை மட்டும் மீட்டமைக்க, பலகத் தளவமைப்பை மீட்டமை என்பதைப் பயன்படுத்தவும்.
+	S + left-drag rotates (with Shift in 15° steps), S + right-drag scales, S + middle-drag moves; or use Position X / Y.	S + இடது இழுப்பு சுழற்றும் (Shift உடன் 15° படிகளில்), S + வலது இழுப்பு அளவு மாற்றும், S + நடு இழுப்பு நகர்த்தும்; அல்லது நிலை X / Y ஐப் பயன்படுத்தவும்.
+	Save layout	தளவமைப்பைச் சேமி
+	Unfinished template edit	முடிக்கப்படாத வார்ப்புருத் திருத்தம்

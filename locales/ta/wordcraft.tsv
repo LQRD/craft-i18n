@@ -2725,7 +2725,6 @@ preview	Title	தலைப்பு
 	📂  Browse…	📂  உலாவு…
 	A, B, C, …	A, B, C, …
 	APA	APA
-	AutoSave	தானியங்கிச் சேமிப்பு
 	Chicago	Chicago
 	Craft	Craft
 	Decorative Text	அலங்கார உரை
@@ -2824,3 +2823,10 @@ preview	Title	தலைப்பு
 	{selected} of {chars} characters	{chars} இல் {selected} எழுத்துகள்
 	{selected} of {chars} characters (no spaces)	{chars} இல் {selected} எழுத்துகள் (இடைவெளிகள் இல்லாமல்)
 	{width} × {height} mm	{width} × {height} mm
+	Executive   7.25" × 10.50"	எக்ஸிக்யூட்டிவ்   7.25" × 10.50"
+	Legal   8.50" × 14.00"	லீகல்   8.50" × 14.00"
+	Letter   8.50" × 11.00"	லெட்டர்   8.50" × 11.00"
+	only the desktop app has several windows	கணினிச் செயலியில் மட்டுமே பல சாளரங்கள் இருக்கும்
+	Statement   5.50" × 8.50"	ஸ்டேட்மென்ட்   5.50" × 8.50"
+	Tabloid   11.00" × 17.00"	டேப்ளாய்டு   11.00" × 17.00"
+	turn on View Side by Side first	முதலில் பக்கம் பக்கமாகக் காண் என்பதை இயக்கவும்

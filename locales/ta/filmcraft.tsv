@@ -3027,3 +3027,86 @@
 	✔ matches	✔ பொருந்துகிறது
 	✔ same file	✔ அதே கோப்பு
 	✖ different file	✖ வேறு கோப்பு
+	   Angle	   கோணம்
+	   Blur	   மங்கல்
+	   Corner Radius	   மூலை ஆரம்
+	   Distance	   தூரம்
+	   Opacity	   ஒளிபுகாமை
+	   Size	   அளவு
+	   Template: {name}	   வார்ப்புரு: {name}
+	  (none)	  (ஏதுமில்லை)
+	 (removed from {list})	 ({list} இலிருந்து அகற்றப்பட்டது)
+	 (unavailable)	 (கிடைக்கவில்லை)
+	 ({ch} output channels)	 ({ch} வெளியீட்டுச் சேனல்கள்)
+	 and 	 மற்றும் 
+	 frames	 சட்டகங்கள்
+	 seconds	 விநாடிகள்
+	 · {time} left	 · {time} மீதமுள்ளது
+	Add a mark at the Source playhead; cues the selected candle's source if needed	மூல இயக்கக் குறிமுள்ளில் ஒரு குறியைச் சேர்; தேவைப்பட்டால் தேர்ந்தெடுத்த மெழுகுவர்த்தியின் மூலத்தை ஏற்றும்
+	Add Another Candle	மற்றொரு மெழுகுவர்த்தியைச் சேர்
+	Add or edit Page on the selected line	தேர்ந்தெடுத்த வரியில் பக்கத்தைச் சேர் அல்லது திருத்து
+	Add or edit Scene on the selected line	தேர்ந்தெடுத்த வரியில் காட்சியைச் சேர் அல்லது திருத்து
+	Add Script Mark	திரைக்கதைக் குறியைச் சேர்
+	Cancel relink	மீண்டும் இணைப்பதை ரத்துசெய்
+	Candle Color	மெழுகுவர்த்தி நிறம்
+	Candle color	மெழுகுவர்த்தி நிறம்
+	Cannot read script as UTF-8 text: {error}	திரைக்கதையை UTF-8 உரையாகப் படிக்க முடியவில்லை: {error}
+	Cannot read script: {error}	திரைக்கதையைப் படிக்க முடியவில்லை: {error}
+	Choose a script	ஒரு திரைக்கதையைத் தேர்ந்தெடுக்கவும்
+	Choose linked take ({count})	இணைக்கப்பட்ட டேக்கைத் தேர்ந்தெடு ({count})
+	Clear Offscreen	திரைக்கு வெளியே குறியை அழி
+	Click to cue Source; Command/Ctrl-drag to move this mark to another script line	மூலத்தில் ஏற்ற சொடுக்கவும்; இந்தக் குறியை வேறொரு திரைக்கதை வரிக்கு நகர்த்த Command/Ctrl-இழுக்கவும்
+	Command-drag (Mac) or Ctrl-drag (Windows) to adjust candle length	மெழுகுவர்த்தியின் நீளத்தைச் சரிசெய்ய Command-இழுக்கவும் (Mac) அல்லது Ctrl-இழுக்கவும் (Windows)
+	Confirm Same Footage and Relink	அதே காட்சிகள் என உறுதிசெய்து மீண்டும் இணை
+	Create a script or import a plain-text script.	ஒரு திரைக்கதையை உருவாக்கவும் அல்லது எளிய உரைத் திரைக்கதையை இறக்குமதி செய்யவும்.
+	Delete Line	வரியை நீக்கு
+	Delete Mark	குறியை நீக்கு
+	Double-click to edit Page	பக்கத்தைத் திருத்த இரட்டைச் சொடுக்கவும்
+	Double-click to edit Scene	காட்சியைத் திருத்த இரட்டைச் சொடுக்கவும்
+	Drag to change script wrapping	திரைக்கதையின் வரி மடிப்பை மாற்ற இழுக்கவும்
+	Drag to change the script's left margin	திரைக்கதையின் இடது ஓரத்தை மாற்ற இழுக்கவும்
+	Edit Line	வரியைத் திருத்து
+	FilmCraft cannot confirm this is the same footage used by linked Script takes.	இணைக்கப்பட்ட திரைக்கதை டேக்குகள் பயன்படுத்தும் அதே காட்சிகள்தான் இவை என்பதை FilmCraft ஆல் உறுதிசெய்ய முடியவில்லை.
+	Find in Project	திட்டத்தில் கண்டறி
+	Find in Script	திரைக்கதையில் கண்டறி
+	If it is the same footage, confirm the relink to preserve their marks. Otherwise cancel and replace the takes in Script.	இவை அதே காட்சிகள் என்றால், அவற்றின் குறிகளைத் தக்கவைக்க மீண்டும் இணைப்பதை உறுதிசெய்யவும். இல்லையெனில், ரத்துசெய்து திரைக்கதையில் உள்ள டேக்குகளை மாற்றவும்.
+	Import Text…	உரையை இறக்குமதி செய்…
+	Insert Line Below	கீழே வரியைச் செருகு
+	Jump to {caption} label	{caption} குறியீட்டுக்குச் செல்
+	Left margin	இடது ஓரம்
+	Line {current} of {total}	{total} இல் வரி {current}
+	Mark Offscreen	திரைக்கு வெளியே எனக் குறி
+	Mark or clear the selected candle rows as off-screen	தேர்ந்தெடுத்த மெழுகுவர்த்தி வரிசைகளைத் திரைக்கு வெளியே எனக் குறி அல்லது அழி
+	Move Left	இடப்புறம் நகர்த்து
+	Move Right	வலப்புறம் நகர்த்து
+	Next match (Enter)	அடுத்த பொருத்தம் (Enter)
+	No matches	பொருத்தங்கள் இல்லை
+	Open Script	திரைக்கதையைத் திற
+	Plain text .txt supported.	எளிய உரை .txt ஆதரிக்கப்படுகிறது.
+	Plain-text script	எளிய உரைத் திரைக்கதை
+	Previous match (Shift+Enter)	முந்தைய பொருத்தம் (Shift+Enter)
+	Relink canceled; Script marks were preserved.	மீண்டும் இணைத்தல் ரத்துசெய்யப்பட்டது; திரைக்கதைக் குறிகள் தக்கவைக்கப்பட்டன.
+	Replace and Clear Marks	மாற்றிக் குறிகளை அழி
+	Replace take?	டேக்கை மாற்றவா?
+	Replace the take and clear its marks?	டேக்கை மாற்றி அதன் குறிகளை அழிக்கவா?
+	Review Script marks	திரைக்கதைக் குறிகளை மதிப்பாய்வு செய்
+	Script	ஸ்கிரிப்ட்
+	Script section copied	திரைக்கதைப் பகுதி நகலெடுக்கப்பட்டது
+	Script settings	திரைக்கதை அமைப்புகள்
+	Script text exceeds the 4 MiB import limit	திரைக்கதை உரை 4 MiB இறக்குமதி வரம்பை மீறுகிறது
+	Script text needs room for five leading setup lines	திரைக்கதை உரையின் தொடக்கத்தில் ஐந்து அமைவு வரிகளுக்கு இடம் தேவை
+	Script Thumbnail Back	திரைக்கதைச் சிறுபடம் பின்னோக்கி
+	Script Thumbnail Forward	திரைக்கதைச் சிறுபடம் முன்னோக்கி
+	Search text	தேடல் உரை
+	Set selected candle rows to the current color; right-click for palette	தேர்ந்தெடுத்த மெழுகுவர்த்தி வரிசைகளைத் தற்போதைய நிறத்துக்கு அமை; நிறத்தட்டுக்கு வலது சொடுக்கு
+	Show line numbers	வரி எண்களைக் காண்பி
+	Show row colors	வரிசை நிறங்களைக் காண்பி
+	Take	டேக்
+	Text size	உரை அளவு
+	This replacement could be different footage. Old script marks would point to the wrong frames.	இந்த மாற்று வேறு காட்சிகளாக இருக்கலாம். பழைய திரைக்கதைக் குறிகள் தவறான சட்டகங்களைச் சுட்டும்.
+	Thumbnail size	சிறுபட அளவு
+	Toggle Script Offscreen	திரைக்கதையில் திரைக்கு வெளியே குறியை இயக்கு/அணை
+	Untitled Script	தலைப்பிடாத திரைக்கதை
+	Wrap margin	வரி மடிப்பு ஓரம்
+	{current} of {count}	{count} இல் {current}
+	{n} Script-linked clip(s) still need review. Select each remaining source to relink.	திரைக்கதையுடன் இணைக்கப்பட்ட {n} துண்டு(கள்) இன்னும் மதிப்பாய்வு செய்யப்பட வேண்டும். மீண்டும் இணைக்க, மீதமுள்ள ஒவ்வொரு மூலத்தையும் தேர்ந்தெடுக்கவும்.

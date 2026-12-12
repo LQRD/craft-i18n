@@ -146,6 +146,7 @@
 	Arrow at end	முடிவில் அம்புக்குறி
 	Arrow at start	தொடக்கத்தில் அம்புக்குறி
 	Arrows at both ends	இரு முனைகளிலும் அம்புக்குறிகள்
+	Art deco	ஆர்ட் டெகோ
 	Artistic Effects	கலைநய விளைவுகள்
 	Artistic\nEffects	கலைநய\nவிளைவுகள்
 	As One Object	ஒரே பொருளாக
@@ -162,7 +163,9 @@
 	Back	பின்செல்
 	Back (Esc)	பின்செல் (Esc)
 	Back 0.25 seconds	0.25 வினாடி பின்னோக்கி
+	Back or Previous	பின்னோக்கி அல்லது முந்தையது
 	Background\nStyles	பின்னணிப்\nபாணிகள்
+	Balanced	சமநிலையான
 	Banded Columns	பட்டையிட்ட நெடுவரிசைகள்
 	Banded Rows	பட்டையிட்ட வரிசைகள்
 	Basic Cycle	அடிப்படைச் சுழற்சி
@@ -172,6 +175,7 @@
 	Before text	உரைக்கு முன்
 	Begin arrow	தொடக்க அம்புக்குறி
 	Begin size	தொடக்க அளவு
+	Beginning	தொடக்கம்
 	Bevel	சரிவு
 	Black on	கருப்பு இயக்கத்தில்
 	Black Pen	கருப்புப் பேனா
@@ -198,7 +202,9 @@
 	Box Out	பெட்டி வெளியே
 	Brick Scene	செங்கல் காட்சியமைப்பு
 	Briefing	சுருக்க விளக்கம்
+	Bright room	ஒளிமிகு அறை
 	Brightness {pct}	பிரகாசம் {pct}
+	Brightness {pct}%	பிரகாசம் {pct}%
 	Bring\nForward	முன்னே\nகொண்டுவா
 	Browse for Themes needs the desktop app for now	தோற்றங்களை உலாவ, தற்போதைக்கு கணினிச் செயலி தேவை
 	Browse for Themes…	தோற்றங்களைத் தேடி உலாவு…
@@ -246,6 +252,7 @@
 	Check for Issues	சிக்கல்களைச் சரிபார்
 	Check for Updates…	புதுப்பிப்புகளைச் சரிபார்…
 	Check\nAccessibility	அணுகல்தன்மையைச்\nசரிபார்
+	Chilly	குளிர்ச்சியான
 	Chime	மணியோசை
 	Choose a body font.	முதன்மை உரைக்கான எழுத்துருவைத் தேர்ந்தெடுக்கவும்.
 	Choose a font	ஓர் எழுத்துருவைத் தேர்ந்தெடுக்கவும்
@@ -311,11 +318,15 @@
 	Content	உள்ளடக்கம்
 	Contract	சுருக்கு
 	Contrast {pct}	மாறுபாடு {pct}
+	Contrast {pct}%	மாறுபாடு {pct}%
+	Contrasting	மாறுபாடு மிக்க
 	Convert to Diagram	வரைபடமாக மாற்று
 	Convert to Shapes	வடிவங்களாக மாற்று
 	Convert to SmartArt	SmartArt ஆக மாற்று
 	Convert to Text	உரையாக மாற்று
+	Convex	குவிவான
 	Conveyor	கடத்துப் பட்டை
+	Cool slant	நேர்த்தியான சாய்வு
 	Copied the path	பாதை நகலெடுக்கப்பட்டது
 	Copy path	பாதையை நகலெடு
 	Coral Reef	பவளப்பாறை
@@ -364,6 +375,7 @@
 	Dark vertical	அடர் செங்குத்து
 	Dark\nMode	இருண்ட\nபயன்முறை
 	Dash	கீற்று
+dash style	Dash	கீற்று
 	Dash Dot	கீற்று-புள்ளி
 	Dashed downward diagonal	கீற்றிட்ட கீழ்நோக்கு மூலைவிட்டம்
 	Dashed horizontal	கீற்றிட்ட கிடைமட்டம்
@@ -376,8 +388,10 @@
 	Decaying Wave	தேயும் அலை
 	Decimal	தசமம்
 	Decimal Tab	தசமத் தாவல்
+	DeckCraft can't export “{format}”	DeckCraft ஆல் “{format}” வடிவில் ஏற்றுமதி செய்ய இயலாது
 	DeckCraft can't export “{other}”	DeckCraft ஆல் “{other}” ஐ ஏற்றுமதி செய்ய இயலாது
 	DeckCraft can't find “{text}”.	DeckCraft-ஆல் “{text}” ஐக் கண்டறிய முடியவில்லை.
+	DeckCraft has no accounts: there is nothing to sign in to, and your presentations stay on your device.	DeckCraft-இல் கணக்குகள் இல்லை: உள்நுழைய வேண்டியது எதுவும் இல்லை, உங்கள் விளக்கக்காட்சிகள் உங்கள் சாதனத்திலேயே இருக்கும்.
 	DeckCraft Presentation (*.deckcraft)	DeckCraft விளக்கக்காட்சி (*.deckcraft)
 	DeckCraft prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	DeckCraft ஒரு PDF வழியாக அச்சிடுகிறது: அது பதிவிறக்கப்படும்; பின்னர் உங்கள் உலாவியிலிருந்தோ PDF பார்வையாளரிலிருந்தோ அச்சிடலாம்.
 	DeckCraft prints through a PDF: it opens in your PDF viewer, where you choose the printer.	DeckCraft ஒரு PDF வழியாக அச்சிடுகிறது: அது உங்கள் PDF பார்வையாளரில் திறக்கும்; அங்கே அச்சுப்பொறியைத் தேர்ந்தெடுக்கலாம்.
@@ -439,6 +453,7 @@
 	Distribute Vertically	செங்குத்தாகப் பகிர்
 	Distributed	பரவலாகச் சீரமை
 	Divot	குழிவு
+	Dk edge	அடர் விளிம்பு
 	Do not Autofit	தானாகப் பொருத்த வேண்டாம்
 	Do not check spelling or grammar	எழுத்துக்கூட்டலையோ இலக்கணத்தையோ சரிபார்க்க வேண்டாம்
 	Do you want to save the changes you made to {what}?	{what} இல் நீங்கள் செய்த மாற்றங்களைச் சேமிக்க விரும்புகிறீர்களா?
@@ -499,6 +514,7 @@
 	Exciting	பரபரப்பானவை
 	Exit Edit Points	புள்ளித் திருத்தத்திலிருந்து வெளியேறு
 	Export the presentation as:	விளக்கக்காட்சியை இவ்வாறு ஏற்றுமதி செய்:
+	Exported {name}	{name} ஏற்றுமதி செய்யப்பட்டது
 	Extra Large (1920 px wide)	மிகப் பெரியது (1920 px அகலம்)
 	Eyedropper: click the slide (Esc cancels)	நிறமெடுப்பான்: படவில்லையைச் சொடுக்கவும் (Esc ரத்துசெய்யும்)
 	Fade	மங்கச்செய்
@@ -523,6 +539,7 @@
 	Fixed date (empty = update automatically):	நிலையான தேதி (காலி = தானாகப் புதுப்பிக்கப்படும்):
 	Float In	மிதந்து வருதல்
 	Float Out	மிதந்து செல்லுதல்
+	Flood	ஒளிவெள்ளம்
 	Fly In	பறந்து வருதல்
 	Fly Out	பறந்து செல்லுதல்
 	Fly Through	ஊடே பறத்தல்
@@ -548,11 +565,13 @@
 	Format\nBackground	பின்னணியை\nவடிவமை
 	Format\nPane	வடிவமைப்புப்\nபலகம்
 	Forward 0.25 seconds	0.25 வினாடி முன்னோக்கி
+	Forward or Next	முன்னோக்கி அல்லது அடுத்தது
 	Fracture	உடைதல்
 	Fragment	துண்டம்
 	Frame shape	சட்டக வடிவம்
 	Frame Slides	படவில்லைகளுக்குச் சட்டகமிடு
 	Freeform	கட்டற்றது
+	Freezing	உறைகுளிர்
 	French (France)	பிரெஞ்சு (பிரான்ஸ்)
 	From Bottom	கீழிருந்து
 	From bottom left	கீழ் இடதிலிருந்து
@@ -612,6 +631,8 @@
 	Handouts (9 slides per page)	கையேடுகள் (ஒரு பக்கத்துக்கு 9 படவில்லைகள்)
 	Hanging	தொங்கல்
 	Harbor	துறைமுகம்
+	Hard edge	கடின விளிம்பு
+	Harsh	கடுமையான
 	Has animation or transition	அசைவூட்டம் அல்லது மாற்றம் உள்ளது
 	HD (330 ppi): good quality for high-definition displays	HD (330 ppi): உயர் வரையறைத் திரைகளுக்கு நல்ல தரம்
 	Header &\nFooter	தலைப்பகுதி &\nஅடிப்பகுதி
@@ -660,6 +681,7 @@
 	Indent after text must be a number of inches	உரைக்குப் பிந்தைய உள்தள்ளல் அங்குலங்களில் ஓர் எண்ணாக இருக்க வேண்டும்
 	Indent before text must be a number of inches	உரைக்கு முந்தைய உள்தள்ளல் அங்குலங்களில் ஓர் எண்ணாக இருக்க வேண்டும்
 	Indentation	உள்தள்ளல்
+	Information	தகவல்
 	Ink to Math	மையிலிருந்து கணிதம்
 	Ink to Math (coming soon)	மையிலிருந்து கணிதம் (விரைவில் வரும்)
 	Ink to Shape	மையிலிருந்து வடிவம்
@@ -692,6 +714,7 @@
 	Insert\nLeft	இடப்புறம்\nசெருகு
 	Insert\nPlaceholder	ஒதுக்கிடத்தைச்\nசெருகு
 	Insert\nRight	வலப்புறம்\nசெருகு
+@plural	Inserted {n} slide|Inserted {n} slides	{n} படவில்லை செருகப்பட்டது|{n} படவில்லைகள் செருகப்பட்டன
 	Inserted {} slides	{} படவில்லைகள் செருகப்பட்டன
 	Insert…	செருகு…
 	Inset	உள்விளிம்பு
@@ -702,6 +725,14 @@
 	Intense Effect	தீவிர விளைவு
 	Interface language:	இடைமுக மொழி:
 	Interface size	இடைமுக அளவு
+	Isometric bottom down	சமதூர கீழ்ப்புறம் கீழ்நோக்கி
+	Isometric bottom up	சமதூர கீழ்ப்புறம் மேல்நோக்கி
+	Isometric left down	சமதூர இடப்புறம் கீழ்நோக்கி
+	Isometric left up	சமதூர இடப்புறம் மேல்நோக்கி
+	Isometric right down	சமதூர வலப்புறம் கீழ்நோக்கி
+	Isometric right up	சமதூர வலப்புறம் மேல்நோக்கி
+	Isometric top down	சமதூர மேற்புறம் கீழ்நோக்கி
+	Isometric top up	சமதூர மேற்புறம் மேல்நோக்கி
 	Join our community on Discord	Discord-இல் எங்கள் சமூகத்தில் இணையுங்கள்
 	Join the ArtCraft community on Discord	Discord-இல் ArtCraft சமூகத்தில் இணையுங்கள்
 	Join type	இணைப்பு வகை
@@ -731,6 +762,7 @@
 	Leave the slide background out: only what is on the slide is drawn	படவில்லைப் பின்னணி சேர்க்கப்படாது: படவில்லையில் உள்ளவை மட்டுமே வரையப்படும்
 	Left Border	இடது எல்லை
 	Left Tab	இடது தாவல்
+	Legacy wireframe	பழைய கம்பிச்சட்டம்
 	Less Brightness	பிரகாசம் குறைவு
 	Less Contrast	மாறுபாடு குறைவு
 	Lesson	பாடம்
@@ -776,6 +808,7 @@
 	Merge Shapes	வடிவங்களை ஒன்றிணை
 	Merge\nCells	கலங்களை\nஒன்றிணை
 	Merge\nShapes	வடிவங்களை\nஒன்றிணை
+	Metal	உலோகம்
 	Mirror type	கண்ணாடிப் பிம்ப வகை
 	Missing alternative text	மாற்று உரை இல்லை
 	Missing slide title	படவில்லைத் தலைப்பு இல்லை
@@ -789,6 +822,7 @@
 	More presentations	மேலும் விளக்கக்காட்சிகள்
 	More templates	மேலும் வார்ப்புருக்கள்
 	More themes	மேலும் தோற்றங்கள்
+	Morning	காலை
 	Morph	உருமாறுதல்
 	Motion Paths	இயக்கப் பாதைகள்
 	Mouse Click	சுட்டிச் சொடுக்கல்
@@ -875,6 +909,10 @@
 	Numbering	எண்ணிடல்
 	Object Color	பொருள் நிறம்
 	Objects	பொருட்கள்
+	Oblique bottom left	சாய்வான கீழ் இடது
+	Oblique bottom right	சாய்வான கீழ் வலது
+	Oblique top left	சாய்வான மேல் இடது
+	Oblique top right	சாய்வான மேல் வலது
 	Offset bottom	கீழ் ஈடுசெய்தல்
 	Offset left	இடது ஈடுசெய்தல்
 	Offset right	வலது ஈடுசெய்தல்
@@ -904,6 +942,7 @@
 	Order Objects	பொருட்களை வரிசைப்படுத்துதல்
 	Ordinals (1st) with superscript	வரிசை எண்கள் (1st) மேலெழுத்துடன்
 	Origami	ஓரிகாமி
+	Orthographic front	முன்புற இணைவீழ்ப்பு
 	Other Sound…	பிற ஒலி…
 	Out	வெளியே
 	Out with Bounce	துள்ளலுடன் வெளியே
@@ -947,6 +986,21 @@
 	Pen Style	பேனா பாணி
 	Pen Weight	பேனா தடிமன்
 	Percent:	சதவீதம்:
+	Perspective above	மேலிருந்து முன்னோக்கு
+	Perspective above left facing	மேலிருந்து முன்னோக்கு, இடப்புறம் நோக்கி
+	Perspective above right facing	மேலிருந்து முன்னோக்கு, வலப்புறம் நோக்கி
+	Perspective below	கீழிருந்து முன்னோக்கு
+	Perspective contrasting left facing	மாறுபட்ட முன்னோக்கு, இடப்புறம் நோக்கி
+	Perspective contrasting right facing	மாறுபட்ட முன்னோக்கு, வலப்புறம் நோக்கி
+	Perspective front	முன்புற முன்னோக்கு
+	Perspective heroic extreme left facing	தீவிர வீரநிலை முன்னோக்கு, இடப்புறம் நோக்கி
+	Perspective heroic extreme right facing	தீவிர வீரநிலை முன்னோக்கு, வலப்புறம் நோக்கி
+	Perspective heroic left facing	வீரநிலை முன்னோக்கு, இடப்புறம் நோக்கி
+	Perspective heroic right facing	வீரநிலை முன்னோக்கு, வலப்புறம் நோக்கி
+	Perspective left	இடப்புற முன்னோக்கு
+	Perspective relaxed	தளர்வான முன்னோக்கு
+	Perspective relaxed moderately	மிதமாகத் தளர்வான முன்னோக்கு
+	Perspective right	வலப்புற முன்னோக்கு
 	Perspective shadow	முன்னோக்கு நிழல்
 	Photo Album	புகைப்பட ஆல்பம்
 	Photo Album options	புகைப்பட ஆல்ப விருப்பங்கள்
@@ -970,6 +1024,7 @@
 	Pie	பை
 	Pitch	முன்மொழிவு
 	Plan\nBuild\nLaunch	திட்டமிடல்\nஉருவாக்கம்\nவெளியீடு
+	Plastic	பிளாஸ்டிக்
 	Play Across Slides	படவில்லைகள் முழுவதும் இயக்கு
 	Play animated GIF	அசைவூட்ட GIF-ஐ இயக்கு
 	Play from Current Slide	தற்போதைய படவில்லையிலிருந்து இயக்கு
@@ -1037,6 +1092,7 @@
 	Quick\nStyles	விரைவுப்\nபாணிகள்
 	Radar	ரேடார்
 	Random Bars	சீரற்ற பட்டைகள்
+	Reading the file: {seconds} s	கோப்பைப் படிக்கிறது: {seconds} s
 	Reading the file: {secs:.0} s	கோப்பைப் படிக்கிறது: {secs:.0} s
 	Reading View	வாசிப்புப் பார்வை
 	Reading\nView	வாசிப்புப்\nபார்வை
@@ -1052,6 +1108,7 @@
 	Reject All ({n})	அனைத்தையும் நிராகரி ({n})
 	Reject All ({})	அனைத்தையும் நிராகரி ({})
 	Reject Revision	திருத்தத்தை நிராகரி
+	Relaxed inset	தளர்வான உள்விளிம்பு
 	Remove All Animations	எல்லா அசைவூட்டங்களையும் அகற்று
 	Remove All Sections	அனைத்துப் பிரிவுகளையும் நீக்கு
 	Remove Animation	அசைவூட்டத்தை அகற்று
@@ -1085,6 +1142,7 @@
 	Replace text as you type	தட்டச்சு செய்யும்போதே உரையை மாற்று
 	Replace with:	இதனால் மாற்றியமை:
 @plural	Replaced {n} occurrence.|Replaced {n} occurrences.	{n} இடத்தில் மாற்றியமைக்கப்பட்டது.|{n} இடங்களில் மாற்றியமைக்கப்பட்டது.
+	Replaced “{font}” with “{replacement}”.	“{font}” என்பது “{replacement}” ஆக மாற்றியமைக்கப்பட்டது.
 	Replaced “{from}” with “{}”.	“{from}” என்பது “{}” ஆக மாற்றியமைக்கப்பட்டது.
 	Replace…	மாற்றியமை…
 	Reply…	பதிலளி…
@@ -1101,6 +1159,7 @@
 	Resize shape to fit text	உரைக்கு ஏற்ப வடிவத்தின் அளவை மாற்று
 	Resolve	தீர்
 	Resolve Thread	உரையாடலைத் தீர்
+	Return	திரும்புதல்
 	Return to the audience window to resume the connection.	இணைப்பைத் தொடர, பார்வையாளர் சாளரத்துக்குத் திரும்பவும்.
 	Reuse Slides	படவில்லைகளை மீண்டும் பயன்படுத்து
 	Reuse Slides (Keep Source Formatting)…	படவில்லைகளை மீண்டும் பயன்படுத்து (மூல வடிவமைப்பை வைத்திரு)…
@@ -1110,6 +1169,7 @@
 	Revisions	திருத்தங்கள்
 	Rewind after Playing	இயக்கிய பின் தொடக்கத்துக்குத் திரும்பு
 	Ribbon Tab	ரிப்பன் தத்தல்
+	Riblet	சிறு முகடு
 	Right Border	வலது எல்லை
 	Right Tab	வலது தாவல்
 	Right Triangle	செங்கோண முக்கோணம்
@@ -1133,9 +1193,11 @@
 	S Curve 2	S வளைவு 2
 	Sample deck: Northern Lights	மாதிரி விளக்கக்காட்சி: துருவ ஒளி
 	Saturation {pct}	செறிவு {pct}
+	Saturation {pct}%	செறிவு {pct}%
 	Save as type	சேமிக்கும் வகை
 	Save AutoRecover Information	தானியங்கு மீட்புத் தகவலைச் சேமி
 	Save to the page	இந்தப் பக்கத்தில் சேமிக்கவும்
+	Saved {name}	{name} சேமிக்கப்பட்டது
 	Saved {path}	{path} சேமிக்கப்பட்டது
 	Saving a copy needs a file picker, which this window doesn't have.	நகலைச் சேமிக்கக் கோப்புத் தேர்வி தேவை, ஆனால் இந்தச் சாளரத்தில் அது இல்லை.
 	Scale Height	உயரத்தை அளவிடு
@@ -1160,6 +1222,7 @@
 	Search for themes and templates	தோற்றங்களையும் வார்ப்புருக்களையும் தேடு
 	Search icons	ஐகான்களைத் தேடு
 	Seconds per slide:	ஒரு படவில்லைக்கான வினாடிகள்:
+	Seconds per slide: enter {min} to {max}	ஒரு படவில்லைக்கான வினாடிகள்: {min} முதல் {max} வரை உள்ளிடவும்
 	Section	பிரிவு
 	Section Zoom	பிரிவுப் பெரிதாக்கம்
 	Seek	நிலைக்குத் தாவு
@@ -1270,6 +1333,7 @@
 	Slides:	படவில்லைகள்:
 	Slides: choose a range from 1 to {n}	படவில்லைகள்: 1 முதல் {n} வரை ஒரு வீச்சைத் தேர்ந்தெடுக்கவும்
 	Slide…	படவில்லை…
+	Slope	சாய்தளம்
 	Small (640 px wide)	சிறியது (640 px அகலம்)
 	Small caps	சிறிய பெரிய எழுத்துகள்
 	Small checkerboard	சிறிய சதுரங்கப் பலகை
@@ -1288,7 +1352,10 @@
 	Snap	ஒட்டு
 	Snap objects to grid	பொருள்களைக் கட்டத்துடன் பொருத்து
 	Snap objects to other objects	பொருள்களைப் பிற பொருள்களுடன் பொருத்து
+	Soft edge	மென் விளிம்பு
 	Soft Edges	மென் விளிம்புகள்
+	Soft round	மென் வட்டமுனை
+	Softmetal	மென் உலோகம்
 	Solid	திடம்
 	Solid diamond	திடச் சாய்சதுரம்
 	Solid fill	திட நிரப்பு
@@ -1334,6 +1401,7 @@
 	Still opening {name}	{name} இன்னும் திறக்கப்படுகிறது
 	Stock	பங்கு
 	Stop Editing Text	உரையைத் திருத்துவதை நிறுத்து
+	Stopped opening {name}	{name} ஐத் திறப்பது நிறுத்தப்பட்டது
 	Stopped opening {}	{} ஐத் திறப்பது நிறுத்தப்பட்டது
 	Straight Point	நேர் புள்ளி
 	Straight Segment	நேர் பகுதி
@@ -1345,6 +1413,7 @@
 	Subtle	நுட்பமானவை
 	Subtle Effect	மெல்லிய விளைவு
 	Summary Zoom	சுருக்கப் பெரிதாக்கம்
+	Sunrise	சூரிய உதயம்
 	Sunset	சூரியன் மறைவு
 	Surface	மேற்பரப்பு
 	Swedish	ஸ்வீடிஷ்
@@ -1395,6 +1464,7 @@
 	The slide titles and bullet text as plain text	படவில்லைத் தலைப்புகளும் புள்ளி உரையும், எளிய உரையாக
 	The slide titles and bullet text for word processors	படவில்லைத் தலைப்புகளும் புள்ளி உரையும், சொல் செயலாக்கிகளுக்காக
 	The spelling check is complete. No issues found.	எழுத்தாக்கச் சரிபார்ப்பு முடிந்தது. சிக்கல்கள் எதுவும் கண்டறியப்படவில்லை.
+	The web build inserts album pictures from data passed to insert.photoAlbum	இணையப் பதிப்பு, insert.photoAlbum கட்டளைக்குக் கொடுக்கப்பட்ட தரவிலிருந்து ஆல்பப் படங்களைச் செருகும்
 	Theme Colors	தோற்ற நிறங்கள்
 	Themes	தோற்றங்கள்
 	Themes (whole presentation)	தோற்றங்கள் (முழு விளக்கக்காட்சி)
@@ -1410,6 +1480,7 @@
 	This slide has no animations	இந்தப் படவில்லையில் அசைவூட்டங்கள் இல்லை
 	This slide has no title placeholder.	இந்தப் படவில்லையில் தலைப்பு ஒதுக்கிடம் இல்லை.
 	Three a page leaves lines for notes	பக்கத்துக்கு மூன்று என்றால், குறிப்புகளுக்கான வரிகளும் இருக்கும்
+	Three pt	மூன்று புள்ளி
 	Through Black	கருப்பின் வழியாக
 	Through Black From Left	கருப்பு வழியாக இடமிருந்து
 	Through Black From Right	கருப்பு வழியாக வலமிருந்து
@@ -1430,12 +1501,14 @@
 	Transition	மாற்றம்
 	Transitions	மாற்றங்கள்
 	Translation needs a language model (not bundled)	மொழிபெயர்க்க ஒரு மொழி மாதிரி தேவை (உடன் சேர்க்கப்படவில்லை)
+	Translucent powder	அரை ஒளிபுகும் தூள்
 	Transparent background	வெளிப்படையான பின்னணி
 	Trapezoid	சரிவகம்
 	Trigger	தூண்டி
 	Trim	ஒதுக்கு
 	Trim Media	ஊடகத்தை ஒதுக்கு
 	Turns	திருப்பங்கள்
+	Two pt	இரண்டு புள்ளி
 	Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	ஒரு சமன்பாட்டை நேரியல் வடிவத்தில் தட்டச்சு செய்யவும் (எ.கா. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).
 	Type and organise the diagram's text	வரைபடத்தின் உரையைத் தட்டச்சிட்டு ஒழுங்கமைக்கவும்
 	Type Text	உரையைத் தட்டச்சிடு
@@ -1466,6 +1539,7 @@
 	Volume	தொகுதி
 	Vortex	நீர்ச்சுழல்
 	Waiting for the audience window…	பார்வையாளர் சாளரத்துக்காகக் காத்திருக்கிறது…
+	Warm matte	வெதுவெதுப்பான பளபளப்பற்ற பூச்சு
 	Waterfall	நீர்வீழ்ச்சி
 	Wavy	அலையான
 	Web (150 ppi): good for web pages and projectors	இணையம் (150 ppi): இணையப் பக்கங்களுக்கும் புரொஜெக்டர்களுக்கும் ஏற்றது
@@ -1484,6 +1558,7 @@
 	Width (pixels):	அகலம் (பிக்சல்கள்):
 	Width ({abbr}):	அகலம் ({abbr}):
 	Width: 	அகலம்: 
+	Width: enter {min} to {max} pixels	அகலம்: {min} முதல் {max} பிக்சல்கள் வரை உள்ளிடவும்
 	Wind	காற்று
 	Window title bar	சாளரத் தலைப்புப் பட்டை
 	Wipe	துடைப்பழிவு
@@ -1512,11 +1587,13 @@
 	{label} color	{label} நிறம்
 	{label} value	{label} மதிப்பு
 	{language} (not checked)	{language} (சரிபார்க்கப்படவில்லை)
+	{name}  (dictionary)	{name}  (அகராதி)
 @plural	{name} ({n} slide)|{name} ({n} slides)	{name} ({n} படவில்லை)|{name} ({n} படவில்லைகள்)
 	{name} options	{name} விருப்பங்கள்
 	{name} Slide Master	{name} முதன்மைப் படவில்லை
 @plural	{n} Column|{n} Columns	{n} நெடுவரிசை|{n} நெடுவரிசைகள்
 @plural	{n} contributor|{n} contributors	{n} பங்களிப்பாளர்|{n} பங்களிப்பாளர்கள்
+	{n} pt glow	{n} pt ஒளிர்வு
 	{n} slides per page	ஒரு பக்கத்துக்கு {n} படவில்லைகள்
 @plural	{n} Slide|{n} Slides	{n} படவில்லை|{n} படவில்லைகள்
 	{path} — this file can't be found	{path} — இந்தக் கோப்பைக் கண்டறிய முடியவில்லை
@@ -1527,6 +1604,7 @@
 	{title} — Edited	{title} — திருத்தப்பட்டது
 	{} of {}	{} / {}
 	— Edited	— திருத்தப்பட்டது
+	“{font}” isn't used explicitly.	“{font}” வெளிப்படையாகப் பயன்படுத்தப்படவில்லை.
 	“{from}” isn't used explicitly.	“{from}” வெளிப்படையாகப் பயன்படுத்தப்படவில்லை.
 #	“{name}”	
 	“{name}” is not available yet.	“{name}” இன்னும் கிடைக்கவில்லை.

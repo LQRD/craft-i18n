@@ -87,3 +87,49 @@
 	Slip: {offset} frame
 	Slip: {offset} frames
 	at the media limit
+	Set Playhead
+	AV1 1920×1080, VBR 1 pass, 14 Mbps target, AAC 320 kbps
+	AV1 3840×2160, VBR 1 pass, 35 Mbps target, AAC 320 kbps
+	CQP (constant quantizer)
+	Quantizer (QP)
+	Multipass
+	Spatial AQ
+	Lookahead
+	Enable hardware two-pass / multipass rate control
+	Enable spatial adaptive quantization
+	Enable lookahead frame analysis
+	Import Captions…
+	Synchronized {n} clip group(s). {skipped} clip(s) left in place because their audio did not match.
+	Send to Export Queue
+	Select a bin in the Project panel
+	{added} added to the export queue
+	{added} added to the export queue, {skipped} skipped: {details}
+	bin must be a Project bin id, not {value}
+	White Balance
+	White balance
+	As Shot
+	As shot: {temperature} K, tint {tint}
+	Temperature (K)
+	Exposure (stops)
+	Highlights: clipped (highlight recovery is not available yet)
+	Decode Quality
+	Demosaic
+	High (gradient-corrected)
+	Fast (bilinear)
+	Output color space: scene-linear Rec. 709
+	Reset to As Shot
+	MPEG audio (.mp3), joint stereo 48 kHz at 320 kbps
+	From preset file:
+	Imported {n} preset(s)
+	Imported {n} preset(s); not imported: {error}
+	Imported {n} preset(s); {skipped} skipped
+	Imported {n} preset(s); {skipped} skipped, {warnings} with unsupported parameters
+	Imported {n} preset(s); {warnings} with unsupported parameters
+	No presets folder: the app has no data directory
+	Open Presets Folder
+	Preset library is up to date
+	Preset library updated
+	Preset library updated: {imported} loaded, {removed} removed
+	Scan Presets Folder
+	The clip's effects changed while the LUT was chosen; the LUT was not set.
+	Eyedropper: the clip's effects changed; arm it again

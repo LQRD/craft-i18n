@@ -1092,7 +1092,6 @@ cameraRaw	Color Grading	நிற தரப்படுத்தல்
 	Exposure	வெளிப்பாடு
 	Exposure and Gamma	வெளிப்பாடு & காமா
 	Exposure:	வெளிப்பாடு:
-	Eyedropper	நிறத் தேர்வி
 	Factor:	காரணி:
 	Faux Bold	போலி தடித்த எழுத்து
 	Faux Italic	போலி சாய்வெழுத்து
@@ -1516,8 +1515,7 @@ fontWeight	ExtraBold	மிகத் தடித்த
 	ExtraLight	மிக மெல்லிய
 fontWeight	ExtraLight	மிக மெல்லிய
 	Extrude	நீட்டு
-	Eyedropper Tool	நிறத் தேர்வி கருவி
-	Eyedroppers:	நிறத் தேர்விகள்:
+	Eyedroppers:	நிறமெடுப்பான்கள்:
 	F	F
 	F cycles the views; hold X to see the image	F காட்சிகளை மாற்றி மாற்றும்; படத்தைக் காண X ஐ அழுத்திப் பிடிக்கவும்
 cameraData	F-Stop	F-நிறுத்தம்

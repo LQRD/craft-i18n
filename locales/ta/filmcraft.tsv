@@ -3110,3 +3110,148 @@
 	Wrap margin	வரி மடிப்பு ஓரம்
 	{current} of {count}	{count} இல் {current}
 	{n} Script-linked clip(s) still need review. Select each remaining source to relink.	திரைக்கதையுடன் இணைக்கப்பட்ட {n} துண்டு(கள்) இன்னும் மதிப்பாய்வு செய்யப்பட வேண்டும். மீண்டும் இணைக்க, மீதமுள்ள ஒவ்வொரு மூலத்தையும் தேர்ந்தெடுக்கவும்.
+	Color Grading	நிறத் தரப்படுத்தல்
+	Video Scopes	காணொளி ஸ்கோப்கள்
+	Add media to your project. Drop files or folders anywhere in the window, or choose a source below.	உங்கள் திட்டத்தில் ஊடகத்தைச் சேர்க்கவும். கோப்புகளையோ கோப்புறைகளையோ சாளரத்தில் எங்கு வேண்டுமானாலும் இழுத்துவிடவும், அல்லது கீழே ஒரு மூலத்தைத் தேர்ந்தெடுக்கவும்.
+	Previous: {name}	முந்தைய: {name}
+	Next: {name}	அடுத்து: {name}
+	Slip: {offset} frame	ஸ்லிப்: {offset} சட்டகம்
+	Slip: {offset} frames	ஸ்லிப்: {offset} சட்டகங்கள்
+	at the media limit	ஊடக வரம்பில்
+	Add Color Grading to clip	துண்டில் நிறத் தரப்படுத்தலைச் சேர்
+	Enable External Video Output	வெளிப்புறக் காணொளி வெளியீட்டை இயக்கு
+	For color management parameters, go to the Settings tab in the Color Grading panel.	நிற மேலாண்மை அளவுருக்களுக்கு, நிறத் தரப்படுத்தல் பலகத்தில் உள்ள அமைப்புகள் தத்தலுக்குச் செல்லவும்.
+	Color Grading Presets	நிறத் தரப்படுத்தல் முன்னமைவுகள்
+	Maintain Audio Pitch	ஆடியோ சுருதியைத் தக்கவை
+	integrated GPU	ஒருங்கிணைந்த GPU
+	Delete Redoable Actions	மீண்டும் செய்யக்கூடிய செயல்களை நீக்கு
+	Delete the dimmed actions after the current state? They cannot be redone.	தற்போதைய நிலைக்குப் பின் உள்ள மங்கிய செயல்களை நீக்கவா? அவற்றை மீண்டும் செய்ய முடியாது.
+	Show Duplicate Frame Markers	நகல் சட்டகக் குறிப்பான்களைக் காட்டு
+	Transparency Grid	வெளிப்படைத்தன்மைக் கட்டம்
+	Work Area Bar	பணிப் பகுதிப் பட்டை
+	Start: {tc}	தொடக்கம்: {tc}
+	End: {tc}	முடிவு: {tc}
+	Duration: {tc}	கால அளவு: {tc}
+	Animate zoom, scrolling and menus	பெரிதாக்கம், உருட்டல், மெனுக்களை அசைவூட்டு
+	Audio output failed: playing without sound (check Settings > Audio Hardware)	ஆடியோ வெளியீடு தோல்வியடைந்தது: ஒலியின்றி இயக்குகிறது (அமைப்புகள் > ஆடியோ வன்பொருள் என்பதைச் சரிபார்க்கவும்)
+	Audio output is not responding: playing without sound (check Settings > Audio Hardware)	ஆடியோ வெளியீடு பதிலளிக்கவில்லை: ஒலியின்றி இயக்குகிறது (அமைப்புகள் > ஆடியோ வன்பொருள் என்பதைச் சரிபார்க்கவும்)
+	Reset Interface Zoom	இடைமுகப் பெரிதாக்கத்தை மீட்டமை
+	Track Color	தட நிறம்
+	Open a sequence to search its graphics	அதன் வரைகலைகளைத் தேட ஒரு வரிசைத் தொகுப்பைத் திறக்கவும்
+	No text graphics in this sequence. Add text with the Type tool.	இந்த வரிசைத் தொகுப்பில் உரை வரைகலைகள் இல்லை. உரைக் கருவியால் உரையைச் சேர்க்கவும்.
+	No matching text.	பொருந்தும் உரை இல்லை.
+	H.265 (HEVC) needs a hardware encoder (NVENC on NVIDIA GPUs, VideoToolbox on macOS); none was found on this machine, and FilmCraft has no software H.265 encoder yet. Choose H.264 or ProRes instead.	H.265 (HEVC)-க்கு வன்பொருள் குறியாக்கி தேவை (NVIDIA GPU-களில் NVENC, macOS-இல் VideoToolbox); இந்தக் கணினியில் எதுவும் கிடைக்கவில்லை, FilmCraft-இல் இன்னும் மென்பொருள் H.265 குறியாக்கி இல்லை. அதற்குப் பதிலாக H.264 அல்லது ProRes-ஐத் தேர்ந்தெடுக்கவும்.
+	AV1 needs a hardware encoder; none was found on this machine, and FilmCraft has no software AV1 encoder yet.	AV1-க்கு வன்பொருள் குறியாக்கி தேவை; இந்தக் கணினியில் எதுவும் கிடைக்கவில்லை, FilmCraft-இல் இன்னும் மென்பொருள் AV1 குறியாக்கி இல்லை.
+	Checking for updates…	புதுப்பிப்புகளைச் சரிபார்க்கிறது…
+	Could not check for updates:\n{error}	புதுப்பிப்புகளைச் சரிபார்க்க முடியவில்லை:\n{error}
+	FilmCraft {version} is currently the newest version available.	FilmCraft {version} தான் தற்போது கிடைக்கும் புதிய பதிப்பு.
+	Hardware decoding: Auto uses the system's video decoder (VideoToolbox on macOS, Media Foundation on Windows, VA-API for H.264 and HEVC on Linux) for the streams it supports, and FilmCraft's own decoder for everything else or if the hardware fails. Media that is already open keeps its decoder until it is reopened.	வன்பொருள் குறிவிலக்கம்: தானியங்கு முறை, தான் ஆதரிக்கும் ஸ்ட்ரீம்களுக்குக் கணினியின் காணொளி குறிவிலக்கியைப் பயன்படுத்தும் (macOS-இல் VideoToolbox, Windows-இல் Media Foundation, Linux-இல் H.264, HEVC-க்கு VA-API); மற்ற அனைத்துக்கும், அல்லது வன்பொருள் தோல்வியடைந்தால், FilmCraft-இன் சொந்தக் குறிவிலக்கியைப் பயன்படுத்தும். ஏற்கனவே திறந்துள்ள ஊடகம் மீண்டும் திறக்கப்படும் வரை அதன் குறிவிலக்கியையே வைத்திருக்கும்.
+	Looks for a newer FilmCraft release and offers to update.	புதிய FilmCraft வெளியீட்டைத் தேடி, புதுப்பிக்க வழங்கும்.
+	Check for Updates…	புதுப்பிப்புகளைச் சரிபார்…
+	Set Work Area Bar In Point	பணிப் பகுதிப் பட்டையின் தொடக்கப் புள்ளியை அமை
+	Set Work Area Bar Out Point	பணிப் பகுதிப் பட்டையின் வெளிப் புள்ளியை அமை
+	FilmCraft Updates	FilmCraft புதுப்பிப்புகள்
+	Center at Cut	வெட்டில் மையப்படுத்து
+	Start at Cut	வெட்டில் தொடங்கு
+	End at Cut	வெட்டில் முடி
+	Custom Start	தனிப்பயன் தொடக்கம்
+	Replace File	கோப்பை மாற்று
+	“{file}” already exists in “{folder}”. Do you want to replace it?	“{folder}” இல் “{file}” ஏற்கனவே உள்ளது. அதை மாற்ற விரும்புகிறீர்களா?
+	Select one clip (or a linked clip) in the Timeline, or one item in the Project panel, to rename	பெயர்மாற்ற, காலவரிசையில் ஒரு துண்டை (அல்லது இணைக்கப்பட்ட துண்டை) அல்லது திட்டப் பலகத்தில் ஓர் உருப்படியைத் தேர்ந்தெடுக்கவும்
+	Edit Marker…	குறிப்பானைத் திருத்து…
+	In:	தொடக்கம்:
+	Marker Color:	குறிப்பான் நிறம்:
+	Options:	விருப்பங்கள்:
+	Comment Marker	கருத்துக் குறிப்பான்
+	Chapter Marker	அத்தியாயக் குறிப்பான்
+	Segmentation Marker	பிரிவாக்கக் குறிப்பான்
+	Web Link	இணைய இணைப்பு
+	Flash Cue Point	Flash குறிப்புப் புள்ளி
+	Invalid duration: {error}	தவறான கால அளவு: {error}
+	Enter a positive duration within the supported speed range.	ஆதரிக்கப்படும் வேக வரம்புக்குள் நேர்மறைக் கால அளவை உள்ளிடவும்.
+	Show Video Names	காணொளிப் பெயர்களைக் காட்டு
+	Show Audio Names	ஆடியோ பெயர்களைக் காட்டு
+	Video Names	காணொளிப் பெயர்கள்
+	Audio Names	ஆடியோ பெயர்கள்
+	The control server is disabled: FILMCRAFT_CONTROL_TOKEN must contain 64 random hex characters (see docs/control-protocol.md)	கட்டுப்பாட்டுச் சேவையகம் முடக்கப்பட்டுள்ளது: FILMCRAFT_CONTROL_TOKEN-இல் 64 சீரற்ற hex எழுத்துகள் இருக்க வேண்டும் (docs/control-protocol.md ஐப் பார்க்கவும்)
+	Clip Mismatch Warning	துண்டுப் பொருத்தமின்மை எச்சரிக்கை
+	This clip does not match the sequence settings.	இந்தத் துண்டு வரிசைத் தொகுப்பு அமைப்புகளுடன் பொருந்தவில்லை.
+	Clip: {settings}	துண்டு: {settings}
+	Sequence: {settings}	வரிசைத் தொகுப்பு: {settings}
+	Change the sequence to match the clip's settings?	துண்டின் அமைப்புகளுக்குப் பொருந்தும்படி வரிசைத் தொகுப்பை மாற்றவா?
+	Change Sequence Settings	வரிசைத் தொகுப்பு அமைப்புகளை மாற்று
+	Keep Existing Settings	இருக்கும் அமைப்புகளை வைத்திரு
+	1 frame ({seconds} s)	1 சட்டகம் ({seconds} s)
+	Add Track	தடத்தைச் சேர்
+	Caption Export Settings	வசன ஏற்றுமதி அமைப்புகள்
+	Delete Track	தடத்தை நீக்கு
+	Duration (frames):	கால அளவு (சட்டகங்கள்):
+	Edit Marker	குறிப்பானைத் திருத்து
+	Exported {path} as {format}, from its file extension	{path} அதன் கோப்பு நீட்டிப்பின்படி {format} ஆக ஏற்றுமதி செய்யப்பட்டது
+	Responsive Design – Time remaps the graphic's layer keyframes; clip effects like Opacity and Motion keep media time	தகவமைவு வடிவமைப்பு – நேரம், வரைகலையின் அடுக்கு முக்கியச் சட்டகங்களை மறுபொருத்தும்; ஒளிபுகாமை, இயக்கம் போன்ற துண்டு விளைவுகள் ஊடக நேரத்தையே வைத்திருக்கும்
+	Set as Default Transition	இயல்புநிலை மாற்றமாக அமை
+	Source In/Out is only 1 frame. Choose Entire Source to export the whole sequence.	மூலத் தொடக்கம்/முடிவு 1 சட்டகம் மட்டுமே. முழு வரிசைத் தொகுப்பையும் ஏற்றுமதி செய்ய முழு மூலம் என்பதைத் தேர்ந்தெடுக்கவும்.
+	When enabled, GIF transparency is on/off: alpha below 128 is transparent; 128 and above is opaque.	இயக்கப்பட்டால், GIF வெளிப்படைத்தன்மை முழுமையாக இருக்கும் அல்லது இருக்காது: 128-க்குக் கீழ் உள்ள alpha வெளிப்படையானது; 128 மற்றும் அதற்கு மேல் ஒளிபுகாதது.
+	{frames} frames ({seconds} s)	{frames} சட்டகங்கள் ({seconds} s)
+	{name} already exists, so nothing was exported. To replace it, choose it in the save dialog.	{name} ஏற்கனவே உள்ளது, எனவே எதுவும் ஏற்றுமதி செய்யப்படவில்லை. அதை மாற்ற, சேமிப்பு உரையாடல் பெட்டியில் அதைத் தேர்ந்தெடுக்கவும்.
+	A range marker needs a positive duration	வரம்புக் குறிப்பானுக்கு நேர்மறைக் கால அளவு தேவை
+	Add Custom Color	தனிப்பயன் நிறத்தைச் சேர்
+	Add and apply	சேர்த்துப் பயன்படுத்து
+	Add color	நிறத்தைச் சேர்
+	Add custom color	தனிப்பயன் நிறத்தைச் சேர்
+	Add custom color…	தனிப்பயன் நிறத்தைச் சேர்…
+	Chapter	அத்தியாயம்
+	Choose Color…	நிறத்தைத் தேர்ந்தெடு…
+	Choose color with system picker	கணினித் தேர்வி மூலம் நிறத்தைத் தேர்ந்தெடு
+	Color picker	நிறத் தேர்வி
+	Color selected markers	தேர்ந்தெடுத்த குறிப்பான்களுக்கு நிறமிடு
+	Custom Color…	தனிப்பயன் நிறம்…
+	Delete Marker	குறிப்பானை நீக்கு
+	Delete selected markers	தேர்ந்தெடுத்த குறிப்பான்களை நீக்கு
+	Edit Custom Color	தனிப்பயன் நிறத்தைத் திருத்து
+	Edit color	நிறத்தைத் திருத்து
+	Editing or removing a swatch leaves assigned colors unchanged.	ஒரு வண்ண மாதிரியைத் திருத்துவதோ அகற்றுவதோ ஏற்கனவே ஒதுக்கப்பட்ட நிறங்களை மாற்றாது.
+	Enter six hex digits, for example FF80C0.	ஆறு hex இலக்கங்களை உள்ளிடவும், எடுத்துக்காட்டாக FF80C0.
+	Hex color	Hex நிறம்
+	Manage Colors	நிறங்களை நிர்வகி
+	Manage Colors…	நிறங்களை நிர்வகி…
+	Marker owner is unavailable	குறிப்பானின் உரிமையாளர் கிடைக்கவில்லை
+	No markers	குறிப்பான்கள் இல்லை
+	No matching markers	பொருந்தும் குறிப்பான்கள் இல்லை
+	No saved colors	சேமித்த நிறங்கள் இல்லை
+	No sequence open	எந்த வரிசைத் தொகுப்பும் திறக்கப்படவில்லை
+	No source clip open	எந்த மூலத் துண்டும் திறக்கப்படவில்லை
+	Notes	குறிப்புகள்
+	Project Colors	திட்ட நிறங்கள்
+	Range marker	வரம்புக் குறிப்பான்
+	Remove saved color	சேமித்த நிறத்தை அகற்று
+	Save color	நிறத்தைச் சேமி
+	Search markers	குறிப்பான்களைத் தேடு
+	Search name, notes, author	பெயர், குறிப்புகள், ஆசிரியரைத் தேடு
+	Select all	அனைத்தையும் தேர்ந்தெடு
+	Select all visible markers	தெரியும் அனைத்துக் குறிப்பான்களையும் தேர்ந்தெடு
+	Sequence: {name}	வரிசைத் தொகுப்பு: {name}
+	Source: {name}	மூலம்: {name}
+	Source: {name} (shared source markers)	மூலம்: {name} (பகிரப்பட்ட மூலக் குறிப்பான்கள்)
+	System color picker unavailable: {error}	கணினி நிறத் தேர்வி கிடைக்கவில்லை: {error}
+	Time is outside the supported range	நேரம் ஆதரிக்கப்படும் வரம்புக்கு வெளியே உள்ளது
+	{count} selected	{count} தேர்ந்தெடுக்கப்பட்டன
+	Remove Custom Color	தனிப்பயன் நிறத்தை அகற்று
+	Edit Markers	குறிப்பான்களைத் திருத்து
+	Delete Markers	குறிப்பான்களை நீக்கு
+	Marker changed or was removed. Reopen it to continue.	குறிப்பான் மாற்றப்பட்டது அல்லது அகற்றப்பட்டது. தொடர அதை மீண்டும் திறக்கவும்.
+	Open Link	இணைப்பைத் திற
+	Opens this address in your web browser	இந்த முகவரியை உங்கள் இணைய உலாவியில் திறக்கும்
+	Enter a valid HTTP or HTTPS URL without credentials	நற்சான்றுகள் இல்லாத சரியான HTTP அல்லது HTTPS URL-ஐ உள்ளிடவும்
+	Enter a valid HH:MM:SS:FF timecode	சரியான HH:MM:SS:FF நேரக்குறியீட்டை உள்ளிடவும்
+	10-bit color	10-பிட் நிறம்
+	All Intra	அனைத்தும் Intra
+	Every frame a keyframe (edit-friendly, larger files)	ஒவ்வொரு சட்டகமும் முக்கியச் சட்டகம் (திருத்த எளிது, பெரிய கோப்புகள்)
+	H.264 High 10 (10-bit 4:2:0) at the sequence's size, constant quality CRF 16, AAC 320 kbps; a 10-bit master	வரிசைத் தொகுப்பின் அளவில் H.264 High 10 (10-பிட் 4:2:0), நிலையான தரம் CRF 16, AAC 320 kbps; 10-பிட் மாஸ்டர்
+	H.264 High 10 Intra (10-bit 4:2:0, every frame a keyframe), CRF 12, AAC 320 kbps; an edit-friendly intermediate	H.264 High 10 Intra (10-பிட் 4:2:0, ஒவ்வொரு சட்டகமும் முக்கியச் சட்டகம்), CRF 12, AAC 320 kbps; திருத்த எளிதான இடைநிலைக் கோப்பு
+	List Color Grading Presets	நிறத் தரப்படுத்தல் முன்னமைவுகளைப் பட்டியலிடு
+	Apply Color Grading Preset	நிறத் தரப்படுத்தல் முன்னமைவைப் பயன்படுத்து
+	Color Grading Preset Thumbnails	நிறத் தரப்படுத்தல் முன்னமைவுச் சிறுபடங்கள்
+	Toggle Color Grading Section	நிறத் தரப்படுத்தல் பிரிவைக் காட்டு/மறை
+	Color Grading Section	நிறத் தரப்படுத்தல் பிரிவு
+	Read Video Scopes	காணொளி ஸ்கோப்களைப் படி

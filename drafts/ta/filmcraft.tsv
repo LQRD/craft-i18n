@@ -82,3 +82,8 @@
 	Wrap margin
 	{current} of {count}
 	{n} Script-linked clip(s) still need review. Select each remaining source to relink.
+	Previous: {name}
+	Next: {name}
+	Slip: {offset} frame
+	Slip: {offset} frames
+	at the media limit

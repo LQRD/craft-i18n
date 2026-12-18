@@ -2545,7 +2545,7 @@ imageTrace	Outline	வெளிரேகை
 	Path Length	பாதை நீளம்
 	Pathfinder	வழிகாட்டி
 	Pathfinder Options…	வழிகாட்டி விருப்பங்கள்…
-@id	pathfinder.add	.சேர்
+@id	pathfinder.add	சேர்
 	Pathfinders:	வழிகாட்டிகள்:
 @msg	paths contain invalid coordinates	பாதைகளில் தவறான ஆயத்தொலைவுகள் உள்ளன
 @msg	paths: give at least one file	paths: குறைந்தது ஒரு கோப்பைக் கொடுக்கவும்

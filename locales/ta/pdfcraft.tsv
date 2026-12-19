@@ -235,6 +235,7 @@ theme	Appearance	தோற்றம்
 	Apply scale	அளவுகோலைப் பயன்படுத்து
 	Applying a scale switches units to m / mm.	அளவுகோலைப் பயன்படுத்தினால் அலகுகள் m / mm ஆக மாறும்.
 	Appropriate nesting	சரியான உள்ளமைவு
+	April	ஏப்ரல்
 calendar date	April	ஏப்ரல்
 	Arbitrary Mask	தன்னிச்சை முகமூடி
 	Archive documents	ஆவணங்களைக் காப்பகப்படுத்து
@@ -256,6 +257,7 @@ calendar date	April	ஏப்ரல்
 	Attachments Panel and Page	இணைப்புப் பலகமும் பக்கமும்
 	Audit space usage	இட பயன்பாட்டைத் தணிக்கை செய்
 	Audit space usage…	இட பயன்பாட்டைத் தணிக்கை செய்…
+	August	ஆகஸ்ட்
 calendar date	August	ஆகஸ்ட்
 	Auto follows the system's text size. Pages always render at the display's full resolution.	தானியங்கி என்பது கணினியின் எழுத்து அளவைப் பின்பற்றும். பக்கங்கள் எப்போதும் திரையின் முழுத் தெளிவுத்திறனில் காட்டப்படும்.
 	Auto portrait/landscape	தானியங்கி நிலைபரப்பு/படுக்கைப்பரப்பு
@@ -577,6 +579,7 @@ key	Ctrl	Ctrl
 	Data Encipherment	தரவுக் குறியாக்கம்
 	Date field	தேதிப் புலம்
 	Date: 	தேதி: 
+	December	டிசம்பர்
 calendar date	December	டிசம்பர்
 	Decimal places:	தசம இடங்கள்:
 	Decimals	தசமங்கள்
@@ -661,6 +664,7 @@ key	Delete	Delete
 	Document JavaScripts…	ஆவண JavaScriptகள்…
 	Document language	ஆவண மொழி
 	Document Overhead	ஆவணக் கூடுதல் சுமை
+	Document Properties	ஆவணப் பண்புகள்
 	Document properties ({key})	ஆவணப் பண்புகள் ({key})
 	Document properties (⌘D)	ஆவணப் பண்புகள் (⌘D)
 	Document properties…	ஆவணப் பண்புகள்…
@@ -830,6 +834,7 @@ key	Esc	Esc
 	Extracted {n} pages	{n} பக்கங்கள் பிரித்தெடுக்கப்பட்டன
 	Failed	தோல்வி
 scroll speed	Fast	வேகமாக
+	February	பிப்ரவரி
 calendar date	February	பிப்ரவரி
 	Field "{}" on page {p} has no description (tooltip)	பக்கம் {p} இல் உள்ள "{}" புலத்துக்கு விளக்கம் (கருவிக்குறிப்பு) இல்லை
 	Field descriptions	புல விளக்கங்கள்
@@ -1066,6 +1071,7 @@ certificate	Issuer	வழங்குநர்
 	its alternate text is inside another element's and will never be read	அதன் மாற்று உரை மற்றொரு உறுப்பின் உள்ளே உள்ளது; அது ஒருபோதும் வாசிக்கப்படாது
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	இதன் ஸ்கிரிப்ட் இயங்கும்போது பெயர்களை உருவாக்கிப் புலங்களையும் படிக்கிறது; எனவே அந்தப் படிப்புகளைச் சரிபார்க்க இயலாது.
 	Its security settings don't allow copying pages	இதன் பாதுகாப்பு அமைப்புகள் பக்கங்களை நகலெடுக்க அனுமதிக்கவில்லை
+	January	ஜனவரி
 calendar date	January	ஜனவரி
 	JavaScript	JavaScript
 	JavaScript Console	JavaScript கன்சோல்
@@ -1076,7 +1082,9 @@ calendar date	January	ஜனவரி
 	Join our Discord	எங்கள் Discord-இல் சேருங்கள்
 	Join the ArtCraft community	ArtCraft சமூகத்தில் சேருங்கள்
 	Join the ArtCraft Discord	ArtCraft Discord-இல் சேருங்கள்
+	July	ஜூலை
 calendar date	July	ஜூலை
+	June	ஜூன்
 calendar date	June	ஜூன்
 	Keep source fonts	மூல எழுத்துருக்களை வைத்திரு
 	Keep tool selected	கருவியைத் தேர்வில் வை
@@ -1156,6 +1164,7 @@ certificate	Key usage	விசைப் பயன்பாடு
 	Make properties default	பண்புகளை இயல்புநிலையாக்கு
 	Make scans searchable, then make them smaller.	வருடிய ஆவணங்களைத் தேடக்கூடியதாக்கி, பின்னர் சிறியதாக்கு.
 	Manage embedded index	உட்பொதிந்த அட்டவணையை நிர்வகி
+	March	மார்ச்
 calendar date	March	மார்ச்
 	Margins (in)	ஓரங்கள் (அங்.)
 	Mark all	அனைத்தையும் குறி
@@ -1178,6 +1187,7 @@ calendar date	March	மார்ச்
 	Match page at 100%	பக்கத்தை 100% இல் பொருத்து
 	Maximize	பெரிதாக்கு
 	maximum	அதிகபட்சம்
+	May	மே
 calendar date	May	மே
 	Measure area	பரப்பளவை அளவிடு
 	Measure distance	தொலைவை அளவிடு
@@ -1340,12 +1350,14 @@ scroll speed	Normal	இயல்பு
 	nothing to redo	மீண்டும் செய்ய எதுவுமில்லை
 	Nothing to undo	செயல்தவிர்க்க எதுவுமில்லை
 	nothing to undo	செயல்தவிர்க்க எதுவுமில்லை
+	November	நவம்பர்
 calendar date	November	நவம்பர்
 	Number every page in the footer.	அடிக்குறிப்பில் ஒவ்வொரு பக்கத்துக்கும் எண்ணிடு.
 	Number of pages	பக்கங்களின் எண்ணிக்கை
 	Number pages	பக்கங்களுக்கு எண்ணிடு
 	Number pages…	பக்கங்களுக்கு எண்ணிடு…
 	Numbered list	எண்ணிட்ட பட்டியல்
+	October	அக்டோபர்
 calendar date	October	அக்டோபர்
 	Odd pages	ஒற்றைப்படைப் பக்கங்கள்
 	Odd Pages Only	ஒற்றைப்படைப் பக்கங்கள் மட்டும்
@@ -1440,11 +1452,14 @@ animation effects	On	இயக்கத்தில்
 	Page does not require timed responses	பக்கத்துக்கு நேரக்கட்டுப்பாட்டுப் பதில்கள் தேவையில்லை
 	Page grid	பக்க கட்டம்
 	Page labels	பக்க குறிப்புகள்
+	Page layout	பக்கத் தளவமைப்பு
 	Page Only	பக்கம் மட்டும்
 	Page options	பக்க விருப்பங்கள்
 	Page order:	பக்க வரிசை:
+	Page properties	பக்கப் பண்புகள்
 	Page Range	பக்க வரம்பு
 	Page Range Options	பக்க வரம்பு விருப்பங்கள்
+	Page size	பக்க அளவு
 	Page Sizing & Handling	பக்க அளவும் கையாளுதலும்
 	Page thumbnails	பக்கச் சிறுபடங்கள்
 	Page tools	பக்கக் கருவிகள்
@@ -1658,6 +1673,7 @@ certificate	Public key	பொது விசை
 	Remove hidden information, metadata, scripts and embedded content, and rewrite the files.	மறைந்துள்ள தகவல், மேனிலைத் தரவு, ஸ்கிரிப்ட்கள், உட்பொதிந்த உள்ளடக்கம் ஆகியவற்றை நீக்கி, கோப்புகளை மீண்டும் எழுது.
 	Remove hidden information…	மறைந்துள்ள தகவலை நீக்கு…
 	Remove invalid links and bookmarks	தவறான இணைப்புகளையும் புத்தகக்குறிகளையும் நீக்கு
+	Remove page	பக்கத்தை நீக்கு
 	Remove redaction marks	மறைப்புக் குறிகளை நீக்கு
 	Remove saved {what}	சேமித்த {what} ஐ நீக்கு
 	Remove security	பாதுகாப்பை நீக்கு
@@ -1872,6 +1888,7 @@ certificate	Self-signed	சுய-கையொப்பம்
 	Sent to {printer}: {msg}	{printer} க்கு அனுப்பப்பட்டது: {msg}
 	Separate PDFs	தனித்தனி PDFகள்
 	Separator style:	பிரிப்பு பாணி:
+	September	செப்டம்பர்
 calendar date	September	செப்டம்பர்
 	Serial number	வரிசை எண்
 certificate	Serial number	வரிசை எண்
@@ -3429,6 +3446,7 @@ review-suggestion	Replacement text	மாற்றீட்டு உரை
 	Edit measurement viewport	அளவீட்டுக் காட்சிச்சட்டத்தைத் திருத்து
 	Edit mode	திருத்தும் பயன்முறை
 	Editorial	இதழியல்
+	Email Address	மின்னஞ்சல் முகவரி
 	Email draft saved to {path}	மின்னஞ்சல் வரைவு {path} இல் சேமிக்கப்பட்டது
 	Embedded file "{}": its file specification lacks F or UF	உட்பொதிந்த கோப்பு "{}": அதன் கோப்பு விவரக்குறிப்பில் F அல்லது UF இல்லை
 	Enable snapping	ஒட்டுதலை இயக்கு
@@ -3868,6 +3886,8 @@ review-suggestion	Replacement text	மாற்றீட்டு உரை
 	Page Background & Tint	பக்கப் பின்னணி & சாயல்
 	Page background: {mode} (click to cycle, right-click for tint settings)	பக்கப் பின்னணி: {mode} (அடுத்த பயன்முறைக்கு மாறச் சொடுக்கவும், சாயல் அமைப்புகளுக்கு வலது சொடுக்கவும்)
 	Page maximum: {n}%	பக்க அதிகபட்சம்: {n}%
+	Page navigation	பக்க வழிசெலுத்தல்
+	Page number	பக்க எண்
 	Page order	பக்க வரிசை
 	Page thumbnails panel	பக்கச் சிறுபடப் பலகம்
 	Page X	பக்க X
@@ -3907,6 +3927,7 @@ review-suggestion	Replacement text	மாற்றீட்டு உரை
 	PdfCraft {c} is up to date.	PdfCraft {c} புதுப்பித்த நிலையில் உள்ளது.
 	PdfCraft's own	PdfCraft-இன் சொந்தம்
 	Perpendicular	செங்குத்து
+	Phone Number	தொலைபேசி எண்
 	Photometric	ஒளியளவியல்
 	Pick page position	பக்க இடத்தைத் தேர்ந்தெடு
 	Pitch:	சுருதி:

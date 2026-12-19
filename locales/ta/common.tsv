@@ -79,7 +79,6 @@ theme	Appearance	தோற்றப்பாணி
 	Apply Character Style	எழுத்துப் பாணியைப் பயன்படுத்து
 	Apply Data Set	தரவுத் தொகுப்பைப் பயன்படுத்து
 	Apply to:	இதற்குப் பயன்படுத்து:
-	April	ஏப்ரல்
 	Arc	வில்
 	Area	பரப்பு
 	Arrange	ஒழுங்குபடுத்து
@@ -96,7 +95,6 @@ theme	Appearance	தோற்றப்பாணி
 	Assign	ஒதுக்கு
 	Assign Profile…	சுயவிவரத்தை ஒதுக்கு…
 	Audio	ஒலி
-	August	ஆகஸ்ட்
 	Author	ஆசிரியர்
 	Author:	ஆசிரியர்:
 	Auto	தானியங்கி
@@ -303,7 +301,6 @@ theme	Appearance	தோற்றப்பாணி
 	Date format	தேதி வடிவம்
 	Dates	தேதிகள்
 	De-Interlace	இடைப்பின்னலை நீக்கு
-	December	டிசம்பர்
 	Decrease Font Size	எழுத்துரு அளவைக் குறை
 	Default	இயல்புநிலை
 	Delete	நீக்கு
@@ -351,7 +348,6 @@ theme	Appearance	தோற்றப்பாணி
 	Divide	வகு
 	Dock Panel	பலகத்தை நிலைநிறுத்து
 	Document	ஆவணம்
-	Document Properties	ஆவணப் பண்புகள்
 	Document Title	ஆவணத் தலைப்பு
 	Documents	ஆவணங்கள்
 	Don't Save	சேமிக்க வேண்டாம்
@@ -396,7 +392,6 @@ theme	Appearance	தோற்றப்பாணி
 	Ellipsis	முப்புள்ளி
 	Em Dash	எம் கோடு
 	Em Space	எம் இடைவெளி
-	Email Address	மின்னஞ்சல் முகவரி
 	Embed	உட்பொதி
 	Emboss	புடைப்புருவாக்கு
 	En Dash	என் கோடு
@@ -435,7 +430,6 @@ theme	Appearance	தோற்றப்பாணி
 	Faded Film	மங்கிய ஃபிலிம்
 	Fast	வேகமான
 	Favorites	பிடித்தவை
-	February	பிப்ரவரி
 	Feather	இறகு மென்மை
 	Field	புலம்
 	Field properties	புலப் பண்புகள்
@@ -601,15 +595,12 @@ theme	Appearance	தோற்றப்பாணி
 	Isolate	தனிமைப்படுத்து
 	Italian	இத்தாலியன்
 	Italic	சாய்வு
-	January	ஜனவரி
 	Japanese	ஜப்பானியம்
 	Join	இணை
 	Join our Discord	எங்கள் Discord-இல் இணையுங்கள்
 	Join the ArtCraft Discord	ArtCraft Discord-இல் இணையுங்கள்
 	Join the ArtCraft Discord…	ArtCraft Discord-இல் இணையுங்கள்…
 	Join us on Discord	Discord-இல் எங்களுடன் இணையுங்கள்
-	July	ஜூலை
-	June	ஜூன்
 	just now	இப்போதுதான்
 	Justification	இருபுறச் சீரமைப்பு
 	Justify	இருபுறமும் சீரமை
@@ -702,14 +693,12 @@ theme	Appearance	தோற்றப்பாணி
 	Magenta	மெஜந்தா
 	Magic Wand Tool	மந்திரக்கோல் கருவி
 	Magnification	பெரிதாக்கம்
-	March	மார்ச்
 	Margins	ஓரங்கள்
 	Mask	மறைப்பு
 	Masks	மறைப்புகள்
 	Matte	மேட்
 	Maximize	முழுமையாக்கு
 	Maximum	அதிகபட்சம்
-	May	மே
 	Measure	அளவிடு
 	Median	இடைநிலை
 	Medium	நடுத்தர
@@ -799,12 +788,10 @@ theme	Appearance	தோற்றப்பாணி
 	None	எதுவுமில்லை
 	Normal	இயல்பான
 	Not available	கிடைக்கவில்லை
-	November	நவம்பர்
 	NTSC Colors	NTSC நிறங்கள்
 	Number	எண்
 	Object	பொருள்
 	Octagon	எண்கோணம்
-	October	அக்டோபர்
 	Odd Fields	ஒற்றைப் புலங்கள்
 	Odd pages only	ஒற்றைப் பக்கங்கள் மட்டும்
 	Off	முடக்கம்
@@ -843,11 +830,6 @@ theme	Appearance	தோற்றப்பாணி
 	Page	பக்கம்
 	Page {page} of {pages}	பக்கம் {page} / {pages}
 	Pages	பக்கங்கள்
-	Page layout	பக்கத் தளவமைப்பு
-	Page navigation	பக்க வழிசெலுத்தல்
-	Page number	பக்க எண்
-	Page properties	பக்கப் பண்புகள்
-	Page size	பக்க அளவு
 	Painting	ஓவியம்
 	Panel	பலகம்
 	Panel menu	பலக மெனு
@@ -876,7 +858,6 @@ theme	Appearance	தோற்றப்பாணி
 	Performance	செயல்திறன்
 	Perimeter	சுற்றளவு
 	Perspective	முன்னோக்கு
-	Phone Number	தொலைபேசி எண்
 	Photo	புகைப்படம்
 	Photocopy	நகலச்சு
 	Picas	பைகாக்கள்
@@ -973,7 +954,6 @@ theme	Appearance	தோற்றப்பாணி
 	Remove	அகற்று
 	Remove Background	பின்னணியை அகற்று
 	Remove from favorites	பிடித்தவற்றிலிருந்து அகற்று
-	Remove page	பக்கத்தை நீக்கு
 	Rename	பெயர்மாற்று
 	Rename Group…	குழுவின் பெயரை மாற்று…
 	Rename Style	பாணியின் பெயரை மாற்று
@@ -1057,7 +1037,6 @@ theme	Appearance	தோற்றப்பாணி
 	Send to Back	பின்னணிக்கு அனுப்பு
 	Sensitivity	உணர்திறன்
 	Sent to {printer}	{printer}-க்கு அனுப்பப்பட்டது
-	September	செப்டம்பர்
 	Services	சேவைகள்
 	Set	அமை
 	Set as Default	இயல்புநிலையாக அமை

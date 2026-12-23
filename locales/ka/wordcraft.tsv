@@ -1365,6 +1365,7 @@ numerals	Hindi	ჰინდი
 	Last	ბოლო
 	Last Column	ბოლო სვეტი
 	Last commit	ბოლო კომიტი
+	Last Modified	ბოლო ცვლილება
 	Last Name	გვარი
 	Last Record	ბოლო ჩანაწერი
 	Last, First; Last, First	გვარი, სახელი; გვარი, სახელი
@@ -3171,6 +3172,10 @@ spacing	Open	ფართო
 	Change to:	ჩანაცვლება:
 	Ignore Once	ერთხელ გამოტოვება
 	{language} ({region})	{language} ({region})
+
+@id	age.nowShort	ახლახან
+@plural	{n} h ago|{n} h ago	{n} საათის წინ|{n} საათის წინ
+@plural	{n} min ago|{n} min ago	{n} წუთის წინ|{n} წუთის წინ
 	Applies to new and opened documents. Saved document zoom takes priority unless you override it.	ვრცელდება ახალ და გახსნილ დოკუმენტებზე. დოკუმენტში შენახულ მასშტაბს უპირატესობა ენიჭება, თუ მას არ ჩაანაცვლებთ.
 	Booklet (left binding)	ბუკლეტი (მარცხენა აკინძვა)
 	Booklet (right binding)	ბუკლეტი (მარჯვენა აკინძვა)

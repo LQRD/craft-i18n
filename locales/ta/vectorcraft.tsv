@@ -4533,7 +4533,7 @@ file-filter	Templates	வார்ப்புருக்கள்
 @msg	the program restores a saved state that was already restored	ஏற்கெனவே மீட்டமைக்கப்பட்ட சேமித்த நிலையை நிரல் மீண்டும் மீட்டமைக்கிறது
 @msg	the program runs, deletes or renames a file, which the reader can't do	நிரல் ஒரு கோப்பை இயக்குகிறது, நீக்குகிறது அல்லது அதன் பெயரை மாற்றுகிறது; அதைப் படிப்பானால் செய்ய முடியாது
 	The samples show this brush on a blue stroke.	மாதிரிகள் இந்தத் தூரிகையை ஒரு நீலக் தீற்றில் காட்டுகின்றன.
-@msg	the Simplify slider is not open	எளிமையாக்கு வழுக்கி திறந்திருக்கவில்லை
+@msg	the Simplify slider is not open	எளிமையாக்கு நகர்த்தி திறந்திருக்கவில்லை
 @msg	this is a PostScript file (an .ai saved in an older format or without PDF compatibility, or an EPS file), which can't be opened yet: save it as PDF, PDF-compatible .ai or SVG	இது ஒரு PostScript கோப்பு (பழைய வடிவத்தில் அல்லது PDF இணக்கத்தன்மை இல்லாமல் சேமிக்கப்பட்ட .ai, அல்லது EPS கோப்பு), இதை இன்னும் திறக்க முடியாது: இதை PDF, PDF-இணக்கமான .ai அல்லது SVG ஆகச் சேமிக்கவும்
 @msg	this kind of brush has no options dialog yet	இந்த வகைத் தூரிகைக்கு இன்னும் விருப்பங்கள் உரையாடல் பெட்டி இல்லை
 @msg	thumbnail: no page {n} (the file has 1)	thumbnail: பக்கம் {n} இல்லை (கோப்பில் 1 பக்கம் மட்டுமே உள்ளது)

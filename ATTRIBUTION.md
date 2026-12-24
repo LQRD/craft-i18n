@@ -253,6 +253,15 @@ two PRs set the same row, the later PR head wins.
 
 348 PdfCraft rows that other locales translate and `it` lacked (guides and guide sets, scan enhancement, measurement and geospatial tools, 3D models, signing tokens, certificate import), leaving out rows already proposed in open pull requests: @ktfnz4ynbs-arco with Claude Code, AI-assisted, clean-room, not recorded as native-reviewed.
 
+## EffectCraft: Brazilian Portuguese rows, part 3 of 5 (2026-12-24)
+
+118 rows of `locales/pt-br/effectcraft.tsv`, from `Linear Wipe` to `Project color depth: click to cycle 8/16…`;
+the English was checked against `effectcraft@dfa38e92`. 33 carry over the wording of the app's Portuguese tables
+(`crates/ui-egui/src/i18n.rs` and `i18n/ui.rs`) by EffectCraft contributors at `effectcraft@dfa38e92`. The other
+85 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
+(clean-room), AI-assisted. No native-speaker review of these rows is recorded. 118 are listed in
+`drafts/pt-br/effectcraft.tsv`.
+
 ## WordCraft: region names and the "Language (Region)" template
 
 WordCraft builds a name such as "Spanish (Mexico)" from the translated language and the translated

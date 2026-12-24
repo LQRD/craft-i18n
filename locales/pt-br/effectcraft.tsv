@@ -282,6 +282,8 @@
 	Line Spacing	Espaçamento entre linhas
 	Linear (1.0 Gamma)	Linear (Gama 1.0)
 	Linear Dodge	Subexposição linear
+	Linear Wipe	Cortina linear
+	Linearize working space	Linearizar espaço de trabalho
 	Link Focus Distance to Layer	Vincular distância focal à camada
 	Link Focus Distance to Point of Interest	Vincular distância focal ao ponto de interesse
 	Link Selected Property	Vincular propriedade selecionada
@@ -289,9 +291,14 @@
 	Liquify	Liquefazer
 	Load Effect Plug-in...	Carregar plug-in de efeito...
 	Load Plug-ins Through Helper...	Carregar plug-ins pelo auxiliar...
+	Local Copies Folder	Pasta das cópias locais
+	Local copies: {} files, {} of {} GB; {} queued, {} skipped	Cópias locais: {} arquivos, {} de {} GB; {} na fila, {} ignorados
+	Localize Network Footage	Copiar mídia de rede localmente
+	Lock Aspect Ratio	Bloquear proporção
 	Lock Aspect Ratio to {}	Bloquear proporção em {}
 	Lock Markers	Bloquear marcadores
 	Lock Other Masks	Bloquear outras máscaras
+	Lock To Time	Travar no tempo
 	Lock to Zoom	Travar ao zoom
 	Locked: {} — {}	Bloqueado: {} — {}
 	Log:	Registro:
@@ -299,9 +306,13 @@
 	Look at Selected Layers	Olhar para as camadas selecionadas
 	Loop	Repetição
 	Loop (Trace Path)	Repetição (traçar caminho)
+	Loop (times)	Repetir (vezes)
 	Lottie animation	Animação Lottie
+	Lower Field First	Campo inferior primeiro
 	Luma Inverted Matte	Máscara de luminância invertida
+	Luma Key	Chave de luma
 	Luma Matte	Máscara de luminância
+	Luminance Image Wipe	Cortina por imagem de luminância
 	Luminescent Premul	Pré-multiplicado luminescente
 	MIT OR Apache-2.0 • Fonts: Inter, JetBrains Mono (OFL)	MIT OR Apache-2.0 • Fontes: Inter, JetBrains Mono (OFL)
 	Magnification ratio popup	Menu suspenso de ampliação
@@ -311,67 +322,108 @@
 	Manage Effects...	Gerenciar efeitos...
 	Markers	Marcadores
 	Mask Expansion...	Expansão da máscara...
+	Mask Feather Tool	Ferramenta Difusão de máscara
 	Mask Feather...	Difusão da máscara...
 	Mask Interpolation	Interpolação de máscara
 	Mask Opacity...	Opacidade da máscara...
+	Mask Shape	Forma da máscara
 	Mask Shape...	Forma da máscara...
 	Mask and Shape Path	Caminho de máscara e forma
 	Match Grain	Igualar granulação
 	Match System	Seguir o sistema
 	Material	Material
+	Matte Choker	Contrator de matte
+	Matte color (premultiplied)	Cor do matte (pré-multiplicada)
 	Matte with Layer Above	Usar camada acima como máscara
 	Matte with Layer Below	Usar camada abaixo como máscara
 	Maximize Panel	Maximizar painel
+	Maximum Disk Cache Size	Tamanho máximo do cache do disco
+	Maximum Local Copies Size	Tamanho máximo das cópias locais
+	Maximum Project Versions	Máximo de versões do projeto
 	Media Browser	Navegador de mídia
+	Media Cache	Cache de mídia
+	Media Duration	Duração da mídia
 	Media Replacement	Substituição de mídia
+	Median (Legacy)	Mediana (legado)
 	Medium Gray (Default)	Cinza médio (Padrão)
+	Memory & CPU	Memória e CPU
 	Memory & CPU...	Memória e CPU...
+	Menu Bar	Barra de menus
 	Mesh Warp	Distorção de malha
 	Mesh:	Malha:
 	Method Used: {}    Average Error: {} pixels	Método usado: {}    Erro médio: {} pixels
 	Minimal	Mínimo
+	Minimum Area (pixels)	Área mínima (pixels)
+	Minutes	Minutos
+	Mirror on Computer Monitor	Espelhar no monitor do computador
 	Models folder: {}	Pasta de modelos: {}
+	Modes	Modos
 	Modifiers:	Modificadores:
 	Modulator	Modulador
+	More Accurate	Mais preciso
 	More ArtCraft apps	Mais aplicativos ArtCraft
 	More tutorials	Mais tutoriais
 	Motion Blur	Desfoque de movimento
 	Motion Blur: {}	Desfoque de movimento: {}
+	Motion Path	Caminho de movimento
 	Motion Sketch	Esboço de movimento
 	Motion Sketch: drag to record	Esboço de movimento: arraste para gravar
+	Motion Source:	Origem do movimento:
+	Motion Target:	Destino do movimento:
+	Motion Tile	Blocos em movimento
+	Motion Tracker Apply Options	Opções de aplicação do rastreador de movimento
+	Motion Tracker Options	Opções do rastreador de movimento
 	Motion Tracking	Rastreamento de movimento
 	Motion graphics and visual effects · version {}	Motion graphics e efeitos visuais · versão {}
 	Move Panel to Main Window	Mover painel para a janela principal
 	Move Panel to New Window	Mover painel para nova janela
+	Move X	Mover em X
+	Move Y	Mover em Y
 	Move to Project Root	Mover para a raiz do projeto
 	Movie...	Filme...
 	Multi-Tone Tint	Matiz multitom
+	Multiple Compositions	Várias composições
 	Multiple Files...	Vários arquivos...
 	Mute Keyframes	Silenciar quadros-chave
+	My Custom RGB	Meu RGB personalizado
 	My Custom RGB...	Meu RGB personalizado...
 	NAME	NOME
+	Nested sequences	Sequências aninhadas
+	Network Footage	Mídia de rede
+	Network Footage Locations	Locais de mídia de rede
+	Network footage: {}	Mídia de rede: {}
 	New Comp from Selection	Nova composição a partir da seleção
 	New Comp from Selection...	Nova composição a partir da seleção...
 	New Composition	Nova composição
+	New Composition From Footage	Nova composição a partir do material
+	New Composition from Selection	Nova composição a partir da seleção
 	New Composition...	Nova composição...
 	New Duration:	Nova duração:
 	New Folder	Nova pasta
 	New Mask	Nova máscara
+	New Placeholder	Novo espaço reservado
 	New Project	Novo projeto
+	New Project Loads Template	Novo projeto carrega modelo
 	New Project from Template...	Novo projeto a partir de modelo...
 	New Viewer	Novo visualizador
 	New composition name:	Nome da nova composição:
 	New from Render Queue item:	Novo a partir de item da fila de renderização:
 	Next Blending Mode	Próximo modo de mesclagem
 	Next Frame	Próximo quadro
+	Next to Project	Ao lado do projeto
 	Nice work. Pick another tutorial on the Home screen's Learn tab.	Bom trabalho. Escolha outro tutorial na aba Aprender da tela inicial.
+	No More Than (Keyframes)	No máximo (keyframes)
+	No More Than (Seconds)	No máximo (segundos)
+	No Motion Path	Sem caminho de movimento
 	No Output Simulation	Sem simulação de saída
 	No Track Matte	Sem máscara de faixa
+	No VR environments yet. Create one with Composition ▸ VR ▸ Create VR Environment…	Nenhum ambiente de RV ainda. Crie um com Composição ▸ RV ▸ Criar ambiente de RV…
 	No audio layer selected	Nenhuma camada de áudio selecionada
 	No background jobs running	Nenhuma tarefa em segundo plano em execução
 	No composition markers	Nenhum marcador de composição
 	No contributor data was built into this copy.	Esta cópia não inclui dados de colaboradores.
 	No device list from this host; the system default output is used.	Sem lista de dispositivos deste host; a saída padrão do sistema será usada.
+	No effects. Drag one from Effects & Presets.	Nenhum efeito. Arraste um de Efeitos e predefinições.
 	No layer selected	Nenhuma camada selecionada
 	No matching effects or presets	Nenhum efeito ou predefinição correspondente
 	No matching fonts	Nenhuma fonte correspondente
@@ -385,6 +437,9 @@
 	Noise Alpha	Ruído alfa
 	Noise HLS	Ruído HLS
 	Noise HLS Auto	Ruído HLS automático
+	Noise Type:	Tipo de ruído:
+	Non-Sequence Footage	Mídia que não é sequência
+	None (leave them out)	Nenhum (deixá-las de fora)
 	Not applied: tick it in the list to add it.	Não aplicado: marque-o na lista para adicionar.
 	Not assigned	Não atribuído
 	Note: Shadows are only cast from layers with Cast Shadows enabled.	Observação: as sombras são projetadas apenas por camadas com Projetar sombras ativado.
@@ -392,18 +447,32 @@
 	Null Controllers for Path Points	Controladores nulos para pontos de caminho
 	Null Controllers for Positional Points	Controladores nulos para pontos de posição
 	Null Object	Objeto nulo
+	Null Settings	Configurações do objeto nulo
 	Null Tracing Along Path	Nulo seguindo ao longo do caminho
 	Nulls Following Path Points	Nulos seguindo pontos de caminho
+	Number of Recent Fonts to Display	Número de fontes recentes a exibir
 	Numbers	Números
 	OCIO (built-in ACES config)	OCIO (configuração ACES integrada)
+	OCIO CDL Transform	Transformação CDL OCIO
+	OCIO Color Space Transform	Transformação de espaço de cores OCIO
+	OCIO Display Transform	Transformação de exibição OCIO
+	OCIO File Transform	Transformação de arquivo OCIO
+	OCIO Look Transform	Transformação de look OCIO
+	OMF (.omf, audio)	OMF (.omf, áudio)
 	OPENED	ABERTO
+	Object Matte	Matte de objeto
+	Object Matte Tool	Ferramenta Matte de objeto
+	Object {}	Objeto {}
+	Object {} ({})	Objeto {} ({})
 	Obsolete	Obsoletos
 	Off (Final Quality)	Desativado (Qualidade final)
+	Offer to Open the Latest Auto-Save After a Crash	Oferecer para abrir o salvamento automático mais recente após uma falha
 	On ({}) stop:	Ao parar ({}):
 	On All Layers	Em todas as camadas
 	On Selected Layers	Nas camadas selecionadas
 	One-Node Camera	Câmera de um nó
 	Online Tutorials...	Tutoriais online...
+	Only one project can be opened per drop; skipped {} more	Só é possível abrir um projeto por vez ao soltar arquivos; mais {} foram ignorados
 	Only this layer uses this solid.	Somente esta camada usa este sólido.
 	Opacity...	Opacidade...
 	Open Auto-Save	Abrir salvamento automático
@@ -424,46 +493,93 @@
 	Optics Compensation	Compensação óptica
 	Opus Bitrate: {} kbps	Taxa de bits Opus: {} kbps
 	Opus Tuning: {}	Ajuste Opus: {}
+	Orbit Around Camera POI Tool	Ferramenta Orbitar ao redor do ponto de interesse da câmera
+	Orbit Around Cursor Tool	Ferramenta Orbitar ao redor do cursor
+	Orbit Around Scene Tool	Ferramenta Orbitar ao redor da cena
 	Organic Displacement	Deslocamento orgânico
+	Orient Along Path	Orientar ao longo do caminho
+	Orient Towards Camera	Orientar para a câmera
+	Orient Towards Point of Interest	Orientar para o ponto de interesse
 	Orientation...	Orientação...
 	Original Duration:	Duração original:
+	Original color: click to go back to it	Cor original: clique para voltar a ela
+	Out	Saída
+	Out-of-Range Display	Exibição fora do intervalo
 	Outer Glow	Brilho externo
 	Output Cycle: {}	Ciclo de saída: {}
 	Output Module...	Módulo de saída...
 	Output To:	Saída para:
+	Output color space	Espaço de cores de saída
+	Output file name template	Modelo de nome do arquivo de saída
+	Output file: {}	Arquivo de saída: {}
+	Overlap	Sobreposição
+	Overlays	Sobreposições
+	Override Start	Substituir início
 	PS Arbitrary Map	Mapa arbitrário PS
+	Page Curl	Virar página
 	Paint	Pintura
+	Paint Beads	Contas de tinta
+	Paint Bucket	Balde de tinta
+	Palette Map	Mapa de paleta
+	Pan Behind (Anchor Point) Tool	Ferramenta Deslocar atrás (ponto de ancoragem)
+	Pan Camera POI Tool	Ferramenta Deslocar ponto de interesse da câmera
+	Pan Under Cursor Tool	Ferramenta Deslocar sob o cursor
 	Panel Background Color	Cor de fundo do painel
+	Panels are always drawn by the GPU (wgpu).	Os painéis são sempre desenhados pela GPU (wgpu).
 	Parameter Name:	Nome do parâmetro:
 	Parametric EQ	Equalizador paramétrico
 	Parent & Link	Pai e vínculo
 	Parent pick whip: drag onto a layer	Seletor de pai: arraste para uma camada
+	Particle Emitter 2D	Emissor de partículas 2D
 	Particle Emitter 3D	Emissor de partículas 3D
 	Particle Playground	Parque de partículas
 	Paste Reversed Keyframes	Colar quadros-chave invertidos
 	Paste Text Formatting Only	Colar somente formatação do texto
 	Paste Text and Match Formatting	Colar texto e corresponder formatação
+	Path Point and Handle Size	Tamanho dos pontos de caminho e das alças
+	Path Text	Texto no caminho
 	Peach	Pêssego
+	Per Layer	Por camada
+	Perspective Pin	Fixação de perspectiva
 	Photo Filter	Filtro de fotos
 	Photoshop Layers...	Camadas do Photoshop...
 	Pixel Aspect Ratio	Proporção de pixels
 	Pixel Aspect Ratio:	Proporção de pixels:
 	Pixel Motion	Movimento de pixel
+	Pixel Motion Blur	Desfoque de movimento de pixels
 	Pixel Scatter	Dispersão de pixels
 	Pixel Shatter	Estilhaçamento de pixels
 	Placeholder...	Espaço reservado...
 	Plane	Plano
+	Plastic Shading	Sombreamento plástico
 	Play Current Preview	Reproduzir pré-visualização atual
+	Play From	Reproduzir a partir de
+	Play/Stop	Reproduzir/parar
 	Playing on Video Preview	Reproduzindo na pré-visualização de vídeo
+	Point Control	Controle de ponto
+	Polar Coordinates	Coordenadas polares
+	Position (percent of the composition)	Posição (porcentagem da composição)
+	Position (pixels)	Posição (pixels)
 	Position...	Posição...
 	Post-Render Action: {}	Ação pós-renderização: {}
+	Post-roll	Pós-roll
 	Posterize Time	Posterizar tempo
 	Pre-compose...	Pré-compor...
+	Pre-compose…	Pré-compor…
+	Pre-render	Pré-renderizar
+	Pre-render (ProRes 4444)	Pré-renderizar (ProRes 4444)
 	Pre-render...	Pré-renderizar...
+	Pre-roll	Pré-roll
+	Precomps	Pré-composições
+	Premultiplied	Pré-multiplicado
+	Preserve Constant Vertex and Feather Point Count when Editing Masks	Preservar o número constante de vértices e pontos de feather ao editar máscaras
+	Preserve RGB	Preservar RGB
 	Preserve Transparency	Preservar transparência
 	Preserve frame rate when nested or in render queue	Preservar taxa de quadros quando aninhada ou na fila de renderização
 	Preserve resolution when nested	Preservar resolução quando aninhada
 	Preset Name	Nome da predefinição
+	Preview Sample Rate	Taxa de amostragem de pré-visualização
+	Previews	Pré-visualizações
 	Previews...	Pré-visualizações...
 	Previous Blending Mode	Modo de mesclagem anterior
 	Previous Frame	Quadro anterior
@@ -472,7 +588,9 @@
 	Profile: {}	Perfil: {}
 	Progress	Progresso
 	Project	Projeto
+	Project Settings	Configurações do projeto
 	Project Settings...	Configurações do projeto...
+	Project color depth: click to cycle 8/16/32 bpc, Alt-click for Project Settings	Profundidade de cor do projeto: clique para alternar entre 8/16/32 bpc, Alt+clique para Configurações do projeto
 	Project...	Projeto...
 	Project: {}	Projeto: {}
 	Projects	Projetos

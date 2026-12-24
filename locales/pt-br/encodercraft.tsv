@@ -27,7 +27,7 @@
 	1:1 Passthrough	Sem alteração 1:1
 	1:1 Square	Quadrado 1:1
 	2.39:1 Cinemascope	Cinemascope 2,39:1
-	23.976 fps (Film)	23,976 fps (cinema)
+	23.976 fps (Film)	23,976 fps (filme)
 	24-bit Integer (Broadcast/Studio)	Inteiro de 24 bits (radiodifusão/estúdio)
 	24-bit Integer (Studio Master)	Inteiro de 24 bits (master de estúdio)
 	24.0 fps (Cinema)	24,0 fps (cinema)
@@ -117,7 +117,7 @@
 	Bitrate Encoding:	Codificação da taxa de bits:
 	Bitrate Settings	Configurações de taxa de bits
 	Blend frames	Mesclar quadros
-	Bob (duplicate)	Bob (duplicar)
+	Bob (duplicate)	Bob (duplicação)
 	Both (H + V)	Ambos (H + V)
 	Broadcast & Production	Radiodifusão e produção
 	Broadcast Video Limiter	Limitador de vídeo para radiodifusão

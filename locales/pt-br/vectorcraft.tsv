@@ -2478,7 +2478,7 @@ swatch	Indigo	Índigo
 @msg	Invalid measured point	Ponto medido inválido
 @msg	invalid native panel set	conjunto de painéis nativos inválido
 @msg	invalid object id {value}: expected a non-negative integer	ID de objeto inválido {value}: esperava-se um número inteiro não negativo
-@msg	invalid object id {v}: expected a non-negative integer	id de objeto inválido {v}: esperado um inteiro não negativo
+@msg	invalid object id {v}: expected a non-negative integer	ID de objeto inválido {v}: esperava-se um número inteiro não negativo
 	Invalid panel layout; restored the default dock	Layout de painéis inválido; o dock padrão foi restaurado
 @msg	Invalid panel layout; restored the default dock	Layout de painéis inválido; o dock padrão foi restaurado
 @msg	invalid parameter name {k}	nome de parâmetro inválido {k}
@@ -2612,7 +2612,7 @@ mark-style	Japanese	Japonesas
 	Join Point Text	Unir texto de ponto
 	Join the ArtCraft community on Discord (discord.gg/artcraft)	Junte-se à comunidade do ArtCraft no Discord (discord.gg/artcraft)
 	Join the lines of each paragraph	Junte as linhas de cada parágrafo
-	Join to Open Path Ends	Unir às pontas do caminho aberto
+	Join to Open Path Ends	Unir às extremidades do caminho aberto
 	Join Tool	Ferramenta Unir
 @msg	join two different paths	una dois caminhos diferentes
 @msg	Join: a subpath went missing	Unir: um subcaminho deixou de existir
@@ -2639,7 +2639,7 @@ digits	Kannada	Canarês
 	Keep a link to an image file instead of only embedding it	Manter um link para o arquivo de imagem em vez de apenas incorporá-lo
 	Keep both sides the same width	Manter os dois lados com a mesma largura
 	Keep data of its own with the document	Guardar dados próprios com o documento
-	Keep Ends of Selected Segments	Manter as pontas dos segmentos selecionados
+	Keep Ends of Selected Segments	Manter as extremidades dos segmentos selecionados
 	Keep existing fields, but append those the template has	Manter os campos existentes, mas acrescentar os que o modelo tiver
 	Keep existing fields, but replace those the template has	Manter os campos existentes, mas substituir os que o modelo tiver
 	Keep Formatting	Manter formatação
@@ -2662,7 +2662,7 @@ digits	Kannada	Canarês
 @msg	keepColors: none of the colors the trace found matches {c}, so nothing of it is traced.	keepColors: nenhuma das cores que o traçado encontrou corresponde a {c}, então nada dela é traçado.
 	Keeps the document editable: VectorCraft reopens the PDF with nothing lost. For files you'll edit again.	Mantém o documento editável: o VectorCraft reabre o PDF sem perder nada. Para arquivos que você vai editar de novo.
 	Kerning (0 = Auto)	Kerning (0 = Automático)
-@msg	kerning must be a number, "auto", or "optical"	O kerning deve ser um número, “auto” ou “optical”
+@msg	kerning must be a number, "auto", or "optical"	kerning deve ser um número, "auto" ou "optical"
 	Key	Chave
 	Key Color	Cor-chave
 	Key Color:	Cor-chave:

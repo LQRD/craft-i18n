@@ -288,8 +288,8 @@ swatch	[Registration]	[Registro]
 @msg	A cut-out area holds other fold lines or another blank.	Uma área recortada contém outras linhas de dobra ou outra planificação.
 	A data set needs a name	Um conjunto de dados precisa de um nome
 @msg	a derived class constructor must return an object or undefined	o construtor de uma classe derivada deve retornar um objeto ou undefined
-@msg	a design holds at most {_1} objects	um projeto contém no máximo {_1} objetos
-@msg	a design needs a name	um projeto precisa de um nome
+@msg	a design holds at most {_1} objects	um design contém no máximo {_1} objetos
+@msg	a design needs a name	um design precisa de um nome
 @msg	a dictionary grew too large	um dicionário ficou grande demais
 @msg	A dimension's arrowhead is a built-in stroke arrowhead	A ponta de seta de uma cota é uma ponta de seta de traçado integrada
 @msg	a discontinuous width point keeps its place	um ponto de largura descontínuo mantém sua posição
@@ -297,9 +297,9 @@ swatch	[Registration]	[Registro]
 @msg	a document has at most {max} artboards	um documento tem no máximo {max} pranchetas
 @msg	a document holds at most {_1} SVG filters	um documento contém no máximo {_1} filtros SVG
 @msg	a document holds at most {_1} SVG filters, and applying a default filter adds it	um documento contém no máximo {_1} filtros SVG, e aplicar um filtro padrão o adiciona
-@msg	a document keeps at most {_1} graph designs	um documento mantém no máximo {_1} projetos de gráfico
+@msg	a document keeps at most {_1} graph designs	um documento mantém no máximo {_1} projetos do gráfico
 @msg	a document keeps at most {_1} saved selections	um documento mantém no máximo {_1} seleções salvas
-@msg	a document keeps at most {_1} views	um documento mantém no máximo {_1} vistas
+@msg	a document keeps at most {_1} views	um documento mantém no máximo {_1} visualizações
 @msg	a document keeps at most {COMPOSITE_FONTS_MAX} composite fonts	um documento contém no máximo {COMPOSITE_FONTS_MAX} fontes compostas
 @msg	a document keeps at most {KINSOKU_SETS_MAX} Kinsoku sets	um documento mantém no máximo {KINSOKU_SETS_MAX} conjuntos Kinsoku
 @msg	a document links at most {MAX_SVG_SCRIPTS} JavaScript files	um documento vincula no máximo {MAX_SVG_SCRIPTS} arquivos JavaScript

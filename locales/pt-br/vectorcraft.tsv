@@ -166,10 +166,149 @@ swatch	[Registration]	[Registro]
 @msg	`method` must be classic or perceptual	`method` deve ser clássico ou perceptivo
 @msg	`mode` applies to freeform gradients	`mode` se aplica a gradientes de forma livre
 @msg	`mode` must be grayscale, rgb, hsb, cmyk or websafe	`mode` deve ser grayscale, rgb, hsb, cmyk ou websafe
+@msg	`pageSize` must be one of {_1}	`pageSize` deve ser um destes: {_1}
+@msg	`paintOutput` is only for a live effect (`kind` "effect") at `api` 2	`paintOutput` é só para um efeito dinâmico (`kind` "effect") com `api` 2
+@msg	`paintOutput` may only be true	`paintOutput` só pode ser true
+@msg	`palette` must be a palette's id, as script.palettes lists it	`palette` deve ser o id de uma paleta, como script.palettes o lista
+@msg	`panel` is swatches, graphicStyles or symbols	`panel` é swatches, graphicStyles ou symbols
+@msg	`params` must be an object	`params` deve ser um objeto
+@msg	`path` is empty	`path` está vazio
+@msg	`path` is empty: give a file path, or leave it out for `dataBase64`	`path` está vazio: informe um caminho de arquivo ou omita-o para usar `dataBase64`
+@msg	`path` must be a folder	`path` deve ser uma pasta
+@msg	`path` must be a path object	`path` deve ser um objeto de caminho
+@msg	`path` must name a .js, .mjs or .jsx file	`path` deve indicar um arquivo .js, .mjs ou .jsx
+@msg	`pathfinder` must be an object	`pathfinder` deve ser um objeto
+@msg	`pens` must be an array of 1 to 255 #rrggbb colors	`pens` deve ser uma matriz de 1 a 255 cores #rrggbb
+@msg	`picks` must be an array (got {v})	`picks` deve ser uma matriz (recebido {v})
+@msg	`picks` must hold 1 to {MAX_PICKS} picks (got {_1})	`picks` deve conter de 1 a {MAX_PICKS} escolhas (recebido {_1})
+@msg	`pieces` must be a list of at most 10000 pieces	`pieces` deve ser uma lista de no máximo 10000 trechos
+@msg	`pivot` must be a whole number from 0 to 8	`pivot` deve ser um número inteiro de 0 a 8
+@msg	`pixelsBase64` must hold 4 × width × height = {want} bytes as base64	`pixelsBase64` deve conter 4 × largura × altura = {want} bytes em base64
+@msg	`pixelSize` must be [width, height]: two whole numbers from 1 to {MAX_IMAGE_SIDE}	`pixelSize` deve ser [width, height]: dois números inteiros de 1 a {MAX_IMAGE_SIDE}
+@msg	`place` is only for an importer (`kind` "importer")	`place` é só para um importador (`kind` "importer")
+@msg	`plates` requires a stop linked to a spot swatch	`plates` requer uma parada vinculada a uma amostra de cor spot
+@msg	`points` can't be set with `radius` or `kind`: set the corners in a call of their own	`points` não pode ser definido junto com `radius` ou `kind`: defina os cantos em uma chamada separada
+@msg	`points` must be "x,y x,y …" or [[x, y], …] pairs of numbers from 0 to 255	`points` deve ser "x,y x,y …" ou [[x, y], …], pares de números de 0 a 255
+@msg	`points` must be a list of [x, y] points	`points` deve ser uma lista de pontos [x, y]
+@msg	`points` must be a list of point indexes	`points` deve ser uma lista de índices de pontos
+@msg	`points` must be an array of point indices	`points` deve ser uma matriz de índices de pontos
+@msg	`points` must be point indexes	`points` deve conter índices de pontos
+@msg	`points` must be two or three [x, y] pairs of numbers	`points` deve ter dois ou três pares de números [x, y]
+@msg	`points` must hold from 2 to 100000 points	`points` deve conter de 2 a 100000 pontos
+@msg	`port` must be "in" or "out"	`port` deve ser "in" ou "out"
+@msg	`position` is above or below	`position` é above ou below
+@msg	`positions` must be a list of position names	`positions` deve ser uma lista de nomes de posições
+@msg	`positions` names `{w}` twice	`positions` indica `{w}` duas vezes
+@msg	`prefs.import` runs on its own, not as a batch step	`prefs.import` é executado sozinho, não como etapa de um lote
+@msg	`preserve` must be an object	`preserve` deve ser um objeto
+@msg	`preset` must be a string	`preset` deve ser uma string
+@msg	`preset` must be true or false	`preset` deve ser true ou false
+@msg	`radius` must be 0 or more	`radius` deve ser 0 ou mais
+@msg	`radius` must be from 0 to 1000000 pt	`radius` deve ser de 0 a 1000000 pt
+@msg	`radius` must be from 0.01 to 1000000 pt	`radius` deve ser de 0.01 a 1000000 pt
+@msg	`ratio` must be from 0.1 to 0.5	`ratio` deve estar entre 0.1 e 0.5
+@msg	`rect` must be [x, y, width, height]	`rect` deve ser [x, y, width, height]
+@msg	`rect` must be [x, y, width, height] with a positive size	`rect` deve ser [x, y, width, height] com um tamanho positivo
+@msg	`rect` must be [x0, y0, x1, y1] (got {r})	`rect` deve ser [x0, y0, x1, y1] (recebido {r})
+@msg	`reference` must be a whole number	`reference` deve ser um número inteiro
+@msg	`reference` must be a whole number from 0 to 8	`reference` deve ser um número inteiro de 0 a 8
+@msg	`reference` must be from 0 to 8	`reference` deve ser de 0 a 8
+@msg	`refresh` must be true or false	`refresh` deve ser true ou false
+@msg	`relation` must be overlap, inside or outside	`relation` deve ser overlap, inside ou outside
+@msg	`removeUnused` needs an `end`	`removeUnused` precisa de um `end`
+@msg	`render` must be an object holding only mode (shaded, wireframe or rendered), quality (low, medium or high), resolution (null or a number from 1 to 2400), background (transparent or white) and colorModel (document, grayscale or bitmap)	`render` deve ser um objeto que contenha somente mode (shaded, wireframe ou rendered), quality (low, medium ou high), resolution (null ou um número de 1 a 2400), background (transparent ou white) e colorModel (document, grayscale ou bitmap)
+@msg	`repeats` must be a whole number from 1 to {MAX_REPEATS}	`repeats` deve ser um número inteiro de 1 a {MAX_REPEATS}
+@msg	`replace` must be a string	`replace` deve ser uma string
+@msg	`reversed` must be true or false	`reversed` deve ser true ou false
+@msg	`ringSeed` must be below 2^53, not {r}	`ringSeed` deve ser menor que 2^53, não {r}
+@msg	`rotate` must be "none", "columns" or "rows"	`rotate` deve ser "none", "columns" ou "rows"
+@msg	`rotate` must be a finite number	`rotate` deve ser um número finito
+@msg	`roundness` must be from 0 to 100%	`roundness` deve estar entre 0 e 100%
+@msg	`roundness` must be from 1 to 100%	`roundness` deve estar entre 1 e 100%
+@msg	`rule` must be nonZero or evenOdd	`rule` deve ser nonZero ou evenOdd
+@msg	`runtime` "js" is for an object filter (`kind` "filter"), not `kind` "{kind}"	`runtime` "js" é para um filtro de objetos (`kind` "filter"), não para `kind` "{kind}"
+@msg	`runtime` "js" needs `script`: the name of the plug-in's .js file, next to the manifest	`runtime` "js" precisa de `script`: o nome do arquivo .js do plug-in, ao lado do manifesto
 @msg	`sampleSize` must be 1, 3 or 5	`sampleSize` deve ser 1, 3 ou 5
+@msg	`saved` must be true or false	`saved` deve ser true ou false
+@msg	`scale` must be a number from 0.001 to 1000	`scale` deve ser um número de 0.001 a 1000
+@msg	`scale` must be a number in (0, 100]	`scale` deve ser um número em (0, 100]
+@msg	`scheme` must be color, tint or gray	`scheme` deve ser color, tint ou gray
+@msg	`scope.{key}` must be a non-empty array	`scope.{key}` deve ser uma matriz não vazia
+@msg	`scope` must be "selection" or "document"	`scope` deve ser "selection" ou "document"
+@msg	`scope` must be "selection" or "document", not {other}	`scope` deve ser "selection" ou "document", não {other}
+@msg	`script` must be a string	`script` deve ser uma string
+@msg	`script` must be the name of a .js file in the manifest's folder: 1-128 bytes, no folder, no `:`, not starting with `.`	`script` deve ser o nome de um arquivo .js na pasta do manifesto: 1-128 bytes, sem pasta, sem `:`, sem começar com `.`
+@msg	`seconds` must be a number from {MIN_SECONDS} to {MAX_SECONDS}	`seconds` deve ser um número de {MIN_SECONDS} a {MAX_SECONDS}
+@msg	`segment` must be "straight" or "curved"	`segment` deve ser "straight" ou "curved"
+@msg	`segmentEnds` must be true or false	`segmentEnds` deve ser true ou false
+@msg	`select` must be true or false	`select` deve ser true ou false
+@msg	`seriesIndexes` is a non-empty list of series indexes	`seriesIndexes` é uma lista não vazia de índices de séries
+@msg	`seriesIndexes` needs a `type` or a `valueAxis`	`seriesIndexes` precisa de um `type` ou de um `valueAxis`
+@msg	`sheet.{k}` must be a number	`sheet.{k}` deve ser um número
+@msg	`sheet` needs a positive width and height	`sheet` precisa de largura e altura positivas
+@msg	`shift` must be a number of points	`shift` deve ser um número de pontos
+@msg	`showCenter` must be true or false	`showCenter` deve ser true ou false
+@msg	`showFoldLines` must be true or false	`showFoldLines` deve ser true ou false
+@msg	`showImportOptions` must be true or false	`showImportOptions` deve ser true ou false
+@msg	`side` must be "left", "right", "top" or "bottom"	`side` deve ser "left", "right", "top" ou "bottom"
+@msg	`side` must be "next" or "previous"	`side` deve ser "next" ou "previous"
+@msg	`side` must be left, right or null	`side` deve ser left, right ou null
+@msg	`side` places the artboard: leave out x, y, width and height	`side` posiciona a prancheta: omita x, y, width e height
+@msg	`single` must be `incoming` or `outgoing`	`single` deve ser `incoming` ou `outgoing`
+@msg	`singleWordJustification` must be "fullJustify", "alignLeft", "alignCenter" or "alignRight"	`singleWordJustification` deve ser "fullJustify", "alignLeft", "alignCenter" ou "alignRight"
+@msg	`size` is a percentage of the base text's size, 1 to 100	`size` é uma porcentagem do tamanho do texto base, de 1 a 100
+@msg	`size` must be small, medium or large	`size` deve ser small, medium ou large
+@msg	`slice` is a slice number from `slice.list`	`slice` é um número de fatia de `slice.list`
+@msg	`slice` is a slice number from `slice.list`, with `use: currentSlice`	`slice` é um número de fatia de `slice.list`, com `use: currentSlice`
+@msg	`sliders` must be none, oklch or hsl	`sliders` deve ser none, oklch ou hsl
+@msg	`slot` must be `visibility` or `content`	`slot` deve ser `visibility` ou `content`
+@msg	`smoothness` must be from 0 to 100	`smoothness` deve ser de 0 a 100
+@msg	`source` and `target` are the same object	`source` e `target` são o mesmo objeto
+@msg	`source` is the only path, line or label that graph group `target` stands for	`source` é o único caminho, linha ou rótulo que o grupo de gráfico `target` representa
+@msg	`source` is the script's text, given only in the JSON that plugin.install's dataBase64 takes: a .vcplugin file names its script in `script`	`source` é o texto do script, dado só no JSON que o dataBase64 de plugin.install recebe: um arquivo .vcplugin indica seu script em `script`
+@msg	`source` must be `folder` or `datasets`	`source` deve ser `folder` ou `datasets`
+@msg	`spacing` makes more than {MAX_COUNT} lines across the box	`spacing` gera mais de {MAX_COUNT} linhas ao longo da caixa
+@msg	`spacing` must be a number	`spacing` deve ser um número
+@msg	`spacing` must be a number of points, 0 or more, or "auto"	`spacing` deve ser um número de pontos, 0 ou mais, ou "auto"
+@msg	`spacing` must be more than 0 and at most {MAX_DISTANCE} pt	`spacing` deve ser maior que 0 e no máximo {MAX_DISTANCE} pt
+@msg	`spread` applies to linear, radial, conic and diamond gradients	`spread` se aplica a gradientes lineares, radiais, cônicos e em losango
+@msg	`spread` must be pad, repeat or reflect	`spread` deve ser pad, repeat ou reflect
+@msg	`start` must be a finite number	`start` deve ser um número finito
+@msg	`starts` must be an array of anchor indices (or nulls)	`starts` deve ser uma matriz de índices de pontos de ancoragem (ou valores null)
+@msg	`startWith` is `current` or `auto`	`startWith` é `current` ou `auto`
+@msg	`status` must be linked, embedded, missing or modified, or a list of them	`status` deve ser linked, embedded, missing ou modified, ou uma lista deles
+@msg	`step` must be a step number from 0 to {last}	`step` deve ser um número de etapa de 0 a {last}
+@msg	`stop` must be a stop index	`stop` deve ser um índice de parada
 @msg	`stops` must be an array	`stops` deve ser uma matriz
+@msg	`story` styles the whole story: give no `start` or `end`	`story` aplica o estilo ao texto encadeado inteiro: não informe `start` nem `end`
+@msg	`story` takes the whole story: give no `start` or `end`	`story` abrange o texto encadeado inteiro: não informe `start` nem `end`
+@msg	`strokeMode` applies to strokes (stroke: true)	`strokeMode` se aplica a traçados (stroke: true)
+@msg	`style` must be "pencil" or "brush", not {v}	`style` deve ser "pencil" ou "brush", não {v}
+@msg	`style` must be a graphic style's name, not {v}	`style` deve ser o nome de um estilo gráfico, não {v}
+@msg	`style` must be roman or japanese	`style` deve ser roman ou japanese
+@msg	`styles` must list 1 to 8 different style ids of `{pid}` (see conceptVector.providers)	`styles` deve listar de 1 a 8 ids de estilo diferentes de `{pid}` (veja conceptVector.providers)
+@msg	`subpath` and `keep` need `id`	`subpath` e `keep` exigem `id`
+@msg	`subpaths` must be two integer indices	`subpaths` deve conter dois índices inteiros
+@msg	`surface` must be a whole number from 1 to the object's surface count	`surface` deve ser um número inteiro de 1 até a contagem de superfícies do objeto
+@msg	`surface` must be one of {_1}	`surface` deve ser um de {_1}
 @msg	`svg` must be an object of SVG options (see document.formats)	`svg` deve ser um objeto com opções de SVG (veja document.formats)
+@msg	`swatch` goes with scheme tint	`swatch` acompanha o scheme tint
+@msg	`swatch` in `colors` must be a swatch name, not {name}	`swatch` em `colors` deve ser o nome de uma amostra, não {name}
+@msg	`symbol: null` removes the map: leave out `x`, `y`, `scaleX`, `scaleY`, `rotation` and `fit`	`symbol: null` remove o mapa: omita `x`, `y`, `scaleX`, `scaleY`, `rotation` e `fit`
+@msg	`symbol` must be a symbol name	`symbol` deve ser um nome de símbolo
+@msg	`symbol`, `x`, `y`, `scaleX`, `scaleY`, `rotation` and `fit` need `surface`	`symbol`, `x`, `y`, `scaleX`, `scaleY`, `rotation` e `fit` precisam de `surface`
+@msg	`symmetric` places a handle: give `handle`	`symmetric` posiciona uma alça: informe `handle`
+@msg	`t` must be a number from -0.98 to 0.98	`t` deve ser um número de -0.98 a 0.98
+@msg	`t` must be from 0 to 1	`t` deve estar entre 0 e 1
+@msg	`tag` must be an OpenType feature tag	`tag` deve ser uma tag de recurso OpenType
+@msg	`target` must be "object" or "contents", not {v}	`target` deve ser "object" ou "contents", não {v}
 @msg	`target` must be an object of the same Objects on Path group as `member`	`target` deve ser um objeto do mesmo grupo Objetos no caminho que `member`
+@msg	`text` holds the character of an inline graphic	`text` contém o caractere de um gráfico em linha
+@msg	`text` is {len} bytes (limit {MAX_TYPE_TEXT})	`text` tem {len} bytes (limite {MAX_TYPE_TEXT})
+@msg	`text` must be a hex color (#rgb, #rgba, #rrggbb or #rrggbbaa) or a CSS rgb(), hsl() or oklch() color of at most 48 characters	`text` deve ser uma cor hex (#rgb, #rgba, #rrggbb ou #rrggbbaa) ou uma cor CSS rgb(), hsl() ou oklch() de no máximo 48 caracteres
+@msg	`text` must be a string	`text` deve ser uma string
+@msg	`text` must be a string of at most 100 characters	`text` deve ser uma string de no máximo 100 caracteres
+@msg	`text` must be at most {MAX_CHARS} characters	`text` deve ter no máximo {MAX_CHARS} caracteres
 @msg	`tint` applies to global and spot colours	`tint` se aplica a cores globais e spot
 @msg	`tint` goes with a global or spot `swatch`	`tint` acompanha uma `swatch` global ou spot
 @msg	`tint` needs a global or spot colour	`tint` precisa de uma cor global ou spot

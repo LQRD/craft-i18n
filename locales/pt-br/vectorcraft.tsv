@@ -3633,8 +3633,8 @@ imageTrace	Outline	Contorno
 	PDF	PDF
 	PDF 1.3 files clip rasterized areas to their regions, and Overprint sets whether overprints are kept.	Arquivos PDF 1.3 recortam as áreas rasterizadas às suas regiões, e Sobreimpressão define se as sobreimpressões são mantidas.
 	PDF 1.3 files have no transparency: the preset flattens it.	Arquivos PDF 1.3 não têm transparência: o predefinido a achata.
-@msg	PDF 1.4 has no UserUnit, which a page longer than 14,400 pt (200 in) needs to stay within PDF/A-2's page limit of 14,400 units: the file is written as PDF 1.6	o PDF 1.4 não tem UserUnit, de que uma página com mais de 14.400 pt (200 in) precisa para ficar dentro do limite de página do PDF/A-2, de 14.400 unidades: o arquivo é gravado como PDF 1.6
-@msg	PDF 1.5 has no UserUnit, which a page longer than 14,400 pt (200 in) needs to keep its size: the file is written as PDF 1.6	o PDF 1.5 não tem UserUnit, de que uma página com mais de 14.400 pt (200 in) precisa para manter seu tamanho: o arquivo é gravado como PDF 1.6
+@msg	PDF 1.4 has no UserUnit, which a page longer than 14,400 pt (200 in) needs to stay within PDF/A-2's page limit of 14,400 units: the file is written as PDF 1.6	o PDF 1.4 não tem UserUnit, de que uma página com mais de 14.400 pt (200 pol) precisa para ficar dentro do limite de página do PDF/A-2, de 14.400 unidades: o arquivo é gravado como PDF 1.6
+@msg	PDF 1.5 has no UserUnit, which a page longer than 14,400 pt (200 in) needs to keep its size: the file is written as PDF 1.6	o PDF 1.5 não tem UserUnit, de que uma página com mais de 14.400 pt (200 pol) precisa para manter seu tamanho: o arquivo é gravado como PDF 1.6
 	PDF 1.7	PDF 1.7
 @msg	PDF content is incomplete or exceeds the reader's limits; no document was imported	O conteúdo do PDF está incompleto ou excede os limites do leitor; nenhum documento foi importado
 @msg	PDF doesn't take it (see document.formats)	PDF não o aceita (consulte document.formats)
@@ -3646,7 +3646,7 @@ imageTrace	Outline	Contorno
 	PDF Preset	Predefinido de PDF
 	PDF Preset:	Predefinido de PDF:
 	PDF Presets	Predefinidos de PDF
-	PDF presets	Predefinições de PDF
+	PDF presets	Predefinidos de PDF
 file-filter	PDF presets	Predefinidos de PDF
 	PDF Presets…	Predefinidos de PDF…
 	PDF Print	PDF para impressão
@@ -3692,11 +3692,11 @@ file-filter	PDF-compatible .ai	.ai compatível com PDF
 	Perspective Grid Preset	Predefinido de grade de perspectiva
 	Perspective Grid Presets	Predefinidos de grade de perspectiva
 	Perspective grid presets	Predefinidos de grade de perspectiva
-file-filter	Perspective grid presets	Predefinições de grade de perspectiva
+file-filter	Perspective grid presets	Predefinidos de grade de perspectiva
 	Perspective Grid Presets…	Predefinidos de grade de perspectiva…
 	Perspective Grid Settings	Configurações da grade de perspectiva
 	Perspective Grid Tool	Ferramenta Grade de perspectiva
-	Perspective Plane Options can only change the document where it was opened.	Opções de plano de perspectiva só pode alterar o documento em que foi aberto.
+	Perspective Plane Options can only change the document where it was opened.	A caixa de diálogo Opções de plano de perspectiva só pode alterar o documento em que foi aberta.
 	Perspective Plane Options…	Opções de plano de perspectiva…
 	Perspective Selection Tool	Ferramenta Seleção de perspectiva
 	Petal	Pétala
@@ -3766,12 +3766,12 @@ liquify-kind	placed documents	documentos colocados
 @msg	PlacedItem.file is required	PlacedItem.file é obrigatório
 	Placement	Posicionamento
 	Placement Options	Opções de posicionamento
-	Placement Options can only change the document where it was opened.	Opções de posicionamento só pode alterar o documento em que foi aberto.
+	Placement Options can only change the document where it was opened.	A caixa de diálogo Opções de posicionamento só pode alterar o documento em que foi aberta.
 	Placement Options…	Opções de posicionamento…
 	Placement:	Posicionamento:
 	Places dimension lines that show measured lengths.	Insere linhas de cota que mostram comprimentos medidos.
 	Place…	Colocar…
-@msg	Placing {_1}	Inserindo {_1}
+@msg	Placing {_1}	Colocando {_1}
 	Plane	Plano
 @msg	plane must be left, right or ground	plane deve ser left, right ou ground
 @msg	plane must be left|right|ground	plane deve ser left|right|ground
@@ -3876,7 +3876,7 @@ anchor	Points:	Pontos:
 @msg	ppi must be between 1 and 2400	ppi deve estar entre 1 e 2400
 	Precise Cursors	Cursores precisos
 	Precision	Precisão
-@msg	precision must be from 0.001 to 10 pt	precision deve estar entre 0,001 e 10 pt
+@msg	precision must be from 0.001 to 10 pt	precision deve estar entre 0.001 e 10 pt
 	Precision:	Precisão:
 file-filter	Preferences	Preferências
 	Preferences File	Arquivo de preferências

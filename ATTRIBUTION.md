@@ -980,7 +980,8 @@ reviewed these rows during the port. All 650 rows are listed as Drafts in
 @marlon353 contributed twelve French rows for the shared Paragraph dialog
 (storytold/craft-i18n#730), drafted with AI assistance from the English labels
 in `craft-libs@823197fc` and the existing French terminology. Native-speaker
-review is not recorded.
+review is not recorded, and the twelve rows are listed as Drafts in
+`drafts/fr/wordcraft.tsv`.
 
 ## Hebrew PhotoCraft built-in brush presets (2026-12-10)
 

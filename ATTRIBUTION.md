@@ -728,6 +728,15 @@ One corrected and three new `ja` rows: the shared `Down` ("下へ", the pair of 
 Up and Down keys (`kbd.up`, `kbd.down`) and WordCraft's own `Down`, which keeps its present wording. Written by
 @mOqOm with Claude Code, AI-assisted, from the plain meaning of the English; no other product's localisation
 was consulted. Not yet reviewed by a native speaker.
+## VectorCraft: Brazilian Portuguese rows, part 24 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `Mixed` to `No cut lines are among the given objects.`; the
+English was checked against `vectorcraft@a12ab85c`. 97 carry over the wording of the `pt-br` catalog in
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by VectorCraft
+contributors. The other 42 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
+meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 139 are
+listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## WordCraft: the indent unit in characters (storytold/wordcraft#6065)
 
 One row in `wordcraft.tsv`: `ch`, the unit WordCraft's Paragraph dialog shows and accepts for an

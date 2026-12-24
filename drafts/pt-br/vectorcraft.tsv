@@ -1,0 +1,140 @@
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+	Mixed
+@msg	mode is set, add or toggle, not `{other}`
+@msg	mode must be "cmyk" or "rgb"
+@msg	mode must be area|onPath, got {o}
+@msg	mode must be replace or append
+@msg	mode must be replace, keep or append
+@msg	module file limit ({MAX_FILES}) reached
+@msg	module file not found: {specifier}
+@msg	module is {_1} bytes (limit {_2})
+@msg	module not found: '{referrer}'
+@msg	module path leads out of the script's folder: '{specifier}'
+@msg	module search limit ({MAX_PROBES} paths) reached
+	Monochrome Stack
+	Moon
+@msg	more names that aren't UTF-8 were read as {label} ({count})
+@msg	more than 256 commands
+@msg	more than 64 circles touch these shapes: they may touch along a whole curve
+@msg	more than {MAX_BATCH_FILES} data sets
+@msg	more than {MAX_BATCH_FILES} files
+@msg	more than {MAX_CELLS} copies
+@msg	more than {MAX_CSV_ROWS} data rows
+@msg	more than {MAX_FILES} images
+@msg	more than {MAX_IMPORT} presets
+@msg	more than {MAX_INPUT_TEXT_TOTAL} bytes of text over the output
+	Mosaic Floor
+	Moss
+	Mountain
+	Mouse, Trackpad and Keyboard
+	Move Direction Handles
+	Move Document
+	Move Group Down
+	Move Group To…
+	Move Group Up
+	Move Light to Back
+	Move Light to Front
+@msg	move needs a relative object
+	Move Object on Path
+	Move Panel To
+	Move Panel To…
+	Move the pointer to pan while holding Space. When off, hold Space and drag with the primary button.
+	Move Type Path Handle
+	Move Width Profile
+@msg	moved must be [[x,y]…]
+	Moves the view of the document.
+	Moves, copies and resizes objects on the perspective grid.
+@msg	must be 1-{MAX_FAMILY} printable characters
+@msg	must be a list of 6 numbers
+@msg	must be a list of at most {MAX_INPUT_RUNS} entries
+@msg	must be a number from 0 to 1
+@msg	must be an object with `kind` and `value`
+@msg	must be the name of a symbol
+@msg	must have `kind` alert, confirm, prompt, window or colorPicker
+@msg	must have exactly `kind` and `value`
+@msg	name (a toolbar's name) is required
+@msg	name (a toolbar's name) must be a string
+@msg	name must be a string
+@msg	name must be a toolbar's name
+@msg	name must be text
+	Name the layer.
+@msg	names is empty
+@msg	names must be a list of names
+@msg	names must be an array of symbol names
+@msg	names must be strings
+	Names no file
+	Names what a point snaps to, such as an anchor, a path or an alignment; off, points snap the same way without the names.
+@msg	Namespace.prototype.toString needs a Namespace
+	Nature Icons
+	Navigator Panel Options
+@msg	need `anchor` or `segment` + `t`
+@msg	need at least one anchor
+@msg	need at least one point
+@msg	need at least two points
+@msg	needs a name
+@msg	needs approval: it asks for {0}, which the user grants when installing it on its own
+	Needs attention
+@msg	needs points
+	Neon & Glow
+	Nepali
+	Nest Shapes
+	Nest Shapes…
+@msg	nesting too deep
+	Neutral
+	Neutrals
+	New art takes only the fill and stroke of the selection; off, it takes the selected object's whole appearance.
+	New Color
+	NEW DOCUMENT PROFILES
+	New Document Profiles
+	New Row
+	New Size:
+	New Sublayer
+	New SVG Filter
+	New type made with a Type tool starts with placeholder text, selected, so typing replaces it.
+	Next Up
+	Night
+@msg	nineSlice must be true or false
+@msg	nineSliceGuides must be [left, top, right, bottom], each -16..16, with left + right < 1 and top + bottom < 1
+@msg	no 3D assets yet: collect an object with a 3D effect first (assets.add3D)
+@msg	no action is waiting at a stop
+@msg	no action set is current
+@msg	no action set to save
+@msg	no active data set
+@msg	No active document
+	No alternates for the selected character.
+@msg	no anchor points are selected
+@msg	no appearance item {index}
+@msg	no arc fits these points
+@msg	no arc fits these points: two are the same or all three lie on one line
+@msg	no arrowheads file here
+@msg	no artboard {_1}
+@msg	no artboard {artboard} (0-based; the document has {_1})
+@msg	no asset {id}
+@msg	no asset {id} (see assets.list)
+@msg	no assets to export
+@msg	no assets yet: collect art for export first (assets.add)
+	No available workspace name
+@msg	no bevels file here
+@msg	no bound object reports a value (locked objects and embedded images report none)
+@msg	No bridge of this width fits across the selected art
+@msg	no brush `{n}`
+@msg	no brush `{n}` in `{_1}`
+@msg	no brush library `{key}` (see brush.libraries)
+@msg	no brush named `{n}`
+@msg	no category `{name}`
+@msg	no character at byte {start}
+@msg	no character style `{name}`
+@msg	no circle passes through these points: two are the same or all three lie on one line
+@msg	no circle touches these shapes
+@msg	no color group `{name}` in the document (see swatch.list)
+@msg	no colour
+@msg	no colour group `{group}`
+@msg	no colour group `{name}`
+@msg	no colour group `{n}`
+@msg	no composite font named `{n}`
+@msg	no composite fonts to export
+@msg	no Concept to Vector job {job}: it was never made, or was dropped (see conceptVector.results)
+@msg	no Concept to Vector provider `{name}` (see conceptVector.providers)
+@msg	no custom arrowhead {name} (see stroke.arrowheads.list)
+@msg	no custom bevel {name} (see threeD.bevels.list)
+@msg	No cut lines are among the given objects.

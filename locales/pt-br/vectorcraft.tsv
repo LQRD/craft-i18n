@@ -2917,27 +2917,55 @@ swatch	Magenta	Magenta
 	Miter Join	Junção em mitra
 	Miter Limit	Limite da ponta
 	Miter Limit:	Limite da ponta:
+	Mixed	Misto
 	Mixed Appearances	Aparências mistas
 	Mixed line endings	Quebras de linha misturadas
 	Mixed Objects	Objetos mistos
 	Mobile	Dispositivos móveis
+@msg	mode is set, add or toggle, not `{other}`	mode é set, add ou toggle, não `{other}`
+@msg	mode must be "cmyk" or "rgb"	mode deve ser "cmyk" ou "rgb"
+@msg	mode must be area|onPath, got {o}	mode deve ser area|onPath, recebido {o}
+@msg	mode must be replace or append	mode deve ser replace ou append
+@msg	mode must be replace, keep or append	o modo deve ser replace, keep ou append
 	Modified since it was read: {path}	Modificado desde a leitura: {path}
 	Modified:	Modificado:
+@msg	module file limit ({MAX_FILES}) reached	limite de arquivos de módulo ({MAX_FILES}) atingido
+@msg	module file not found: {specifier}	arquivo de módulo não encontrado: {specifier}
+@msg	module is {_1} bytes (limit {_2})	o módulo tem {_1} bytes (limite {_2})
+@msg	module not found: '{referrer}'	módulo não encontrado: '{referrer}'
+@msg	module path leads out of the script's folder: '{specifier}'	o caminho do módulo leva para fora da pasta do script: '{specifier}'
+@msg	module search limit ({MAX_PROBES} paths) reached	limite de busca de módulos ({MAX_PROBES} caminhos) atingido
 	Mojikumi	Mojikumi
 	Mojikumi Set	Conjunto Mojikumi
 	Monochromatic	Monocromática
 	Monochrome images	Imagens monocromáticas
+	Monochrome Stack	Pilha monocromática
 	Monospaced	Monoespaçado
+	Moon	Lua
 	Moonstone Shift	Reflexo de pedra da lua
 	More Align options	Mais opções de alinhamento
+@msg	more names that aren't UTF-8 were read as {label} ({count})	mais nomes que não estão em UTF-8 foram lidos como {label} ({count})
 	More Options	Mais opções
 	More Paragraph options	Mais opções de parágrafo
 	More Pathfinder options	Mais opções de Pathfinder
 	More Settings	Mais configurações
+@msg	more than 256 commands	mais de 256 comandos
+@msg	more than 64 circles touch these shapes: they may touch along a whole curve	mais de 64 círculos tocam estas formas: eles podem tocá-las ao longo de uma curva inteira
+@msg	more than {MAX_BATCH_FILES} data sets	mais de {MAX_BATCH_FILES} conjuntos de dados
+@msg	more than {MAX_BATCH_FILES} files	mais de {MAX_BATCH_FILES} arquivos
+@msg	more than {MAX_CELLS} copies	mais de {MAX_CELLS} cópias
 @msg	more than {MAX_CSV_COLS} variables: Import Data Sets reads at most {MAX_CSV_COLS}	mais de {MAX_CSV_COLS} variáveis: Importar conjuntos de dados lê no máximo {MAX_CSV_COLS}
+@msg	more than {MAX_CSV_ROWS} data rows	mais de {MAX_CSV_ROWS} linhas de dados
 @msg	more than {MAX_CSV_ROWS} data sets: Import Data Sets reads at most {MAX_CSV_ROWS}	mais de {MAX_CSV_ROWS} conjuntos de dados: Importar conjuntos de dados lê no máximo {MAX_CSV_ROWS}
+@msg	more than {MAX_FILES} images	mais de {MAX_FILES} imagens
+@msg	more than {MAX_IMPORT} presets	mais de {MAX_IMPORT} predefinições
+@msg	more than {MAX_INPUT_TEXT_TOTAL} bytes of text over the output	mais de {MAX_INPUT_TEXT_TOTAL} bytes de texto em toda a saída
+	Mosaic Floor	Piso de mosaico
 	Mosaic Tiles	Ladrilhos de mosaico
 	Mosaic Tiles…	Ladrilhos de mosaico…
+	Moss	Musgo
+	Mountain	Montanha
+	Mouse, Trackpad and Keyboard	Mouse, trackpad e teclado
 	Move Action Step	Mover etapa da ação
 	Move All Objects	Mover todos os objetos
 	Move Anchor Point	Mover ponto de ancoragem
@@ -2948,21 +2976,32 @@ swatch	Magenta	Magenta
 	Move Artwork with Artboard	Mover arte com a prancheta
 	Move Brush	Mover pincel
 	Move Direction Handle	Mover alça de direção
+	Move Direction Handles	Mover alças de direção
+	Move Document	Mover documento
 	Move Down	Mover para baixo
 	Move Effect	Mover efeito
 	Move Envelope Mesh Point	Mover ponto de malha do envelope
 	Move Envelope Point	Mover ponto do envelope
 	Move Graphic Style	Mover estilo gráfico
+	Move Group Down	Mover grupo para baixo
+	Move Group To…	Mover grupo para…
+	Move Group Up	Mover grupo para cima
 	Move Guide	Mover guia
 	Move Guide to Layer	Mover guia para a camada
 	Move in Perspective	Mover em perspectiva
 	Move Library Group	Mover grupo da biblioteca
 	Move Library Item to Group	Mover item da biblioteca para o grupo
+	Move Light to Back	Mover luz para trás
+	Move Light to Front	Mover luz para a frente
 	Move Locked and Hidden Artwork with Artboard	Mover arte bloqueada e oculta com a prancheta
 	Move Mesh Point	Mover ponto de malha
 	Move Mesh Points	Mover pontos de malha
+@msg	move needs a relative object	move precisa de um objeto relativo
+	Move Object on Path	Mover objeto no caminho
 	Move Panel	Mover painel
+	Move Panel To	Mover painel para
 @msg	Move Panel to New Window is not available: floating panels stay in the main window	Mover painel para nova janela não está disponível: os painéis flutuantes ficam na janela principal
+	Move Panel To…	Mover painel para…
 	Move Plane	Mover plano
 	Move Plane and Copy Objects	Mover plano e copiar objetos
 	Move Plane and Objects	Mover plano e objetos
@@ -2974,10 +3013,16 @@ swatch	Magenta	Magenta
 	Move Slices	Mover fatias
 	Move Spine Point	Mover ponto de coluna
 	Move Swatch	Mover amostra
+	Move the pointer to pan while holding Space. When off, hold Space and drag with the primary button.	Move o ponteiro para deslocar a vista enquanto a barra de espaço está pressionada. Quando desativado, segure a barra de espaço e arraste com o botão principal.
 	Move Tile with Art	Mover bloco com a arte
 	Move to Group	Mover para o grupo
 	Move Type on a Path	Mover texto em um caminho
+	Move Type Path Handle	Mover alça do texto no caminho
 	Move Up	Mover para cima
+	Move Width Profile	Mover perfil de largura
+@msg	moved must be [[x,y]…]	moved deve ser [[x,y]…]
+	Moves the view of the document.	Move a visualização do documento.
+	Moves, copies and resizes objects on the perspective grid.	Move, copia e redimensiona objetos na grade de perspectiva.
 	Move…	Mover…
 	Movie Clip	Clipe de filme
 @msg	Multichannel PSD files can't be read: save it in RGB, CMYK or Grayscale mode	Arquivos PSD multicanal não podem ser lidos: salve-o no modo RGB, CMYK ou Tons de cinza
@@ -2985,44 +3030,83 @@ swatch	Magenta	Magenta
 	Multiple objects	Vários objetos
 @msg	multiple windows land with M11.5	várias janelas chegam com o M11.5
 	Multiply Tint	Tom multiplicado
+@msg	must be 1-{MAX_FAMILY} printable characters	deve ter 1-{MAX_FAMILY} caracteres imprimíveis
+@msg	must be a list of 6 numbers	deve ser uma lista de 6 números
+@msg	must be a list of at most {MAX_INPUT_RUNS} entries	deve ser uma lista de no máximo {MAX_INPUT_RUNS} entradas
+@msg	must be a number from 0 to 1	deve ser um número de 0 a 1
+@msg	must be an object with `kind` and `value`	deve ser um objeto com `kind` e `value`
+@msg	must be the name of a symbol	deve ser o nome de um símbolo
+@msg	must have `kind` alert, confirm, prompt, window or colorPicker	é preciso ter `kind` alert, confirm, prompt, window ou colorPicker
+@msg	must have exactly `kind` and `value`	deve ter exatamente `kind` e `value`
 	Muted	Apagadas
 	My Themes	Meus temas
 	N pt per	N pt por
 	N slices …, evenly spaced	N fatias …, com espaçamento uniforme
+@msg	name (a toolbar's name) is required	name (o nome de uma barra de ferramentas) é obrigatório
+@msg	name (a toolbar's name) must be a string	name (o nome de uma barra de ferramentas) deve ser uma string
 	Name 40%	Nome 40%
 @msg	name is empty	o nome está vazio
+@msg	name must be a string	name deve ser uma string
+@msg	name must be a toolbar's name	name deve ser o nome de uma barra de ferramentas
+@msg	name must be text	name deve ser um texto
 @msg	name the file	dê um nome ao arquivo
+	Name the layer.	Dê um nome à camada.
 	Name* @ 66.67 % (RGB/Preview)	Nome* @ 66.67 % (RGB/visualização)
 	Name* @ 66.67% (RGB/Preview)	Nome* @ 66.67% (RGB/visualização)
+@msg	names is empty	names está vazio
+@msg	names must be a list of names	names deve ser uma lista de nomes
+@msg	names must be an array of symbol names	names deve ser uma matriz de nomes de símbolos
+@msg	names must be strings	names deve conter strings
+	Names no file	Não indica nenhum arquivo
 	Names the script builds as it runs: {count}	Nomes que o script monta durante a execução: {count}
+	Names what a point snaps to, such as an anchor, a path or an alignment; off, points snap the same way without the names.	Nomeia aquilo a que um ponto se ajusta, como uma âncora, um caminho ou um alinhamento; desativado, os pontos se ajustam da mesma forma, sem os nomes.
+@msg	Namespace.prototype.toString needs a Namespace	Namespace.prototype.toString precisa de um Namespace
+	Nature Icons	Ícones da natureza
 	Navigate	Navegar
+	Navigator Panel Options	Opções do painel Navegador
 	Nearly Closed Paths	Caminhos quase fechados
 	Nearly Coincident Anchors	Pontos de ancoragem quase coincidentes
+@msg	need `anchor` or `segment` + `t`	é preciso `anchor` ou `segment` + `t`
+@msg	need at least one anchor	é preciso pelo menos um ponto de ancoragem
+@msg	need at least one point	é preciso pelo menos um ponto
+@msg	need at least two points	são precisos pelo menos dois pontos
 	Needless Clipping Groups	Grupos de recorte desnecessários
 	Needless Compound Paths	Caminhos compostos desnecessários
 	Needless Groups	Grupos desnecessários
 	Needs a choice	Precisa de uma escolha
 	Needs a key	Precisa de uma tecla
+@msg	needs a name	precisa de um nome
+@msg	needs approval: it asks for {0}, which the user grants when installing it on its own	precisa de aprovação: pede {0}, que o usuário concede ao instalá-lo separadamente
+	Needs attention	Requer atenção
 	Needs Attention Only	Somente os que precisam de atenção
 	Needs dialogs	Precisa de caixas de diálogo
 	Needs features only the reference app has	Precisa de recursos que só o aplicativo de referência tem
 	Needs files	Precisa de arquivos
 	Needs menu commands	Precisa de comandos de menu
 	Needs nothing beyond plain JavaScript	Precisa apenas de JavaScript simples
+@msg	needs points	precisa de pontos
 	Needs the desktop app	Requer o aplicativo de desktop
 	Needs the document model	Precisa do modelo de documento
 	Needs the script language's own objects or directives	Precisa de objetos ou diretivas próprios da linguagem do script
 	Negative	Negativo
+	Neon & Glow	Neon e brilho
 	Neon Glow…	Brilho neon…
 	Neon Tube	Tubo de neon
+	Nepali	Nepalês
+	Nest Shapes	Aninhar formas
+	Nest Shapes…	Aninhar formas…
+@msg	nesting too deep	aninhamento profundo demais
 	Nesting too deep to follow	Aninhamento profundo demais para seguir
+	Neutral	Neutro
 	Neutral Gradients	Gradientes neutros
+	Neutrals	Neutros
 	New Action	Nova ação
 	New Action…	Nova ação…
 	New area type starts with Auto Size on, so a rectangular frame of horizontal type grows or shrinks in height to fit its text.	O novo texto de área começa com Tamanho automático ativado, então um quadro retangular de texto horizontal cresce ou encolhe em altura para caber o texto.
 	New Art Appearance	Nova aparência de arte
 	New Art Brush from Selection	Novo pincel de arte a partir da seleção
 	New Art Has Basic Appearance	Nova arte tem aparência básica
+	New art takes only the fill and stroke of the selection; off, it takes the selected object's whole appearance.	A nova arte recebe só o preenchimento e o traçado da seleção; desativada, recebe toda a aparência do objeto selecionado.
 	New Artboard	Nova prancheta
 	New Artboard Options…	Opções de nova prancheta…
 	New Bristle Brush	Novo pincel de cerdas
@@ -3031,6 +3115,7 @@ swatch	Magenta	Magenta
 	New Calligraphic Brush	Novo pincel caligráfico
 	New Character Style	Novo estilo de caractere
 	New Character Style…	Novo estilo de caractere…
+	New Color	Nova cor
 	New Color Group	Novo grupo de cores
 	New Color Group…	Novo grupo de cores…
 	New Data Set	Novo conjunto de dados
@@ -3038,6 +3123,8 @@ swatch	Magenta	Magenta
 	New Design	Novo design
 	New Document from State	Novo documento a partir do estado
 	New Document Presets	Novos predefinidos de documento
+	NEW DOCUMENT PROFILES	PERFIS DE NOVO DOCUMENTO
+	New Document Profiles	Perfis de novo documento
 @msg	New Document profiles need the preferences folder, which this run doesn't have	Os perfis de Novo documento precisam da pasta de preferências, que esta execução não tem
 	New file	Novo arquivo
 	New from Template…	Novo a partir de modelo…
@@ -3057,10 +3144,14 @@ swatch	Magenta	Magenta
 	New Pattern Brush from Selection	Novo pincel de padrão a partir da seleção
 	New PDF Preset	Novo predefinido de PDF
 	New Print Preset	Novo predefinido de impressão
+	New Row	Nova linha
 	New Scatter Brush from Selection	Novo pincel de dispersão a partir da seleção
 	New Set	Novo conjunto
 	New Set…	Novo conjunto…
+	New Size:	Novo tamanho:
+	New Sublayer	Nova subcamada
 	New Sublayer…	Nova subcamada…
+	New SVG Filter	Novo filtro SVG
 	New Swatch	Nova amostra
 	New Swatch…	Nova amostra…
 	New Symbol	Novo símbolo
@@ -3069,6 +3160,7 @@ swatch	Magenta	Magenta
 	New theme from the current color	Novo tema a partir da cor atual
 	New Toolbar	Nova barra de ferramentas
 	New Toolbar…	Nova barra de ferramentas…
+	New type made with a Type tool starts with placeholder text, selected, so typing replaces it.	O novo texto criado com uma ferramenta de texto começa com um texto de preenchimento selecionado, que a digitação substitui.
 	New type takes this language while Document Setup's language is English: USA and [Normal Character Style] sets none; type already in a document keeps its own language.	O texto novo recebe este idioma enquanto o idioma da Configuração do documento for Inglês: EUA e o [Estilo de caractere normal] não definir nenhum; o texto que já está em um documento mantém o próprio idioma.
 	New type takes this language while Document Setup's language is English: USA; type already in a document keeps its own language.	O texto novo recebe este idioma enquanto o idioma da Configuração do documento for Inglês: EUA; o texto que já está em um documento mantém o próprio idioma.
 	New Variable	Nova variável
@@ -3090,36 +3182,83 @@ swatch	Magenta	Magenta
 	Next Segment	Próximo segmento
 	Next Surface	Próxima superfície
 	Next Tutorial	Próximo tutorial
+	Next Up	A seguir
+	Night	Noite
+@msg	nineSlice must be true or false	nineSlice deve ser true ou false
+@msg	nineSliceGuides must be [left, top, right, bottom], each -16..16, with left + right < 1 and top + bottom < 1	nineSliceGuides deve ser [left, top, right, bottom], cada um -16..16, com left + right < 1 e top + bottom < 1
+@msg	no 3D assets yet: collect an object with a 3D effect first (assets.add3D)	ainda não há ativos 3D: colete primeiro um objeto com um efeito 3D (assets.add3D)
+@msg	no action is waiting at a stop	nenhuma ação está aguardando em uma parada
+@msg	no action set is current	nenhum conjunto de ações é o atual
+@msg	no action set to save	nenhum conjunto de ações para salvar
 	No actions. Press ● to record.	Nenhuma ação. Pressione ● para gravar.
+@msg	no active data set	nenhum conjunto de dados ativo
 @msg	no active document	nenhum documento ativo
+@msg	No active document	Nenhum documento ativo
 @msg	no active perspective plane	nenhum plano de perspectiva ativo
+	No alternates for the selected character.	Nenhuma alternativa para o caractere selecionado.
+@msg	no anchor points are selected	nenhum ponto de ancoragem está selecionado
 @msg	no anchor points selected	nenhum ponto de ancoragem selecionado
 @msg	no app to open files here	nenhum aplicativo para abrir arquivos aqui
+@msg	no appearance item {index}	nenhum item de aparência {index}
+@msg	no arc fits these points	nenhum arco se ajusta a estes pontos
+@msg	no arc fits these points: two are the same or all three lie on one line	nenhum arco se ajusta a esses pontos: dois são iguais ou os três estão na mesma reta
+@msg	no arrowheads file here	nenhum arquivo de pontas de seta aqui
 @msg	no artboard	nenhuma prancheta
+@msg	no artboard {_1}	nenhuma prancheta {_1}
+@msg	no artboard {artboard} (0-based; the document has {_1})	nenhuma prancheta {artboard} (com base 0; o documento tem {_1})
 @msg	no artboard {i} (0-based; the document has {_1})	nenhuma prancheta {i} (base 0; o documento tem {_1})
 @msg	no artboard {i} (0-based; the document has {count})	nenhuma prancheta {i} (base 0; o documento tem {count})
 	No artboards match.	Nenhuma prancheta corresponde.
 @msg	no artboards named	nenhuma prancheta com esse nome
 @msg	no artwork	nenhuma arte-final
+@msg	no asset {id}	nenhum ativo {id}
+@msg	no asset {id} (see assets.list)	nenhum ativo {id} (veja assets.list)
 	No assets	Sem ativos
+@msg	no assets to export	nenhum ativo para exportar
 	No assets yet. Collect art with Object › Collect for Export, or drag it into the Asset Export panel.	Nenhum ativo ainda. Colete arte com Objeto › Coletar para exportação, ou arraste-a para o painel Exportação de ativos.
+@msg	no assets yet: collect art for export first (assets.add)	ainda não há ativos: colete a arte para exportação primeiro (assets.add)
+	No available workspace name	Nenhum nome de espaço de trabalho disponível
+@msg	no bevels file here	não há arquivo de chanfros aqui
 @msg	no blend options	sem opções de mesclagem
+@msg	no bound object reports a value (locked objects and embedded images report none)	nenhum objeto vinculado informa um valor (objetos bloqueados e imagens incorporadas não informam nenhum)
 @msg	no bounds	sem limites
 	No Break	Sem quebra
+@msg	No bridge of this width fits across the selected art	Nenhuma ponte desta largura cabe na arte selecionada
+@msg	no brush `{n}`	nenhum pincel `{n}`
+@msg	no brush `{n}` in `{_1}`	nenhum pincel `{n}` em `{_1}`
+@msg	no brush library `{key}` (see brush.libraries)	nenhuma biblioteca de pincéis `{key}` (consulte brush.libraries)
 @msg	no brush named `{name}`	nenhum pincel chamado `{name}`
+@msg	no brush named `{n}`	nenhum pincel chamado `{n}`
 @msg	no brush selected	nenhum pincel selecionado
 	No brushes	Sem pincéis
 @msg	no catalog	sem catálogo
+@msg	no category `{name}`	nenhuma categoria `{name}`
 @msg	no changes since the last save	nenhuma alteração desde o último salvamento
+@msg	no character at byte {start}	nenhum caractere no byte {start}
+@msg	no character style `{name}`	Estilo de caractere `{name}` não encontrado
+@msg	no circle passes through these points: two are the same or all three lie on one line	nenhum círculo passa por esses pontos: dois são iguais ou os três estão na mesma reta
+@msg	no circle touches these shapes	nenhum círculo toca estas formas
 @msg	no clock to keep a heartbeat by	sem relógio para manter o sinal de atividade
+@msg	no color group `{name}` in the document (see swatch.list)	nenhum grupo de cores `{name}` no documento (veja swatch.list)
 	No colors to recolor (preserved colors are left out).	Sem cores para recolorir (as cores preservadas são deixadas de fora).
+@msg	no colour	nenhuma cor
+@msg	no colour group `{group}`	nenhum grupo de cores `{group}`
 @msg	no colour group `{g}`	nenhum grupo de cores `{g}`
+@msg	no colour group `{name}`	nenhum grupo de cores `{name}`
+@msg	no colour group `{n}`	nenhum grupo de cores `{n}`
+@msg	no composite font named `{n}`	nenhuma fonte composta chamada `{n}`
+@msg	no composite fonts to export	nenhuma fonte composta para exportar
+@msg	no Concept to Vector job {job}: it was never made, or was dropped (see conceptVector.results)	nenhum trabalho de Conceito para vetor {job}: ele nunca foi criado ou foi descartado (consulte conceptVector.results)
+@msg	no Concept to Vector provider `{name}` (see conceptVector.providers)	nenhum provedor de Conceito para vetor `{name}` (consulte conceptVector.providers)
 	No contributor data was built into this copy.	Esta cópia foi compilada sem dados de colaboradores.
 	No conversion	Sem conversão
 @msg	no cross-reference table	sem tabela de referências cruzadas
 	No CSS	Sem CSS
 @msg	no CSS to copy: select objects with CSS of their own	não há CSS para copiar: selecione objetos que tenham CSS próprio
 @msg	no current layer	nenhuma camada atual
+@msg	no custom arrowhead {name} (see stroke.arrowheads.list)	nenhuma ponta de seta personalizada {name} (veja stroke.arrowheads.list)
+@msg	no custom bevel {name} (see threeD.bevels.list)	nenhum chanfro personalizado {name} (consulte threeD.bevels.list)
+@msg	No cut lines are among the given objects.	Não há linhas de corte entre os objetos indicados.
 @msg	no data	sem dados
 	no data set to edit	nenhum conjunto de dados para editar
 	no data set to rename	nenhum conjunto de dados para renomear

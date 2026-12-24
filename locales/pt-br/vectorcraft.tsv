@@ -5447,7 +5447,7 @@ file-filter	Templates	Modelos
 @msg	the written PDF's metadata can't be edited	não é possível editar os metadados do PDF gravado
 @msg	the {_1} file holds no records	o arquivo {_1} não contém registros
 @msg	the {_1} header is damaged	o cabeçalho {_1} está danificado
-@msg	the {_1} plate can't be read: {e}	a chapa {_1} não pode ser lida: {e}
+@msg	the {_1} plate can't be read: {e}	a placa {_1} não pode ser lida: {e}
 @msg	the {_1} plate lies outside the file	a placa {_1} fica fora do arquivo
 @msg	the {_1} slider has no field `{field}`	o controle deslizante {_1} não tem o campo `{field}`
 @msg	the {kind} tool has no options	a ferramenta {kind} não tem opções
@@ -5458,15 +5458,15 @@ file-filter	Templates	Modelos
 @msg	the {name} profile can't be read: {e}	não é possível ler o perfil {name}: {e}
 @msg	The {name} profile could not be read, so the new document has the default settings: {reason}	Não foi possível ler o perfil {name}, então o novo documento tem as configurações padrão: {reason}
 @msg	the {name} profile's [Normal Character Style] has attributes charStyle.new does not take	o [Estilo de caractere normal] do perfil {name} tem atributos que charStyle.new não aceita
-@msg	the {tab} tab has no button for `action` {action}	a aba {tab} não tem botão para `action` {action}
+@msg	the {tab} tab has no button for `action` {action}	a guia {tab} não tem botão para `action` {action}
 @msg	the {tool} tool has no options	a ferramenta {tool} não tem opções
 @msg	the {what} is too long	o valor de {what} é longo demais
 	Theme colors	Cores do tema
 @msg	there are no colour swatches to draw	não há amostras de cor para desenhar
 @msg	there are no objects to release	não há objetos para liberar
 @msg	there are no printer settings to open here	não há configurações de impressora para abrir aqui
-@msg	there is already a design named `{name}`	já existe um projeto chamado `{name}`
-@msg	there is already a design named `{to}`	já existe um projeto chamado `{to}`
+@msg	there is already a design named `{name}`	já existe um design chamado `{name}`
+@msg	there is already a design named `{to}`	já existe um design chamado `{to}`
 @msg	there is already a toolbar named `{name}`	já existe uma barra de ferramentas chamada `{name}`
 @msg	there is already a toolbar named `{to}`	já existe uma barra de ferramentas chamada `{to}`
 @msg	there is no action set “{_1}”	não há conjunto de ações “{_1}”

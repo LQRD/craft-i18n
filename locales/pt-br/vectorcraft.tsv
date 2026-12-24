@@ -382,7 +382,7 @@ swatch	[Registration]	[Registro]
 @msg	a selected path has no area	um caminho selecionado não tem área
 @msg	a selected path is not convex	um caminho selecionado não é convexo
 @msg	a selected path is open	um caminho selecionado está aberto
-	A selection dragged back to within the Snapping Tolerance of where the drag began goes back to exactly that place; a copy does not.	Uma seleção arrastada de volta até a tolerância de ajuste do lugar onde o arrasto começou volta exatamente para aquele lugar; uma cópia não.
+	A selection dragged back to within the Snapping Tolerance of where the drag began goes back to exactly that place; a copy does not.	Uma seleção arrastada de volta para dentro da Tolerância de ajuste em relação ao lugar onde o arrasto começou volta exatamente para aquele lugar; uma cópia não.
 @msg	a selection is a page item, a list of them, null or []	uma seleção é um item de página, uma lista deles, null ou []
 @msg	a selection takes at most {MAX_LISTED} objects	uma seleção aceita no máximo {MAX_LISTED} objetos
 @msg	a series goes on the left or the right value axis	uma série fica no eixo de valores esquerdo ou direito

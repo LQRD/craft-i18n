@@ -748,6 +748,15 @@ preset from File > Open. Its meaning is taken from WordCraft's current
 translation. Drafted with AI assistance from the English meaning; independent
 native-speaker review and a live WordCraft screenshot have not been performed.
 Contributor: @nocturney.
+## VectorCraft: Brazilian Portuguese rows, part 26 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `no selected or given object has a visibl…` to `not JSON:
+{e}`; the English was checked against `vectorcraft@a12ab85c`. 99 carry over the wording of the `pt-br` catalog
+in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by
+VectorCraft contributors. The other 40 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## WordCraft Hebrew: paragraph spacing fields and citation provider controls (2026-11-22)
 
 Four additional WordCraft ribbon UI strings from the current English sources in

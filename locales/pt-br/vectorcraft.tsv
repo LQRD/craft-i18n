@@ -3197,73 +3197,212 @@ swatch	Magenta	Magenta
 	No saved views (View → New View…)	Nenhuma visualização salva (Exibir → Nova visualização…)
 @msg	No saved views (View → New View…)	Nenhuma visualização salva (Exibir → Nova visualização…)
 @msg	no segment {segment} on line {line}	nenhum segmento {segment} na linha {line}
+@msg	no selected or given object has a visible 3D effect	nenhum objeto selecionado ou informado tem um efeito 3D visível
 @msg	no selected slice in the image: select slices, or save all of them	nenhuma fatia selecionada na imagem: selecione fatias ou salve todas
 	No Selection	Sem seleção
 	No selection	Sem seleção
 @msg	no selection bounds	sem limites de seleção
+@msg	no series {i}	nenhuma série {i}
 	No Shading	Sem sombreamento
+@msg	no sheet to fill	nenhuma folha para preencher
+@msg	no similar objects found (reflected copies are not matched); change the Global Edit Options and try again	nenhum objeto semelhante encontrado (cópias refletidas não são correspondidas); altere as opções de edição global e tente novamente
 @msg	no slice selected	nenhuma fatia selecionada
+@msg	no slice {n} in the image (see slice.list)	nenhuma fatia {n} na imagem (veja slice.list)
 	No Slices	Nenhuma fatia
+@msg	no source art	nenhuma arte de origem
+@msg	no startup preset called {name}	nenhuma predefinição de inicialização chamada {name}
+@msg	no stop {i} (the gradient has {n})	nenhuma parada {i} (o gradiente tem {n})
+@msg	no style `{name}`	nenhum estilo `{name}`
 @msg	no such action	ação inexistente
+@msg	no such action set	conjunto de ações inexistente
+@msg	no such action step	etapa de ação inexistente
 @msg	no such anchor	ponto de ancoragem inexistente
 @msg	no such artboard	prancheta inexistente
+@msg	no such assets (see assets.list)	ativos inexistentes (veja assets.list)
+@msg	no such color	cor inexistente
 @msg	no such document	documento inexistente
+@msg	no such frame anchor, or the frame would reach past the canvas	ponto de ancoragem de moldura inexistente, ou a moldura ultrapassaria a tela
+@msg	no such function key	tecla de função inexistente
+@msg	no such Kinsoku set	esse conjunto Kinsoku não existe
 @msg	no such layer or object	camada ou objeto inexistente
+@msg	no such object id {_1}	não existe o id de objeto {_1}
 @msg	no such object id {value}	ID de objeto inexistente {value}
 @msg	no such object {0}	objeto inexistente {0}
+@msg	no such objects	objetos inexistentes
+@msg	no such path anchor, or the path would reach past the canvas	ponto de ancoragem de caminho inexistente, ou o caminho ultrapassaria a tela
 @msg	no such perspective grid preset	predefinição de grade de perspectiva inexistente
 @msg	no such recent file	arquivo recente inexistente
 @msg	no such recent font	fonte recente inexistente
+@msg	no such rows	linhas inexistentes
 @msg	no such saved selection	seleção salva inexistente
 @msg	no such segment	segmento inexistente
 @msg	no such spine point	ponto da coluna inexistente
 @msg	no such spine segment	segmento da coluna inexistente
 @msg	no such subpath	subcaminho inexistente
+@msg	no such toolbar	essa barra de ferramentas não existe
 @msg	no such user library	biblioteca do usuário inexistente
 @msg	no such view	visualização inexistente
 @msg	no such width point	ponto de largura inexistente
 	No Suggestions	Nenhuma sugestão
+@msg	no SVG filter at index {k}	nenhum filtro SVG no índice {k}
+@msg	no swatch `{keep}`	nenhuma amostra `{keep}`
 @msg	no swatch `{name}`	nenhuma amostra `{name}`
+@msg	no swatch `{n}`	nenhuma amostra `{n}`
+@msg	no swatch `{n}` (swatches and colour groups move separately)	nenhuma amostra `{n}` (amostras e grupos de cores são movidos separadamente)
+@msg	no swatch library `{key}` (see swatch.library.list)	nenhuma biblioteca de amostras `{key}` (veja swatch.library.list)
+@msg	no swatch library `{key}` (see swatch.library.list; "document": the document's swatches)	nenhuma biblioteca de amostras `{key}` (veja swatch.library.list; "document": as amostras do documento)
 @msg	no swatch library `{l}` (see swatch.library.list)	nenhuma biblioteca de amostras `{l}` (veja swatch.library.list)
+@msg	no swatch named `{name}`	nenhuma amostra chamada `{name}`
+@msg	no swatch named `{n}`	nenhuma amostra chamada `{n}`
+@msg	no swatch or colour group `{n}`	nenhuma amostra ou grupo de cores `{n}`
+@msg	no swatch or colour group `{n}` in `{_1}`	nenhuma amostra ou grupo de cores `{n}` em `{_1}`
+@msg	no symbol `{n}`	nenhum símbolo `{n}`
+@msg	no symbol `{n}` in `{_1}`	nenhum símbolo `{n}` em `{_1}`
 @msg	no symbol instances selected	nenhuma instância de símbolo selecionada
+@msg	no symbol library `{key}` (see symbol.libraries)	nenhuma biblioteca de símbolos `{key}` (consulte symbol.libraries)
+@msg	no symbol named `{_1}`	nenhum símbolo chamado `{_1}`
+@msg	no symbol named `{name}`	nenhum símbolo chamado `{name}`
+@msg	no symbol named `{name}` in the document it came from	nenhum símbolo chamado `{name}` no documento de origem
 @msg	no symbol named `{n}`	nenhum símbolo chamado `{n}`
+@msg	no symbol set selected	nenhum conjunto de símbolos selecionado
 	No symbols in this document	Sem símbolos neste documento
+@msg	no tab stop to delete	nenhuma parada de tabulação para excluir
+@msg	no tab stop to repeat	nenhuma parada de tabulação para repetir
+	No tangent circle here	Nenhum círculo tangente aqui
+@msg	no target has that fill or stroke to take the opacity	nenhum destino tem esse preenchimento ou traçado para receber a opacidade
 @msg	no target object has an opacity mask: select one or give `id`	nenhum objeto de destino tem máscara de opacidade: selecione um ou informe `id`
+@msg	no text	nenhum texto
+@msg	no text objects selected	nenhum objeto de texto selecionado
 	No text selected	Nenhum texto selecionado
+@msg	no thread was left to load it	não restou nenhuma thread para carregá-lo
 @msg	no threaded text selected	nenhum texto encadeado selecionado
 	No Thumbnails	Sem miniaturas
+	No timed recovery copies are made of documents with more than 20,000 objects.	Nenhuma cópia de recuperação periódica é feita de documentos com mais de 20.000 objetos.
+@msg	No tool is named "{name}"	Nenhuma ferramenta se chama "{name}"
+@msg	no toolbar named `{_1}`	nenhuma barra de ferramentas chamada `{_1}`
+@msg	no toolbar named `{bar}`	nenhuma barra de ferramentas chamada `{bar}`
+@msg	no toolbar named `{name}`	nenhuma barra de ferramentas chamada `{name}`
 @msg	no tracing preset `{preset}` (see imageTrace.presets)	nenhuma predefinição de traçado `{preset}` (veja imageTrace.presets)
+@msg	no two circles are within reach: raise the reach	nenhum par de círculos está dentro do alcance: aumente o alcance
+	No unused symbols	Nenhum símbolo não utilizado
+	No usable display profile was found: the canvas is drawn in sRGB.	Nenhum perfil de monitor utilizável foi encontrado: a tela é desenhada em sRGB.
 @msg	no user library folder here	nenhuma pasta de biblioteca do usuário aqui
+@msg	no user library folder here (save with a path, or without one to get the data)	nenhuma pasta de bibliotecas do usuário aqui (salve com um caminho, ou sem ele para obter os dados)
 @msg	no user workspace `{from}`	nenhum espaço de trabalho do usuário `{from}`
+@msg	no variable named `{from}`	nenhuma variável chamada `{from}`
+@msg	no variable named `{name}`	nenhuma variável chamada `{name}`
+@msg	no variable named `{var}`	nenhuma variável chamada `{var}`
+@msg	no variable named `{v}`	nenhuma variável chamada `{v}`
 	no variable to rename	nenhuma variável para renomear
+@msg	no view named `{name}`	nenhuma vista chamada `{name}`
+@msg	no width profile called {name} (see stroke.widthProfile.list)	nenhum perfil de largura chamado {name} (consulte stroke.widthProfile.list)
+	no window	nenhuma janela
+	No window	Nenhuma janela
+@msg	no window	nenhuma janela
+@msg	no window to ask in	nenhuma janela onde perguntar
+@msg	no window to open the dialog in	nenhuma janela onde abrir a caixa de diálogo
+@msg	no window to show Recolor Artwork in	nenhuma janela onde mostrar Recolorir arte
+@msg	no window to show the dialog in	nenhuma janela onde mostrar a caixa de diálogo
+	No window to show the dialog in.	Nenhuma janela onde mostrar a caixa de diálogo.
+@msg	no window to show the {kind} dialog	nenhuma janela onde mostrar a caixa de diálogo {kind}
+@msg	no workspace `{key}`	nenhum espaço de trabalho `{key}`
+@msg	no writer configured	nenhum gravador configurado
+@msg	node {_1} already has the text variable `{_2}`	o nó {_1} já tem a variável de texto `{_2}`
+@msg	node {_1} has no content a variable can drive	o nó {_1} não tem conteúdo que uma variável possa controlar
+@msg	node {_1} is an embedded image, and an image variable drives only a linked image	o nó {_1} é uma imagem incorporada, e uma variável de imagem controla apenas uma imagem vinculada
+@msg	node {_1} is not a graph	o nó {_1} não é um gráfico
+@msg	node {_1} is not an image	o nó {_1} não é uma imagem
 @msg	node {_1} is not text	o nó {_1} não é texto
+@msg	node {_1} is not type	o nó {_1} não é texto
+@msg	node {_1} is on a locked artboard	o nó {_1} está em uma prancheta bloqueada
 @msg	Non-finite dimension	Cota não finita
 	Nonbreaking Hyphen	Hífen não separador
 	Nonbreaking Space	Espaço não separador
 	None (/)	Nenhum (/)
 	None (Color Preview)	Nenhum (visualização de cor)
 	None (keep transparency)	Nenhum (manter transparência)
+@msg	none of the fonts could be loaded	não foi possível carregar nenhuma das fontes
+@msg	None of these issues are left: check again	Nenhum desses problemas permanece: verifique novamente
 	None.	Nenhum.
+	Noon	Meio-dia
 	Normal Screen Mode	Modo de tela normal
 	Normal Text	Texto normal
+	Norwegian	Norueguês
 @msg	not a blend	não é uma mesclagem
+@msg	not a closed path	não é um caminho fechado
+@msg	not a color table: an .act file is 768 or 772 bytes long and uses 1 to 256 colors	não é uma tabela de cores: um arquivo .act tem 768 ou 772 bytes e usa de 1 a 256 cores
+@msg	not a composite fonts file: no compositeFonts list	não é um arquivo de fontes compostas: não há lista compositeFonts
+@msg	not a composite fonts file: {e}	não é um arquivo de fontes compostas: {e}
+@msg	not a DCS file	não é um arquivo DCS
 @msg	not a DXF drawing	não é um desenho DXF
 @msg	not a file	não é um arquivo
+@msg	not a flattener presets file (format `{_1}`)	não é um arquivo de predefinições do achatador (formato `{_1}`)
+@msg	not a flattener presets file: {e}	não é um arquivo de predefinições do achatador: {e}
 @msg	not a font file	não é um arquivo de fonte
+@msg	not a gradient mesh or mesh envelope	não é uma malha de gradiente nem um envelope de malha
 @msg	not a graphic style library (format `{_1}`)	não é uma biblioteca de estilos gráficos (formato `{_1}`)
+@msg	not a graphic style library: {e}	não é uma biblioteca de estilos gráficos: {e}
+@msg	not a layer or group	não é uma camada nem um grupo
+@msg	not a library file: {e}	não é um arquivo de biblioteca: {e}
+@msg	not a mesh envelope point	não é um ponto de envelope de malha
+@msg	not a number	não é um número
+@msg	not a PDF presets file (format `{_1}`)	não é um arquivo de predefinições de PDF (formato `{_1}`)
+@msg	not a PDF presets file: {e}	não é um arquivo de predefinições de PDF: {e}
+@msg	not a perspective grid presets file (format `{_1}`)	não é um arquivo de predefinições de grade de perspectiva (formato `{_1}`)
+@msg	not a perspective grid presets file: {e}	não é um arquivo de predefinições de grade de perspectiva: {e}
+@msg	not a PICT file	não é um arquivo PICT
+@msg	not a plain file	não é um arquivo comum
+@msg	not a preferences file (format `{format}`)	não é um arquivo de preferências (formato `{format}`)
+@msg	not a preferences file: no `format`	não é um arquivo de preferências: falta `format`
+@msg	not a preferences file: no `prefs`	não é um arquivo de preferências: falta `prefs`
+@msg	not a preferences file: no `version`	não é um arquivo de preferências: falta `version`
+@msg	not a preferences file: no JSON object	não é um arquivo de preferências: nenhum objeto JSON
+@msg	not a preferences file: {e}	não é um arquivo de preferências: {e}
+@msg	not a print presets file (format `{_1}`)	não é um arquivo de predefinições de impressão (formato `{_1}`)
+@msg	not a print presets file: {e}	não é um arquivo de predefinições de impressão: {e}
 @msg	not a PSD file	não é um arquivo PSD
+@msg	not a RegExp object	não é um objeto RegExp
+@msg	not a regular expression	não é uma expressão regular
+@msg	not a save dialog	não é uma caixa de diálogo de salvamento
 	Not a script for the reference app	Não é um script para o aplicativo de referência
 @msg	not a shortcut set: the text doesn't start with a slash name and an opening brace	não é um conjunto de atalhos: o texto não começa com um nome com barra e uma chave de abertura
 @msg	not a stored central record	não é um registro central armazenado
+@msg	not a stored or deflated central record	não é um registro central armazenado nem compactado com deflate
+@msg	not a supported palette (.gpl, .ase, or .acb)	não é uma paleta compatível (.gpl, .ase ou .acb)
+@msg	not a swatch library (.vcswatches or .gpl)	não é uma biblioteca de amostras (.vcswatches ou .gpl)
+@msg	not a swatch library (format `{_1}`)	não é uma biblioteca de amostras (formato `{_1}`)
+@msg	not a swatch library: {e}	não é uma biblioteca de amostras: {e}
+@msg	not a tracing presets file: {why}	não é um arquivo de predefinições de traçado: {why}
 @msg	not a valid plug-in module: {0}	não é um módulo de plug-in válido: {0}
+@msg	not a valid SVGZ file: {e}	não é um arquivo SVGZ válido: {e}
 @msg	not a VectorCraft file: {0}	não é um arquivo do VectorCraft: {0}
 @msg	not a VectorCraft shortcut set (missing `overrides`)	não é um conjunto de atalhos do VectorCraft (falta `overrides`)
+@msg	not a WebAssembly binary (missing \\0asm header)	não é um binário WebAssembly (falta o cabeçalho \\0asm)
+@msg	not a Word document: its compound file has no WordDocument stream	não é um documento do Word: o arquivo composto não tem fluxo WordDocument
+@msg	not a Word document: its main part is not a WordprocessingML document	não é um documento do Word: a parte principal não é um documento WordprocessingML
+@msg	not a Word document: its package has no main document part	não é um documento do Word: o pacote não tem a parte principal do documento
+@msg	not a Word document: its WordDocument stream doesn't start with a file information block	não é um documento do Word: o fluxo WordDocument não começa com um bloco de informações do arquivo
 	Not Aligned to Pixel Grid	Não alinhado à grade de pixels
+@msg	not an action set file	não é um arquivo de conjunto de ações
+@msg	not an action set file ({e})	não é um arquivo de conjunto de ações ({e})
+@msg	not an action set: the text doesn't start with /version and a number	não é um conjunto de ações: o texto não começa com /version e um número
+	not an application	não é um aplicativo
 @msg	not an EMF or WMF file	não é um arquivo EMF ou WMF
+@msg	not an export presets file (format `{_1}`)	não é um arquivo de predefinições de exportação (formato `{_1}`)
+@msg	not an export presets file: {e}	não é um arquivo de predefinições de exportação: {e}
+@msg	not an HP-GL file	não é um arquivo HP-GL
+@msg	not an image VectorCraft reads (see document.formats)	não é uma imagem que o VectorCraft lê (veja document.formats)
+@msg	not area type (text in a frame) outside perspective	não é texto de área (texto em uma moldura) fora da perspectiva
+	Not checked	Não verificado
+@msg	not editing an opacity mask	nenhuma máscara de opacidade está em edição
 	Not followed: outside the script's folder	Ignorado: fora da pasta do script
 	Not found	Não encontrado
 @msg	not found	não encontrado
+@msg	Not found	Não encontrado
+	Not found: {path}	Não encontrado: {path}
+	Not in Dictionary:	Não está no dicionário:
 @msg	not in pattern editing mode	não está no modo de edição de padrão
+@msg	not JSON: {e}	não é JSON: {e}
 	not known yet	ainda não conhecido
 	Not read	Não lido
 	Not read: a limit was reached	Não lido: um limite foi atingido

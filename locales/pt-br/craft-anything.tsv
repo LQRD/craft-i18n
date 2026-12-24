@@ -70,7 +70,7 @@
 	Looking inside needs Deep mode	A análise do conteúdo interno requer o modo Profundo
 	Many sign in with your own subscription, so no key is needed.	Muitos permitem entrar com a sua própria assinatura, então não é preciso ter uma chave.
 	Moves usage.json aside as usage.unreadable.json in the project folder and starts a new record. Builds from now on are counted; earlier ones aren't included.	Separa o usage.json como usage.unreadable.json na pasta do projeto e começa um novo registro. As criações a partir de agora são contadas; as anteriores não são incluídas.
-	Needs a ComfyUI address and checkpoint in Settings → Builds. Until then the game is built without them.	Requer um endereço do ComfyUI e um checkpoint em Configurações → Criação. Até lá, o jogo é criado sem esses recursos.
+	Needs a ComfyUI address and checkpoint in Settings → Builds. Until then the game is built without them.	Requer um endereço do ComfyUI e um checkpoint em Configurações → Criações. Até lá, o jogo é criado sem esses recursos.
 	Needs a newer Java	Precisa de um Java mais novo
 	No AI (built-in engines only)	Sem IA (apenas engines integradas)
 	No AI brain is set up, so answers come straight from the built-in engines. Add one any time for plain-words explanations.	Nenhuma IA está configurada; as respostas vêm diretamente das engines integradas. Adicione uma a qualquer momento para obter explicações em linguagem simples.

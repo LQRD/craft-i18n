@@ -619,7 +619,7 @@ swatch	Aqua	Aqua
 @msg	automation path rejected: reserved device names are not allowed: {path}	caminho da automação rejeitado: nomes de dispositivo reservados não são permitidos: {path}
 @msg	automation path rejected: the folder's name isn't valid text	caminho de automação rejeitado: o nome da pasta não é texto válido
 @msg	automation path rejected: {_1} isn't valid text	caminho de automação rejeitado: {_1} não é texto válido
-@msg	automation path rejected: {command} writes the Language packs into the font store the Craft apps share, outside the automation roots	caminho de automação recusado: {command} grava os pacotes de idiomas no repositório de fontes compartilhado pelos apps Craft, fora das raízes de automação
+@msg	automation path rejected: {command} writes the Language packs into the font store the Craft apps share, outside the automation roots	caminho de automação rejeitado: {command} grava os pacotes de idiomas no repositório de fontes compartilhado pelos apps Craft, fora das raízes de automação
 @msg	automation path rejected: {why}: {path}	caminho de automação rejeitado: {why}: {path}
 	Average & Join	Média e união
 	Average & Join…	Média e união…
@@ -767,7 +767,7 @@ swatch	Black	Preto
 	Blend Info	Informações da mesclagem
 @msg	blend must be a mode name	blend deve ser o nome de um modo
 	Blend Options	Opções de mesclagem
-@msg	Blend Options is no longer open	Opções de mesclagem não está mais aberto
+@msg	Blend Options is no longer open	A caixa de diálogo Opções de mesclagem não está mais aberta
 	Blend Options…	Opções de mesclagem…
 	Blend Steps	Etapas de mesclagem
 	Blend Tool	Ferramenta Mesclar
@@ -781,7 +781,7 @@ liquify-tool	Bloat	Estufar
 	Bloat Tool	Ferramenta Estufar
 	Blob Brush	Pincel de mancha
 	Blob Brush Tool	Ferramenta Pincel de mancha
-	Bloom	Florescer
+	Bloom	Florescimento
 	Blossom Chain	Corrente de flores
 swatch	Blue	Azul
 	Blue Glow	Brilho azul
@@ -794,7 +794,7 @@ swatch	Blue	Azul
 	Bold Stipple	Pontilhado grosso
 @msg	Boolean.prototype.{name} was called on a value that is not a Boolean	Boolean.prototype.{name} foi chamado em um valor que não é um Boolean
 	Border Thickness	Espessura da borda
-	Boss Alert	Chefe
+	Boss Alert	Alerta de chefe
 	Botanical Sprig	Ramo botânico
 axis	Both	Ambos
 	Both sides	Ambos os lados
@@ -891,11 +891,11 @@ swatch	Brown	Marrom
 	Bullet Character:	Caractere do marcador:
 	Bullets	Marcadores
 	Bullets and Numbering	Marcadores e numeração
-	Bullets and Numbering can only change the document where it was opened.	Marcadores e numeração só pode alterar o documento em que foi aberto.
+	Bullets and Numbering can only change the document where it was opened.	A caixa de diálogo Marcadores e numeração só pode alterar o documento em que foi aberta.
 	Bullets and Numbering…	Marcadores e numeração…
 	Burasagari	Burasagari
 	Burlap Sack	Saco de juta
-	Burn Aura	Queimadura
+	Burn Aura	Aura ardente
 	Burst	Explosão
 	Burst Ray	Raio de impacto
 	Bus Lines	Linhas de barramento

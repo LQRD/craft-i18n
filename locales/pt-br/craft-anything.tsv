@@ -7,9 +7,9 @@
 #   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
 #   Lines starting with # and blank lines are ignored. A missing entry shows in English.
 #
-# Clean room: every entry was written from the plain meaning of the English text in ordinary
-# computing vocabulary. No other product's localisation, string table or translated UI was
-# consulted or copied; add entries the same way.
+# Clean room: equivalent translations were reused from Craft Anything's own catalog;
+# new entries were written from the plain meaning of the English text. No external product's
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
 
 	Disconnect agent apps	Desconectar aplicativos de agentes
 	Drag to change the height	Arraste para mudar a altura
@@ -41,7 +41,7 @@
 	Hold to the floor	Exigir o mínimo
 	How should the builder use them?	Como o agente deve usá-los?
 	In Deep mode this one takes a game's own files out after the study. Click to stop.	No modo Profundo, esta opção extrai os arquivos do próprio jogo após o estudo. Clique para desativar.
-	Install a coding agent such as Claude Code, Codex or Gemini CLI and sign in to it once, then press Look again. Many sign in with your own subscription, so no API key is needed. Or add any engine that speaks the OpenAI API, such as llama.cpp, or a hosted service with its key.	Instale um agente de código, como Claude Code, Codex ou Gemini CLI, entre nele uma vez e depois clique em Procurar novamente. Muitos permitem entrar com a sua própria assinatura, então não é preciso ter uma chave de API. Ou adicione qualquer engine compatível com a API da OpenAI, como o llama.cpp, ou um serviço hospedado com a chave dele.
+	Install a coding agent such as Claude Code, Codex or Gemini CLI and sign in to it once, then press Look again. Many sign in with your own subscription, so no API key is needed. Or add any engine that speaks the OpenAI API, such as llama.cpp, or a hosted service with its key.	Instale um agente de programação, como Claude Code, Codex ou Gemini CLI, entre nele uma vez e depois clique em Procurar novamente. Muitos permitem entrar com a sua própria assinatura, então não é preciso ter uma chave de API. Ou adicione qualquer engine compatível com a API da OpenAI, como o llama.cpp, ou um serviço hospedado com a chave dele.
 	Install an engine	Instalar uma engine
 	Install incomplete	Instalação incompleta
 	It answered with {n} tools: {names}.	Ele respondeu com {n} ferramentas: {names}.
@@ -60,7 +60,7 @@
 	List pinned builds	Listar versões fixadas
 	List questions about a build	Listar perguntas sobre uma criação
 	Live: the project's latest build	Sempre atualizada: a versão mais recente do projeto
-	Log	Registro
+	Log	Log
 	Longer than shown here: Copy takes all of it.	É mais longo do que o mostrado aqui: Copiar leva tudo.
 	Look again	Procurar novamente
 	Look for AI on this computer	Procurar IA neste computador
@@ -77,14 +77,14 @@
 	No AI for now	Sem IA por enquanto
 	No AI is set up yet. The built-in engines still work; an AI adds plain-words answers.	Nenhuma IA está configurada. As engines integradas continuam funcionando; uma IA acrescenta respostas em linguagem simples.
 	No builder available for a new run.	Nenhum agente disponível para uma nova execução.
-	No coding agent was found on this computer yet.	Nenhum agente de programação foi encontrado neste computador.
+	No coding agent was found on this computer yet.	Ainda não foi encontrado nenhum agente de programação neste computador.
 	No saved findings yet	Nenhuma descoberta salva ainda
 	No sign-in was saved, so there was nothing to forget.	Nenhum login estava salvo, então não havia nada para esquecer.
 	No targets	Nenhum alvo
 	No tool named {tool}	Nenhuma ferramenta chamada {tool}
 	no tools	nenhuma ferramenta
-	Nothing can build yet: install a coding agent such as Claude Code, Codex or Gemini CLI and sign in to it once (many sign in with your own subscription, so no API key is needed), or add an API key below.	Ainda não há nada que possa criar: instale um agente de código, como Claude Code, Codex ou Gemini CLI, e entre nele uma vez (muitos permitem entrar com a sua própria assinatura, então não é preciso ter uma chave de API), ou adicione uma chave de API abaixo.
-	Nothing found yet. We look for coding agents (Claude Code, Codex, Gemini CLI: many need no API key once you sign in), API keys and local model servers (llama.cpp, LM Studio). One on another port or computer can be added on the Custom endpoint tab.	Nada encontrado ainda. Procuramos agentes de código (Claude Code, Codex, Gemini CLI: muitos não precisam de chave de API depois que você entra), chaves de API e servidores de modelos locais (llama.cpp, LM Studio). Um servidor em outra porta ou em outro computador pode ser adicionado na aba Endpoint personalizado.
+	Nothing can build yet: install a coding agent such as Claude Code, Codex or Gemini CLI and sign in to it once (many sign in with your own subscription, so no API key is needed), or add an API key below.	Ainda não há nada que possa criar: instale um agente de programação, como Claude Code, Codex ou Gemini CLI, e entre nele uma vez (muitos permitem entrar com a sua própria assinatura, então não é preciso ter uma chave de API), ou adicione uma chave de API abaixo.
+	Nothing found yet. We look for coding agents (Claude Code, Codex, Gemini CLI: many need no API key once you sign in), API keys and local model servers (llama.cpp, LM Studio). One on another port or computer can be added on the Custom endpoint tab.	Nada encontrado ainda. Procuramos agentes de programação (Claude Code, Codex, Gemini CLI: muitos não precisam de chave de API depois que você entra), chaves de API e servidores de modelos locais (llama.cpp, LM Studio). Um servidor em outra porta ou em outro computador pode ser adicionado na aba Endpoint personalizado.
 	Nothing here with these filters.	Nada aqui com estes filtros.
 	Nothing recorded yet	Nada registrado ainda
 	Open a pinned build	Abrir uma versão fixada

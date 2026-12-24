@@ -4305,7 +4305,7 @@ liquify-kind	repeats	repetições
 @msg	Revolve cap must be a boolean	Revolver: cap deve ser um booleano
 @msg	Revolve edge must be left or right	Revolver: edge deve ser left ou right
 @msg	Revolve maps graphics onto its side: map them onto the front	Revolver mapeia os gráficos na sua lateral: mapeie-os na face frontal
-@msg	Revolve on a group renders opaque members in Normal blending only; showing the shaded faces instead	Revolver em um grupo renderiza membros opacos somente com a mesclagem Normal; mostrando as faces sombreadas
+@msg	Revolve on a group renders opaque members in Normal blending only; showing the shaded faces instead	Revolver em um grupo renderiza membros opacos somente com a mesclagem Normal; mostrando as faces sombreadas em vez disso
 @msg	Revolve paint is too complex for this surface; reduce Segments or simplify the gradient	A pintura de Revolver é complexa demais para esta superfície; reduza Segmentos ou simplifique o degradê
 @msg	Revolve profile contains invalid coordinates	O perfil de Revolver contém coordenadas inválidas
 @msg	Revolve profile is too complex	O perfil de Revolver é complexo demais

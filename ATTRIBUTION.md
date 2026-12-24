@@ -340,10 +340,11 @@ licence texts from [spdx/license-list-data](https://github.com/spdx/license-list
 
 ## encoderCraft: Brazilian Portuguese rows, part 4 of 5 (2026-12-24)
 
-125 rows of `locales/pt-br/encodercraft.tsv`, from `of {total}` to `Set In (I)`; the English was checked against
-`encoderCraft@51d14bfe`. They were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
-meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 125 are
-listed in `drafts/pt-br/encodercraft.tsv`.
+125 rows of `locales/pt-br/encodercraft.tsv`, from `of {total}` to `Set In (I)`. The English was checked against
+`encoderCraft@51d14bfe`, and for 5 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 125 are listed in `drafts/pt-br/encodercraft.tsv`.
 
 ## WordCraft: Arabic rows for 23 command and ribbon labels
 

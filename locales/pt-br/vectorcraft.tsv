@@ -3389,26 +3389,49 @@ swatch	Ocean	Oceano
 	Opacity Mask	Máscara de opacidade
 	Opacity Mask Info	Informações da máscara de opacidade
 	Opacity Mask Options	Opções da máscara de opacidade
+	Opacity mask thumbnails	Miniaturas de máscara de opacidade
+	Opacity Masks	Máscaras de opacidade
+@msg	opacity must be a number	opacity deve ser um número
+@msg	opacity must be from 0 to 100	opacity deve ser de 0 a 100
 	Opacity: 50% Multiply	Opacidade: 50% multiplicar
 	Opacity: Default	Opacidade: padrão
 	Opacity: {value}	Opacidade: {value}
 	Opal Ribbon	Fita de opala
 	Opaque	Opaco
+shape	Open	Aberta
+@msg	Open a document before drawing a graph	Abra um documento antes de desenhar um gráfico
+	Open a document before drawing a shape	Abra um documento antes de desenhar uma forma
+@msg	Open a document before editing paths.	Abra um documento antes de editar caminhos.
+@msg	Open a document before using Split Into Grid.	Abra um documento antes de usar Dividir em grade.
+	Open a document to check it before delivery.	Abra um documento para verificá-lo antes da entrega.
+	Open a document to check it for issues.	Abra um documento para verificar se há problemas.
+	Open a document to convert lengths.	Abra um documento para converter comprimentos.
+	Open a document to draw parametric shapes.	Abra um documento para desenhar formas paramétricas.
+	Open a document to draw with the Smart Pen.	Abra um documento para desenhar com a caneta inteligente.
+	Open a document to edit its anchor points.	Abra um documento para editar seus pontos de ancoragem.
 	Open a document to edit its patterns.	Abra um documento para editar seus padrões.
+@msg	open a document to look for its linked files	abra um documento para procurar os arquivos vinculados a ele
+	Open a document to mark its fold lines.	Abra um documento para marcar suas linhas de dobra.
 	Open a document to navigate it.	Abra um documento para navegá-lo.
 	Open a document to preview its flattening.	Abra um documento para visualizar seu achatamento.
+	Open a document to preview its folded shape.	Abra um documento para visualizar sua forma dobrada.
 	Open a document to preview its pages	Abra um documento para visualizar suas páginas
 	Open a document to see its artboards.	Abra um documento para ver suas pranchetas.
 	Open a document to see its graphic styles.	Abra um documento para ver seus estilos gráficos.
 	Open a document to see its history.	Abra um documento para ver seu histórico.
+	Open a document to see its properties.	Abra um documento para ver suas propriedades.
 	Open a document to see its swatches.	Abra um documento para ver suas amostras.
 @msg	open a document with data sets	abra um documento com conjuntos de dados
+	Open a drawing to convert its images	Abra um desenho para converter as imagens dele
+	Open arcs with a slope between 0 and 100, or 0 and −100, leave their ends partly along the line between the ends, so they turn less sharply there and a thick stroke shows less of a hook. When off, each end leaves along its base axis.	Arcos abertos com inclinação entre 0 e 100, ou 0 e −100, deixam as pontas parcialmente ao longo da linha entre elas, de modo que curvam com menos intensidade ali e um traçado grosso mostra menos um gancho. Quando desativado, cada ponta sai ao longo do seu eixo de base.
 	Open Arrow	Seta aberta
 	Open Brush Library	Abrir biblioteca de pincéis
 	Open Document	Abrir documento
 	Open Documents As Tabs	Abrir documentos como guias
+	Open Export As from the drawing you want to export	Abra Exportar como a partir do desenho que você quer exportar
 	Open Graphic Style Library	Abrir biblioteca de estilos gráficos
 	Open Location after Export	Abrir local após exportação
+@msg	open must be true or false	open deve ser true ou false
 	Open password:	Senha de abertura:
 	Open Paths	Caminhos abertos
 	Open Recent File 1	Abrir arquivo recente 1
@@ -3445,20 +3468,35 @@ swatch	Ocean	Oceano
 	Open Recent Files and the Home screen list at most this many recent files; 0 lists none, and VectorCraft still remembers up to 30.	Abrir arquivos recentes e a tela Início listam no máximo este número de arquivos recentes; 0 não lista nenhum, e o VectorCraft continua lembrando até 30.
 	Open Swatch Library	Abrir biblioteca de amostras
 	Open Symbol Library	Abrir biblioteca de símbolos
+	Open the original drawing to continue with Recolor with Preset.	Abra o desenho original para continuar com Recolorir com predefinido.
+@msg	open the practice sample of `{id}` first (see learn.openSample)	abra primeiro a amostra de prática de `{id}` (veja learn.openSample)
 	Open the URL in the web browser	Abra a URL no navegador da web
 	Open this dialog with these settings next time	Abrir esta caixa de diálogo com estas configurações na próxima vez
 	Open this setting's help page	Abrir a página de ajuda desta configuração
 	Open Tutorial Sample	Abrir amostra do tutorial
 	Open With	Abrir com
+	Open {app}	Abrir {app}
+	Open-source vector illustration in pure Rust.	Ilustração vetorial de código aberto em Rust puro.
 @msg	Opened with {_1} note(s): {_2}	Aberto com {_1} observação(ões): {_2}
 	Opened with {} note(s): {}	Aberto com {} observação(ões): {}
 @msg	Opened {url}	{url} aberto
+	Opening Files	Abertura de arquivos
 	Opening it left out what VectorCraft can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	Ao abri-lo, ficou de fora o que o VectorCraft ainda não consegue ler ({what}), então substituí-lo perde isso para sempre. Salve com outro nome para mantê-lo.
+	Opening the connection…	Abrindo a conexão…
 	Opens files in other apps	Abre arquivos em outros aplicativos
 	Opens network connections	Abre conexões de rede
+	OpenType Features	Recursos OpenType
+@msg	operand too large	operando grande demais
+	Optical	Óptico
+	Optical Effects	Efeitos ópticos
 	Optical Margin Alignment	Alinhamento de margem óptica
 	Optimize for fast web view	Otimizar para visualização rápida na web
+	Optimize to File Size	Otimizar para tamanho de arquivo
+@msg	Optimize to File Size: there is no image to measure	Otimizar para tamanho de arquivo: não há imagem para medir
+	Optimize to File Size…	Otimizar para tamanho de arquivo…
+@msg	option: one of {_1}	option: um de {_1}
 	Options for Selection…	Opções da seleção…
+@msg	options for {_1} are not available yet	as opções para {_1} ainda não estão disponíveis
 	Options of Selected Object	Opções do objeto selecionado
 	Options of Selected Object…	Opções do objeto selecionado…
 	Options:	Opções:
@@ -3467,18 +3505,35 @@ swatch	Orange	Laranja
 	Orange Glow	Brilho laranja
 swatch	Orange Red	Vermelho-alaranjado
 	Orange to Yellow	Laranja a amarelo
+	Orbit Lines	Linhas orbitais
+@msg	order is a whole number from 0 to {_1}, not `{v}`	order é um número inteiro de 0 a {_1}, não `{v}`
+@msg	order is a whole number from 0 to {others}, not `{v}`	order é um número inteiro de 0 a {others}, não `{v}`
+@msg	order must be leftToRight or rightToLeft	order deve ser leftToRight ou rightToLeft
 	Order:	Ordem:
 	Organic Fades	Esmaecimentos orgânicos
+@msg	orientation must be a TextOrientation value	orientation deve ser um valor de TextOrientation
+@msg	orientation must be page or path	orientation deve ser page ou path
+@msg	orientation must be portrait or landscape, not `{o}`	orientation deve ser portrait ou landscape, não `{o}`
+	Origin:	Origem:
 	Original: click to restore	Original: clique para restaurar
+	Ornaments	Ornamentos
+@msg	Other blanks not shown: {count}	Outras planificações não exibidas: {count}
 	Other Layers	Outras camadas
 	Other Libraries	Outras bibliotecas
 	Other Library…	Outra biblioteca…
+@msg	other objects	outros objetos
+	Other row height	Altura de outras linhas
 	Other Script…	Outro script…
+@msg	others must be true or false	others deve ser true ou false
+	Otherwise they use the selection.	Caso contrário, usam a seleção.
+	Other…	Outro…
+	Out of fuel	Limite de instruções esgotado
 	Out of Gamut Warning	Aviso de fora do gamut
 	Out of Web Color Warning	Aviso de cor fora da Web
 	Out Tangent Handles	Alças de tangente de saída
 	Outer Corner Tile	Ladrilho de canto externo
 	Outer Glow…	Brilho externo…
+	Outgoing	Saída
 imageTrace	Outline	Contorno
 	Outline Object	Contornar objeto
 	Outline Others	Contornar outros
@@ -3490,19 +3545,36 @@ imageTrace	Outline	Contorno
 	Outlines	Contornos
 	Outlines and Rules	Contornos e regras
 	Outlines with Source Image	Contornos com imagem de origem
+@msg	outlineText {v}: true or false	outlineText {v}: true ou false
 	Output All Blacks Accurately	Gerar todos os pretos com precisão
 	Output All Blacks as Rich Black	Gerar todos os pretos como preto rico
 	Output All Blacks as Rich Black draws pure CMYK black as RGB black in RGB and grayscale raster exports and Print as Bitmap; it does not change vector exports, CMYK JPEG, TIFF and PSD, or other printing.	Gerar todos os pretos como preto rico desenha o preto CMYK puro como preto RGB nas exportações raster RGB e em escala de cinza e com Imprimir como bitmap; não altera exportações vetoriais, JPEG, TIFF e PSD CMYK nem outras impressões.
 	Output Black	Preto de saída
 	Output condition:	Condição de saída:
+@msg	output destinations resolve to the same file	os destinos de saída resultam no mesmo arquivo
 	Output Intent	Intenção de saída
 	Output intent profile:	Perfil de intenção de saída:
+@msg	output intent profile: {e}	perfil do propósito de saída: {e}
+@msg	output must be pdf, print or screen	output deve ser pdf, print ou screen
+@msg	output size ({what} is {len} bytes, limit {max})	tamanho da saída ({what} tem {len} bytes, limite {max})
 	Output White	Branco de saída
 	Output › Mode	Saída › Modo
+@msg	output.destination: no RGB or CMYK profile is called “{name}”	output.destination: nenhum perfil RGB ou CMYK se chama “{name}”
+@msg	output.destination: {_1} files are CMYK, and “{name}” is an RGB profile	output.destination: os arquivos {_1} são CMYK, e “{name}” é um perfil RGB
+@msg	output.inks: no ink is set to print	output.inks: nenhuma tinta está definida para impressão
+@msg	output.outputIntent: no profile is called “{name}”, and a {std} output intent embeds its profile	output.outputIntent: nenhum perfil se chama “{name}”, e um propósito de saída {std} incorpora seu perfil
+@msg	output.outputIntent: no profile is called “{name}”: a {std} output intent embeds a profile, or names a registered printing condition (outputConditionId and registry)	output.outputIntent: nenhum perfil se chama “{name}”: um propósito de saída {std} incorpora um perfil, ou indica uma condição de impressão registrada (outputConditionId e registry)
+@msg	output.outputIntent: {std} files print in CMYK, and “{name}” is an RGB profile	output.outputIntent: os arquivos {std} são impressos em CMYK, e “{name}” é um perfil RGB
+@msg	output.outputIntent: “{name}” is a grey profile, which can't be a {std} output intent	output.outputIntent: “{name}” é um perfil de cinza, que não pode ser um propósito de saída {std}
 	Outside Stroke	Traçado externo
 	Outside the document	Fora do documento
+	Overcast	Nublado
+	Overcut (mm):	Sobrecorte (mm):
 	Overlap	Sobreposição
+@msg	overlap: {o} pt is half a tile or more	overlap: {o} pt é metade de um ladrilho ou mais
 	Overlapping	Sobreposto
+@msg	overlapping edits	edições sobrepostas
+@msg	overlapping Shaper paths must be in the same layer or group	os caminhos sobrepostos do Formador devem estar na mesma camada ou no mesmo grupo
 	Overlay Edge	Sobrepor borda
 	Overlay Glaze	Veladura de sobreposição
 	Overprint	Sobreimpressão
@@ -3515,16 +3587,22 @@ imageTrace	Outline	Contorno
 	Overprint Preview (separations)	Visualização de sobreimpressão (separações)
 	Overprint Stroke	Sobreimpressão de traçado
 	Overprint:	Sobreimpressão:
+	Overprints	Sobreimpressões
 	Overprints:	Sobreimpressões:
 	Override Action "Export" Commands	Substituir comandos "Exportar" da ação
 	Override Action "Open" Commands	Substituir comandos "Abrir" da ação
 	Override Action "Save" Commands	Substituir comandos "Salvar" da ação
 	Override Calculated Values	Substituir valores calculados
 	Override Character Color	Substituir cor do caractere
+	Override Per-Document Transparency Grid Settings	Substituir as configurações de grade de transparência de cada documento
 	Overrides	Substituições
 	Package	Empacotar
+	Package can only save and collect the document where it was opened.	Empacotar só pode salvar e coletar o documento em que foi aberto.
 	Package collects a saved document with its linked files and fonts.	Empacotar coleta um documento salvo com seus arquivos vinculados e fontes.
 	Package created	Pacote criado
+@plural	Packaged {n} file in {folder}|Packaged {n} files in {folder}	{n} arquivo empacotado em {folder}|{n} arquivos empacotados em {folder}
+@plural	Packaged {n} file {note} in {folder}|Packaged {n} files {note} in {folder}	{n} arquivo empacotado em {folder} {note}|{n} arquivos empacotados em {folder} {note}
+@plural	Packaged {n} file {note}|Packaged {n} files {note}	{n} arquivo empacotado {note}|{n} arquivos empacotados {note}
 	Packaged {n} file(s)	{n} arquivo(s) empacotado(s)
 @msg	Packaged {n} file(s)	{n} arquivo(s) empacotado(s)
 	Packaged {n} file(s) in {folder}	{n} arquivo(s) empacotado(s) em {folder}
@@ -3536,50 +3614,98 @@ imageTrace	Outline	Contorno
 @msg	Packaged {n} file(s) {note}	{n} arquivo(s) empacotado(s) {note}
 	Packaged {n} file(s){note}	{n} arquivo(s) empacotado(s){note}
 @msg	Packaged {n} file(s){note}	{n} arquivo(s) empacotado(s){note}
+@plural	Packaged {n} file|Packaged {n} files	{n} arquivo empacotado|{n} arquivos empacotados
 	Packaging Tools	Ferramentas de embalagem
 @msg	Packaging {_1}	Empacotando {_1}
+	Packs come from a test list: {source}	Os pacotes vêm de uma lista de teste: {source}
+	Pad	Prolongar
+@msg	page art conflicts with image data for {key}	a arte da página conflita com os dados de imagem de {key}
+@msg	page art conflicts with pattern {name}	a arte da página conflita com o padrão {name}
+@msg	page art conflicts with swatch {name}	a arte da página conflita com a amostra {name}
+@msg	page art is missing image data for {key}	faltam na arte da página os dados de imagem de {key}
+@msg	page art is missing pattern {name}	falta na arte da página o padrão {name}
+@msg	page art is missing swatch {name}	falta na arte da página a amostra {name}
 	Page Cover 1640×624	Capa de página 1640×624
 	Page information	Informações da página
+	Page Information	Informações da página
 	Page Isolated Blending	Isolamento de mesclagem da página
 	Page Knockout Group	Grupo de isolamento da página
+@msg	page must be a whole number from 1	page deve ser um número inteiro a partir de 1
+	Page preview	Visualização da página
 @msg	page size {w} × {h}	tamanho da página {w} × {h}
+@msg	page takes a number	page aceita um número
+@msg	page thumbnail: {e}	miniatura de página: {e}
 @msg	page {0} does not exist (the PDF has {1})	a página {0} não existe (o PDF tem {1})
+@msg	page {page} of the PDF has no objects	a página {page} do PDF não tem objetos
+@msg	page {page}: `{file}` has {n} {artboards}	página {page}: `{file}` tem {n} {artboards}
+@msg	page {page}: `{name}` has {n} {pages}	página {page}: `{name}` tem {n} {pages}
+@msg	pages must be a range such as "2-3" or a page number, not {v}	pages deve ser um intervalo como "2-3" ou um número de página, não {v}
+	Paint	Pintura
 	Paint Daubs	Manchas de tinta
 	Paint Daubs…	Manchas de tinta…
 	Paint Fills	Pintar preenchimentos
 	Paint Opacity:	Opacidade da tinta:
+	Paint Stops At	Pintura para em
 	Paint Stops At:	Pintura para em:
 	Paint Strokes	Pintar traçados
 	Paintbrush	Pincel de pintura
+	Paintbrush Click Draws a Dot	Clique do pincel desenha um ponto
 	Paintbrush Tool	Ferramenta Pincel de pintura
 	Painted and Sketched	Pintado e esboçado
 	Palette Knife	Espátula
 	Palette Knife…	Espátula…
 	Palette:	Paleta:
+	Pan Without Clicking While Holding Space	Deslocar a vista sem clicar enquanto segura a barra de espaço
 @msg	panel floats; collapse its group with window.panel.float {panel, collapsed}	o painel flutua; recolha seu grupo com window.panel.float {panel, collapsed}
 @msg	panel group is empty	o grupo de painéis está vazio
 @msg	panel is not in a dock group	o painel não está em um grupo de encaixe
+@msg	panel is required	panel é obrigatório
 @msg	panel must name a registered panel	panel deve nomear um painel registrado
 	Panel Options…	Opções do painel…
+@msg	panel position must be finite	a posição do painel deve ser finita
+	Panels and Tools	Painéis e ferramentas
 @msg	panels can't be shown in Presentation Mode	os painéis não podem ser mostrados no Modo de apresentação
 	Panels Except Tools and Control	Painéis exceto Ferramentas e Controle
+@msg	Panels: {panels}, hinges: {hinges}	Painéis: {panels}, dobradiças: {hinges}
+@msg	Panels: {panels}, hinges: {hinges}, errors: {errors}, warnings: {warnings}	Painéis: {panels}, dobradiças: {hinges}, erros: {errors}, avisos: {warnings}
+@msg	panicked while loading	falhou inesperadamente ao carregar
+@msg	panicked while loading: {what}	falhou inesperadamente ao carregar: {what}
+	Paper Cutouts	Recortes de papel
+@msg	paper must be a printer driver's paper keyword, such as `Letter` or `CR80`, not {v}	paper deve ser uma palavra-chave de papel do driver da impressora, como `Letter` ou `CR80`, não {v}
+	Paragraph options	Opções de parágrafo
 	Paragraph Style	Estilo de parágrafo
 	Paragraph Style Options	Opções de estilo de parágrafo
 	Paragraph Styles	Estilos de parágrafo
 	Paragraph Symbol	Símbolo de parágrafo
+	Paragraph:	Parágrafo:
+@msg	parameter `{k}`: {what}	parâmetro `{k}`: {what}
+@msg	parameter `{name}`: {what}	parâmetro `{name}`: {what}
+@msg	parameters must be an object	os parâmetros devem ser um objeto
 	Parametric Shape	Forma paramétrica
 	Parametric Shape Tool	Ferramenta Forma paramétrica
+@msg	params must be an object	params deve ser um objeto
+@msg	params must be an object or null	params deve ser um objeto ou null
+@msg	parent must be a layer or group id	parent deve ser um id de camada ou grupo
 	Parse Color	Interpretar cor
 	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC) + VectorCraft.	Parte do ArtCraft. MIT OR Apache-2.0. Fontes: Source Sans 3, Inter, JetBrains Mono (OFL). Ícones: Lucide (ISC) + VectorCraft.
 	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	Parte do ArtCraft. MIT OR Apache-2.0. Fontes: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ícones: Lucide (ISC) + VectorCraft.
 @msg	part of the program isn't valid PostScript text	parte do programa não é texto PostScript válido
 	Partial Cut Line	Linha de meio-corte
+@msg	parts of the drawing nested too deeply, or past the import limits, were left out	partes do desenho aninhadas profundamente demais ou além dos limites de importação foram omitidas
+	Party Roles	Funções do grupo
+	Pass	Aprovado
+@msg	pass `id` or `from`, not both	passe `id` ou `from`, não os dois
+@msg	pass newName, registration, exportType, nineSlice, type and/or alignToPixelGrid	informe newName, registration, exportType, nineSlice, type e/ou alignToPixelGrid
+	Passed	Aprovado
+	Passes:	Passadas:
+@msg	passwords can have up to {MAX_PASSWORD} bytes	as senhas podem ter até {MAX_PASSWORD} bytes
 	Paste Design	Colar design
 	Paste in Back	Colar atrás
 	Paste in Front	Colar na frente
 	Paste in Place	Colar no lugar
 	Paste Offset	Deslocamento de colagem
 	Paste on All Artboards	Colar em todas as pranchetas
+	Paste Profile Mismatch	Incompatibilidade de perfil ao colar
 	Paste Remembers Layers	Colar lembra camadas
 @msg	paste unavailable	colar indisponível
 	Paste without Formatting	Colar sem formatação
@@ -3599,22 +3725,35 @@ imageTrace	Outline	Contorno
 	Pastel Violet	Violeta pastel
 	Pastel Yellow	Amarelo pastel
 	Pastels	Pastéis
+@msg	Pasting	Colando
 	Patchwork…	Colcha de retalhos…
+@msg	path chunks must share their boundary point	os trechos de caminho devem compartilhar o ponto de fronteira
 	Path Effects	Efeitos de caminho
 	Path Eraser	Borracha de caminho
 	Path Eraser Tool	Ferramenta Borracha de caminho
+@msg	path has no open end	o caminho não tem extremidade aberta
 @msg	path is already closed	o caminho já está fechado
+@msg	path is empty	path está vazio
 	Path Length	Comprimento do caminho
+@msg	path must be a list of child indices	path deve ser uma lista de índices de filhos
+	Path Only	Somente caminho
 	Path Precision Tools	Ferramentas de precisão de caminhos
 	Path:	Caminho:
 	Pathfinder	Pathfinder
+@msg	Pathfinder effects are not allowed in returned effects; a piece is one path, with nothing to combine	efeitos de Pathfinder não são permitidos em efeitos retornados; uma peça é um único caminho, sem nada a combinar
 	Pathfinder Options	Opções do Pathfinder
 	Pathfinder Options…	Opções do Pathfinder…
 @id	pathfinder.add	Unir
 	Pathfinders:	Pathfinders:
+@msg	PathPoint.selected = PathPointSelection.NOSELECTION is not available yet on PathItem {_1}: the group or compound path that holds it is selected	PathPoint.selected = PathPointSelection.NOSELECTION ainda não está disponível em PathItem {_1}: o grupo ou caminho composto que o contém está selecionado
+@msg	PathPoint.selected = {s} is not available yet: only anchor points can be selected	PathPoint.selected = {s} ainda não está disponível: somente pontos de ancoragem podem ser selecionados
+@msg	PathPoints.add takes a path to at most {MAX_POINTS} points	PathPoints.add permite no máximo {MAX_POINTS} pontos em um caminho
 @msg	paths contain invalid coordinates	os caminhos contêm coordenadas inválidas
+@msg	paths entry {i} needs path and ids (object ids no other entry has)	a entrada {i} de paths precisa de path e ids (ids de objeto que nenhuma outra entrada tenha)
+@msg	paths must be strings	paths deve conter strings
 @msg	paths: give at least one file	paths: informe pelo menos um arquivo
 	Paths: {paths}    Anchors: {anchors}    Colors: {colors}	Caminhos: {paths}    Pontos de ancoragem: {anchors}    Cores: {colors}
+	Paths: {paths}. Cut: {cut} mm. Travel: {travel} mm. About {minutes} min at {speed} mm/s.	Caminhos: {paths}. Corte: {cut} mm. Deslocamento: {travel} mm. Cerca de {minutes} min a {speed} mm/s.
 	Pattern Borders	Bordas de padrão
 	Pattern Brush	Pincel de padrão
 	Pattern Brush Options	Opções de pincel de padrão

@@ -363,6 +363,14 @@ from the English meaning; no native-speaker review is recorded. No translations
 were newly authored during migration. PhotoCraft's former `sr` catalog maps to
 `sr-latn`, following the existing migration rules.
 
+## FilmCraft: Brazilian Portuguese rows, part 1 of 2 (2026-12-24)
+
+99 rows of `locales/pt-br/filmcraft.tsv`, from `1 frame ({seconds} s)` to `Left margin`; the English was checked
+against `filmcraft@5a1dcee9`. 53 carry over the wording of `crates/ui-egui/src/i18n/pt-br.tsv` by FilmCraft
+contributors at `filmcraft@5a1dcee9`. The other 46 were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 99 are listed in `drafts/pt-br/filmcraft.tsv`.
+
 ## PhotoCraft: Italian rows from photocraft#9889 and #8928 (moved after the cutover)
 
 Fabio D'Alessandro (@fabiodalez-dev) wrote 31 new Italian (`it`) rows in `locales/it/photocraft.tsv` and corrected 3, AI-assisted and reviewed row by row by the translator, a native speaker. They come from storytold/photocraft#9889 (Histogram panel options and statistics, the CPU rendering status, the font picker's empty result, line arrowheads and the preset group prompt on import) and #8928 (Delete Hidden Layers and the Warming and Cooling filter presets), brought across with `tools/sync_app.py ../photocraft 5d9c57e` from those branches, without #9889's Update and Restart and Release Notes rows, which PhotoCraft main no longer uses. The corrections: Sharpening (Camera Raw's section) was "Contrasto" and is now "Nitidezza"; Preview size and Print preview image were still in English. Every row was written from the plain meaning of the English, in the terms the catalog already uses (Sostituisci, predefiniti, Istogramma); no other product's localisation was consulted or copied.

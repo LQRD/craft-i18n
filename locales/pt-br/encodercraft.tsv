@@ -17,7 +17,7 @@
 	Failed to create folder: {error}	Falha ao criar a pasta: {error}
 	Failure detail: {error}	Detalhe da falha: {error}
 	Favorite Folder failed: {error}	Falha ao favoritar a pasta: {error}
-	Favorite Folder returned invalid data: {error}	A ação de pasta favorita retornou dados inválidos: {error}
+	Favorite Folder returned invalid data: {error}	Favoritar a pasta retornou dados inválidos: {error}
 	Fill (crop)	Preencher (cortar)
 	Filter:	Filtro:
 	Fit (letterbox)	Ajustar (letterbox)
@@ -28,7 +28,7 @@
 	Folder Name:	Nome da pasta:
 	Format Guard: {warning}	Proteção de formato: {warning}
 	Forward	Avançar
-	Found & queued {count} settled media files.	{count} arquivos de mídia estabilizados encontrados e enfileirados.
+	Found & queued {count} settled media files.	{count} arquivos de mídia prontos encontrados e enfileirados.
 	Frame Rate	Taxa de quadros
 	Frame Rate (fps):	Taxa de quadros (fps):
 	Frame Size	Tamanho do quadro
@@ -53,7 +53,7 @@
 	Image Layers	Camadas de imagem
 	Image Quality (1-100):	Qualidade da imagem (1-100):
 	Image Watermark Overlay	Sobreposição de marca-d'água em imagem
-	Immediately scan watch folders for settled media files	Verificar imediatamente as pastas monitoradas em busca de arquivos de mídia estabilizados
+	Immediately scan watch folders for settled media files	Verificar imediatamente as pastas monitoradas em busca de arquivos de mídia prontos
 	Import an encoderCraft preset bundle (.json)	Importar um pacote de predefinições do encoderCraft (.json)
 	Import Presets	Importar predefinições
 	Imported {count} preset(s)	{count} predefinição(ões) importada(s)
@@ -62,7 +62,7 @@
 	In/Out Range	Intervalo de entrada/saída
 	In/Out Range: {range}\nTrimmed Duration: {duration}	Intervalo de entrada/saída: {range}\nDuração aparada: {duration}
 	Include Source File Name	Incluir nome do arquivo de origem
-	Includes standard SMPTE timecode & originator metadata	Inclui timecode SMPTE padrão e metadados de origem
+	Includes standard SMPTE timecode & originator metadata	Inclui timecode SMPTE padrão e metadados do originador
 	Increment output file names if file exists	Incrementar os nomes dos arquivos de saída se o arquivo existir
 	Inspect Export Settings	Inspecionar configurações de exportação
 	Inspect Settings…	Inspecionar configurações…

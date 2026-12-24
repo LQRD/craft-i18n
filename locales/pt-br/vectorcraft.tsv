@@ -3554,7 +3554,7 @@ imageTrace	Outline	Contorno
 @msg	output destinations resolve to the same file	os destinos de saída resultam no mesmo arquivo
 	Output Intent	Intenção de saída
 	Output intent profile:	Perfil de intenção de saída:
-@msg	output intent profile: {e}	perfil do propósito de saída: {e}
+@msg	output intent profile: {e}	perfil de intenção de saída: {e}
 @msg	output must be pdf, print or screen	output deve ser pdf, print ou screen
 @msg	output size ({what} is {len} bytes, limit {max})	tamanho da saída ({what} tem {len} bytes, limite {max})
 	Output White	Branco de saída
@@ -3562,10 +3562,10 @@ imageTrace	Outline	Contorno
 @msg	output.destination: no RGB or CMYK profile is called “{name}”	output.destination: nenhum perfil RGB ou CMYK se chama “{name}”
 @msg	output.destination: {_1} files are CMYK, and “{name}” is an RGB profile	output.destination: os arquivos {_1} são CMYK, e “{name}” é um perfil RGB
 @msg	output.inks: no ink is set to print	output.inks: nenhuma tinta está definida para impressão
-@msg	output.outputIntent: no profile is called “{name}”, and a {std} output intent embeds its profile	output.outputIntent: nenhum perfil se chama “{name}”, e um propósito de saída {std} incorpora seu perfil
-@msg	output.outputIntent: no profile is called “{name}”: a {std} output intent embeds a profile, or names a registered printing condition (outputConditionId and registry)	output.outputIntent: nenhum perfil se chama “{name}”: um propósito de saída {std} incorpora um perfil, ou indica uma condição de impressão registrada (outputConditionId e registry)
+@msg	output.outputIntent: no profile is called “{name}”, and a {std} output intent embeds its profile	output.outputIntent: nenhum perfil se chama “{name}”, e uma intenção de saída {std} incorpora seu perfil
+@msg	output.outputIntent: no profile is called “{name}”: a {std} output intent embeds a profile, or names a registered printing condition (outputConditionId and registry)	output.outputIntent: nenhum perfil se chama “{name}”: uma intenção de saída {std} incorpora um perfil, ou indica uma condição de impressão registrada (outputConditionId e registry)
 @msg	output.outputIntent: {std} files print in CMYK, and “{name}” is an RGB profile	output.outputIntent: os arquivos {std} são impressos em CMYK, e “{name}” é um perfil RGB
-@msg	output.outputIntent: “{name}” is a grey profile, which can't be a {std} output intent	output.outputIntent: “{name}” é um perfil de cinza, que não pode ser um propósito de saída {std}
+@msg	output.outputIntent: “{name}” is a grey profile, which can't be a {std} output intent	output.outputIntent: “{name}” é um perfil de cinza, que não pode ser uma intenção de saída {std}
 	Outside Stroke	Traçado externo
 	Outside the document	Fora do documento
 	Overcast	Nublado

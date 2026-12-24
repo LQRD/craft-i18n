@@ -1683,7 +1683,7 @@ template	Letter	Carta
 	Offset: Top	Deslocamento: superior
 	Offset: Top Left	Deslocamento: superior esquerdo
 	Offset: Top Right	Deslocamento: superior direito
-	Old menu keys	Teclas do menu antigo
+	Old menu keys	Teclas de menu antigas
 	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	Teclas de menu antigas: Alt, {keys}. Continue digitando ou pressione Esc para cancelar.
 	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Ativado: o ponto de inserção desliza até a nova posição quando você digita ou usa as setas, e o piscar é suave. Desativado: ele salta e pisca de forma brusca.
 	On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Ativado: o WordCraft abre em Arquivo › Início, com um documento em branco, os modelos e seus documentos recentes. Desativado: abre um documento em branco.
@@ -2393,7 +2393,7 @@ spacing	Open	Aberto
 	Status bar count:	Contagem da barra de status:
 	Status count	Contagem na barra de status
 	Still there? I can hear you thinking.	Ainda está aí? Dá para ouvir você pensando.
-	Stop color	Cor da parada
+	Stop color	Cor do ponto de gradiente
 	Stop Protection	Parar proteção
 	Stop Reading	Parar leitura
 	Stop Recording	Parar gravação

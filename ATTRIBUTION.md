@@ -571,6 +571,15 @@ draft list cannot name an override of a shared string. One more row from that fi
 catalog does. The app's 56 `@msgplural` rows are not carried over, since the catalog format has no
 `@msgplural` context, and neither is one `@msg` row whose unclosed `{` can never match.
 
+## VectorCraft: Brazilian Portuguese rows, part 14 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `connect end must be "start" or "end"` to `Dash Trail`; the
+English was checked against `vectorcraft@a12ab85c`. 85 carry over the wording of the `pt-br` catalog in
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by VectorCraft
+contributors. The other 54 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
+meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 139 are
+listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## PhotoCraft Info panel labels (2026-11-17)
 
 The `Proof Color`, `HSL Color` and `Info Panel Options` rows in az, bs, he,

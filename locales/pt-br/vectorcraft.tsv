@@ -1080,19 +1080,37 @@ swatch	Coffee	Café
 	Conic Gradient	Gradiente cônico
 	Connect	Conectar
 	Connect Data Points	Conectar pontos de dados
+@msg	connect end must be "start" or "end"	a extremidade de connect deve ser "start" ou "end"
+@msg	connect needs a path other than the one extended	connect precisa de um caminho diferente do que foi estendido
+@msg	connect needs extend	connect precisa de extend
+@msg	connect needs id	connect precisa de id
+@msg	connect path has no open end	o caminho de connect não tem extremidade aberta
 	Connect Selected End Points	Conectar extremidades selecionadas
+	Connect tangents	Conectar tangentes
+	Connection	Conexão
+	Connection:	Conexão:
 	Consider Open Filled Paths as Closed	Tratar caminhos abertos preenchidos como fechados
 	Consolidate All Windows	Consolidar todas as janelas
+	Constant Gap	Distância constante
 	Constrain	Restringir
 	Constrain Angle	Ângulo de restrição
 	Constrain Pie Angle	Restringir ângulo da fatia
+	Constrain Ratio:	Restringir proporção:
 	Constrain Width and Height Proportions	Restringir proporções de largura e altura
+	Construction Guide Angles	Ângulos das guias de construção
 	Construction Guides	Guias de construção
+@msg	contents must be a string	contents deve ser uma string
+@msg	contents must be a string or a number	contents deve ser uma string ou um número
 	Contextual Alternates	Variantes contextuais
 	Contextual Task Bar	Barra de tarefas contextual
+@msg	continuation must be an array of path chunks	continuation deve ser uma matriz de trechos de caminho
+@msg	continuation requires points	continuation exige points
 	Continue Action	Continuar ação
 	Continue in Background	Continuar em segundo plano
 	Continuous Arc	Arco contínuo
+	Contour	Contorno
+	Contour Tool	Ferramenta Contorno
+@msg	Contour: select paths or shapes	Contorno: selecione caminhos ou formas
 @msg	Contour: the Offset Path effect is not available	Contorno: o efeito Deslocar caminho não está disponível
 	Contrast Background	Fundo do contraste
 	Contrast For	Contraste para
@@ -1101,6 +1119,8 @@ swatch	Coffee	Café
 	Control	Controle
 	Control Bar Options	Opções da barra de controle
 @msg	control must be fillStroke, coloring, drawMode or screenMode	control deve ser fillStroke, coloring, drawMode ou screenMode
+	Control Port	Porta de controle
+@msg	controlPort must be 0 to {_1}, not {_2}	controlPort deve ser de 0 a {_1}, não {_2}
 	Conté Crayon	Giz Conté
 	Conté Crayon…	Giz Conté…
 	Convert All Spot Colors to Process	Converter todas as cores spot em processo
@@ -1126,6 +1146,7 @@ swatch	Coffee	Café
 	Convert to Grayscale	Converter para escala de cinza
 	Convert to Indexed Color	Converter para cores indexadas
 	Convert to Indexed Color…	Converter para cores indexadas…
+	Convert to keep the colors' appearance	Converter para manter a aparência das cores
 	Convert To Outlines	Converter em contornos
 	Convert to Parametric Shape	Converter em forma paramétrica
 	Convert To Point Type	Converter em texto de ponto
@@ -1134,6 +1155,8 @@ swatch	Coffee	Café
 @msg	Convert to Shape: no rectangles or ellipses selected	Converter em forma: nenhum retângulo ou elipse selecionado
 	Convert to Straight Lines	Converter em linhas retas
 	Convert to Text	Converter em texto
+	Convert to Working Space	Converter para espaço de trabalho
+	Convert Units	Converter unidades
 	Convert {name} to process	Converter {name} em processo
 	Convert:	Converter:
 	Converts the artwork and artboards on the canvas to the display's color profile where the system does not already do so; off, the canvas is drawn in sRGB.	Converte a arte e as pranchetas na tela para o perfil de cores do monitor onde o sistema ainda não faz isso; desativado, a tela é desenhada em sRGB.
@@ -1141,29 +1164,51 @@ swatch	Coffee	Café
 	Cool	Frias
 	Cool Gray	Cinza frio
 	Cool Grays	Cinzas frios
+@msg	coordinate out of range (limit ±{MAX_COORD} pt)	coordenada fora do intervalo (limite ±{MAX_COORD} pt)
+	Copied finding	Ocorrência copiada
+@msg	Copied the color as {text}	Cor copiada como {text}
 	Copied the CSS of {rules} object(s)	CSS de {rules} objeto(s) copiado
 @msg	Copied the CSS of {rules} object(s)	CSS de {rules} objeto(s) copiado
+@msg	Copied the link info	Informações do link copiadas
 @msg	Copied the script report	Relatório do script copiado
+@msg	Copied the troubleshooting info	Informações de solução de problemas copiadas
+@msg	Copied the value	Valor copiado
+	Copies per Row:	Cópias por linha:
 	Copies per Sheet (as many as fit, in a grid)	Cópias por folha (quantas couberem, em grade)
+	Copies the color and other attributes of one object to the selection.	Copia a cor e outros atributos de um objeto para a seleção.
+	Copper	Cobre
 swatch	Copper	Cobre
 	Copy (make a transformed copy)	Copiar (fazer uma cópia transformada)
+	Copy All	Copiar tudo
 	Copy All Objects	Copiar todos os objetos
 	Copy All Styles	Copiar todos os estilos
+	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	Copiar e Recortar também dão a outros apps o código SVG da arte; no desktop, o código não é copiado como texto quando a arte incorpora mais de 1 MiB de imagens.
 	Copy Appearance	Copiar aparência
 	Copy Artboard	Copiar prancheta
+	Copy Color As	Copiar cor como
 	Copy Color Value (Hex)	Copiar valor da cor (Hex)
+	Copy Finding	Copiar ocorrência
 	Copy Fonts Used in the Document	Copiar fontes usadas no documento
 	Copy Guide	Copiar guia
 	Copy in Perspective	Copiar em perspectiva
 	Copy Info	Copiar informações
 	Copy into the document's folder	Copiar para a pasta do documento
+	Copy Line	Copiar linha
 	Copy Links	Copiar links
+	Copy Location	Copiar localização
+@msg	copy needs path: the file to copy into the document's folder	copy precisa de path: o arquivo a copiar para a pasta do documento
 	Copy only fonts you own or are licensed to install.	Copie apenas fontes que sejam suas ou que você tenha licença para instalar.
 	Copy Report	Copiar relatório
+	Copy Script Console	Copiar console de scripts
+	Copy Selected	Copiar seleção
 	Copy Selected Style	Copiar estilo selecionado
+@msg	copy takes images only: relink placed documents where their files are	copy aceita somente imagens: revincule os documentos colocados no local onde estão os arquivos
 	Copy to User Defined	Copiar para Definido pelo usuário
+	Copy Troubleshooting Info	Copiar informações de solução de problemas
 	Copy Width Point	Copiar ponto de largura
 	Copy Width to Height	Copiar largura para altura
+	Copy with Units	Copiar com unidades
+@msg	copying a file isn't available on the web	copiar um arquivo não está disponível na web
 	Copyright	Direitos autorais
 	Copyright and Contact Info	Direitos autorais e informações de contato
 	Copyright Info URL:	URL de informações de direitos autorais:
@@ -1171,30 +1216,60 @@ swatch	Copper	Cobre
 	Copyright Status:	Status de direitos autorais:
 	Copyright Symbol	Símbolo de direitos autorais
 	Copyrighted	Com direitos autorais
+@msg	copyrightStatus must be unknown, copyrighted or publicDomain	copyrightStatus deve ser unknown, copyrighted ou publicDomain
+@msg	copyrightUrl must be a URL (no spaces, at most 2048 characters)	copyrightUrl deve ser um URL (sem espaços, no máximo 2048 caracteres)
 	Coral	Coral
 	Coral and Navy	Coral e azul-marinho
+	Coral Layers	Camadas de coral
 	Corner Color	Cor dos cantos
+	Corner options	Opções de canto
 	Corner Point Angle Threshold:	Limite de ângulo dos pontos de canto:
 	Corner Radius	Raio do canto
 	Corner Radius:	Raio do canto:
+	Corner Tool	Ferramenta Cantos
+	Corner widgets hide on corners whose angle is greater than this many degrees.	Os widgets de canto se ocultam em cantos cujo ângulo é maior que estes graus.
 	Corner:	Canto:
 @msg	Corners edits the corners of a path	Cantos edita os cantos de um caminho
+@msg	corners must be 4 [x, y] points (TL, TR, BR, BL)	corners deve ter 4 pontos [x, y] (TL, TR, BR, BL)
+	Corners selected: {count}	Cantos selecionados: {count}
 	Corners…	Cantos…
 @msg	could not decode image: {0}	não foi possível decodificar a imagem: {0}
+@msg	could not decode image: {_1}	não foi possível decodificar a imagem: {_1}
 	Couldn't copy to the system clipboard: {e}	Não foi possível copiar para a área de transferência do sistema: {e}
 @msg	Couldn't copy to the system clipboard: {e}	Não foi possível copiar para a área de transferência do sistema: {e}
+	Couldn't get the list of Language packs: {error}	Não foi possível obter a lista de pacotes de idiomas: {error}
+	Couldn't install the {language} Language pack: {error}	Não foi possível instalar o pacote de idioma {language}: {error}
+	Couldn't listen on 127.0.0.1:{port}: {error}	Não foi possível escutar em 127.0.0.1:{port}: {error}
 	Couldn't paste from the clipboard: {e}	Não foi possível colar da área de transferência: {e}
 @msg	Couldn't paste from the clipboard: {e}	Não foi possível colar da área de transferência: {e}
+@msg	Couldn't paste: the document it was pasted in was closed	Não foi possível colar: o documento em que estava sendo colado foi fechado
+@msg	Couldn't paste: the document it was pasted in was reverted	Não foi possível colar: o documento em que estava sendo colado foi revertido
 @msg	Couldn't place {name}: the document it was dropped on was closed	Não foi possível inserir {name}: o documento em que foi solto foi fechado
+@msg	Couldn't place {name}: the document it was dropped on was reverted	Não foi possível inserir {name}: o documento em que foi solto foi revertido
+@msg	Couldn't place {name}: the document it was placed in was closed	Não foi possível inserir {name}: o documento em que estava sendo inserido foi fechado
+@msg	Couldn't place {name}: the document it was placed in was reverted	Não foi possível inserir {name}: o documento em que estava sendo inserido foi revertido
 @msg	Couldn't place {name}: {e}	Não foi possível inserir {name}: {e}
+	Couldn't publish the agent connection: {error}	Não foi possível publicar a conexão do agente: {error}
 @msg	Couldn't read {name}: {e}	Não foi possível ler {name}: {e}
+	Couldn't remove the {language} Language pack: {error}	Não foi possível remover o pacote de idioma {language}: {error}
+@msg	Couldn't save recovery data for {title}: {e}. Copies go to {folder}, the default recovery folder; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	Não foi possível salvar os dados de recuperação de {title}: {e}. As cópias vão para {folder}, a pasta de recuperação padrão; para usar outra pasta, defina Preferências → Manipulação de arquivos → Recuperação de dados → Pasta (recoveryFolder)
+@msg	Couldn't save recovery data for {title}: {e}. Copies go to {folder}, the folder set in Preferences; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	Não foi possível salvar os dados de recuperação de {title}: {e}. As cópias vão para {folder}, a pasta definida em Preferências; para usar outra pasta, defina Preferências → Manipulação de arquivos → Recuperação de dados → Pasta (recoveryFolder)
 	Couldn't save recovery data: {e}	Não foi possível salvar os dados de recuperação: {e}
 @msg	Couldn't save recovery data: {e}	Não foi possível salvar os dados de recuperação: {e}
+@msg	Couldn't save recovery data: {e}. Copies go to {folder}, the default recovery folder; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	Não foi possível salvar os dados de recuperação: {e}. As cópias vão para {folder}, a pasta de recuperação padrão; para usar outra pasta, defina Preferências → Manipulação de arquivos → Recuperação de dados → Pasta (recoveryFolder)
+@msg	Couldn't save recovery data: {e}. Copies go to {folder}, the folder set in Preferences; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	Não foi possível salvar os dados de recuperação: {e}. As cópias vão para {folder}, a pasta definida em Preferências; para usar outra pasta, defina Preferências → Manipulação de arquivos → Recuperação de dados → Pasta (recoveryFolder)
+@msg	Couldn't save the disabled plug-ins for the next launch	Não foi possível salvar os plug-ins desativados para a próxima inicialização
+@msg	couldn't start the download: {e}	não foi possível iniciar o download: {e}
 	Couldn't {} {name}: {e}	Não foi possível {} {name}: {e}
+	Count	Quantidade
+	Count:	Quantidade:
+@msg	counterPer `{c}`: item or file	counterPer `{c}`: item ou file
 	Cove	Côncavo
 	Crack Brightness	Brilho das rachaduras
 	Crack Depth	Profundidade das rachaduras
 	Crack Spacing	Espaçamento das rachaduras
+	Cracked Glaze	Esmalte craquelado
+	Crafting Stations	Estações de criação
 	Craquelure	Craquelê
 	Craquelure…	Craquelê…
 	Crease Line	Linha de vinco
@@ -1202,15 +1277,21 @@ swatch	Copper	Cobre
 	Create Compound Path From Ellipses	Criar caminho composto a partir das elipses
 	Create Dimension	Criar cota
 	Create Document	Criar documento
+	Create Font Sheet	Criar folha de fontes
+	Create Font Sheet…	Criar folha de fontes…
+	Create Font…	Criar fonte…
 	Create from Guides	Criar a partir de guias
 @msg	Create from Guides: the document has no artboard	Criar a partir de guias: o documento não tem prancheta
 @msg	Create from Guides: the guides make more than {MAX_PIECES} slices	Criar a partir de guias: as guias formam mais de {MAX_PIECES} fatias
 	Create from Selection	Criar a partir da seleção
 @msg	Create from Selection: the selection has no area	Criar a partir da seleção: a seleção não tem área
 	Create From:	Criar de:
+	Create Gradient Mesh	Criar malha de gradiente
 	Create Gradient Mesh…	Criar malha de gradiente…
 	Create Graph	Criar gráfico
+@msg	Create needs fills, strokes or both	Criar precisa de preenchimentos, traçados ou ambos
 	Create New Action	Criar nova ação
+	Create New Document from Current State	Criar novo documento a partir do estado atual
 	Create New Fields by	Criar novos campos por
 	Create New Layer	Criar nova camada
 	Create New Library	Criar nova biblioteca
@@ -1228,6 +1309,8 @@ swatch	Copper	Cobre
 	Create PDF layers from top-level layers	Criar camadas de PDF a partir de camadas de nível superior
 	Create PDF-Compatible File	Criar arquivo compatível com PDF
 	Create Report	Criar relatório
+	Create Screen Print Marks	Criar marcas de serigrafia
+	Create Screen Print Marks…	Criar marcas de serigrafia…
 	Create Slice	Criar fatia
 	Create Slice from Selection	Criar fatia a partir da seleção
 	Create Slices from Guides	Criar fatias a partir de guias
@@ -1237,46 +1320,94 @@ swatch	Copper	Cobre
 	Create Swatch Legend	Criar legenda de amostras
 	Create Swatch Legend…	Criar legenda de amostras…
 	Create Text	Criar texto
+	Create this color group in the document that opened the dialog.	Crie este grupo de cores no documento que abriu a caixa de diálogo.
 	Create Trim Marks	Criar marcas de corte
 	Create Trim Marks draws Japanese-style marks instead of Roman ones.	Criar marcas de corte desenha marcas no estilo japonês em vez de romanas.
 	Create:	Criar:
 	Created	Criado
 	Created:	Criado:
 	Creates, selects and resizes artboards.	Cria, seleciona e redimensiona pranchetas.
+	Crisp	Definido
 	CRLF (Windows)	CRLF (Windows)
+	Croatian	Croata
 	Crop	Recortar
+@msg	crop `{_1}`: only PDF pages have art, trim, bleed and media boxes; use "crop" or "bounding"	crop `{_1}`: somente páginas de PDF têm caixas de arte, aparo, sangria e mídia; use "crop" ou "bounding"
+	Crop Box	Caixa de corte
 	Crop Image	Recortar imagem
 	Crop Marks	Marcas de corte
+@msg	crop rectangle doesn't overlap the image	o retângulo de corte não se sobrepõe à imagem
 	Crop To	Recortar para
+@msg	cropTo is not a crop box	cropTo não é uma caixa de corte
+@msg	Cross-document placement is not available	Inserção entre documentos não está disponível
+@msg	cross-reference and object streams aren't supported	fluxos de referência cruzada e de objetos não são aceitos
+	Crosses	Cruzes
+	Crosshair	Mira
 	Crosshatch	Hachura cruzada
 	Crosshatch…	Hachura cruzada…
+liquify-tool	Crystallize	Cristalizar
 	Crystallize Tool	Ferramenta Cristalizar
+	CSS code	Código CSS
+@msg	CSS options: {e}	Opções de CSS: {e}
 	CSS Properties	Propriedades CSS
+@msg	CSV has a header but no data rows	O CSV tem um cabeçalho, mas nenhuma linha de dados
+@msg	CSV holds NUL bytes: save it as UTF-8, or as UTF-16 with a byte-order mark	O CSV contém bytes NUL: salve-o como UTF-8 ou como UTF-16 com marca de ordem de bytes
+@msg	CSV is empty	O CSV está vazio
+@msg	CSV is larger than {MAX_CSV_BYTES} bytes	O CSV tem mais de {MAX_CSV_BYTES} bytes
+@msg	CSV is not UTF-16	O CSV não está em UTF-16
+@msg	CSV is not UTF-8	O CSV não está em UTF-8
+@msg	CSV would be larger than {MAX_CSV_BYTES} bytes	O CSV teria mais de {MAX_CSV_BYTES} bytes
+	Ctrl-Click to Select Objects Behind	Ctrl-clique para selecionar objetos atrás
 	Currency & Symbols	Moedas e símbolos
+	Currency Tokens	Símbolos de moedas
 	Current Brush	Pincel atual
 	Current Color	Cor atual
+@msg	Current Color needs a solid color in the active proxy	Cor atual precisa de uma cor sólida no quadro de cor ativo
 	Current Colors	Cores atuais
 	Current Colors (0)	Cores atuais (0)
 	Current Colors ({total})	Cores atuais ({total})
+	Current Fill	Preenchimento atual
+	Current Settings	Configurações atuais
+	Current Size:	Tamanho atual:
+	Current Slice	Fatia atual
 	Current Symbol	Símbolo atual
+	Current Tool	Ferramenta atual
 	Cursor Swatch Preview	Pré-visualização de amostra no cursor
+	Curvature Circle	Círculo de curvatura
+	Curvature Circle Tool	Ferramenta Círculo de curvatura
 	Curvature Tool	Ferramenta Curvatura
+	Curve Tolerance:	Tolerância das curvas:
+	Curved	Curvo
+	Cusp	Cúspide
 	Custom Scale	Escala personalizada
+	Custom size and units	Tamanho e unidades personalizados
 	Custom Transparency Flattener Options	Opções personalizadas de achatamento de transparência
+	Custom…	Personalizado…
 	Cut Artboard	Recortar prancheta
 	Cut Line	Linha de corte
+	Cut order, by start point in mm: {starts}.	Ordem de corte, por ponto inicial em mm: {starts}.
 	Cut Path	Cortar caminho
 	Cut Path at Selected Anchor Points	Cortar caminho nos pontos de ancoragem selecionados
 	Cutout	Recorte
 	Cutout…	Recorte…
+	Cutter for This Machine	Plotter de recorte para este computador
+	Cutter:	Plotter de recorte:
+	Cutting	Corte
 	Cutting Tools	Ferramentas de corte
+	Cut…	Cortar…
 swatch	Cyan	Ciano
 	Cyan Glow	Brilho ciano
 swatch	Cyan Green	Verde-ciano
 	Cyan Neon	Neon ciano
 	Cyan to Blue	Ciano a azul
 	Cycle Display Sizes	Alternar tamanhos de exibição
+	Cyrillic	Cirílico
+	Czech	Tcheco
+	Damage Flash	Dano
 @msg	damaged	danificado
+@msg	damaged compressed data: {e}	dados compactados danificados: {e}
+@msg	damaged parts of the drawing were left out	partes danificadas do desenho foram omitidas
+	Damp Paper	Papel úmido
+	Danish	Dinamarquês
 	Dark Gray	Cinza escuro
 	Dark Grays	Cinzas escuros
 	Dark Intensity	Intensidade do escuro
@@ -1284,9 +1415,17 @@ swatch	Cyan Green	Verde-ciano
 	Dark Strokes	Traçados escuros
 	Dark Strokes…	Traçados escuros…
 	Darken Veil	Véu de escurecimento
+	Darkens the canvas outside the artboards while the Artboard tool is active.	Escurece a tela fora das pranchetas enquanto a ferramenta Prancheta está ativa.
 	dash	traço
+	Dash	Travessão
+	Dash 1	Traço 1
 	Dash Dot	Traço-ponto
+@msg	dash lengths must be numbers, got {v}	os comprimentos de traço devem ser números, recebido {v}
+@msg	dash must be a list of lengths or null, got {v}	dash deve ser uma lista de comprimentos ou null, recebido {v}
+@msg	dash needs a length that is not 0	o tracejado precisa de um comprimento diferente de 0
 	Dash Pattern	Padrão de tracejado
+@msg	dash takes at most {MAX_DASHES} lengths	o tracejado aceita no máximo {MAX_DASHES} comprimentos
+	Dash Trail	Rastro tracejado
 	Dashed	Tracejado
 	Dashed Border	Borda tracejada
 	Dashed Line	Linha tracejada

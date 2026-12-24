@@ -5388,7 +5388,7 @@ file-filter	Templates	Modelos
 @msg	The scripts waiting to run were not run	Os scripts que aguardavam execução não foram executados
 @msg	the search couldn't start: try again in a moment	não foi possível iniciar a pesquisa: tente novamente em instantes
 	The search stopped at its limit: search a smaller folder.	A pesquisa parou no limite: pesquise uma pasta menor.
-	The second scratch disk choice: Startup, None or a folder path; VectorCraft stores it but does not use scratch disks yet.	A segunda opção de disco de cópia: Startup, None ou o caminho de uma pasta; o VectorCraft a armazena, mas ainda não usa discos de cópia.
+	The second scratch disk choice: Startup, None or a folder path; VectorCraft stores it but does not use scratch disks yet.	A segunda opção de disco de trabalho: Startup, None ou o caminho de uma pasta; o VectorCraft a armazena, mas ainda não usa discos de trabalho.
 	The second transparency grid color. Set both colors the same for a solid background.	A segunda cor da grade de transparência. Defina as duas cores iguais para um fundo sólido.
 @msg	the segment can't be bent that far	o segmento não pode ser curvado tanto
 @msg	The selected art has no islands to bridge	A arte selecionada não tem ilhas para unir
@@ -5467,7 +5467,7 @@ file-filter	Templates	Modelos
 @msg	the spot colour couldn't be added	não foi possível adicionar a cor spot
 @msg	the startup preset's name is too long	o nome da predefinição de inicialização é longo demais
 	The step for baseline shift: in horizontal type, Alt and Shift with the Up or Down Arrow move the baseline by one step, or five with Cmd/Ctrl.	O passo do deslocamento da linha de base: em texto horizontal, Alt e Shift com a seta para cima ou para baixo movem a linha de base em um passo, ou em cinco com Cmd/Ctrl.
-	The step for tracking and kerning, in thousandths of an em: in horizontal type, Alt with the Left or Right Arrow changes the kerning at the caret or the tracking of the selected text by one step, or five with Cmd/Ctrl.	O passo do tracking e do kerning, em milésimos de em: em texto horizontal, Alt com a seta para a esquerda ou para a direita muda o kerning no cursor ou o tracking do texto selecionado em um passo, ou em cinco com Cmd/Ctrl.
+	The step for tracking and kerning, in thousandths of an em: in horizontal type, Alt with the Left or Right Arrow changes the kerning at the caret or the tracking of the selected text by one step, or five with Cmd/Ctrl.	O passo do rastreamento e do kerning, em milésimos de em: em texto horizontal, Alt com a seta para a esquerda ou para a direita muda o kerning no cursor ou o rastreamento do texto selecionado em um passo, ou em cinco com Cmd/Ctrl.
 	The step for type size and leading: Cmd/Ctrl+Shift+. and Cmd/Ctrl+Shift+, change the size by one step, or five with Alt too; in horizontal type, Alt with the Up or Down Arrow changes the leading by one step, or five with Cmd/Ctrl.	O passo do tamanho do texto e da entrelinha: Cmd/Ctrl+Shift+. e Cmd/Ctrl+Shift+, mudam o tamanho em um passo, ou em cinco com Alt também; em texto horizontal, Alt com a seta para cima ou para baixo muda a entrelinha em um passo, ou em cinco com Cmd/Ctrl.
 	The stop was changed by another edit. No stop is selected.	A parada foi alterada por outra edição. Nenhuma parada está selecionada.
 @msg	the stroke has no weight	o traçado não tem espessura

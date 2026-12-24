@@ -573,12 +573,18 @@ catalog does. The app's 56 `@msgplural` rows are not carried over, since the cat
 
 ## VectorCraft: Brazilian Portuguese rows, part 14 of 48 (2026-12-24)
 
-139 rows of `locales/pt-br/vectorcraft.tsv`, from `connect end must be "start" or "end"` to `Dash Trail`; the
-English was checked against `vectorcraft@a12ab85c`. 85 carry over the wording of the `pt-br` catalog in
-[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by VectorCraft
-contributors. The other 54 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
-meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 139 are
-listed in `drafts/pt-br/vectorcraft.tsv`. One older row about Data Recovery now names the File Handling page as its label does.
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `connect end must be "start" or "end"` to `Dash Trail`. The
+English was checked against `vectorcraft@a12ab85c`, and for 5 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 80 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 5 more started from that wording and were reworded
+in review, AI-assisted. The other 54 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. 1 older row about Data Recovery now names the File
+Handling page as its label does. No native-speaker review of these rows is recorded. 139 are listed in
+`drafts/pt-br/vectorcraft.tsv`.
 
 ## PhotoCraft Info panel labels (2026-11-17)
 

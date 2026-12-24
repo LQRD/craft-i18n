@@ -872,6 +872,15 @@ Five AI-assisted draft refinements from official DesignCraft commit 4a5e9218db50
 
 Two AI-assisted refinements of existing Hebrew drafts, retaining the original contributor credit. Official DesignCraft 7c24d9ee3d40d0087d606b9fe04f8401c0561eda, crates/doc/src/attrs/para_attrs.rs:85–87 and 178–182, explicitly defines the outside gutter as the inset from the column edges and the overprint option as overprinting the gap colour, not the empty gap. The controls are in crates/ui-egui/src/dialogs/paragraph_forms.rs:169–172 and 840–848. No new keys or draft status changes. Independent native-speaker and live RTL review remain pending. No other product localization consulted or copied.
 
+## VectorCraft: Brazilian Portuguese rows, part 48 of 48 (2026-12-24)
+
+115 rows of `locales/pt-br/vectorcraft.tsv`, from `{target} is the file this document was r…` to `… {n} more
+lines`; the English was checked against `vectorcraft@a12ab85c`. 29 carry over the wording of the `pt-br` catalog
+in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by
+VectorCraft contributors. The other 86 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+115 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## DesignCraft: distinguish page transitions from page breaks
 
 Two AI-assisted refinements of migrated Hebrew values, retaining their original contributor credit. Official DesignCraft 7c24d9ee3d40d0087d606b9fe04f8401c0561eda, crates/engine/src/cmd/transitions.rs (page.transition and page.transitions) and crates/doc/src/page.rs (PageTransition and TransitionKind), define timed visual effects for interactive PDF, not page breaks. The two existing keys are now marked as drafts pending independent Hebrew review; no new catalog keys or other changes. No third-party product localization consulted or copied. Installed RTL review remains pending.

@@ -1,0 +1,140 @@
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+	Symbol Instances
+	Symbol Set Density
+	Symbol Type:
+@msg	Symbol.keyFor was given a value that is not a Symbol
+@msg	Symbol.prototype.{name} was called on a value that is not a Symbol
+liquify-kind	symbols
+@msg	symbols.add needs the source art
+	System Title Bar takes precedence over this option while it is on.
+	Tab Group
+@msg	Tab has hidden the toolbars: press Tab to show them
+@msg	table budget (the module defines {count} tables, the largest with {largest} elements; limit {MAX_TABLES} tables of {MAX_TABLE_ELEMENTS} elements)
+@msg	table must be true or false
+	Tamil
+digits	Tamil
+	Tangent Circle
+	Tangent Circle Tool
+	Tangent Circle…
+	Tangents
+	Tangents:
+	Tap a key to run its usual shortcut. Hold it past the delay to run the action assigned in Edit › Keyboard Shortcuts once. A Hold assignment takes priority over temporarily switching tools.
+	Tap a tool shortcut to choose the tool. Hold it to use the tool until release, then return to the previous tool. Timed Hold assignments in Edit › Keyboard Shortcuts take priority.
+	Tapered Hatching
+@msg	Targa depth {_1}: 16, 24 or 32 bits per pixel
+@msg	Targa encoding failed: the pixel buffer doesn't match the image size
+arrowhead	Target
+	Target appearance: not targeted, additional appearance or transparency
+	Target appearance: not targeted, basic appearance
+	Target appearance: targeted, additional appearance or transparency
+	Target appearance: targeted, basic appearance
+@msg	target text transform is collapsed or unrepresentable
+	Target {row}
+	Targets:
+	Tate-chu-yoko Settings
+	Tate-chu-yoko Settings can only change the document where it was opened.
+	Tate-chu-yoko Settings…
+	Taupe
+	Teardrop
+	Tech Circuit
+	Telugu
+digits	Telugu
+@msg	template too long
+	Terminal Nodes
+	Terracotta
+	Text and Path
+	Text files
+	Text Flow
+	Text Highlights
+@msg	text must be {characterSet?, platform?, removeLineReturns?, removeParagraphReturns?, replaceSpaces?}
+	Text Objects
+	Text Only
+@msg	Text options: {e}
+	Text past the frame will be left out
+@msg	text transform is collapsed or unrepresentable
+	Text Tweaker
+	Text Tweaker…
+@msg	text.replaceSpaces must be a whole number from 2 to 100
+@msg	text.{key} `{v}`: use "{_1}" or "{_2}"
+@msg	textAs is not a text choice
+@msg	textFont must be a TextFont
+@msg	TextFrames: path positions are not available yet
+@msg	textPath must be a PathItem
+@msg	texture too large
+@msg	textureImage: give {path} or {name, dataBase64} of an image file, or a texture as effect.list gives it
+	Textures
+@msg	that anchor can't slide: an end of an open path has nowhere to go
+	That history state is no longer available.
+@msg	that makes more than {MAX_PIECES} slices
+@msg	that makes too many bridges (at most 8000): lower the reach
+@msg	that makes too many pieces (at most 100000) or dash steps: simplify the dash pattern or make the dashes longer
+@msg	that object is not in the overlap
+@msg	that plug-in isn't disabled (see plugin.safeMode)
+@msg	the .pcraft document has no full-size image or preview, and its layers can't be combined: {reason}
+@msg	the .pcraft document's canvas of {w} × {h} pixels is empty
+@msg	the .pcraft document's full-size image is {_1} × {_2} pixels, not {w} × {h} as its canvas
+@msg	the .pcraft document's preview isn't a PNG image
+@msg	the .pcraft document's {what} isn't a PNG image
+@msg	the 3D dialog is gone
+@msg	The 3D object is too complex to export
+@msg	The 3D object's mesh is incomplete or holds a value that is not a number
+@msg	The 3D projection is not finite
+@msg	The 3D render is too large; showing the shaded faces instead
+@msg	The 3D render shows solid colors only; showing the shaded faces instead
+@msg	The 3D shadow is too complex; turn Shadows off or simplify the art
+@msg	the <filter> element needs an id, the filter's name
+@msg	the action already has 10,000 steps
+@msg	the action has no included steps
+@msg	The action library changed. Reopen Options to edit it.
+@msg	the action set file can't be read in full
+@msg	the action set file holds more than 1,000 actions
+@msg	the action set file is larger than 8 MiB
+@msg	the action set file needs a later version of VectorCraft
+@msg	the action set names are not a list
+@msg	the action set would be larger than 8 MiB
+@msg	the action sets changed; nothing was deleted
+@msg	the action stopped playing: its document is no longer active
+@msg	the action “{_1}” has no included steps
+	The active document changed while the Color Picker was open
+@msg	The active document changed while the Color Picker was open
+@msg	the active document changed while the question was open; nothing was deleted
+	The active document changed. Review the export selection and try again.
+@msg	the active fill or stroke has no color: give `color`
+@msg	the active fill or stroke is drawn through an opacity mask: give `color`
+@msg	the active fill or stroke is hidden: give `color`
+@msg	the active paint is not a gradient
+@msg	The add-on settings apply only to the drawing where the dialog opened.
+@msg	the Affinity document has no page with a size
+	The agent settings were changed while automation used this window, so they were put back: only the person at the keyboard can change them. Close Preferences and open it again to change them.
+	The angle of the axes that arrow keys move along and that Shift holds drawing and moving to.
+@msg	the argument list is not an object
+@msg	the array buffer is too large
+@msg	the array's length is read-only
+@msg	the art behind the selection is not one color where it is read, and the color blends with it: give `against`
+@msg	The art is too large to copy as a picture: other apps get no PNG of it
+@msg	the art of a graph design in a graph series is drawn again from the design: edit the design to change it
+@msg	The artboard no longer exists.
+@msg	the artboard was not made
+	The artboards being renamed could not be found.
+@msg	the artboards don't fit on the canvas: fewer artboards, less spacing or a smaller size
+@msg	the artwork is too large for EPS: what follows 256 MB of PostScript was left out
+	The background is read at the center of the selection.
+@msg	the banner has no width or height
+@msg	the bitmap's inks couldn't be stored
+@msg	the bitmap's pixels don't match its size
+@msg	the bitmap's transparency doesn't match its size
+	The bounding box and the Transform panel measure point type by the ink of its glyphs instead of its em box.
+@msg	the bridged circles are too complex to unite
+@msg	the buffer's length must be a multiple of {size}
+@msg	the built version is empty
+@msg	the built version was already selected
+@msg	the byte offset is past the end of the buffer
+@msg	the byte offset of a {_1} must be a multiple of {size}
+	The canvas is drawn in sRGB.
+@msg	the character at byte {start} is not drawn: it falls before its path's start
+@msg	the character's size can't be measured
+@msg	the characters of threaded type can't be changed
+@msg	the characters of type with ruby can't be changed
+@msg	the circle is too small to draw at these coordinates
+@msg	the circle that matches the path there would reach past the canvas
+@msg	the circles are too far apart for this gap

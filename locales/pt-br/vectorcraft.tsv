@@ -5119,6 +5119,7 @@ file-filter	Swatch libraries	Bibliotecas de amostras
 	Switch workspace	Trocar espaço de trabalho
 	Switch x/y	Alternar x/y
 	Symbol Instance	Instância de símbolo
+	Symbol Instances	Instâncias de símbolo
 	Symbol Libraries	Bibliotecas de símbolos
 	Symbol Libraries (on the roadmap)	Bibliotecas de símbolos (no roadmap)
 	Symbol Libraries Menu	Menu de bibliotecas de símbolos
@@ -5129,6 +5130,7 @@ file-filter	Swatch libraries	Bibliotecas de amostras
 	Symbol Screener Tool	Ferramenta Peneira de símbolos
 	Symbol Scruncher	Amontoar símbolos
 	Symbol Scruncher Tool	Ferramenta Amontoar símbolos
+	Symbol Set Density	Densidade do conjunto de símbolos
 	Symbol Set Density:	Densidade do conjunto de símbolos:
 	Symbol Shifter	Deslocador de símbolos
 	Symbol Shifter Tool	Ferramenta Deslocador de símbolos
@@ -5144,14 +5146,24 @@ file-filter	Swatch libraries	Bibliotecas de amostras
 	Symbol Stainer Tool	Ferramenta Mancha de símbolos
 	Symbol Styler	Estilizador de símbolos
 	Symbol Styler Tool	Ferramenta Estilizador de símbolos
+	Symbol Type:	Tipo de símbolo:
+@msg	Symbol.keyFor was given a value that is not a Symbol	Symbol.keyFor recebeu um valor que não é um Symbol
+@msg	Symbol.prototype.{name} was called on a value that is not a Symbol	Symbol.prototype.{name} foi chamado em um valor que não é um Symbol
 	Symbolism Tool	Ferramenta Simbolismo
 	Symbolism Tools Options	Opções das ferramentas de simbolismo
+liquify-kind	symbols	símbolos
+@msg	symbols.add needs the source art	symbols.add precisa da arte de origem
 	Syntax newer than ES3	Sintaxe mais recente que ES3
 	System Layout	Layout do sistema
 	System Title Bar	Barra de título do sistema
+	System Title Bar takes precedence over this option while it is on.	Enquanto estiver ativada, Barra de título do sistema tem prioridade sobre esta opção.
 @msg	t, dx and dy must be finite	t, dx e dy devem ser finitos
 	Tab	Parada de tabulação
+	Tab Group	Grupo de guias
+@msg	Tab has hidden the toolbars: press Tab to show them	Tab ocultou as barras de ferramentas: pressione Tab para mostrá-las
 	Tab Stops	Paradas de tabulação
+@msg	table budget (the module defines {count} tables, the largest with {largest} elements; limit {MAX_TABLES} tables of {MAX_TABLE_ELEMENTS} elements)	orçamento de tabelas (o módulo define {count} tabelas, a maior com {largest} elementos; limite {MAX_TABLES} tabelas de {MAX_TABLE_ELEMENTS} elementos)
+@msg	table must be true or false	table deve ser true ou false
 	Tablet 1024×1366	Tablet 1024×1366
 	Tablet 1024×768	Tablet 1024×768
 	Tablet 768×1024	Tablet 768×1024
@@ -5162,64 +5174,191 @@ file-filter	Swatch libraries	Bibliotecas de amostras
 	Tabular Oldstyle	Antigo tabular
 	Tag	Etiqueta
 	Tag (open)	Etiqueta (aberta)
+	Tamil	Tâmil
+digits	Tamil	Tâmil
 swatch	Tan	Canela
+	Tangent Circle	Círculo tangente
+	Tangent Circle Tool	Ferramenta Círculo tangente
+	Tangent Circle…	Círculo tangente…
+	Tangents	Tangentes
+	Tangents:	Tangentes:
 	Tap	Toque rápido
+	Tap a key to run its usual shortcut. Hold it past the delay to run the action assigned in Edit › Keyboard Shortcuts once. A Hold assignment takes priority over temporarily switching tools.	Toque em uma tecla para executar seu atalho normal. Mantenha-a pressionada além do atraso para executar uma vez a ação atribuída em Editar › Atalhos de teclado. Uma atribuição de Manter pressionado tem prioridade sobre a troca temporária de ferramentas.
+	Tap a tool shortcut to choose the tool. Hold it to use the tool until release, then return to the previous tool. Timed Hold assignments in Edit › Keyboard Shortcuts take priority.	Toque no atalho de uma ferramenta para escolhê-la. Mantenha-o pressionado para usar a ferramenta até soltar e então voltar à ferramenta anterior. Atribuições temporizadas de Manter pressionado em Editar › Atalhos de teclado têm prioridade.
+	Tapered Hatching	Hachuras afiladas
 	Tapered Ink	Nanquim afilado
+@msg	Targa depth {_1}: 16, 24 or 32 bits per pixel	Profundidade Targa {_1}: 16, 24 ou 32 bits por pixel
+@msg	Targa encoding failed: the pixel buffer doesn't match the image size	Falha na codificação Targa: o buffer de pixels não corresponde ao tamanho da imagem
 @msg	Targa files are RGB: colorModel rgb	arquivos Targa são RGB: colorModel rgb
+arrowhead	Target	Alvo
+	Target appearance: not targeted, additional appearance or transparency	Aparência do alvo: não marcado como alvo, com aparência adicional ou transparência
+	Target appearance: not targeted, basic appearance	Aparência do alvo: não marcado como alvo, com aparência básica
+	Target appearance: targeted, additional appearance or transparency	Aparência do alvo: marcado como alvo, com aparência adicional ou transparência
+	Target appearance: targeted, basic appearance	Aparência do alvo: marcado como alvo, com aparência básica
 	Target Contents	Conteúdo do alvo
+@msg	target text transform is collapsed or unrepresentable	a transformação do texto de destino é degenerada ou não pode ser representada
+	Target {row}	Definir {row} como alvo
+	Targets:	Alvos:
 	Tate-chu-yoko	Tate-chu-yoko
 	Tate-chu-yoko Left/Right	Tate-chu-yoko esquerda/direita
+	Tate-chu-yoko Settings	Configurações de Tate-chu-yoko
+	Tate-chu-yoko Settings can only change the document where it was opened.	Configurações de Tate-chu-yoko só pode alterar o documento em que foi aberta.
+	Tate-chu-yoko Settings…	Configurações de Tate-chu-yoko…
 	Tate-chu-yoko Up/Down	Tate-chu-yoko para cima/para baixo
+	Taupe	Marrom-acinzentado
 swatch	Teal	Verde-azulado
 	Teal and Gold	Verde-azulado e ouro
 	Teal Glow	Brilho verde-azulado
 	Teal to Azure	Verde-azulado a azul-celeste
+	Teardrop	Lágrima
+	Tech Circuit	Circuitos tecnológicos
 	Technical Drawing	Desenho técnico
+	Telugu	Télugo
+digits	Telugu	Télugo
 	Temperature/Tint	Temperatura/tom
 	Temperature/Tint…	Temperatura/tom…
 	Template	Modelo
 	Template literal not closed	Literal de modelo não fechado
+@msg	template too long	modelo longo demais
 file-filter	Templates	Modelos
 	Templates Folder	Pasta de modelos
 	Templates…	Modelos…
+	Terminal Nodes	Nós terminais
+	Terracotta	Terracota
 	Tetrad	Tétrade
 	Tetrad 2	Tétrade 2
 	Tetrad 3	Tétrade 3
 	Tetrad Coral	Coral em tétrade
 	Tetrad Teal	Verde-azulado em tétrade
+	Text and Path	Texto e caminho
 	Text Displayed in Cell	Texto exibido na célula
 	Text Displayed in Cell:	Texto exibido na célula:
 	Text Export Options	Opções de exportação de texto
+	Text files	Arquivos de texto
 	Text Fill & Stroke Color	Cor de preenchimento e traçado do texto
 	Text Fill Color	Cor de preenchimento do texto
+	Text Flow	Fluxo do texto
+	Text Highlights	Realces de texto
 	Text Import Options	Opções de importação de texto
+@msg	text must be {characterSet?, platform?, removeLineReturns?, removeParagraphReturns?, replaceSpaces?}	text deve ser {characterSet?, platform?, removeLineReturns?, removeParagraphReturns?, replaceSpaces?}
+	Text Objects	Objetos de texto
+	Text Only	Somente texto
+@msg	Text options: {e}	Opções de texto: {e}
 	Text Orientation	Orientação do texto
+	Text past the frame will be left out	O texto que ultrapassar o quadro ficará de fora
 	Text Stroke Color	Cor do traçado do texto
+@msg	text transform is collapsed or unrepresentable	a transformação do texto é degenerada ou não pode ser representada
+	Text Tweaker	Ajustador de texto
+	Text Tweaker…	Ajustador de texto…
 	Text Wrap	Quebra de texto
 	Text Wrap Options	Opções de quebra de texto
 	Text Wrap Options…	Opções de quebra de texto…
 @msg	Text Wrap: select a wrap object	Quebra de texto: selecione um objeto de quebra
+@msg	text.replaceSpaces must be a whole number from 2 to 100	text.replaceSpaces deve ser um número inteiro de 2 a 100
+@msg	text.{key} `{v}`: use "{_1}" or "{_2}"	text.{key} `{v}`: use "{_1}" ou "{_2}"
+@msg	textAs is not a text choice	textAs não é uma opção de texto
+@msg	textFont must be a TextFont	textFont deve ser um TextFont
+@msg	TextFrames: path positions are not available yet	TextFrames: as posições de caminho ainda não estão disponíveis
+@msg	textPath must be a PathItem	textPath deve ser um PathItem
 	Texture Coverage	Cobertura da textura
 	Texture Image	Imagem da textura
+@msg	texture too large	textura grande demais
+@msg	textureImage: give {path} or {name, dataBase64} of an image file, or a texture as effect.list gives it	textureImage: informe {path} ou {name, dataBase64} de um arquivo de imagem, ou uma textura como effect.list a fornece
+	Textures	Texturas
 	Texturizer	Texturizador
 	Texturizer…	Texturizador…
 	Thai	Tailandês
+@msg	that anchor can't slide: an end of an open path has nowhere to go	esse ponto de ancoragem não pode deslizar: a extremidade de um caminho aberto não tem para onde ir
 @msg	that document is no longer open	esse documento não está mais aberto
+	That history state is no longer available.	Esse estado do histórico não está mais disponível.
+@msg	that makes more than {MAX_PIECES} slices	isso gera mais de {MAX_PIECES} fatias
+@msg	that makes too many bridges (at most 8000): lower the reach	isso cria pontes demais (no máximo 8000): diminua o alcance
+@msg	that makes too many pieces (at most 100000) or dash steps: simplify the dash pattern or make the dashes longer	isso gera peças demais (no máximo 100000) ou etapas de tracejado demais: simplifique o padrão de tracejado ou aumente os traços
+@msg	that object is not in the overlap	esse objeto não está na sobreposição
+@msg	that plug-in isn't disabled (see plugin.safeMode)	esse plug-in não está desativado (veja plugin.safeMode)
+@msg	the .pcraft document has no full-size image or preview, and its layers can't be combined: {reason}	o documento .pcraft não tem imagem nem visualização em tamanho real, e suas camadas não podem ser combinadas: {reason}
+@msg	the .pcraft document's canvas of {w} × {h} pixels is empty	a tela de {w} × {h} pixels do documento .pcraft está vazia
+@msg	the .pcraft document's full-size image is {_1} × {_2} pixels, not {w} × {h} as its canvas	a imagem em tamanho real do documento .pcraft tem {_1} × {_2} pixels, e não {w} × {h} como sua tela
+@msg	the .pcraft document's preview isn't a PNG image	a visualização do documento .pcraft não é uma imagem PNG
+@msg	the .pcraft document's {what} isn't a PNG image	{what} do documento .pcraft não é uma imagem PNG
+@msg	the 3D dialog is gone	a caixa de diálogo 3D não existe mais
+@msg	The 3D object is too complex to export	O objeto 3D é complexo demais para ser exportado
+@msg	The 3D object's mesh is incomplete or holds a value that is not a number	A malha do objeto 3D está incompleta ou contém um valor que não é um número
+@msg	The 3D projection is not finite	A projeção 3D não é finita
+@msg	The 3D render is too large; showing the shaded faces instead	A renderização 3D é grande demais; mostrando as faces sombreadas
+@msg	The 3D render shows solid colors only; showing the shaded faces instead	A renderização 3D mostra apenas cores sólidas; mostrando as faces sombreadas
+@msg	The 3D shadow is too complex; turn Shadows off or simplify the art	A sombra 3D é complexa demais; desative Sombras ou simplifique a arte
 @msg	The 3D surface is too complex; simplify the shape	A superfície 3D é complexa demais; simplifique a forma
+@msg	the <filter> element needs an id, the filter's name	o elemento <filter> precisa de um id, o nome do filtro
+@msg	the action already has 10,000 steps	a ação já tem 10.000 etapas
+@msg	the action has no included steps	a ação não tem etapas incluídas
 @msg	the action has no steps	a ação não tem etapas
+@msg	The action library changed. Reopen Options to edit it.	A biblioteca de ações mudou. Reabra Opções para editá-la.
+@msg	the action set file can't be read in full	o arquivo de conjunto de ações não pode ser lido por inteiro
+@msg	the action set file holds more than 1,000 actions	o arquivo de conjunto de ações contém mais de 1.000 ações
+@msg	the action set file is larger than 8 MiB	o arquivo de conjunto de ações tem mais de 8 MiB
+@msg	the action set file needs a later version of VectorCraft	o arquivo de conjunto de ações requer uma versão mais recente do VectorCraft
+@msg	the action set names are not a list	os nomes dos conjuntos de ações não são uma lista
+@msg	the action set would be larger than 8 MiB	o conjunto de ações ficaria maior que 8 MiB
+@msg	the action sets changed; nothing was deleted	os conjuntos de ações mudaram; nada foi excluído
+@msg	the action stopped playing: its document is no longer active	a ação parou: o documento dela não está mais ativo
+@msg	the action “{_1}” has no included steps	a ação “{_1}” não tem etapas incluídas
+	The active document changed while the Color Picker was open	O documento ativo mudou enquanto o Seletor de cores estava aberto
+@msg	The active document changed while the Color Picker was open	O documento ativo mudou enquanto o Seletor de cores estava aberto
+@msg	the active document changed while the question was open; nothing was deleted	o documento ativo mudou enquanto a pergunta estava aberta; nada foi excluído
 	The active document changed while the screen color sampler was open	O documento ativo mudou enquanto o coletor de cores da tela estava aberto
+	The active document changed. Review the export selection and try again.	O documento ativo mudou. Revise a seleção de exportação e tente novamente.
+@msg	the active fill or stroke has no color: give `color`	o preenchimento ou traçado ativo não tem cor: informe `color`
+@msg	the active fill or stroke is drawn through an opacity mask: give `color`	o preenchimento ou traçado ativo é desenhado através de uma máscara de opacidade: informe `color`
+@msg	the active fill or stroke is hidden: give `color`	o preenchimento ou traçado ativo está oculto: informe `color`
+@msg	the active paint is not a gradient	a pintura ativa não é um gradiente
+@msg	The add-on settings apply only to the drawing where the dialog opened.	As configurações do complemento aplicam-se apenas ao desenho em que a caixa de diálogo foi aberta.
+@msg	the Affinity document has no page with a size	o documento do Affinity não tem nenhuma página com tamanho
+	The agent settings were changed while automation used this window, so they were put back: only the person at the keyboard can change them. Close Preferences and open it again to change them.	As configurações de agentes foram alteradas enquanto a automação usava esta janela, por isso foram restauradas: somente a pessoa ao teclado pode alterá-las. Feche Preferências e abra novamente para alterá-las.
+	The angle of the axes that arrow keys move along and that Shift holds drawing and moving to.	O ângulo dos eixos ao longo dos quais as teclas de seta movem e aos quais o Shift restringe o desenho e o movimento.
+@msg	the argument list is not an object	a lista de argumentos não é um objeto
+@msg	the array buffer is too large	o buffer de matriz é grande demais
+@msg	the array's length is read-only	o comprimento do array é somente leitura
+@msg	the art behind the selection is not one color where it is read, and the color blends with it: give `against`	a arte atrás da seleção não tem uma única cor onde é lida, e a cor se mescla com ela: informe `against`
 @msg	the art could not be sampled	não foi possível amostrar a arte
 @msg	the art has no bounds	a arte não tem limites
+@msg	The art is too large to copy as a picture: other apps get no PNG of it	A arte é grande demais para ser copiada como imagem: outros aplicativos não recebem um PNG dela
 @msg	the art is too light for any dots	a arte é clara demais para gerar pontos
 	The art keeps its own colors.	A arte mantém suas próprias cores.
+@msg	the art of a graph design in a graph series is drawn again from the design: edit the design to change it	a arte de um projeto de gráfico em uma série do gráfico é desenhada de novo a partir do projeto: edite o projeto para alterá-la
 @msg	the art on them differs from the page's in {_1}% of it	a arte nelas difere da página em {_1}% do conteúdo
 @msg	the art on them differs from the page's in {_1}% of it: they come from its editing data all the same	a arte nelas difere da página em {_1}% do conteúdo: mesmo assim elas vêm dos seus dados de edição
 @msg	the artboard is locked	a prancheta está bloqueada
+@msg	The artboard no longer exists.	A prancheta não existe mais.
 @msg	the artboard to fit must be a positive size up to {_1} pt	a prancheta a ajustar deve ter um tamanho positivo de até {_1} pt
+@msg	the artboard was not made	a prancheta não foi criada
+	The artboards being renamed could not be found.	Não foi possível encontrar as pranchetas que estavam sendo renomeadas.
+@msg	the artboards don't fit on the canvas: fewer artboards, less spacing or a smaller size	as pranchetas não cabem na tela: use menos pranchetas, menos espaçamento ou um tamanho menor
+@msg	the artwork is too large for EPS: what follows 256 MB of PostScript was left out	a arte é grande demais para EPS: o que vem depois de 256 MB de PostScript foi omitido
+	The background is read at the center of the selection.	O fundo é lido no centro da seleção.
 @msg	the background worker stopped	o processo em segundo plano parou
+@msg	the banner has no width or height	o banner não tem largura ou altura
+@msg	the bitmap's inks couldn't be stored	não foi possível armazenar as tintas do bitmap
+@msg	the bitmap's pixels don't match its size	os pixels do bitmap não correspondem ao seu tamanho
+@msg	the bitmap's transparency doesn't match its size	a transparência do bitmap não corresponde ao seu tamanho
 @msg	the blend has no spine	a mesclagem não tem coluna
+	The bounding box and the Transform panel measure point type by the ink of its glyphs instead of its em box.	A caixa delimitadora e o painel Transformar medem o texto de ponto pela tinta dos seus glifos em vez da sua caixa em.
 	The bounds of the visible art.	Os limites da arte visível.
+@msg	the bridged circles are too complex to unite	os círculos unidos são complexos demais para combinar
+@msg	the buffer's length must be a multiple of {size}	o comprimento do buffer deve ser um múltiplo de {size}
+@msg	the built version is empty	a versão compilada está vazia
+@msg	the built version was already selected	a versão compilada já foi selecionada
+@msg	the byte offset is past the end of the buffer	o deslocamento em bytes passa do fim do buffer
+@msg	the byte offset of a {_1} must be a multiple of {size}	o deslocamento em bytes de um {_1} deve ser um múltiplo de {size}
+	The canvas is drawn in sRGB.	A tela é desenhada em sRGB.
 	The cell shows the type object's text as HTML.	A célula mostra o texto do objeto de tipo como HTML.
+@msg	the character at byte {start} is not drawn: it falls before its path's start	o caractere no byte {start} não é desenhado: ele fica antes do início do seu caminho
+@msg	the character's size can't be measured	não é possível medir o tamanho do caractere
+@msg	the characters of threaded type can't be changed	os caracteres de texto encadeado não podem ser alterados
+@msg	the characters of type with ruby can't be changed	os caracteres de texto com ruby não podem ser alterados
+@msg	the circle is too small to draw at these coordinates	o círculo é pequeno demais para ser desenhado nestas coordenadas
+@msg	the circle that matches the path there would reach past the canvas	o círculo que corresponde ao caminho nesse ponto ultrapassaria a tela
+@msg	the circles are too far apart for this gap	os círculos estão muito afastados para esta distância
 	The color of guides that are not selected; an artboard with a Guide Label draws its own guides in the label's color instead.	A cor das guias não selecionadas; uma prancheta com Rótulo das guias desenha as próprias guias na cor do rótulo.
 	The color of the canvas around the artboards; Match User Interface Brightness takes it from Brightness. Outline view always shows it white.	A cor da tela ao redor das pranchetas; Corresponder ao brilho da interface do usuário a obtém do Brilho. A exibição Contorno sempre a mostra branca.
 @msg	the Color Picker is not open	o Seletor de cores não está aberto

@@ -255,10 +255,13 @@ two PRs set the same row, the later PR head wins.
 
 ## EffectCraft: Brazilian Portuguese rows, part 3 of 5 (2026-12-24)
 
-118 rows of `locales/pt-br/effectcraft.tsv`, from `Linear Wipe` to `Project color depth: click to cycle 8/16…`;
-the English was checked against `effectcraft@dfa38e92`. 33 carry over the wording of the app's Portuguese tables
-(`crates/ui-egui/src/i18n.rs` and `i18n/ui.rs`) by EffectCraft contributors at `effectcraft@dfa38e92`. The other
-85 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
+118 rows of `locales/pt-br/effectcraft.tsv`, from `Linear Wipe` to
+`Project color depth: click to cycle 8/16/32 bpc, Alt-click for Project Settings`. The English was checked
+against `effectcraft@dfa38e92`. 26 keep the wording of the app's Portuguese tables (`crates/ui-egui/src/i18n.rs`
+and `i18n/ui.rs`) at `effectcraft@dfa38e9280a9ca421931f1f651d6f3b1c2763ef2`, under MIT OR Apache-2.0, by
+EffectCraft contributors. AI assistance for these rows is not stated there, and their credits stay in that
+file's history. 7 more started from that wording and were reworded in review, AI-assisted. The other 85 were
+translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
 (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 118 are listed in
 `drafts/pt-br/effectcraft.tsv`.
 

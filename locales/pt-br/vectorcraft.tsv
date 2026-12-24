@@ -2464,18 +2464,43 @@ swatch	Indigo	Índigo
 	Internet Standard RGB (sRGB)	RGB padrão da internet (sRGB)
 	Interpolate Control Points When Moving Anchors	Interpolar alças de direção ao mover pontos de ancoragem
 	Intertwine	Entrelaçar
+@msg	invalid color	cor inválida
+@msg	invalid colour {c}	cor inválida {c}
+@msg	invalid delta	delta inválido
 @msg	Invalid dimension distance	Distância de cota inválida
 @msg	Invalid dimension font name	Nome de fonte de cota inválido
+@msg	Invalid dimension offset	Deslocamento de cota inválido
 @msg	Invalid drawing scale	Escala de desenho inválida
+@msg	invalid group	grupo inválido
+@msg	invalid ICC profile: {0}	perfil ICC inválido: {0}
+@msg	invalid id {_1}: use 1-64 characters from A-Z a-z 0-9 . _ -	ID inválido {_1}: use 1-64 caracteres de A-Z a-z 0-9 . _ -
 @msg	invalid image data for `{0}`	dados de imagem inválidos para `{0}`
+@msg	Invalid measured point	Ponto medido inválido
 @msg	invalid native panel set	conjunto de painéis nativos inválido
 @msg	invalid object id {value}: expected a non-negative integer	ID de objeto inválido {value}: esperava-se um número inteiro não negativo
+@msg	invalid object id {v}: expected a non-negative integer	id de objeto inválido {v}: esperado um inteiro não negativo
+	Invalid panel layout; restored the default dock	Layout de painéis inválido; o dock padrão foi restaurado
 @msg	Invalid panel layout; restored the default dock	Layout de painéis inválido; o dock padrão foi restaurado
+@msg	invalid parameter name {k}	nome de parâmetro inválido {k}
 @msg	invalid parameters for `{cmd}`: {msg}	parâmetros inválidos para `{cmd}`: {msg}
+@msg	invalid pattern tile choice	escolha inválida de ladrilho de padrão
 @msg	invalid PDF setting: {0}	configuração de PDF inválida: {0}
+@msg	Invalid point	Ponto inválido
+@msg	invalid point	ponto inválido
 @msg	Invalid real scale	Escala real inválida
+@msg	invalid regular expression flag '{_1}'	sinalizador de expressão regular inválido '{_1}'
+@msg	invalid regular expression: {m}	expressão regular inválida: {m}
 @msg	invalid restored panel group	grupo de painéis restaurado inválido
+@msg	invalid scale {scale}	escala inválida {scale}
+@msg	invalid size	tamanho inválido
 @msg	invalid stroke widths	larguras de traçado inválidas
+@msg	invalid t	t inválido
+@msg	invalid time value	valor de tempo inválido
+@msg	invalid tolerance	tolerância inválida
+	Invalid VectorCraft workspace file	Arquivo de espaço de trabalho do VectorCraft inválido
+	Invalid VectorCraft workspace layout	Layout de espaço de trabalho do VectorCraft inválido
+@msg	InvalidPerspectiveGridType has no presets	InvalidPerspectiveGridType não tem predefinições
+	Inventory Icons	Ícones de inventário
 	Inverse	Inverso
 	Invert Colors	Inverter cores
 	Invert Mask	Inverter máscara
@@ -2484,29 +2509,61 @@ swatch	Indigo	Índigo
 	Invisible Geometry	Geometria invisível
 	Invoke Distance Guides	Invocar guias de distância
 	Iris Sheen	Brilho íris
+@msg	is a color picker's answer, whose `value` must be a color or null	é a resposta de um seletor de cores, cujo `value` deve ser uma cor ou null
+@msg	is a confirm's answer, whose `value` must be true or false	é a resposta de um confirm, cujo `value` deve ser true ou false
+@msg	is a prompt's answer, whose `value` must be a string or null	é a resposta de um prompt, cujo `value` deve ser uma string ou null
+@msg	is a window's answer, whose `value` must be a list of steps	é a resposta de uma janela, cujo `value` deve ser uma lista de etapas
+@msg	is an alert's answer, whose `value` must be "ok"	é a resposta de um alert, cujo `value` deve ser "ok"
+@msg	is listed twice	aparece duas vezes
+@msg	is longer than 16 KiB	tem mais de 16 KiB
 @msg	is not an image VectorCraft reads	não é uma imagem que o VectorCraft lê
 	Isolate Blending	Isolar mesclagem
 	Isolate Group	Isolar grupo
 	Isolate Selected Group	Isolar grupo selecionado
 	Isolate Selected Object	Isolar objeto selecionado
 	Isolate Selected Path	Isolar caminho selecionado
+	Isolation mode	Modo de isolamento
+	Isolation path	Caminho de isolamento
 	Isometric Bottom	Isométrico inferior
 	Isometric Left	Isométrico esquerdo
 	Isometric Right	Isométrico direito
 	Isometric Top	Isométrico superior
+	Issues	Problemas
+	Issues fixed: {count}	Problemas corrigidos: {count}
+@msg	it changed or went away while it loaded	mudou ou desapareceu durante o carregamento
 @msg	it decompresses to more than {_1} MB	eles se expandem para mais de {_1} MB
+@msg	it didn't install	não foi instalado
+@msg	it draws its image through a clipping path	desenha a imagem através de um caminho de recorte
+@msg	it draws no image	não desenha nenhuma imagem
+@msg	it ends inside a group or compound path	termina dentro de um grupo ou caminho composto
 @msg	it ends inside a layer	termina dentro de uma camada
+@msg	it ends inside a multi-layer mask	termina dentro de uma máscara de várias camadas
 @msg	it has art outside its layers	tem arte fora de suas camadas
 @msg	it has more than one artboard	tem mais de uma prancheta
 @msg	it has more than {MAX_NODES} objects	tem mais de {MAX_NODES} objetos
 @msg	it has no layers	não tem camadas
 @msg	it has no page	não tem página
+@msg	it has only a getter	ela tem apenas um getter
 @msg	it has too many text objects	tem objetos de texto demais
 @msg	it has too many values in a row	tem valores demais em sequência
 @msg	it has too much text	tem texto demais
 @msg	it has {_1}, which VectorCraft doesn't read from it yet	tem {_1}, que o VectorCraft ainda não lê desse arquivo
+@msg	it is larger than {MAX_DICTIONARY_FILE_BYTES} bytes	tem mais de {MAX_DICTIONARY_FILE_BYTES} bytes
+@msg	it is read-only	ela é somente leitura
+@msg	it isn't a file	não é um arquivo
+	It may take minutes, so it runs in the background, where you can cancel it.	Pode levar minutos, então é executado em segundo plano, onde você pode cancelá-lo.
+@msg	it names {_1} plates, and at most {MAX_PLATES} are read	indica {_1} placas, e no máximo {MAX_PLATES} são lidas
 @msg	it uses `{at}`, which VectorCraft's PostScript reader doesn't know	usa `{at}`, que o leitor de PostScript do VectorCraft não conhece
 @msg	it uses `{at}`, which VectorCraft's PostScript reader doesn't know, in {procs}	usa `{at}`, que o leitor de PostScript do VectorCraft não conhece, em {procs}
+	Items that open a dialog, and File, Window and Help menu items, are not listed.	Itens que abrem uma caixa de diálogo e itens dos menus Arquivo, Janela e Ajuda não são listados.
+@msg	items: give a list's items as an array	items: informe os itens de uma lista como uma matriz
+@msg	itemToExport must be an ExportForScreensItemToExport object	itemToExport deve ser um objeto ExportForScreensItemToExport
+@msg	its 3D effect builds no solid	seu efeito 3D não constrói nenhum sólido
+@msg	its art is not one open path	a arte dele não é um único caminho aberto
+@msg	its art is too long or too detailed for a head	a arte é longa ou detalhada demais para uma ponta de seta
+@msg	its art paints nothing	a arte não pinta nada
+@msg	its artboards all lie beyond the canvas (more than {_1} pt from the origin)	todas as pranchetas ficam além da tela (a mais de {_1} pt da origem)
+@msg	its clipping masks are nested too deeply	as máscaras de recorte estão aninhadas em níveis demais
 @msg	its editing data doesn't say where its art is	seus dados de edição não indicam onde está a arte
 @msg	its editing data doesn't say where its artboard is	seus dados de edição não indicam onde fica a prancheta
 @msg	its editing data has no layers	seus dados de edição não têm camadas
@@ -2514,87 +2571,169 @@ swatch	Indigo	Índigo
 @msg	its editing data is for a different page	seus dados de edição são de outra página
 @msg	its editing data is for a {w} × {h} pt page, not the file's {pw} × {ph} pt page	seus dados de edição são de uma página de {w} × {h} pt, não da página de {pw} × {ph} pt do arquivo
 @msg	its editing data is for a {w} × {h} pt page, the file's {pw} × {ph} pt page at {scale}	seus dados de edição são de uma página de {w} × {h} pt, a página de {pw} × {ph} pt do arquivo na escala {scale}
+@msg	its ends are not apart both across and down	as extremidades dele não estão separadas tanto na horizontal quanto na vertical
 	Its graphics, colors and text styles are deleted from this machine.	Seus gráficos, cores e estilos de texto são excluídos deste computador.
+@msg	its image is too large to read	a imagem é grande demais para ler
 @msg	its layers use {_1}, which aren't read yet	suas camadas usam {_1}, que ainda não são lidos
+@msg	its localized names take more than {_1} KB	seus nomes localizados ocupam mais de {_1} KB
+@msg	its metadata has no description	os metadados não têm descrição
+@msg	its metadata has no direct length	os metadados não têm comprimento direto
+@msg	its objects are nested too deep ({e})	seus objetos estão aninhados profundamente demais ({e})
 @msg	its objects are nested too deeply	seus objetos estão aninhados com profundidade excessiva
 @msg	its page has text, and its layers have no text objects to put it in	sua página tem texto, e suas camadas não têm objetos de texto para recebê-lo
+@msg	its path has no length	o caminho não tem comprimento
+@msg	its path has too many anchors for a bevel	o caminho tem pontos de ancoragem demais para um chanfro
+@msg	its path is too detailed for a bevel	o caminho é detalhado demais para um chanfro
+@msg	its plates are too large: more than {MAX_SAMPLES} pixels together	as placas são grandes demais: mais de {MAX_SAMPLES} pixels no total
+@msg	its plates are too large: {_1} plates of {w} × {h} pixels	as placas são grandes demais: {_1} placas de {w} × {h} pixels
+@msg	its plates can't be kept together	as placas não podem ser mantidas juntas
 @msg	its preview was placed instead, at screen resolution	a visualização foi inserida no lugar, em resolução de tela
 @msg	its section ending with `%{end}` doesn't end	sua seção que termina com `%{end}` não termina
+@msg	its shapes could not be combined into one	as formas não puderam ser combinadas em uma só
+@msg	its tag table lists the `{_1}` tag more than once	sua tabela de tags lista a tag `{_1}` mais de uma vez
 @msg	its type is to come in as outlines, which only its page has	seu texto deve entrar como contornos, que somente sua página possui
 @msg	its Windows metafile preview was opened instead, which may simplify the art	a visualização em metarquivo do Windows foi aberta no lugar, o que pode simplificar a arte
 @msg	its zlib compression is damaged	sua compactação zlib está danificada
 @msg	its Zstandard compression is damaged	sua compactação Zstandard está danificada
+	Ivory	Marfim
+font-script	Japanese	Japonês
 mark-style	Japanese	Japonesas
+	Japanese Double Postcard	Cartão-postal japonês duplo
+	Japanese Envelope #3	Envelope japonês nº 3
+	Japanese Envelope #4	Envelope japonês nº 4
+	Japanese Postcard	Cartão-postal japonês
 	JavaScript Files	Arquivos JavaScript
+@msg	JavaScript Files has no field `{field}`	Arquivos JavaScript não tem o campo `{field}`
 	JavaScript:	JavaScript:
+@msg	job {job} has no results to insert: it was canceled	o trabalho {job} não tem resultados para inserir: ele foi cancelado
+@msg	job {job} no longer applies: its document, image or image placement changed, so generate again	o trabalho {job} não se aplica mais: o documento, a imagem ou o posicionamento da imagem mudou, portanto gere novamente
 @msg	join needs open paths	unir exige caminhos abertos
 	Join Our Discord	Junte-se ao nosso Discord
 	Join Point Text	Unir texto de ponto
 	Join the ArtCraft community on Discord (discord.gg/artcraft)	Junte-se à comunidade do ArtCraft no Discord (discord.gg/artcraft)
 	Join the lines of each paragraph	Junte as linhas de cada parágrafo
+	Join to Open Path Ends	Unir às pontas do caminho aberto
 	Join Tool	Ferramenta Unir
+@msg	join two different paths	una dois caminhos diferentes
+@msg	Join: a subpath went missing	Unir: um subcaminho deixou de existir
 	Joins	Junções
 	Joins:	Junções:
+@msg	JPEG colour profile: {e}	Perfil de cor JPEG: {e}
+@msg	JPEG encoding failed: pixel buffer doesn't match the image size	Falha na codificação JPEG: o buffer de pixels não corresponde ao tamanho da imagem
+@msg	JPEG encoding failed: {e}	Falha na codificação JPEG: {e}
+@msg	JSON.parse: {why} (at offset {at})	JSON.parse: {why} (no deslocamento {at})
+@msg	JSON.stringify cannot write a structure that contains itself	JSON.stringify não pode gravar uma estrutura que contém a si mesma
+@msg	jump to {pc}, past the end	salto para {pc}, além do fim
+@msg	justification must be a Justification value	justification deve ser um valor de Justification
 	Justification…	Justificação…
 	Justify all lines	Justificar todas as linhas
+@msg	justify must be auto|left|center|right|justifyAll	justify deve ser auto|left|center|right|justifyAll
 	Justify Vertically	Justificar verticalmente
 	Justify with last line aligned center	Justificar com última linha centralizada
 	Justify with last line aligned left	Justificar com última linha à esquerda
 	Justify with last line aligned right	Justificar com última linha à direita
+	Kannada	Canarim
+digits	Kannada	Canarim
+@msg	kbps must be a positive number, not {kbps}	kbps deve ser um número positivo, não {kbps}
+	Keep a cache of its own, which you can clear	Guardar um cache próprio, que você pode limpar
 	Keep a link to an image file instead of only embedding it	Manter um link para o arquivo de imagem em vez de apenas incorporá-lo
 	Keep both sides the same width	Manter os dois lados com a mesma largura
+	Keep data of its own with the document	Guardar dados próprios com o documento
+	Keep Ends of Selected Segments	Manter as pontas dos segmentos selecionados
+	Keep existing fields, but append those the template has	Manter os campos existentes, mas acrescentar os que o modelo tiver
+	Keep existing fields, but replace those the template has	Manter os campos existentes, mas substituir os que o modelo tiver
 	Keep Formatting	Manter formatação
 	Keep Formatting keeps the styles of text copied from VectorCraft type when it is pasted into type; Keep Plain Text gives it the style where it lands.	Manter formatação mantém os estilos do texto copiado de um objeto de texto do VectorCraft ao colá-lo em um objeto de texto; Manter texto simples dá a ele o estilo do local onde é colado.
 	Keep graphics, colors and text styles here to use them in any document. Libraries are stored on this machine — no account required.	Mantenha gráficos, cores e estilos de texto aqui para usá-los em qualquer documento. As bibliotecas ficam armazenadas neste computador, sem necessidade de conta.
+	Keep Handle Angles When Reshaping Segments	Manter os ângulos das alças ao remodelar segmentos
 	Keep Handles	Manter alças
 	Keep Original	Manter original
+	Keep Originals	Manter originais
 	Keep Plain Text	Manter texto simples
+	Keep Point Type in Place When Changing Alignment	Manter o texto de ponto no lugar ao mudar o alinhamento
 	Keep selected	Manter selecionado
+	Keep settings of its own	Guardar configurações próprias
 	Keep Shared Points Together	Manter pontos compartilhados juntos
 	Keep the pasted color as a new swatch with a numbered name.	Mantém a cor colada como uma nova amostra com nome numerado.
 	Keep this row's colors (exclude)	Manter as cores desta linha (excluir)
 	Keep Tools Beside the Canvas	Ferramentas ao lado da tela
 	Keep visible surfaces only when expanding	Manter apenas as superfícies visíveis ao expandir
 	Keep {name} as spot	Manter {name} como spot
+@msg	keepColors: none of the colors the trace found matches {c}, so nothing of it is traced.	keepColors: nenhuma das cores que o traçado encontrou corresponde a {c}, então nada dela é traçado.
 	Keeps the document editable: VectorCraft reopens the PDF with nothing lost. For files you'll edit again.	Mantém o documento editável: o VectorCraft reabre o PDF sem perder nada. Para arquivos que você vai editar de novo.
 	Kerning (0 = Auto)	Kerning (0 = Automático)
+@msg	kerning must be a number, "auto", or "optical"	O kerning deve ser um número, “auto” ou “optical”
+	Key	Chave
+	Key Color	Cor-chave
 	Key Color:	Cor-chave:
 	Keyboard Increment	Incremento do teclado
 	Keyboard Shortcut Conflicts	Conflitos de atalhos de teclado
 	Keyboard Shortcut Set	Conjunto de atalhos de teclado
+@msg	Keyboard Shortcuts closed before the set was read	Atalhos de teclado foi fechado antes que o conjunto fosse lido
+@msg	Keyboard Shortcuts is open: change the shortcuts there	Atalhos de teclado está aberto: altere os atalhos por lá
 	Keys	Teclas
+@msg	keywords must be a list of words or a comma-separated string	keywords deve ser uma lista de palavras ou uma string separada por vírgulas
+@msg	keywords must be at most {MAX_KEYWORD} characters, without control characters	as palavras-chave devem ter no máximo {MAX_KEYWORD} caracteres, sem caracteres de controle
 	Keywords:	Palavras-chave:
+@msg	kind must be 1, 2 or 3, or give a preset `name` (see perspective.presets.list)	kind deve ser 1, 2 ou 3, ou informe o `name` de uma predefinição (veja perspective.presets.list)
+@msg	kind must be a VariableKind value	kind deve ser um valor de VariableKind
+@msg	kind must be graphic, fillColor, strokeColor, fillGradient, strokeGradient, fillPattern, strokePattern, charStyle or paraStyle	kind deve ser graphic, fillColor, strokeColor, fillGradient, strokeGradient, fillPattern, strokePattern, charStyle ou paraStyle
 	Kinsoku Set	Conjunto Kinsoku
+	Kinsoku Set Base	Base do conjunto Kinsoku
+	Kinsoku Sets	Conjuntos Kinsoku
+	Kinsoku Shori Settings	Configurações de Kinsoku Shori
+	Kinsoku Shori Settings…	Configurações de Kinsoku Shori…
+	Kinsoku Shori Type	Tipo de Kinsoku Shori
 	Kite	Pipa
 	Knife	Faca
 	Knockout Group	Grupo de isolamento
+@msg	knockout groups with brushed strokes over other translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully	grupos vazados com traçados de pincel sobre outros elementos translúcidos são gravados como grupos vazados do PDF: seus elementos translúcidos vazam por completo o que cobrem totalmente
+@msg	knockout groups with too many overlapping translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully	grupos vazados com elementos translúcidos sobrepostos demais são gravados como grupos vazados do PDF: seus elementos translúcidos vazam por completo o que cobrem totalmente
+@msg	knockout must be "on", "off", "neutral" or a bool, not {v}	knockout deve ser "on", "off", "neutral" ou um booleano, não {v}
+	Konkani	Concani
 	Korean Composition Settings	Configurações de composição coreana
 	Korean Line Break Anywhere	Quebra de linha coreana em qualquer lugar
 	Lab Spot Colors	Cores spot Lab
 	Lab Spot Colors:	Cores spot Lab:
 	Lab Values	Valores Lab
+	Label Each Font	Rotular cada fonte
+@msg	label must be a string (got {v})	label deve ser uma string (recebido {v})
+	Label:	Rótulo:
+	Lagoon	Lagoa
 	Landscape (flipped)	Paisagem (invertida)
 @msg	lang must be one of {_1}	lang deve ser um de {_1}
 	Language Level 2	Nível de linguagem 2
 	Language Level 3	Nível de linguagem 3
 	Language Options	Opções de idioma
+	Language Packs	Pacotes de idiomas
+	Language packs add spelling and hyphenation for languages other than English. They are shared with the other Craft apps.	Os pacotes de idiomas adicionam ortografia e hifenização para idiomas além do inglês. Eles são compartilhados com os outros apps Craft.
+	Language packs aren't available: there is no font store folder for this user.	Os pacotes de idiomas não estão disponíveis: não há pasta de armazenamento de fontes para este usuário.
+	Language packs can't be installed in the browser yet: only English is spell-checked here.	Ainda não é possível instalar pacotes de idiomas no navegador: somente o inglês tem verificação ortográfica aqui.
+	Language unavailable	Idioma indisponível
+	Lantern String	Cordão de lanternas
 	Large Gaps	Lacunas grandes
 	Large List View	Exibição em lista grande
 	Large Tabs	Guias grandes
 	Large Text	Texto grande
 	Large Thumbnail View	Exibição em miniaturas grandes
 	Large Thumbnails	Miniaturas grandes
+	Large to Small	Do maior para o menor
 @msg	larger than 256 MB	maior que 256 MB
 	Largest:	Maior:
+	Laser Bolt	Raio laser
 	Last Artboard	Última prancheta
 	Last Effect: {name}	Último efeito: {name}
 	Last Effect: {}	Último efeito: {}
 	Last Effect…	Último efeito…
+	Last Filter…	Último filtro…
 	Last Page	Última página
 	Last Surface	Última superfície
 	Latin	Latim
 	Latin Extended	Latim estendido
 	Latin-1 Supplement	Suplemento Latim-1
+	Lattice Braid	Trança em grade
+	Lavender	Lavanda
+@msg	layer `{name}` has no art to export	a camada `{name}` não tem arte para exportar
 	Layer Names	Nomes de camadas
 	Layer Options	Opções de camada
 	Layer Options…	Opções de camada…

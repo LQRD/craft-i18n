@@ -683,6 +683,15 @@ Weblate. Weblate omits `@id` rows. Native speakers can review `age.nowShort` dir
 To record a review, open a pull request that adds the locale and review outcome to
 this section and includes any correction to the catalog.
 
+## VectorCraft: Brazilian Portuguese rows, part 21 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `invalid color` to `layer '{name}' has no art to export`; the
+English was checked against `vectorcraft@a12ab85c`. 100 carry over the wording of the `pt-br` catalog in
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by VectorCraft
+contributors. The other 39 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
+meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 139 are
+listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## German FontCraft catalog
 
 974 clean-room German (`de`) rows in `locales/de/fontcraft.tsv` were drafted by @DomiLuebben with

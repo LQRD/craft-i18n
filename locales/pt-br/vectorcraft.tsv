@@ -1417,7 +1417,7 @@ swatch	Cyan Green	Verde-ciano
 	Darken Veil	Véu de escurecimento
 	Darkens the canvas outside the artboards while the Artboard tool is active.	Escurece a tela fora das pranchetas enquanto a ferramenta Prancheta está ativa.
 	dash	traço
-	Dash	Travessão
+	Dash	Traço
 	Dash 1	Traço 1
 	Dash Dot	Traço-ponto
 @msg	dash lengths must be numbers, got {v}	os comprimentos de traço devem ser números, recebido {v}

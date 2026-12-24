@@ -74,6 +74,14 @@ Rows added from open WordCraft pull requests (the PR branch commit the rows were
 | --- | --- | --- |
 | `ar`, `bg`, `bn`, `bs`, `cs`, `da`, `de`, `el`, `es`, `fi`, `fr`, `hi`, `hu`, `id`, `it`, `ja`, `ka`, `ko`, `nl`, `pl`, `pt-br`, `ru`, `sv`, `uk`, `vi`, `zh-hans`, `zh-hant` | Existing Craft translators credited above for reused, equivalent English-key rows; additional core StencilCraft labels drafted with OpenAI Codex (AI-assisted, no human translator inferred) | Initial partial catalogs from StencilCraft English interface at `66076d33bac03a29d7182c892d9d5ad1698e6682`; reused same-meaning rows in this repository, prioritizing VectorCraft, and English source keys from craft-i18n#552 as an additional inventory. Newly drafted translations and cross-app reuse have not been separately native-reviewed. Missing keys fall back to English. |
 
+## CADCraft: Brazilian Portuguese rows, part 1 of 2 (2026-12-24)
+
+83 rows of `locales/pt-br/cadcraft.tsv`, from `({} times)` to `New style name`; the English was checked against
+`cadcraft@6b727a48`. 15 carry over the wording of `crates/ui-egui/src/i18n/pt_br.tsv` by CADCraft contributors
+(catalog started by WladmirJunior) at `cadcraft@6b727a48`. The other 68 were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
+native-speaker review of these rows is recorded. 83 are listed in `drafts/pt-br/cadcraft.tsv`.
+
 ## WordCraft egui 0.37 migration additions
 
 @skylartaylor contributed the `Delete Around Caret in Equation` row in `bg`, `cs`, `da`,

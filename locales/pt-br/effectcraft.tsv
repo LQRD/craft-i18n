@@ -412,7 +412,7 @@
 	Next Frame	Próximo quadro
 	Next to Project	Ao lado do projeto
 	Nice work. Pick another tutorial on the Home screen's Learn tab.	Bom trabalho. Escolha outro tutorial na aba Aprender da tela inicial.
-	No More Than (Keyframes)	No máximo (keyframes)
+	No More Than (Keyframes)	No máximo (quadros-chave)
 	No More Than (Seconds)	No máximo (segundos)
 	No Motion Path	Sem caminho de movimento
 	No Output Simulation	Sem simulação de saída
@@ -439,7 +439,7 @@
 	Noise HLS Auto	Ruído HLS automático
 	Noise Type:	Tipo de ruído:
 	Non-Sequence Footage	Mídia que não é sequência
-	None (leave them out)	Nenhum (deixá-las de fora)
+	None (leave them out)	Nenhum (deixá-los de fora)
 	Not applied: tick it in the list to add it.	Não aplicado: marque-o na lista para adicionar.
 	Not assigned	Não atribuído
 	Note: Shadows are only cast from layers with Cast Shadows enabled.	Observação: as sombras são projetadas apenas por camadas com Projetar sombras ativado.
@@ -472,7 +472,7 @@
 	On Selected Layers	Nas camadas selecionadas
 	One-Node Camera	Câmera de um nó
 	Online Tutorials...	Tutoriais online...
-	Only one project can be opened per drop; skipped {} more	Só é possível abrir um projeto por vez ao soltar arquivos; mais {} foram ignorados
+	Only one project can be opened per drop; skipped {} more	Só é possível abrir um projeto por vez ao soltar arquivos; ignorados: {}
 	Only this layer uses this solid.	Somente esta camada usa este sólido.
 	Opacity...	Opacidade...
 	Open Auto-Save	Abrir salvamento automático
@@ -572,7 +572,7 @@
 	Pre-roll	Pré-roll
 	Precomps	Pré-composições
 	Premultiplied	Pré-multiplicado
-	Preserve Constant Vertex and Feather Point Count when Editing Masks	Preservar o número constante de vértices e pontos de feather ao editar máscaras
+	Preserve Constant Vertex and Feather Point Count when Editing Masks	Preservar o número constante de vértices e pontos de difusão ao editar máscaras
 	Preserve RGB	Preservar RGB
 	Preserve Transparency	Preservar transparência
 	Preserve frame rate when nested or in render queue	Preservar taxa de quadros quando aninhada ou na fila de renderização

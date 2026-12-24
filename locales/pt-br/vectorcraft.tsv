@@ -5269,7 +5269,7 @@ file-filter	Templates	Modelos
 @msg	the Find text is empty	o texto de Localizar está vazio
 @msg	the first argument of DataView must be an ArrayBuffer	o primeiro argumento de DataView deve ser um ArrayBuffer
 @msg	the first character of a line has no character before it to kern: it moves only up and down (dy)	o primeiro caractere de uma linha não tem caractere anterior para o kerning: ele só se move para cima e para baixo (dy)
-	The first scratch disk choice: Startup, None or a folder path; VectorCraft stores it but does not use scratch disks yet.	A primeira opção de disco de cópia: Startup, None ou o caminho de uma pasta; o VectorCraft a armazena, mas ainda não usa discos de cópia.
+	The first scratch disk choice: Startup, None or a folder path; VectorCraft stores it but does not use scratch disks yet.	A primeira opção de disco de trabalho: Startup, None ou o caminho de uma pasta; o VectorCraft a armazena, mas ainda não usa discos de trabalho.
 	The first transparency grid color. Set both colors the same for a solid background.	A primeira cor da grade de transparência. Defina as duas cores iguais para um fundo sólido.
 @msg	the Flare Tool Options dialog is gone	a caixa de diálogo Opções da ferramenta Brilho de lente não existe mais
 @msg	the Flatten Transparency dialog is closed	a caixa de diálogo Achatar transparência está fechada

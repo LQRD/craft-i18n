@@ -466,6 +466,15 @@ The report's one other entry, the RTF start message, has an unclosed `{` that no
 can match, so it has no row. The app's `@msgplural` rows are not carried over, since the catalog
 format has no `@msgplural` context.
 
+## VectorCraft: Brazilian Portuguese rows, part 2 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `'circle' is past the last circle found (…` to `'hAlign' must
+be default, left, center o…`; the English was checked against `vectorcraft@a12ab85c`. 97 carry over the wording
+of the `pt-br` catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7`) by VectorCraft contributors. The other 42 were translated with Claude Code for Lucas
+Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
+review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## CADCraft & StencilCraft: `pt-br` parity additions
 
 - `locales/pt-br/cadcraft.tsv` (1 row: `Import GIS Data...` from `cadcraft#3285`).

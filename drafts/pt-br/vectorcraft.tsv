@@ -1,0 +1,140 @@
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	unknown blend mode {b}
+@msg	unknown blending mode; `blend` is one of {_1}
+@msg	unknown brush type `{o}`
+@msg	unknown category `{category}`; one of {_1}
+@msg	unknown category `{c}`
+@msg	unknown category `{c}` ({_1})
+@msg	unknown character attribute {key}
+@msg	unknown character option {other}
+@msg	unknown character style number field
+@msg	unknown CMYK profile `{name}`
+@msg	unknown colour profile: {0}
+@msg	unknown command `{0}`; did you mean `{1}`?
+@msg	unknown command `{cmd}`
+@msg	unknown command `{id}`
+@msg	unknown command ui.character.{other}
+@msg	unknown command {FLOOD_FILL}
+@msg	Unknown command {id}
+@msg	unknown command {SET_FOLD_ANGLE}
+@msg	Unknown dimension orientation
+@msg	unknown dither `{d}` (diffusion, pattern, noise or none)
+@msg	unknown docking command `{id}`
+@msg	unknown effect `{effect}`
+@msg	unknown effect `{e}`
+@msg	unknown effect {_1}
+@msg	unknown end {e}
+@msg	unknown field `{field}`
+@msg	unknown field `{key}`
+@msg	unknown flattenerPreset `{name}` (High Resolution, Medium Resolution, Low Resolution or a saved one: see flattener.presets.list)
+	Unknown format
+@msg	unknown format `{f}` (vcswatches, gpl, ase or css)
+@msg	unknown from {f}
+@msg	unknown glyph form `{wanted}`
+@msg	unknown graph type `{t}`
+@msg	unknown graphic style `{n}`
+@msg	unknown grid colours `{name}` (one of {_1})
+@msg	unknown gridType `{t}`
+@msg	unknown highlight `{v}`
+@msg	unknown intent `{intent}`
+@msg	unknown intent `{i}`
+@msg	unknown issue kind {id}
+@msg	unknown issue kind {v}
+@msg	unknown key '{k}'
+@msg	unknown key `{k}`; a font takes name, parts and custom
+@msg	unknown key `{k}`; a set takes {_1}
+@msg	unknown key `{k}`; the keys here are {_1}
+@msg	unknown knockout state {k}
+@msg	unknown language `{language}` (one of {_1})
+@msg	unknown language `{l}` (one of {_1})
+@msg	unknown light setting: use color, intensity, rotation, height, softness or behind
+@msg	unknown method `{m}` ({_1})
+@msg	unknown mode `{other}` (gray, rgb, hsb, lab, cmyk or web)
+@msg	unknown mode `{other}` (mono|cmyk)
+@msg	unknown mode `{other}` (rgb|cmyk|gray|global)
+@msg	unknown mode `{other}` (set, add, subtract)
+@msg	unknown mode `{o}`
+@msg	unknown mode {m}
+@msg	unknown model `{other}`
+@msg	unknown model `{other}` (keep, new or document)
+@msg	unknown op {o}
+@msg	unknown OpenType feature `{t}`
+@msg	unknown OpenType feature `{t}` (liga, calt, dlig, smcp, frac, onum, tnum, ordn, swsh, ss01–ss20, salt, titl, pnum, lnum, sups, subs, numr, dnom, aalt, hkna, ital; prefix - to turn off; swsh, ss01–ss20, salt, titl, pnum, lnum, sups, subs, numr, dnom and aalt take an alternate's number as `tag=N` with N from 0 to {_1}, as `salt=2`)
+@msg	unknown OpenType feature `{t}` in featureChanges (the tags `features` takes)
+@msg	unknown order `{o}`: toggle, front, forward, backward or back
+@msg	unknown overprints `{v}` (preserve, simulate or discard)
+@msg	unknown panel
+@msg	unknown panel `{panel}`
+@msg	unknown paragraph command {id}
+@msg	unknown paragraph option {key}
+@msg	unknown parameter `{key}`
+@msg	unknown parameter `{key}`; `{object}` takes: {keys}
+@msg	unknown parameter `{key}`; the command takes: {_1}
+@msg	unknown parameter `{key}`; the command takes: {only}
+@msg	unknown parameter `{key}`; {why_not}
+@msg	unknown parameter `{path}`; it takes: {keys}
+@msg	unknown parameter `{path}`; the object takes no keys
+@msg	unknown PDF preset `{name}` (presets: {_1})
+@msg	unknown permission `{shown}`
+@msg	unknown pieLegend `{v}` (none, standard or wedges)
+@msg	unknown piePosition `{v}` (even, ratio or stacked)
+@msg	unknown pieSort `{v}` (none, all or first)
+@msg	unknown plate `{n}`
+@msg	unknown preference `{k}`
+@msg	unknown preset `{name}`: not a built-in or saved preset (see imageTrace.presets)
+@msg	unknown profile {id} (see stroke.widthProfile.list)
+@msg	unknown proof target `{target}`
+@msg	unknown proof target `{t}`
+@msg	unknown quotes key `{k}` (double, single)
+@msg	unknown reduction `{reduction}` (selective, perceptual, adaptive, web, gray, blackWhite, uniform or document)
+@msg	unknown resolution `{v}`
+@msg	unknown RGB profile `{name}`
+@msg	unknown role `{id}`: cut, crease, partialCut or perforation
+@msg	unknown role `{id}`: cut, crease, partialCut, perforation or none
+@msg	unknown rule `{rule}` ({_1})
+@msg	unknown rule `{r}` (see color.harmony)
+@msg	unknown setting `{k}`
+@msg	unknown spacing `{o}` (smooth|steps|distance)
+@msg	unknown tileType `{t}` ({_1})
+@msg	unknown tutorial `{id}` (see learn.list)
+	unknown type
+@msg	unknown ui.dock operation `{other}`
+@msg	unknown units
+@msg	unknown units `{u}`
+@msg	unknown value axis `{v}` (left, right or both)
+@msg	unknown variation `{v}` (tintsShades|warmCool|vividMuted)
+@msg	unknown Warp style
+@msg	unknown warp style `{s}`
+@msg	unknown {key} `{v}` (none, short or full)
+@msg	unknown {key} profile `{n}`
+@msg	unknown {k} key `{key}` (size, position)
+	Unlock Selected
+@msg	unmatched ')'
+@msg	unpacked {_1} bytes instead of {len}
+@msg	unreadable object
+@msg	unsafe destination file name
+	Unsupported VectorCraft workspace file version
+@msg	unterminated character class
+@msg	unterminated group
+	Update check is not supported in the web browser.
+@msg	update: this is not a ScriptUI window or container
+	Use at most 255 characters for the layer name.
+	Use Fonts Embedded in Imported PDFs
+	Use Mojikumi Preset Spacing
+@msg	use paths or compound paths
+	Use Profile Defaults
+	Use Ratio
+	Use Standard Sizing When Opening SVG Files
+	Use these colors and size in every document that shows the transparency grid.
+	Use:
+@msg	useArtboards must be true or false, not {v}
+@plural	Used {n} time|Used {n} times
+	Uses 96 SVG pixels per inch. Pixel-sized and unitless artwork opens at 75% of its legacy size when neither root dimension is physical.
+	Uses a PDF's embedded glyphs for imported text when its font is missing; off, it uses the fallback font.
+	Uses enclosed shapes and glyph outlines to find visual centers for Align and Distribute.
+	Uses higher contrast for interface text, keyboard focus indicators, and outlines of selected controls.
+@msg	value for `{var}` must match its variable kind
+	Values
+font-technology	Variable
+@msg	variable `{_1}` is already defined
+@msg	variable `{_1}` starts or ends with white space or holds a control character, which a variable library can't hold

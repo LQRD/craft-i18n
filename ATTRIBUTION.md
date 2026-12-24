@@ -852,6 +852,15 @@ Two AI-assisted refinements of existing draft rows. Official DesignCraft 4a5e921
 
 Nine source-backed draft rows migrated from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2): eight existing translations and one AI-assisted refinement (Outside Gutter, distinct from the spacing between the split columns). Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/dialogs/paragraph_forms.rs, uses the paragraphLayout context for the three layout choices and context-free spacing labels. Shared and pending shared keys excluded. Independent native-speaker and live RTL review pending. No other product localization consulted or copied.
 
+## VectorCraft: Brazilian Portuguese rows, part 44 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `unknown blend mode {b}` to `variable '{_1}' starts or ends
+with whit…`; the English was checked against `vectorcraft@a12ab85c`. 96 carry over the wording of the `pt-br`
+catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by
+VectorCraft contributors. The other 43 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## DesignCraft: Hebrew paragraph border and shading controls
 
 Eight source-backed draft rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2): one verbatim translation and seven AI-assisted refinements. Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/dialogs/paragraph_forms.rs, verifies the gap between stroke marks, gap tint and overprint, em-box edges, adjacent paragraph merging, shading clipping and nonprinting/export exclusion. Shared and pending shared keys excluded. Independent native-speaker and live RTL review pending. No other product localization consulted or copied.

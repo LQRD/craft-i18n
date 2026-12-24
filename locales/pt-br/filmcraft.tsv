@@ -1702,7 +1702,7 @@
 	Multiband Compressor	Compressor multibanda
 	Multicam	Multicâmera
 	Multichannel Mono Media	Mídia mono multicanal
-	Multipass	Passadas múltiplas
+	Multipass	Múltiplas passagens
 	Multiple Clips Selected	Vários clipes selecionados
 	Multiplexer	Multiplexador
 	Multitap Delay	Delay multitap
@@ -1907,7 +1907,7 @@
 	Out: {name}	Saída: {name}
 	Outer	Externo
 	Outgoing	Clipe anterior
-	Output color space: scene-linear Rec. 709	Espaço de cor de saída: Rec. 709 linear da cena
+	Output color space: scene-linear Rec. 709	Espaço de cores de saída: Rec. 709 linear da cena
 	Output Gain	Ganho de saída
 	Output Mapping	Mapeamento de saídas
 	Outro Duration	Duração do encerramento
@@ -3148,7 +3148,7 @@
 	{active} (modified)	{active} (modificado)
 	{category} · My Template	{category} · Meu modelo
 	{codec} · {rate} Hz · {n} channel(s)	{codec} · {rate} Hz · {n} canal(is)
-	{count} selected	{count} selecionados
+	{count} selected	{count} selecionado(s)
 	{current} of {count}	{current} de {count}
 	{first} - Merged	{first} - Mesclado
 	{first} Multicam	{first} Multicâmera

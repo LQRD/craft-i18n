@@ -1,0 +1,140 @@
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	`text` must be one line, without line breaks or other control characters
+@msg	`text` must not be empty
+@msg	`text` must not hold control characters other than line breaks and tabs
+@msg	`textureImage` must be a texture as effect.list gives it
+@msg	`threshold` must be a number from 0 to 1
+@msg	`tint` must be a number (%)
+@msg	`to` is already threaded
+@msg	`to` is the design's new name
+@msg	`to` must be [x, y]
+@msg	`to` must be a closed path, area type or type on a path other than `from`
+@msg	`to` must be a whole number
+@msg	`to` must be less than {_1}, the number of profiles after Uniform
+@msg	`to` takes the rows of one object's stack, not aligned rows
+@msg	`tolerance` must be 0 or more
+@msg	`tolerance` must be from 0 to 100 pt
+@msg	`tolerance` must be from 0 to 3 pt
+@msg	`tolerance` must be from 1 to 100
+@msg	`tolerance` must be from {_1} to {_2} pt
+@msg	`tool` must be a string
+@msg	`top` and `below` can't both be true
+@msg	`translations` gives at most {MAX_LANGUAGES} languages
+@msg	`type` must be "path" or "compound"
+@msg	`unit` must be 1-{MAX_UNIT} printable characters
+@msg	`use` is `allSlices`, `eachSlice` or `currentSlice`
+@msg	`useLab` must be true or false
+@msg	`vAlign` must be default, top, middle, baseline or bottom
+@msg	`value` must be a number, not {v}
+@msg	`value` needs `spacing` (steps|distance)
+@msg	`values` must be a list
+@msg	`values` must be an object
+@msg	`values` must name hex, rgb, cmyk, lab or gray
+@msg	`values` names a kind twice
+@msg	`variations` must list different style ids of job {job}
+@msg	`version` must be 0 or {_1}
+@msg	`version` must be 0 or {newest}
+@msg	`version`, `description` or `author` is too long
+@msg	`view` is smallThumb, mediumThumb, largeThumb, smallList or largeList
+@msg	`view` must be one of {_1}
+@msg	`view` must be wheel or box
+@msg	`visible` must be true or false
+@msg	`visibleWhen` lists 1 to {MAX_CONDITION_VALUES} values for `{other}`
+@msg	`visibleWhen` names `{other}`, which isn't a parameter declared before this one
+@msg	`visibleWhen` names at most {MAX_CONDITIONS} parameters
+@msg	`visibleWhen` takes `{other}`'s values, of a checkbox or a choice
+@msg	`warichuAlign` must be one of {_1}
+@msg	`warnings` must be a list of strings
+@msg	`weight` must be from 0.01 to 1000 pt
+@msg	`weights` must be a list of {_1} numbers, one per row (got {v})
+@msg	`width` must be from {lo} to {hi} pt
+@msg	`with` moves points, not a handle
+@msg	`with` must be a list of at most 10000 spine point indexes
+@msg	`writes` needs the permission `doc.write`
+@msg	`xml` must be a string
+@msg	`{_1}` can't be edited or removed
+@msg	`{_1}` can't name a composite font
+@msg	`{_1}` can't name a Kinsoku set (1 to {KINSOKU_NAME_MAX} characters, no control characters, not None, Hard or Soft)
+@msg	`{_1}` has no brushes to apply
+@msg	`{_1}` has no symbols to place
+@msg	`{_1}` has no text to open
+@msg	`{_1}` has pattern swatches, which a .vcswatches file can't hold
+@msg	`{_1}` is a generator: draw its art with plugin.generate {{"id": "{_2}"}}
+@msg	`{_1}` is a live effect: apply it with effect.apply {{"effect": "{_2}"}}
+@msg	`{_1}` is a plug-in of kind `{_2}`, not a generator
+@msg	`{_1}` is a plug-in of kind `{_2}`, not an exporter
+@msg	`{_1}` is a plug-in of kind `{_2}`, not an importer
+@msg	`{_1}` is an exporter: export with document.export {{"format": "{_2}"}}
+@msg	`{_1}` is an importer: open a file with document.open {{"importer": "{_2}"}}
+@msg	`{_1}` is built in and always listed
+@msg	`{_1}` is damaged: it ends inside an RTF group
+@msg	`{_1}` is not a font file the last text.findFontFiles search found
+@msg	`{_1}` is the name of an installed font
+@msg	`{_1}` would be overwritten by the package: choose a different folder or name
+@msg	`{_1}`: a character set keeps at most {CUSTOM_CHARS_MAX} characters
+@msg	`{_1}`: the document has no Kinsoku set named `{f}`
+@msg	`{_1}`: U+{_2} is a control character or past U+FFFF
+@msg	`{_1}`: {_2} is set in `{font}`, a composite font
+@msg	`{action}` is no save command
+@msg	`{base}` is larger than {_1} MB
+@msg	`{base}` is not in the DCS file's folder
+@msg	`{field}` can't take {value}
+@msg	`{field}` must be an object of options, not {value}
+@msg	`{field}` must be one of {_1}
+@msg	`{field}` must be true or false
+@msg	`{field}` takes a string
+@msg	`{field}` takes no input now: its row is hidden or disabled
+@msg	`{file}` has no art to place
+@msg	`{file}` has no swatches of its own
+@msg	`{file}` is over {_1} MB
+@msg	`{font}`: `{name}`: a character set keeps at most {CUSTOM_CHARS_MAX} characters
+@msg	`{font}`: `{name}`: characters must be a string
+@msg	`{font}`: each character set must be {{name, characters, font…}}
+@msg	`{font}`: each character set needs a name
+@msg	`{font}`: unknown key `{k}` in a character set
+@msg	`{format}` has no color table: use gif or png8
+@msg	`{f}` belongs to a VectorCraft that is running
+@msg	`{f}` is the copy of a document open now
+@msg	`{GRAPHICS}` entries take symbol, face, x, y, scale and rotation, not `{k}`
+@msg	`{GRAPHICS}` face must be front, back or side
+@msg	`{GRAPHICS}` must be an array
+@msg	`{GRAPHICS}` takes at most {MAX_GRAPHICS} graphics
+@msg	`{GRAPHICS}` {key} must be a number from {lo} to {hi}
+@msg	`{GROUP_ACTION}` must be "save", "new" or "delete", not {action}
+@msg	`{GROUP_STORAGE}` must be true or false
+@msg	`{id}` is a tool: toolbar.addTool adds tools
+@msg	`{id}` is finished (see learn.resetProgress)
+@msg	`{id}` is not a colour adjustment
+@msg	`{id}` is the last tutorial in its skill
+@msg	`{id}` isn't a Graphic Styles panel command
+@msg	`{id}` isn't a library panel command
+@msg	`{id}` isn't a loaded library
+@msg	`{id}` needs params, which a click on a button does not give
+@msg	`{ID}`: the reference would be larger than {MAX_BYTES} bytes
+@msg	`{key}` applies to a curved bridge: give `curved` with it
+@msg	`{key}` entry {index} is {value}, not a non-negative integer object id
+@msg	`{KEY}` entry {n} gives the paragraph at byte {start} of {_1} other indents than an entry before it
+@msg	`{KEY}` entry {n} must be an object
+@msg	`{KEY}` entry {n} sets neither `leftIndent` nor `firstLineIndent`
+@msg	`{KEY}` entry {n}: `id` must be an object id
+@msg	`{KEY}` entry {n}: `start` must be a byte offset
+@msg	`{KEY}` entry {n}: `{k}` must be a number from -{MAX_PARA} to {MAX_PARA} pt
+@msg	`{KEY}` entry {n}: no paragraph of {_1} starts at byte {start}
+@msg	`{KEY}` entry {n}: unknown key `{k}`
+@msg	`{KEY}` entry {n}: {_1} is not a type object
+@msg	`{key}` has no colours
+@msg	`{key}` holds more than {MAX_EDIT_WORDS} words
+@msg	`{key}` is a design name
+@msg	`{key}` is a design name or a list of them
+@msg	`{key}` is built in and can't be deleted
+@msg	`{KEY}` is empty
+@msg	`{key}` is longer than {MAX_NAME} characters
+@msg	`{key}` is not a parameter of {_1}
+@msg	`{key}` is not one of the options: {given}
+@msg	`{key}` is out of range
+@msg	`{key}` must be 0 or more
+@msg	`{key}` must be 0..{max}
+@msg	`{key}` must be 1-64 printable characters
+@msg	`{key}` must be 1-{MAX_NAME_CHARS} characters, without control or text direction characters
+@msg	`{key}` must be [min, desired, max] or {{min?, desired?, max?}}, in percent
+@msg	`{key}` must be [x, y, width, height]: four finite numbers, width and height not negative

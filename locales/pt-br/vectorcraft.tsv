@@ -5957,7 +5957,7 @@ swatch	Yellow Green	Verde-amarelado
 @msg	{k} must be text	{k} deve ser texto
 @msg	{k} must be true or false	{k} deve ser true ou false
 @msg	{k} must be {{size?, position?}}	{k} deve ser {{size?, position?}}
-@msg	{k}: a custom arrowhead's path needs an area to fill and at most {most} anchors and {most} subpaths, each anchor within {far} head units of its tip	{k}: o caminho de uma ponta de seta personalizada precisa de uma área para preencher e de no máximo {most} pontos de ancoragem e {most} subcaminhos, com cada ponto de ancoragem a até {far} unidades de ponta da extremidade dela
+@msg	{k}: a custom arrowhead's path needs an area to fill and at most {most} anchors and {most} subpaths, each anchor within {far} head units of its tip	{k}: o caminho de uma ponta de seta personalizada precisa de uma área para preencher e de no máximo {most} pontos de ancoragem e {most} subcaminhos, com cada ponto de ancoragem a uma distância de até {far} unidades da ponta de seta em relação ao vértice dela
 @msg	{k}: bad custom arrowhead path: {e}	{k}: caminho de ponta de seta personalizada inválido: {e}
 @msg	{k}: bad custom arrowhead: {e}	{k}: ponta de seta personalizada inválida: {e}
 @msg	{k}: baseline must be {_1} to {_2}%	{k}: baseline deve estar entre {_1} e {_2}%
@@ -5966,7 +5966,7 @@ swatch	Yellow Green	Verde-amarelado
 @msg	{k}: give a font	{k}: informe uma fonte
 @msg	{k}: only kana can be scaled at the center	{k}: só kana pode ser escalado a partir do centro
 @msg	{k}: only kana, roman and numerals can be scaled	{k}: só kana, roman e numerals podem ser escalados
-@msg	{k}: scale must be {_1} to {_2}%	{k}: a escala deve estar entre {_1} e {_2}%
+@msg	{k}: scale must be {_1} to {_2}%	{k}: scale deve estar entre {_1} e {_2}%
 @msg	{k}: size must be {_1} to {_2}%	{k}: size deve estar entre {_1} e {_2}%
 @msg	{label} can't build a solid from an image: trace it first with Object › Image Trace › Make.	{label} não pode criar um sólido a partir de uma imagem: trace-a antes com Objeto › Traçado de imagem › Criar.
 @msg	{label} can't build a solid from the instance of symbol "{symbol}": the symbol's art isn't available	{label} não pode construir um sólido a partir da instância do símbolo “{symbol}”: a arte do símbolo não está disponível
@@ -5982,7 +5982,7 @@ swatch	Yellow Green	Verde-amarelado
 @msg	{label} must be a number from -1296 to 1296	{label} deve ser um número de -1296 a 1296
 @msg	{label} must be a number from 1 to 10000	{label} deve ser um número de 1 a 10000
 @msg	{label} must be a number from {min} to {max}	{label} deve ser um número de {min} a {max}
-@msg	{label} must be a number of at least 0.1	{label} deve ser um número de pelo menos 0,1
+@msg	{label} must be a number of at least 0.1	{label} deve ser um número de pelo menos 0.1
 @msg	{label} must be a whole number from {min} to {max}	{label} deve ser um número inteiro de {min} a {max}
 @msg	{label} must be at most {max} characters	{label} deve ter no máximo {max} caracteres
 @msg	{label} must be one character	{label} deve ser um único caractere
@@ -6012,8 +6012,8 @@ swatch	Yellow Green	Verde-amarelado
 @msg	{name} already has that name	{name} já tem esse nome
 @msg	{name} is a default SVG filter, and the document holds no copy of it to delete	{name} é um filtro SVG padrão, e o documento não tem nenhuma cópia dele para excluir
 @msg	{name} is built in and can't be deleted	{name} é integrado e não pode ser excluído
-@msg	{name} is built in and can't be renamed	{name} é nativo e não pode ser renomeado
-@msg	{name} is built in and cannot change	{name} é nativo e não pode ser alterado
+@msg	{name} is built in and can't be renamed	{name} é integrado e não pode ser renomeado
+@msg	{name} is built in and cannot change	{name} é integrado e não pode ser alterado
 @msg	{name} is not a CMYK profile	{name} não é um perfil CMYK
 @msg	{name} is not a function	{name} não é uma função
 @msg	{name} is not an RGB profile	{name} não é um perfil RGB
@@ -6036,7 +6036,7 @@ swatch	Yellow Green	Verde-amarelado
 @msg	{name}: no local header	{name}: sem cabeçalho local
 @msg	{name}: no such recovery entry	{name}: entrada de recuperação inexistente
 @msg	{name}: only area type and type on a path can be threaded	{name}: somente texto de área e texto em caminho podem ser encadeados
-@msg	{name}: only this Affinity file's embedded preview could be read; use File › Open to see it with its warning, or export SVG or PDF from Affinity before placing	{name}: só foi possível ler a prévia incorporada deste arquivo do Affinity; use Arquivo › Abrir para vê-la com o aviso, ou exporte SVG ou PDF pelo Affinity antes de colocar
+@msg	{name}: only this Affinity file's embedded preview could be read; use File › Open to see it with its warning, or export SVG or PDF from Affinity before placing	{name}: só foi possível ler a visualização incorporada deste arquivo do Affinity; use Arquivo › Abrir para vê-la com o aviso, ou exporte SVG ou PDF pelo Affinity antes de colocar
 @msg	{name}: the constructor property is not an object	{name}: a propriedade constructor não é um objeto
 @msg	{name}: the message is longer than 16 KiB	{name}: a mensagem tem mais de 16 KiB
 @msg	{name}: the next answer in `answers` is for {_1}, not {_2}	{name}: a próxima resposta em `answers` é para {_1}, não para {_2}
@@ -6044,7 +6044,7 @@ swatch	Yellow Green	Verde-amarelado
 @msg	{name}: the text the field starts with is longer than 16 KiB	{name}: o texto com que o campo começa tem mais de 16 KiB
 @msg	{name}: the title is longer than 256 bytes	{name}: o título tem mais de 256 bytes
 @msg	{name}: the two frames are in different documents	{name}: os dois quadros estão em documentos diferentes
-@msg	{native}; its embedded preview can't be read either ({e})	{native}; a prévia incorporada também não pode ser lida ({e})
+@msg	{native}; its embedded preview can't be read either ({e})	{native}; a visualização incorporada também não pode ser lida ({e})
 @msg	{none} (give ids, id or item to edit an object's)	{none} (informe ids, id ou item para editar o de um objeto)
 @msg	{noun} {_1} cannot be distorted this way: it is being edited flat in Edit Text	{noun} {_1} não pode ser distorcido desta forma: está sendo editado sem distorção em Editar texto
 @msg	{noun} {_1} cannot be distorted this way: its corners would be too close together for a perspective map	{noun} {_1} não pode ser distorcido desta forma: os cantos ficariam próximos demais para um mapa de perspectiva
@@ -6061,7 +6061,7 @@ swatch	Yellow Green	Verde-amarelado
 @msg	{n} fill layers were not drawn (a gradient or pattern fill, a color that can't be read, or a shape that stores no pixels)	{n} camadas de preenchimento não foram desenhadas (um preenchimento de gradiente ou de padrão, uma cor que não pode ser lida ou uma forma que não guarda pixels)
 @plural	{n} fill|{n} fills	{n} preenchimento|{n} preenchimentos
 @plural	{n} folder or file couldn't be read|{n} folders or files couldn't be read	{n} pasta ou arquivo não pôde ser lido|{n} pastas ou arquivos não puderam ser lidos
-@plural	{n} folder skipped, such as another app's or the system's folder or a hidden one|{n} folders skipped, such as other apps' and the system's folders and hidden ones	{n} pasta ignorada, como as de outros aplicativos e do sistema e as ocultas|{n} pastas ignoradas, como as de outros aplicativos e do sistema e as ocultas
+@plural	{n} folder skipped, such as another app's or the system's folder or a hidden one|{n} folders skipped, such as other apps' and the system's folders and hidden ones	{n} pasta ignorada, como a de outro aplicativo, a do sistema ou uma oculta|{n} pastas ignoradas, como as de outros aplicativos e do sistema e as ocultas
 @plural	{n} folder|{n} folders	{n} pasta|{n} pastas
 @msg	{n} font file(s) are now in {folder}	{n} arquivo(s) de fonte agora está(ão) em {folder}
 @msg	{n} font file(s) are now in {folder}; {failed} couldn't be added: {reason}	{n} arquivo(s) de fonte agora está(ão) em {folder}; {failed} não pôde(puderam) ser adicionado(s): {reason}
@@ -6093,8 +6093,8 @@ swatch	Yellow Green	Verde-amarelado
 @plural	{n} result|{n} results	{n} resultado|{n} resultados
 @plural	{n} row|{n} rows	{n} linha|{n} linhas
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} atalho está atribuído mais de uma vez|{n} atalhos estão atribuídos mais de uma vez
-@msg	{n} slices lie outside the canvas or have no size and were left out	{n} fatias ficam fora da tela de pintura ou não têm tamanho e foram omitidas
-@msg	{n} slices would lie outside the canvas and were left out	{n} fatias ficariam fora da tela de pintura e foram omitidas
+@msg	{n} slices lie outside the canvas or have no size and were left out	{n} fatias ficam fora da tela ou não têm tamanho e foram omitidas
+@msg	{n} slices would lie outside the canvas and were left out	{n} fatias ficariam fora da tela e foram omitidas
 @plural	{n} star|{n} stars	{n} estrela|{n} estrelas
 @plural	{n} stroke|{n} strokes	{n} traçado|{n} traçados
 @msg	{n} type layers came in as pixels: the text isn't editable	{n} camadas de texto entraram como pixels: o texto não é editável

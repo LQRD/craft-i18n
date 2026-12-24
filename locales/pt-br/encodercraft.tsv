@@ -11,7 +11,7 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
-	Set Out (O)	Definir saída (O)
+	Set Out (O)	Definir ponto de saída (O)
 	Set Panel Visibility	Definir visibilidade dos painéis
 	Shortcut recording cancelled.	Gravação de atalho cancelada.
 	Showing the first 20000 items of this folder	Mostrando os primeiros 20000 itens desta pasta
@@ -80,7 +80,7 @@
 	This project has several sequences; pick one or all are exported.	Este projeto tem várias sequências; escolha uma, ou todas serão exportadas.
 	Thumbnail View	Exibição em miniatura
 	Time Offset:	Deslocamento de tempo:
-	Timecode Overlay (SMPTE Burn-In)	Sobreposição de timecode (gravação SMPTE)
+	Timecode Overlay (SMPTE Burn-In)	Sobreposição de timecode (gravação SMPTE na imagem)
 	Title (dc:title):	Título (dc:title):
 	to	até
 	Toggle background auto-encode	Ativar/desativar a codificação automática em segundo plano
@@ -114,8 +114,8 @@
 	Watch Folder Details:	Detalhes da pasta monitorada:
 	Watch folder removed.	Pasta monitorada removida.
 	Watch Folders	Pastas monitoradas
-	Watch folders automatically detect, settle, and encode files dropped into monitored directories.	As pastas monitoradas detectam, estabilizam e codificam automaticamente os arquivos colocados nos diretórios monitorados.
-	Watch scan complete: no new settled files.	Verificação concluída: nenhum arquivo estabilizado novo.
+	Watch folders automatically detect, settle, and encode files dropped into monitored directories.	As pastas monitoradas detectam os arquivos colocados nos diretórios monitorados, aguardam até que estejam prontos e os codificam automaticamente.
+	Watch scan complete: no new settled files.	Verificação concluída: nenhum arquivo novo pronto.
 	Watched Folder	Pasta monitorada
 	WAV/BWF Format Options:	Opções do formato WAV/BWF:
 	Web Video & Streaming	Vídeo para web e streaming
@@ -127,7 +127,7 @@
 	{app} {running} follows the version chosen in the launcher, so it does not update itself.	O {app} {running} segue a versão escolhida no launcher, por isso não se atualiza sozinho.
 	{app} {running} is the newest version.	O {app} {running} é a versão mais recente.
 	{done} of {total} items processed	{done} de {total} itens processados
-	{items} ({selected} selected)	{items} ({selected} selecionados)
+	{items} ({selected} selected)	{items} (seleção: {selected})
 	{label} set to {shortcut}.	{label} definido como {shortcut}.
 @plural	{n} frame|{n} frames	{n} quadro|{n} quadros
 @plural	{n} page|{n} pages	{n} página|{n} páginas

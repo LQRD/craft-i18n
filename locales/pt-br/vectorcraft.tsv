@@ -236,7 +236,7 @@ swatch	[Registration]	[Registro]
 @msg	`length` must be a number of at most 1000000 pt either way	`length` deve ser um número de no máximo 1000000 pt em qualquer sentido
 @msg	`level` must be a number from 0 to 100	`level` deve ser um número de 0 a 100
 @msg	`level` must be from 0 to 100	`level` deve ser de 0 a 100
-@msg	`level` must be one of {_1}	`level` deve ser um destes: {_1}
+@msg	`level` must be one of {_1}	`level` deve ser um de {_1}
 @msg	`library` is a library id or name (see {list})	`library` é o id ou o nome de uma biblioteca (veja {list})
 @msg	`library` must be a library id or name	`library` deve ser o id ou o nome de uma biblioteca
 @msg	`limit` must be a whole number from 1 to {MAX_SIMILAR}	`limit` deve ser um número inteiro de 1 a {MAX_SIMILAR}
@@ -247,7 +247,7 @@ swatch	[Registration]	[Registro]
 @msg	`link` and `independent` cannot both be true	`link` e `independent` não podem ser true ao mesmo tempo
 @msg	`link` and `symmetric` cannot both be true	`link` e `symmetric` não podem ser ambos true
 @msg	`link` places a handle: give `handle`	`link` posiciona uma alça: informe `handle`
-@msg	`locale` (a language tag like nl) is required	`locale` (uma etiqueta de idioma como nl) é obrigatório
+@msg	`locale` (a language tag like nl) is required	`locale` (uma tag de idioma como nl) é obrigatório
 @msg	`margin` must be 0 or more	`margin` deve ser 0 ou mais
 @msg	`match` must be distance or channels	`match` deve ser distance ou channels
 @msg	`max` must be 1 to {MAX_SUGGESTIONS}	`max` deve ser de 1 a {MAX_SUGGESTIONS}
@@ -290,7 +290,7 @@ swatch	[Registration]	[Registro]
 @msg	`names` must be an array of style names	`names` deve ser uma matriz de nomes de estilos
 @msg	`names` must hold preset names	`names` deve conter nomes de predefinições
 @msg	`neighbor` must be area type or type on a path	`neighbor` deve ser texto de área ou texto em um caminho
-@msg	`new` is a design name, or true	`new` é o nome de um projeto, ou true
+@msg	`new` is a design name, or true	`new` é o nome de um design, ou true
 @msg	`newName` is empty	`newName` está vazio
 @msg	`notation` must be hex, hexAlpha, rgb, hsl, oklch or cmyk	`notation` deve ser hex, hexAlpha, rgb, hsl, oklch ou cmyk
 @msg	`notice` must be a string with visible text	`notice` deve ser uma string com texto visível

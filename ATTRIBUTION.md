@@ -276,10 +276,12 @@ consulted. **No native speaker has reviewed these rows.**
 
 ## EffectCraft: Brazilian Portuguese rows, part 5 of 5 (2026-12-24)
 
-119 rows of `locales/pt-br/effectcraft.tsv`, from `Spill Suppressor` to `used {} times`; the English was checked
-against `effectcraft@dfa38e92`. 35 carry over the wording of the app's Portuguese tables
-(`crates/ui-egui/src/i18n.rs` and `i18n/ui.rs`) by EffectCraft contributors at `effectcraft@dfa38e92`. The other
-84 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
+119 rows of `locales/pt-br/effectcraft.tsv`, from `Spill Suppressor` to `used {} times`. The English was checked
+against `effectcraft@dfa38e92`. 29 keep the wording of the app's Portuguese tables (`crates/ui-egui/src/i18n.rs`
+and `i18n/ui.rs`) at `effectcraft@dfa38e9280a9ca421931f1f651d6f3b1c2763ef2`, under MIT OR Apache-2.0, by
+EffectCraft contributors. AI assistance for these rows is not stated there, and their credits stay in that
+file's history. 6 more started from that wording and were reworded in review, AI-assisted. The other 84 were
+translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
 (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 119 are listed in
 `drafts/pt-br/effectcraft.tsv`.
 

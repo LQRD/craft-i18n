@@ -5539,11 +5539,11 @@ file-filter	Tracing presets	Predefinições de traçado
 @msg	transparentImages {v}: "flatten" (the default) or "omit"	transparentImages {v}: "flatten" (o padrão) ou "omit"
 	Transpose	Transpor
 	Transverse (the page a quarter turn on the paper)	Transversal (a página um quarto de volta no papel)
-	Trap	Armadilha
-@msg	Trap: more than {_1} pairs of objects lie close enough to trap, or too many objects share a horizontal range; trap fewer objects at a time	Armadilha: mais de {_1} pares de objetos estão próximos o bastante para a armadilha, ou objetos demais compartilham uma faixa horizontal; aplique a armadilha a menos objetos por vez
-@msg	Trap: no edges of different colours meet among the selected objects	Armadilha: nenhuma borda de cores diferentes se encontra entre os objetos selecionados
-@msg	Trap: select two or more objects filled with solid colours	Armadilha: selecione dois ou mais objetos preenchidos com cores sólidas
-	Traps with Process Color	Armadilhas com cores de processo
+	Trap	Trapping
+@msg	Trap: more than {_1} pairs of objects lie close enough to trap, or too many objects share a horizontal range; trap fewer objects at a time	Trapping: mais de {_1} pares de objetos estão próximos o bastante para o trapping, ou objetos demais compartilham uma faixa horizontal; aplique o trapping a menos objetos por vez
+@msg	Trap: no edges of different colours meet among the selected objects	Trapping: nenhuma borda de cores diferentes se encontra entre os objetos selecionados
+@msg	Trap: select two or more objects filled with solid colours	Trapping: selecione dois ou mais objetos preenchidos com cores sólidas
+	Traps with Process Color	Trapping com cores de processo
 	Tree	Árvore
 	Triad	Tríade
 	Triad 2	Tríade 2

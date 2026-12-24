@@ -851,7 +851,8 @@ English was checked against `vectorcraft@a12ab85c`. 62 carry over the wording of
 [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by VectorCraft
 contributors. The other 77 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
 meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 139 are
-listed in `drafts/pt-br/vectorcraft.tsv`.
+listed in `drafts/pt-br/vectorcraft.tsv`. The same change calls print trapping `Trapping` in the older `pt-br` rows for `Trap` and `Trap…`
+(shared and PhotoCraft) and `Traps with Process Color`.
 
 ## DesignCraft: clarify object placement terminology
 

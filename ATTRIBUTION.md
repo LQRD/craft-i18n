@@ -592,13 +592,18 @@ their `common.tsv`, and a draft list cannot name an override of a shared string.
 
 ## VectorCraft: Brazilian Portuguese rows, part 16 of 48 (2026-12-24)
 
-139 rows of `locales/pt-br/vectorcraft.tsv`, from `Draws the grid as lines, or as dots alon…` to
-`executeMenuCommand needs a menu command,…`; the English was checked against `vectorcraft@a12ab85c`. 78 carry
-over the wording of the `pt-br` catalog in
-[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by VectorCraft
-contributors. The other 61 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
-meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 139 are
-listed in `drafts/pt-br/vectorcraft.tsv`.
+139 rows of `locales/pt-br/vectorcraft.tsv`, from
+`Draws the grid as lines, or as dots along the major gridlines at each subdivision.` to
+`executeMenuCommand needs a menu command, as a string`. The English was checked against `vectorcraft@a12ab85c`,
+and for 4 shared-widget rows against `craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 78 keep the wording
+of VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. The other 61 were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
+native-speaker review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## VectorCraft: Swedish rows from vectorcraft#8834 (2026-12-12)
 

@@ -1011,7 +1011,7 @@ swatch	Brown	Marrom
 	Chinese	Chinês
 	Chinese Big 5	Chinês Big 5
 	Chisel	Cinzel
-	Chisel Flow	Fluxo chanfrado
+	Chisel Flow	Fluxo de cinzel
 swatch	Chocolate	Chocolate
 @msg	choice must be "merge" or "add", not `{choice}`	choice deve ser "merge" ou "add", não `{choice}`
 @msg	choices must be 1-64 non-empty, printable strings	as opções devem ser 1-64 strings imprimíveis não vazias

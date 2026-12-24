@@ -5248,33 +5248,172 @@ file-filter	Templates	Modelos
 @msg	the export wrote no file	a exportação não gravou nenhum arquivo
 @msg	the file holds only a placeholder page, not its art (it was saved without PDF compatibility): save it again with PDF compatibility on, or as PDF or SVG	o arquivo contém apenas uma página de espaço reservado, não a arte (foi salvo sem compatibilidade com PDF): salve-o novamente com a compatibilidade com PDF ativada, ou como PDF ou SVG
 	The file is too large to read in full, so only its first part is listed.	O arquivo é grande demais para ser lido por inteiro, então só a primeira parte é listada.
+@msg	the file isn't valid SVG: {e}	o arquivo não é um SVG válido: {e}
+@msg	the file names no plate	o arquivo não indica nenhuma placa
 @msg	the file stopped being read (please report this bug)	a leitura do arquivo foi interrompida (informe este erro)
 @msg	the file was read up to an error ({why}): what follows it was left out	o arquivo foi lido até um erro ({why}): o que vem depois foi omitido
+@msg	the file was saved by a newer version of VectorCraft (version {v})	o arquivo foi salvo por uma versão mais recente do VectorCraft (versão {v})
+@msg	the file was updated or encrypted already	o arquivo já foi atualizado ou criptografado
+@msg	the file would be larger than {_1} MiB: export fewer with `names`	o arquivo teria mais de {_1} MiB: exporte menos itens com `names`
 	The file writes keys and modifiers as codes. Check the proposed meanings and answer the codes that are not known yet.	O arquivo grava teclas e modificadores como códigos. Confira os significados propostos e informe os códigos que ainda não são conhecidos.
 @msg	the file's layers weren't read ({_1}): it comes in as its page, in one layer	as camadas do arquivo não foram lidas ({_1}): ele entra como sua página, em uma só camada
 @msg	the file's layers weren't read from its editing data ({_1}): they come from its PDF part	as camadas do arquivo não foram lidas dos seus dados de edição ({_1}): elas vêm da sua parte PDF
 @msg	the file's preview header points outside the file	o cabeçalho de visualização do arquivo aponta para fora do arquivo
+@msg	the file's variable bindings weren't all read (bindings skipped: {_1}): those objects aren't bound to their variables	nem todos os vínculos de variáveis do arquivo foram lidos (vínculos ignorados: {_1}): esses objetos não estão vinculados às suas variáveis
+@msg	the file's variable library couldn't be read: the Variables panel doesn't list it	não foi possível ler a biblioteca de variáveis do arquivo: o painel Variáveis não a lista
+@msg	the file's variable library was partly read (entries skipped: {_1}): the Variables panel lists the rest	a biblioteca de variáveis do arquivo foi lida só em parte (entradas ignoradas: {_1}): o painel Variáveis lista o restante
 @msg	the file's variables and data sets weren't read (variables: {variables}, data sets: {data_sets}): the Variables panel doesn't list them	as variáveis e os conjuntos de dados do arquivo não foram lidos (variáveis: {variables}, conjuntos de dados: {data_sets}): o painel Variáveis não os lista
+@msg	the file's version {v} is newer than this version of VectorCraft reads ({TRACE_PRESET_VERSION})	a versão {v} do arquivo é mais recente do que a que esta versão do VectorCraft lê ({TRACE_PRESET_VERSION})
+@msg	the file's {added} new presets would make more than {TRACE_PRESET_MAX_COUNT} saved tracing presets: delete some first	as {added} novas predefinições do arquivo resultariam em mais de {TRACE_PRESET_MAX_COUNT} predefinições de traçado salvas: exclua algumas primeiro
 @msg	the files come to more than 1 GB: add fewer at a time	os arquivos somam mais de 1 GB: adicione menos por vez
+@msg	the Find text is empty	o texto de Localizar está vazio
+@msg	the first argument of DataView must be an ArrayBuffer	o primeiro argumento de DataView deve ser um ArrayBuffer
+@msg	the first character of a line has no character before it to kern: it moves only up and down (dy)	o primeiro caractere de uma linha não tem caractere anterior para o kerning: ele só se move para cima e para baixo (dy)
+	The first scratch disk choice: Startup, None or a folder path; VectorCraft stores it but does not use scratch disks yet.	A primeira opção de disco de cópia: Startup, None ou o caminho de uma pasta; o VectorCraft a armazena, mas ainda não usa discos de cópia.
+	The first transparency grid color. Set both colors the same for a solid background.	A primeira cor da grade de transparência. Defina as duas cores iguais para um fundo sólido.
+@msg	the Flare Tool Options dialog is gone	a caixa de diálogo Opções da ferramenta Brilho de lente não existe mais
+@msg	the Flatten Transparency dialog is closed	a caixa de diálogo Achatar transparência está fechada
+@msg	The fold lines are too complex to check.	As linhas de dobra são complexas demais para verificar.
+@msg	the font {_1} is not available	a fonte {_1} não está disponível
+@msg	the format has no file extension	o formato não tem extensão de arquivo
+@msg	the function's prototype is not an object	o protótipo da função não é um objeto
+@msg	the generator is already running	o gerador já está em execução
+@msg	the generator returned no objects	o gerador não retornou nenhum objeto
+@msg	the generator's art is larger than the {MAX_ART_BYTES} bytes a generated art object keeps	a arte do gerador é maior que os {MAX_ART_BYTES} bytes que um objeto de arte gerada mantém
+	The gradient changed while the Color Picker was open. Reopen this dialog to continue.	O gradiente mudou enquanto o Seletor de cores estava aberto. Reabra esta caixa de diálogo para continuar.
+	The gradient stop popover target has changed	O alvo do popover de parada de gradiente mudou
+@msg	the graphic can't be read: {e}	não é possível ler o gráfico: {e}
+@msg	the graphic is empty	o gráfico está vazio
+@msg	the graphic style target is missing	o destino do estilo gráfico está ausente
+@msg	the graphic's data is damaged	os dados do gráfico estão danificados
+@msg	the graphic's document has no artboard	o documento do gráfico não tem prancheta
+@msg	The graphics are too complex for this surface: simplify the symbols' art or reduce Segments	Os gráficos são complexos demais para esta superfície: simplifique a arte dos símbolos ou reduza Segmentos
+@msg	The graphics are too complex: simplify the symbols' art	Os gráficos são complexos demais: simplifique a arte dos símbolos
+@msg	the graphics could not be drawn	não foi possível desenhar os gráficos
+@msg	the graphics need more than {MAX_TEXTURE_PIXELS} pixels of textures: lower textureSize (now {size})	os gráficos precisam de mais de {MAX_TEXTURE_PIXELS} pixels de texturas: reduza textureSize (agora {size})
 @msg	The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary}	O processador gráfico tentado primeiro não conseguiu exibir a janela, então o VectorCraft reiniciou em {summary}
 @msg	The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary} (Settings › Performance › Graphics Processor › Automatic uses the one that drives your display)	O processador gráfico tentado primeiro não conseguiu exibir a janela, então o VectorCraft reiniciou em {summary} (Configurações › Desempenho › Processador gráfico › Automático usa o que controla sua tela)
 @msg	The graphics were lost and couldn't be restarted.	Os gráficos foram perdidos e não puderam ser reiniciados.
 @msg	The graphics were lost and have been restarted	Os gráficos foram perdidos e reiniciados
+@msg	the grommet inset is too large for the banner	a distância dos ilhoses à borda é grande demais para o banner
+@msg	the guide is hidden or locked	a guia está oculta ou bloqueada
 @msg	the guide is on a hidden or locked layer	a guia está em uma camada oculta ou bloqueada
+@msg	the guide would reach past the edge of the canvas	a guia ultrapassaria a borda da tela
+@msg	the header `{cell}` for `{name}` would read back as the variable `{other}`: rename one of them	o cabeçalho `{cell}` de `{name}` seria lido de volta como a variável `{other}`: renomeie uma delas
+@msg	the header `{header}` for `{name}` would read back as the variable `{other}`: rename one of them	o cabeçalho `{header}` de `{name}` seria lido como a variável `{other}`: renomeie uma delas
+@msg	the HEIC or HEIF file can't be read	não é possível ler o arquivo HEIC ou HEIF
+@msg	the HEIC or HEIF file holds a kind of image that can't be read	o arquivo HEIC ou HEIF contém um tipo de imagem que não pode ser lido
+@msg	the hem is too deep for the banner	a bainha é profunda demais para o banner
+@msg	the host class {_1} describes the member {name} twice	a classe de host {_1} descreve o membro {name} duas vezes
+@msg	the host class {_1} describes {name}, which is not one of its members	a classe de host {_1} descreve {name}, que não é um de seus membros
+@msg	the host class {_1} is defined twice	a classe de host {_1} está definida duas vezes
+@msg	the host class {_1} names a member constructor, which is the name of its constructor	a classe de host {_1} nomeia um membro constructor, que é o nome do seu construtor
+@msg	the host class {_1} names the member {name} twice	a classe de host {_1} nomeia o membro {name} duas vezes
+@msg	the host class {p} is not defined	a classe de host {p} não está definida
+@msg	the image `{path}` isn't followed: {r}	a imagem `{path}` não é seguida: {r}
 @msg	the image can't be read as a texture	a imagem não pode ser lida como textura
+@msg	the image has no area to transform	a imagem não tem área para transformar
+@msg	the image has no embedded pixels	a imagem não tem pixels incorporados
 @msg	the image has no usable size or position	a imagem não tem tamanho nem posição utilizáveis
+@msg	the image is distorted and has no matrix	a imagem está distorcida e não tem matriz
+@msg	the image is distorted, so the results would not go beside it	a imagem está distorcida, portanto os resultados não ficariam ao lado dela
+@msg	the image is empty	a imagem está vazia
+@msg	the image is fully transparent	a imagem é totalmente transparente
+@msg	the image is locked or hidden	a imagem está bloqueada ou oculta
+@msg	the image is not on an artboard; pass rect	a imagem não está em uma prancheta; passe rect
+@msg	the image is on a layer with a clipping mask, which would hide the results	a imagem está em uma camada com máscara de recorte, que ocultaria os resultados
+@msg	the image is on a layer with an opacity mask, which would hide the results	a imagem está em uma camada com máscara de opacidade, que ocultaria os resultados
+@msg	the image is on a layer with effects of its own, which would apply to the results	a imagem está em uma camada com efeitos próprios, que se aplicariam aos resultados
+@msg	the image is on a layer with fills or strokes of its own, which would apply to the results	a imagem está em uma camada com preenchimentos ou traçados próprios, que se aplicariam aos resultados
+@msg	The image is the source art of a tracing	A imagem é a arte de origem de um traçado de imagem
+@msg	the image is too large to change	a imagem é grande demais para ser alterada
+@msg	the image is too large to draw	a imagem é grande demais para ser desenhada
 @msg	The image is {_1} × {_2} pixels, more than {LARGE_TRACE_SIDE} on a side: it is traced, but more slowly. A lower-fidelity preset or a smaller copy of the image traces faster.	A imagem tem {_1} × {_2} pixels, mais de {LARGE_TRACE_SIDE} em um lado: ela é traçada, mas mais devagar. Uma predefinição de menor fidelidade ou uma cópia menor da imagem traça mais rápido.
+@msg	the image is {iw} × {ih} pixels and the artboard at that width is {rw} × {rh} pixels: their proportions differ	a imagem tem {iw} × {ih} pixels e a prancheta nessa largura tem {rw} × {rh} pixels: as proporções são diferentes
 @msg	the image is {width} × {height} pixels, more than Image Trace takes ({max} megapixels)	a imagem tem {width} × {height} pixels, mais do que o Traçado de imagem aceita ({max} megapixels)
+@msg	the image or a group around it has effects that move or reshape it, so the results would not go beside it	a imagem ou um grupo ao redor dela tem efeitos que a movem ou remodelam, portanto os resultados não ficariam ao lado dela
+@msg	the image was not made	a imagem não foi criada
 @msg	The image was traced at {_1} × {_2} pixels, scaled down from {_3} × {_4} ({_5} megapixels at most).	A imagem foi traçada em {_1} × {_2} pixels, reduzida de {_3} × {_4} (no máximo {_5} megapixels).
+@msg	the image would be {w} × {h} pixels; images are limited to 64 megapixels and {side} pixels a side: lower the resolution or the bounds	a imagem teria {w} × {h} pixels; as imagens são limitadas a 64 megapixels e {side} pixels por lado: reduza a resolução ou os limites
+@msg	the image would be {w} × {h} pixels; raster exports are limited to {MAX_RASTER_SIDE} pixels per side and {_1} megapixels: lower the scale or resolution	a imagem teria {w} × {h} pixels; as exportações raster são limitadas a {MAX_RASTER_SIDE} pixels por lado e {_1} megapixels: reduza a escala ou a resolução
+@msg	the image's header does not describe its color space	o cabeçalho da imagem não descreve seu espaço de cor
+@msg	the image's header does not describe its pixels	o cabeçalho da imagem não descreve seus pixels
+@msg	the image's pixels are missing	faltam os pixels da imagem
+@msg	the image's pixels are not in the document	os pixels da imagem não estão no documento
+@msg	the image's pixels aren't in the document	os pixels da imagem não estão no documento
 @msg	the image's pixels can't be read	não é possível ler os pixels da imagem
+@msg	the image's pixels can't be read: {e}	não é possível ler os pixels da imagem: {e}
 @msg	the image's pixels don't match its size	os pixels da imagem não correspondem ao seu tamanho
+@msg	the image's proportions leave no size with both sides between 0.1 and 1000000 pt	as proporções da imagem não permitem um tamanho com os dois lados entre 0.1 e 1000000 pt
+@msg	the image's size can't be read	não é possível ler o tamanho da imagem
+@msg	the image's transparency doesn't fit it	a transparência da imagem não corresponde a ela
+@msg	the images hold more than {MAX_PIXEL_BYTES} bytes of pixels	as imagens contêm mais de {MAX_PIXEL_BYTES} bytes de pixels
+@msg	the import did not answer	a importação não respondeu
+@msg	the import walked more layer lists than the test allows	a importação percorreu mais listas de camadas do que o teste permite
+@msg	the importer returned no objects	o plug-in de importação não retornou nenhum objeto
+@msg	the Indexed Color dialog is gone	a caixa de diálogo Cor indexada não existe mais
+@msg	the inset leaves artboard {i} ({_1}) no width or height	o recuo interno deixa a prancheta {i} ({_1}) sem largura ou altura
+@msg	the instance was not made	a instância não foi criada
+@msg	the iterator has no throw method	o iterador não tem o método throw
+@msg	the iterator is not an object	o iterador não é um objeto
+@msg	the iterator result is not an object	o resultado do iterador não é um objeto
+@msg	the iterator's return gave something that is not an object	o return do iterador forneceu algo que não é um objeto
+@msg	the iterator's return is not a function	o return do iterador não é uma função
+@msg	the iterator's {name} is not a function	o {name} do iterador não é uma função
+@msg	the Japanese layout rules of legacy type were left out	as regras de composição japonesa do texto no formato antigo foram omitidas
+@msg	the job would print more than {_1} pages	o trabalho imprimiria mais de {_1} páginas
+@msg	the job would print more than {MAX_PAGES} pages	o trabalho imprimiria mais de {MAX_PAGES} páginas
+@msg	the JPEG 2000 file can't be read	não é possível ler o arquivo JPEG 2000
+@msg	the JPEG 2000 file has an unsupported color space or JPX content	o arquivo JPEG 2000 contém um espaço de cores ou conteúdo JPX sem suporte
+@msg	the JPEG XL container is too large to read	o contêiner JPEG XL é grande demais para ser lido
+@msg	the JPEG XL file can't be read: {e}	o arquivo JPEG XL não pode ser lido: {e}
+@msg	the JPEG XL file is cut short	o arquivo JPEG XL está incompleto
 	The key color becomes the stroke color. The other colors shift their hue by the same amount and keep their saturation and brightness.	A cor principal torna-se a cor do traçado. As outras cores alteram o matiz na mesma proporção e mantêm sua saturação e brilho.
+@msg	the key store can't read or keep the key	o armazenamento de chaves não consegue ler nem manter a chave
+@msg	the key store failed ({e})	o armazenamento de chaves falhou ({e})
+@msg	the key store is locked or can't be reached ({e})	o armazenamento de chaves está bloqueado ou não pode ser acessado ({e})
+@msg	the knockout of 1 layer wasn't applied	o vazamento de 1 camada não foi aplicado
+@msg	the knockout of {n} layers wasn't applied	o vazamento de {n} camadas não foi aplicado
+	The language of the interface; Auto uses the system's language. The dialog switches language as soon as you choose one.	O idioma da interface; Automático usa o idioma do sistema. A caixa de diálogo troca de idioma assim que você escolhe um.
+	The larger budget raises each object filter run's base instructions fivefold and keeps the same allowance per input byte; heavy filters, live effects, exporters and importers keep their own limits.	O orçamento maior quintuplica as instruções básicas de cada execução de um filtro de objeto e mantém a mesma cota por byte de entrada; filtros pesados, efeitos dinâmicos, exportadores e importadores mantêm seus próprios limites.
+	The last launch of VectorCraft stopped while the plug-in {name} was loading. It may not be what stopped it.	A última inicialização do VectorCraft parou enquanto o plug-in {name} era carregado. Ele pode não ser a causa.
+	The last launch of VectorCraft stopped while these plug-ins were loading. Any one of them, or none, may be what stopped it.	A última execução do VectorCraft parou enquanto estes plug-ins eram carregados. Qualquer um deles, ou nenhum, pode ter causado a parada.
+@msg	The last session of VectorCraft stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report	A última sessão do VectorCraft parou de responder antes de fechar. Ajuda › Copiar informações de solução de problemas copia os detalhes para um relatório de bug
 @msg	The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	A última inicialização do VectorCraft terminou em {name} antes de a janela aparecer, então o VectorCraft iniciou em {summary}. Para tentar esse processador gráfico novamente, altere Preferências › Desempenho › Processador gráfico ou inicie com a variável WGPU_BACKEND definida
 @msg	The last start of VectorCraft ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	A última inicialização do VectorCraft terminou enquanto listava os processadores gráficos, então o VectorCraft iniciou em {summary} apenas com OpenGL. Para tentar as outras interfaces gráficas novamente, altere Preferências › Desempenho › Processador gráfico ou inicie com a variável WGPU_BACKEND definida
+@msg	the layer effects of 1 layer weren't drawn	os efeitos de camada de 1 camada não foram desenhados
+@msg	the layer effects of {n} layers weren't drawn	os efeitos de camada de {n} camadas não foram desenhados
 @msg	the layer has no objects to clip by	a camada não tem objetos para recortar
+	The layer holds a clipping mask.	A camada contém uma máscara de recorte.
+@msg	the layer is hidden or locked	a camada está oculta ou bloqueada
+@msg	the layer is in another document	a camada está em outro documento
+@msg	the layer or group is hidden or locked	a camada ou o grupo está oculto ou bloqueado
 @msg	the layer or group is locked	a camada ou o grupo está bloqueado
 @msg	the layer to flatten into is hidden	a camada de destino do achatamento está oculta
+@msg	the layer was not made	a camada não foi criada
+@msg	the layers can't be read ({e}): the file opened as its merged image	as camadas não podem ser lidas ({e}): o arquivo foi aberto como sua imagem mesclada
+@msg	the layers can't be read ({e}): the file was placed as its merged image	as camadas não podem ser lidas ({e}): o arquivo foi colocado como sua imagem mesclada
+@msg	the layers hold no art to mask	as camadas não contêm arte para mascarar
+@msg	the Layers panel is not shown	o painel Camadas não está visível
 @msg	the Layers panel's search, filter or Show Layers Only hides its row	a pesquisa, o filtro ou Mostrar somente camadas do painel Camadas oculta a linha dele
+@msg	the layout moved	o layout mudou de lugar
+@msg	the length cannot be redefined	o comprimento não pode ser redefinido
+@msg	the library has a group `{name}` already	a biblioteca já tem um grupo `{name}`
+@msg	the library has another item of that kind named `{name}`	a biblioteca já tem outro item desse tipo chamado `{name}`
+@msg	the library has no group `{name}`	a biblioteca não tem nenhum grupo `{name}`
+@msg	the library has no item `{item}`	a biblioteca não tem nenhum item `{item}`
+@msg	the library has no item `{other}`	a biblioteca não tem nenhum item `{other}`
+@msg	the library holds {MAX_GROUPS} groups already	a biblioteca já contém {MAX_GROUPS} grupos
+@msg	the library holds {MAX_ITEMS} items of this kind already	a biblioteca já contém {MAX_ITEMS} itens deste tipo
+@msg	the library item is damaged	o item da biblioteca está danificado
+@msg	the library's file is outside the read roots	o arquivo da biblioteca está fora das raízes de leitura
+@msg	the Line Breaking setting of legacy type was left out	a configuração de quebra de linha do texto no formato antigo foi omitida
+@msg	the line is too long, or the paths it passes too many, to check	a linha é longa demais, ou passa por caminhos demais, para verificar
+@msg	the lines and labels in graph group {_1} have different appearance rows: pass `aligned: true` or their ids	as linhas e os rótulos do grupo de gráfico {_1} têm linhas de aparência diferentes: passe `aligned: true` ou seus ids
+@msg	The link is inside a symbol, graph design, pattern or opacity mask and has no place on the canvas	O link está dentro de um símbolo, projeto de gráfico, padrão ou máscara de opacidade e não tem lugar na tela
+@msg	the linked image shows its preview: embed or relink it first	a imagem vinculada mostra sua prévia: incorpore-a ou revincule-a primeiro
+@msg	the list of Language packs hasn't been fetched	a lista de pacotes de idiomas não foi obtida
+	The list of Language packs hasn't been fetched yet: Refresh List gets it.	A lista de pacotes de idiomas ainda não foi obtida: Atualizar lista a obtém.
 	The name in the save panel was “{typed}”; VectorCraft added the file type's extension. Replacing the file overwrites its contents.	O nome no painel de salvamento era “{typed}”, e o VectorCraft adicionou a extensão do tipo de arquivo. Substituir o arquivo sobrescreve o conteúdo.
 @msg	the object already has an opacity mask	o objeto já tem uma máscara de opacidade
 @msg	the object has no 3D effect (Extrude & Bevel, Revolve, Inflate or Rotate)	o objeto não tem efeito 3D (Extrusão e bisel, Revolver, Inflar ou Girar)

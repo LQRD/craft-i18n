@@ -5375,7 +5375,7 @@ file-filter	Templates	Modelos
 @msg	the text is in another document than the style	o texto está em um documento diferente do documento do estilo
 @msg	the text is longer than 16 KiB	o texto tem mais de 16 KiB
 @msg	the text is over {_1} MB	o texto tem mais de {_1} MB
-	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	O texto de um PDF que você abre ou incorpora entra como texto editável ou como contornos que aparecem iguais em um computador sem as fontes dele.
+	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	O texto de um PDF que você abre ou incorpora entra como texto editável ou como contornos que aparecem iguais em um computador sem as fontes do PDF.
 @msg	the text of type given as `truncated` can't be changed	o texto de um objeto de texto fornecido como `truncated` não pode ser alterado
 @msg	the text's transform cannot be measured	não é possível medir a transformação do texto
 @msg	the texture's opacity could not be drawn	não foi possível desenhar a opacidade da textura

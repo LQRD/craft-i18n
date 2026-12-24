@@ -760,6 +760,15 @@ were checked against the existing Hebrew WordCraft and common catalogs.
 Independent native-speaker review, hosted Rust CI and live WordCraft RTL UI
 verification have not been completed. This is a translation source proposal only.
 Contributor: @nocturney.
+## VectorCraft: Brazilian Portuguese rows, part 27 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `not the SVG options` to `onto, above, below, icon and a
+column pl…`; the English was checked against `vectorcraft@a12ab85c`. 90 carry over the wording of the `pt-br`
+catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by
+VectorCraft contributors. The other 49 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## PhotoCraft: Hebrew import, export, layer cleanup and constraints (2026-11-21)
 
 4 original Hebrew strings contributed by @nocturney, AI-assisted (ChatGPT).

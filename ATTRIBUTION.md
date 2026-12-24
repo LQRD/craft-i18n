@@ -430,13 +430,15 @@ The two panel layout recovery messages were migrated from PhotoCraft commit `786
 
 ## PhotoCraft: Brazilian Portuguese rows, part 2 of 3 (2026-12-24)
 
-102 rows of `locales/pt-br/photocraft.tsv`, from `Filter for linked smart objects that are…` to `Rounded
-Rectangle Tool`; the English was checked against `photocraft@f1707fe6`. 11 carry over the wording of
-[photocraft#10573](https://github.com/storytold/photocraft/pull/10573) (`photocraft@8ba85cde`) by
-RicSchonfelder, AI-assisted. The other 91 were translated with Claude Code for Lucas Batista (@batistalucasv)
-from the plain meaning of the English (clean-room), AI-assisted. 1 older rows that still held the English text
-are translated the same way. No native-speaker review of these rows is recorded. 103 are listed in
-`drafts/pt-br/photocraft.tsv`.
+102 rows of `locales/pt-br/photocraft.tsv`, from `Filter for linked smart objects that are missing` to
+`Rounded Rectangle Tool`. The English was checked against `photocraft@f1707fe6`, and for 17 shared-widget rows
+against `craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 10 keep the wording of
+[photocraft#10573](https://github.com/storytold/photocraft/pull/10573)
+(`photocraft@8ba85cde6506f03d5c819e910edb96908f2949e7`), under MIT OR Apache-2.0, by RicSchonfelder,
+AI-assisted. 1 more started from that wording and was reworded in review, AI-assisted. The other 91 were
+translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
+(clean-room), AI-assisted. 1 older row that still held the English text is translated the same way. No
+native-speaker review of these rows is recorded. All 103 rows are listed in `drafts/pt-br/photocraft.tsv`.
 
 ## Italian Craft Anything wording and additional strings
 

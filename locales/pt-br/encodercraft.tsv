@@ -1,0 +1,138 @@
+# Português (Brasil) (pt-br) interface catalog for encoderCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	of {total}	de {total}
+	Off (progressive)	Desativado (progressivo)
+	Open Encoding Activity Log (Cmd+L)	Abrir o registro de atividades de codificação (Cmd+L)
+	Open Folder	Abrir pasta
+	Open Folder failed: {error}	Falha ao abrir a pasta: {error}
+	Open Folder returned no folder path.	A ação Abrir pasta não retornou nenhum caminho de pasta.
+	Operating system	Sistema operacional
+	Opus Application:	Aplicação do Opus:
+	Out {number}	Saída {number}
+	OUTPUT	SAÍDA
+	Output Destination	Destino de saída
+	Output File	Arquivo de saída
+	Output Name:	Nome da saída:
+	Output Path	Caminho de saída
+	Output Preview with Target Scaling	Pré-visualização da saída com redimensionamento de destino
+	Output Target Presets (1-to-N Routing):	Predefinições de destino de saída (roteamento 1 para N):
+	Page Range	Intervalo de páginas
+	Pages {first}–{last}	Páginas {first}–{last}
+	Parallel render concurrency:	Renderizações paralelas simultâneas:
+	Parent folder	Pasta superior
+	Pause active encode	Pausar a codificação ativa
+	Pause Queue	Pausar fila
+	Paused	Pausado
+	Pictures	Imagens
+	Pixel Format & Depth:	Formato e profundidade de pixel:
+	Planar YUV 4:2:0 (8-bit Standard)	YUV planar 4:2:0 (padrão de 8 bits)
+	Planar YUV 4:2:0 10-bit (HDR10/HEVC Main 10)	YUV planar 4:2:0 de 10 bits (HDR10/HEVC Main 10)
+	Planar YUV 4:2:2 (8-bit Broadcast)	YUV planar 4:2:2 (radiodifusão de 8 bits)
+	Planar YUV 4:2:2 10-bit (ProRes 422/Broadcast)	YUV planar 4:2:2 de 10 bits (ProRes 422/radiodifusão)
+	Planar YUV 4:4:4 12-bit (ProRes 4444 Master)	YUV planar 4:4:4 de 12 bits (master ProRes 4444)
+	Play chime when finished encoding	Tocar um som ao terminar a codificação
+	Play in Default Media Player	Reproduzir no player de mídia padrão
+	Post-Action	Ação posterior
+	Post-Encode Action:	Ação após a codificação:
+	Prefix:	Prefixo:
+	Preset Browser	Navegador de predefinições
+	Preset bundle	Pacote de predefinições
+	Preset is incompatible with the selected source media.	A predefinição é incompatível com a mídia de origem selecionada.
+	Preset list returned invalid data: {error}	A lista de predefinições retornou dados inválidos: {error}
+	Preset Name	Nome da predefinição
+	Press a key…	Pressione uma tecla…
+	Prevent overwriting by appending incremental suffix	Evitar sobrescrita acrescentando um sufixo incremental
+	Preview Monitor	Monitor de pré-visualização
+	Proceed Anyway	Continuar mesmo assim
+	Profile:	Perfil:
+	Provider Directories	Diretórios de provedores
+	Publish	Publicar
+	Publish & Post-Encode Actions	Publicação e ações após a codificação
+	Pure Rust · Memory Safe · Parity Ready	Rust puro · Memória segura · Pronto para paridade
+	Queue	Fila
+	Queue Columns	Colunas da fila
+	Queue item '{job}' is no longer available.	O item da fila '{job}' não está mais disponível.
+	Queue: {jobs} jobs ({finished} finished) · Watch Folders: {watching} active	Fila: {jobs} tarefas ({finished} concluídas) · Pastas monitoradas: {watching} ativas
+	Queued	Na fila
+	Queued {queued} of {count} settled files; {failed} could not be queued. First error: {error}	{queued} de {count} arquivos estabilizados enfileirados; não foi possível enfileirar {failed}. Primeiro erro: {error}
+	Quit encoderCraft	Sair do encoderCraft
+	R:	D:
+	Range: 0 – frame {last}	Intervalo: 0 – quadro {last}
+	Range: Entire Sequence	Intervalo: sequência inteira
+	Range: Frame {first} – Frame {last}	Intervalo: quadro {first} – quadro {last}
+	Range: In @ frame {frame}	Intervalo: entrada no quadro {frame}
+	Refuse	Recusar
+	Release Notes	Notas da versão
+	Remaining {time}	Tempo restante: {time}
+	Remove completed items from queue on exit	Remover itens concluídos da fila ao sair
+	Remove finished jobs from queue	Remover tarefas concluídas da fila
+	Remove from Favorites	Remover dos favoritos
+	Remove output target	Remover destino de saída
+	Remove Selected	Remover selecionadas
+	Remove selected job(s) (Delete)	Remover as tarefas selecionadas (Delete)
+	Remove selected watch folder	Remover a pasta monitorada selecionada
+	Remove target	Remover destino
+	Rename failed: {error}	Falha ao renomear: {error}
+	Rename Item	Renomear item
+	Rename Workspace	Renomear espaço de trabalho
+	Rename Workspace…	Renomear espaço de trabalho…
+	Rename… (F2)	Renomear… (F2)
+	Renderer Backend:	Backend de renderização:
+	Renderer:	Renderizador:
+	Rendering & Hardware Acceleration	Renderização e aceleração por hardware
+	Replace target preset on selected job(s)	Substituir a predefinição de destino nas tarefas selecionadas
+	Reset Keyboard Shortcuts	Redefinir atalhos de teclado
+	Reset Range (Alt+X)	Redefinir intervalo (Alt+X)
+	Reset Selected	Redefinir selecionadas
+	Reset selected job(s) back to Ready	Redefinir as tarefas selecionadas para Pronta
+	Reset to Default	Restaurar padrão
+	Reset to Default Columns	Redefinir para as colunas padrão
+	Reset to Defaults	Redefinir para os padrões
+	Reset Workspace	Redefinir espaço de trabalho
+	Restart to Update	Reiniciar para atualizar
+	Reveal in File Manager	Mostrar no gerenciador de arquivos
+	Reveal in Finder / Explorer	Mostrar no Finder / Explorer
+	Reveal Output in File Manager	Mostrar saída no gerenciador de arquivos
+	Reveal Source in File Manager	Mostrar origem no gerenciador de arquivos
+	RF64 Large File Support (>4GB)	Suporte a arquivos grandes RF64 (>4GB)
+	Same as source directory	Mesmo diretório da origem
+	Sample Rate:	Taxa de amostragem:
+	Sample Size / Bit Depth:	Tamanho da amostra / profundidade de bits:
+	Save & Apply	Salvar e aplicar
+	Save and Update	Salvar e atualizar
+	Save or close your open work first; the update restarts the app.	Salve ou feche primeiro o trabalho aberto; a atualização reinicia o aplicativo.
+	Save Workspace As	Salvar espaço de trabalho como
+	Save Workspace As…	Salvar espaço de trabalho como…
+	Saving your work…	Salvando seu trabalho…
+	Scale filter:	Filtro de redimensionamento:
+	Scale mode:	Modo de redimensionamento:
+	Scan error: {error}	Erro na verificação: {error}
+	Scan Now	Verificar agora
+	SDR Conform (Tone-map HDR10 / HLG to Rec.709)	Conformação SDR (mapeamento de tons de HDR10 / HLG para Rec.709)
+	Search by clip, preset, or status…	Pesquisar por clipe, predefinição ou status…
+	Search presets…	Pesquisar predefinições…
+	Segment	Segmento
+	Select All Jobs	Selecionar todas as tarefas
+	Select an incoming directory to monitor	Selecione um diretório de entrada para monitorar
+	Select Change, then press the shortcut you want.	Selecione Alterar e pressione o atalho desejado.
+	Select Clips to Stitch Together	Selecione os clipes para unir
+	Select Default Output Directory	Selecionar diretório de saída padrão
+	Select Directory to Watch	Selecionar diretório para monitorar
+	Select Folder to Add to Queue	Selecionar pasta para adicionar à fila
+	Select Media Files	Selecionar arquivos de mídia
+	Select Output Directory	Selecionar diretório de saída
+	Select Target Output Subdirectory	Selecionar subdiretório de saída de destino
+	Select Watch Folder to Monitor	Selecionar pasta para monitorar
+	Sequence / Composition	Sequência / Composição
+	Set In (I)	Definir entrada (I)

@@ -5805,7 +5805,7 @@ effect	Vertical	Vertical
 	Video Banner 2560×1440	Banner de vídeo 2560×1440
 	Video Ruler Pixel Aspect Ratio:	Proporção de pixel das réguas de vídeo:
 	Video Thumbnail 1280×720	Miniatura de vídeo 1280×720
-@msg	videoRulerPixelAspectRatio must be a number from 0.1 to 10	videoRulerPixelAspectRatio deve ser um número de 0,1 a 10
+@msg	videoRulerPixelAspectRatio must be a number from 0.1 to 10	videoRulerPixelAspectRatio deve ser um número de 0.1 a 10
 	View Artboard Contents Only	Exibir somente o conteúdo da prancheta
 	View Artboard Only	Exibir somente a prancheta
 @msg	view is required	view é obrigatório
@@ -5975,7 +5975,7 @@ liquify-tool	Wrinkle	Rugas
 	Wrinkle Tool	Ferramenta Rugas
 	Write each artboard, or the bounds of all art when off	Gravar cada prancheta, ou os limites de toda a arte quando desativado
 	Write Layers	Escrever camadas
-	Write pages longer than 200 in at full size in points	Gravar páginas com mais de 200 in em tamanho real, em pontos
+	Write pages longer than 200 in at full size in points	Gravar páginas com mais de 200 pol em tamanho real, em pontos
 	Write the document as a file in its own format	Gravar o documento como um arquivo em formato próprio
 	Writes the print-ready PDF to the printer's TCP/IP RAW port, for PCL-only drivers that change the custom page size.	Grava o PDF pronto para impressão na porta TCP/IP RAW da impressora, para drivers somente PCL que alteram o tamanho de página personalizado.
 	Writes, moves or deletes files	Grava, move ou exclui arquivos
@@ -5990,7 +5990,7 @@ axis	X Axis	Eixo X
 	x Height	Altura do x
 	X Position	Posição X
 @msg	x, y, width and height must be finite	x, y, width e height devem ser finitos
-	x-height	Altura-x
+	x-height	Altura do x
 	x-Height	Altura do x
 	X11 (XWayland)	X11 (XWayland)
 	X11 (XWayland) When a Pen Is Attached	X11 (XWayland) quando houver uma caneta conectada

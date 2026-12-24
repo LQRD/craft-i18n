@@ -712,6 +712,15 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
 
+## VectorCraft: Brazilian Portuguese rows, part 22 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `layer must name a layer or sublayer` to `Materials`; the
+English was checked against `vectorcraft@a12ab85c`. 74 carry over the wording of the `pt-br` catalog in
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by VectorCraft
+contributors. The other 65 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
+meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 139 are
+listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## VectorCraft: French EPS layer warning from vectorcraft#12599 (2026-12-18)
 
 One `@msg` row of `locales/fr/vectorcraft.tsv`, the warning shown when an EPS file's layers were not read

@@ -2595,15 +2595,31 @@ mark-style	Japanese	Japonesas
 	Latin	Latim
 	Latin Extended	Latim estendido
 	Latin-1 Supplement	Suplemento Latim-1
+@msg	layer must name a layer or sublayer	layer deve indicar uma camada ou subcamada
 	Layer Names	Nomes de camadas
 	Layer Options	Opções de camada
+	Layer Options can only change the document it was opened for.	Opções de camada só pode alterar o documento para o qual foi aberta.
 	Layer Options…	Opções de camada…
+	Layer:	Camada:
+@msg	layers can't be intertwined: select the objects in them	camadas não podem ser entrelaçadas: selecione os objetos dentro delas
 @msg	layers can't be wrap objects	camadas não podem ser objetos de quebra
+@msg	layers go only at the top level or in layers, objects in layers and groups	as camadas só ficam no nível superior ou dentro de camadas; os objetos, dentro de camadas e grupos
+@msg	layers in blend modes VectorCraft doesn't have ({modes}) were merged with the layers below them	camadas em modos de mesclagem que o VectorCraft não tem ({modes}) foram mescladas com as camadas abaixo delas
+@msg	layers must be true or false	layers deve ser true ou false
 	Layers Panel Options	Opções do painel Camadas
+@msg	layers: a linked PSD file is placed as its flat image; leave link out or give link: false	layers: um arquivo PSD vinculado é colocado como sua imagem achatada; omita link ou informe link: false
+@msg	layout must be gridByRow, gridByColumn, row or column	layout deve ser gridByRow, gridByColumn, row ou column
 	Layout Order:	Ordem do layout:
+	Leaded Glass	Vitral de chumbo
 	Leader:	Guia:
 	Leading	Entrelinhamento
+	Leading in the Character controls shows in this unit. Bare numbers use it unless Numbers Without Units Are Points is on for picas.	A entrelinha nos controles de Caractere é mostrada nesta unidade. Números sem unidade a usam, a menos que Números sem unidades são pontos esteja ativado para paicas.
+@msg	leading must be a number or "auto"	leading deve ser um número ou "auto"
+@msg	leading must be from 0.1 to 5000 points	leading deve ser de 0.1 a 5000 pontos
+	Leading Zeros	Zeros à esquerda
 	Leaf	Folha
+	Leaf Vine	Trepadeira de folhas
+	Learn	Aprender
 	Leave Out of Global Edit	Deixar fora da edição global
 	Leave Strokes	Manter traçados
 	Left Axis	Eixo esquerdo
@@ -2616,47 +2632,67 @@ mark-style	Japanese	Japonesas
 	Left Plane	Plano esquerdo
 	Left-Justified Tab	Parada de tabulação à esquerda
 	Left-to-Right Paragraph Direction	Direção do parágrafo da esquerda para a direita
+@msg	left/right must be non-negative widths	left/right devem ser larguras não negativas
 	Left/Right:	Esquerda/direita:
 	Legacy (version 7)	Legado (versão 7)
 	Legacy .ai Options	Opções de .ai legado
 	Legacy Macintosh RGB (Gamma 1.8)	Macintosh RGB legado (gama 1.8)
 	Legacy vector clipboard	Área de transferência vetorial legada
+	Legacy Vector Clipboard	Área de transferência vetorial legada
 	Legacy vector clipboard (no transparency)	Área de transferência vetorial legada (sem transparência)
+	Legacy Vector Clipboard (No Transparency)	Área de transferência vetorial legada (sem transparência)
+@msg	legacyNameEncoding must be one of {_1}	legacyNameEncoding deve ser um de {_1}
+	Legend	Legenda
 	Legends in Wedges	Legendas nas fatias
+@msg	length must be a whole number from 0 to {left}	length deve ser um número inteiro de 0 a {left}
 	Length X-Axis:	Comprimento do eixo X:
 	Length Y-Axis:	Comprimento do eixo Y:
+	Let AI agents use this window	Permitir que agentes de IA usem esta janela
+	Letter Spacing	Espaçamento entre letras
 	Letter Spacing:	Espaçamento entre letras:
 	Letterhead A4	Papel timbrado A4
 	Letterhead Letter	Papel timbrado carta
 	letters	letras
+@msg	level `{t}`: 2 or 3	level `{t}`: 2 ou 3
+	Level:	Nível:
 	LF (macOS, Linux)	LF (macOS, Linux)
 @msg	library panel `{given}` isn't missing its library	o painel de biblioteca `{given}` não está sem sua biblioteca
 @msg	library panel `{given}` isn't open	o painel de biblioteca `{given}` não está aberto
 	Library Panel Options	Opções do painel de biblioteca
 	Library:	Biblioteca:
+	Lichen	Líquen
 	Lifted Card	Cartão elevado
+	Ligatures	Ligações
 	Ligatures are off while the text is tracked.	As ligações ficam desativadas enquanto o texto é rastreado.
 3d	Light	Luz
 lighting	Light	Luz
+@msg	light behind must be true or false	behind de uma luz deve ser true ou false
 	Light behind the object	Luz atrás do objeto
 	Light Blue	Azul claro
+@msg	light color must use opaque #rrggbb	color de uma luz deve usar #rrggbb opaco
 	Light Direction	Direção da luz
 	Light Gray	Cinza claro
 	Light Grays	Cinzas claros
 	Light Red	Vermelho claro
 	Light Rough	Áspero claro
+	Light Settings	Configurações de luz
+@msg	light {key} must be a number from {min} to {max}	luz: {key} deve ser um número de {min} a {max}
 	Light/Dark Balance	Equilíbrio claro/escuro
+@msg	lightColor must be an opaque RGB color in #rrggbb form	lightColor deve ser uma cor RGB opaca no formato #rrggbb
 	Lighten Grout	Clarear rejunte
 	Lights	Luzes
+@msg	lights must contain one to ten lights	lights deve conter de uma a dez luzes
 swatch	Lime	Verde-limão
 	Lime Glow	Brilho lima
 	Lime to Teal	Lima a verde-azulado
 	Limit Color Guide to Library	Limitar guia de cores à biblioteca
 	Limit colors to swatch library	Limitar cores à biblioteca de amostras
 	Limit colors to swatch library: {name}	Limitar cores à biblioteca de amostras: {name}
+	Limit to Library	Limitar à biblioteca
 	Limit to Library:	Limitar à biblioteca:
 	Limit:	Limite:
 	Limited	Limitada
+	Line Angle	Ângulo da linha
 	Line Angle:	Ângulo da linha:
 	Line Arrow	Seta de linha
 	Line Art	Arte de linha
@@ -2666,9 +2702,12 @@ swatch	Lime	Verde-limão
 	Line Cut	Corte de linha
 	Line Cut Tool	Ferramenta Corte de linha
 	Line Endings:	Finais de linha:
+	Line Gap	Espaço entre linhas
 @msg	Line Gap must be a number	A Distância entre linhas deve ser um número
+	Line Gap:	Distância entre linhas:
 	Line Graph	Gráfico de linhas
 	Line Graph Tool	Ferramenta Gráfico de linhas
+	Line Length	Comprimento da linha
 	Line Length:	Comprimento da linha:
 	Line Properties:	Propriedades da linha:
 	Line Segment	Segmento de linha
@@ -2677,10 +2716,26 @@ swatch	Lime	Verde-limão
 	Line Width	Largura da linha
 	Line {line}	Linha {line}
 	line {line}	linha {line}
+@msg	line {line}, column {column}: the graph data file `{path}` for `{var}` gives a graph value longer than {MAX_GRAPH_CSV} bytes	linha {line}, coluna {column}: o arquivo de dados de gráfico `{path}` de `{var}` gera um valor de gráfico com mais de {MAX_GRAPH_CSV} bytes
+@msg	line {line}, column {column}: the graph data file `{path}` for `{var}` is a relative path: give `base`, or an absolute path	linha {line}, coluna {column}: o arquivo de dados de gráfico `{path}` de `{var}` é um caminho relativo: informe `base` ou um caminho absoluto
+@msg	line {line}, column {column}: the graph data file `{path}` for `{var}` is larger than {MAX_GRAPH_DATA_FILE} bytes	linha {line}, coluna {column}: o arquivo de dados de gráfico `{path}` de `{var}` tem mais de {MAX_GRAPH_DATA_FILE} bytes
+@msg	line {line}, column {column}: the graph data file `{path}` for `{var}` isn't followed: {r}	linha {line}, coluna {column}: o arquivo de dados de gráfico `{path}` de `{var}` não é seguido: {r}
+@msg	line {line}, column {column}: the graph data file for `{var}` can't be read: {e}	linha {line}, coluna {column}: não é possível ler o arquivo de dados de gráfico de `{var}`: {e}
+@msg	line {line}, column {column}: the graph data files hold more than {MAX_GRAPH_FILES_TOTAL} bytes in all	linha {line}, coluna {column}: os arquivos de dados de gráfico têm mais de {MAX_GRAPH_FILES_TOTAL} bytes no total
+@msg	line {line}: more than {MAX_CSV_COLS} columns	linha {line}: mais de {MAX_CSV_COLS} colunas
+@msg	line {line}: unclosed quote	linha {line}: aspas não fechadas
+@msg	line {line}: value for `{var}` is longer than {MAX_GRAPH_CSV} bytes	linha {line}: o valor de `{var}` tem mais de {MAX_GRAPH_CSV} bytes
+@msg	line {line}: value for `{var}` must be true or false	linha {line}: o valor de `{var}` deve ser true ou false
+@msg	line {line}: value for `{var}` must match its variable kind	linha {line}: o valor de `{var}` deve corresponder ao tipo da variável
 	Line {line}: {name}: {status}	Linha {line}: {name}: {status}
 	Line-end Punctuation Half Width	Pontuação de fim de linha em meia largura
 	Linear Gradient	Gradiente linear
+	Linear gradient	Gradiente linear
+@msg	lineEndings `{other}`: lf or crlf	lineEndings `{other}`: lf ou crlf
+	Linen	Linho
+breakText	Lines	Linhas
 	lines {lines}	linhas {lines}
+	Lines:	Linhas:
 	Lines: clicks add points joined by a line	Linhas: cliques adicionam pontos unidos por uma linha
 	Link	Vincular
 	Link Block Series	Série de blocos vinculados
@@ -2693,26 +2748,48 @@ swatch	Lime	Verde-limão
 	Linked	Vinculado
 	Linked File	Arquivo vinculado
 variable-kind	Linked File	Arquivo vinculado
+	Linked file changed; update it before delivery	Arquivo vinculado alterado; atualize-o antes da entrega
+	Linked file is missing	Arquivo vinculado ausente
 	Linked File Not Found	Arquivo vinculado não encontrado
 	Linked Files	Arquivos vinculados
+	Linked files	Arquivos vinculados
+@msg	Linked image is missing	A imagem vinculada está ausente
+	Linked Images	Imagens vinculadas
+	Linked pages show the file's own text.	Páginas vinculadas mostram o próprio texto do arquivo.
 @msg	linked pictures show the low-resolution preview saved in the file until their files are found: relink them in the Links panel	as imagens vinculadas mostram a visualização de baixa resolução salva no arquivo até que seus arquivos sejam encontrados: revincule-as no painel Links
+@msg	linked pictures with no preview in the file show a placeholder until their files are found: relink them in the Links panel	as imagens vinculadas sem visualização no arquivo mostram um espaço reservado até que seus arquivos sejam encontrados: revincule-as no painel Links
+@msg	linked type areas past VectorCraft's limits were left out	as áreas de texto encadeadas além dos limites do VectorCraft foram omitidas
+@msg	linkPages can't be used with textAs: outlines: linked pages show the file's own type	linkPages não pode ser usado com textAs: outlines: páginas vinculadas mostram o tipo do próprio arquivo
+@msg	linkPages can't open a file with a password: linked pages are read again without it	linkPages não pode abrir um arquivo com senha: as páginas vinculadas são lidas novamente sem ela
+@msg	linkPages must be true or false	linkPages deve ser true ou false
+@msg	linkPages needs the file's path: linked pages are read from it	linkPages precisa do caminho do arquivo: as páginas vinculadas são lidas a partir dele
+@msg	linkPages takes true, false or null	linkPages aceita true, false ou null
+@msg	linkPages: `{file}` is over {_1} MB	linkPages: `{file}` tem mais de {_1} MB
+@msg	linkPages: `{file}` isn't a PDF or a PDF-compatible .ai file	linkPages: `{file}` não é um PDF nem um arquivo .ai compatível com PDF
 	Linux Display Server	Servidor de exibição do Linux
 	Liquify	Liquefazer
 	List Data Sets	Listar conjuntos de dados
 	List Folder	Listar pasta
 	List Graphic Styles	Listar estilos gráficos
+	List Installed Scripts	Listar scripts instalados
 	List Keyboard Shortcuts	Listar atalhos de teclado
 	List Matching Fonts	Listar fontes correspondentes
 	List Patterns	Listar padrões
 	List Plug-ins	Listar plug-ins
 	List Preferences	Listar preferências
+	List Script Engines	Listar mecanismos de script
+	List Script File Permissions	Listar permissões de arquivos de script
+	List Script Palettes	Listar paletas de script
 	List Slices	Listar fatias
 	List Toolbars	Listar barras de ferramentas
 	List Tutorials	Listar tutoriais
 	List Variables	Listar variáveis
 	List View	Exibição de lista
 	List Workspaces	Listar espaços de trabalho
+	Live corner radii scale with the art, unless the scale chooses otherwise.	Os raios de canto dinâmicos mudam de escala com a arte, a menos que a escala escolha outra coisa.
+	Live curve fitting	Ajuste de curva em tempo real
 	Live Paint	Pintura dinâmica
+@msg	Live Paint art can't be restacked here: use the Layers panel	a arte de pintura dinâmica não pode ter o empilhamento alterado aqui: use o painel Camadas
 	Live Paint Bucket	Balde de pintura dinâmica
 	Live Paint Bucket (Stroke)	Balde de pintura dinâmica (traçado)
 	Live Paint Info	Informações da pintura dinâmica
@@ -2721,59 +2798,80 @@ variable-kind	Linked File	Arquivo vinculado
 @msg	Live Paint takes paths and compound paths: convert type, images and other objects to paths first	A pintura dinâmica aceita caminhos e caminhos compostos: converta primeiro texto, imagens e outros objetos em caminhos
 @msg	Live Paint: select paths or compound paths	Pintura dinâmica: selecione caminhos ou caminhos compostos
 @msg	Live Paint: these paths are too degenerate to paint	Pintura dinâmica: estes caminhos são degenerados demais para pintar
+@msg	Live Paint: {e} to paint	Pintura dinâmica: {e} para pintar
+	Live preview	Visualização ao vivo
 	Live Shape	Forma dinâmica
 	Live Shape Properties	Propriedades da forma dinâmica
 @id	livePaint.merge	Mesclar
 	Load Actions…	Carregar ações…
+	Load All Styles	Carregar todos os estilos
 	Load All Styles…	Carregar todos os estilos…
+	Load CAD Drawing into Clipboard	Carregar desenho CAD na área de transferência
+	Load Character Styles	Carregar estilos de caractere
 	Load Character Styles…	Carregar estilos de caractere…
 	Load Color Profile…	Carregar perfil de cor…
+	Load Color Table	Carregar tabela de cores
 	Load EPS into Clipboard	Carregar EPS na área de transferência
 	Load Image into Clipboard	Carregar imagem na área de transferência
 	Load Metafile into Clipboard	Carregar metarquivo na área de transferência
+	Load Paragraph Styles	Carregar estilos de parágrafo
 	Load Paragraph Styles…	Carregar estilos de parágrafo…
 	Load PDF into Clipboard	Carregar PDF na área de transferência
 	Load Place Cursor	Carregar cursor de colocação
 	Load Profile…	Carregar perfil…
+	Load Proof Setup…	Carregar configuração de prova…
 	Load SVG into Clipboard	Carregar SVG na área de transferência
 	Load Text into Clipboard	Carregar texto na área de transferência
 	Load Texture…	Carregar textura…
 	Load Variable Library…	Carregar biblioteca de variáveis…
 	Loaded Stroke	Traçado carregado
 	Loaded Texture	Textura carregada
+	Loading color profiles requires a desktop file picker.	Carregar perfis de cor requer um seletor de arquivos de desktop.
+@msg	loading profiles from disk isn't available in the browser	carregar perfis do disco não está disponível no navegador
+	Loading scripts…	Carregando scripts…
 @msg	Loading VectorCraft…	Carregando o VectorCraft…
 	Loads native code	Carrega código nativo
+	Load…	Carregar…
 	Local Libraries	Bibliotecas locais
+@msg	localize: the first argument must be a localization object or a string	localize: o primeiro argumento deve ser um objeto de localização ou uma string
 	Locate Layer	Localizar camada
 	Locate Library…	Localizar biblioteca…
 	Locate Object	Localizar objeto
 	Locate Selected Objects	Localizar objetos selecionados
+	Locate…	Localizar…
 	Lock (⌘2)	Bloquear (⌘2)
+	Lock All	Bloquear tudo
+	Lock All Except Selected	Bloquear todas exceto as selecionadas
 	Lock Artboards	Bloquear pranchetas
 	Lock Grid	Bloquear grade
 	Lock Guides by Default	Bloquear guias por padrão
 	Lock Others	Bloquear outros
+	Lock Selected	Bloquear selecionadas
 	Lock Slices	Bloquear fatias
 	Lock Station Point	Bloquear ponto de estação
 	Lock Variables	Bloquear variáveis
 @msg	Lock Workspace is not available in VectorCraft	Bloquear espaço de trabalho não está disponível no VectorCraft
 	Locked	Bloqueados
+	Locked and hidden artwork inside an artboard moves, scales and is copied with the artboard, as the other artwork does.	A arte bloqueada e oculta dentro de uma prancheta é movida, dimensionada e copiada com ela, como o restante da arte.
 	Logo 1000×1000	Logotipo 1000×1000
 	Long	Longo
 	Long Lines	Linhas longas
 	Long Strokes	Traçados longos
 	Longest:	Mais longo:
+	Loot Chests	Baús de tesouro
 	Lossless	Sem perdas
 	Lossless (lossy WebP isn't available yet)	Sem perdas (WebP com perdas ainda não está disponível)
 	Lossy	Com perdas
 	Lossy:	Com perdas:
 	Low Color	Poucas cores
 	Low Fidelity Photo	Foto de baixa fidelidade
+	Low Quality	Baixa qualidade
 	Low Resolution	Baixa resolução
 	Low resolution (150 ppi)	Baixa resolução (150 ppi)
 	Low-Latency Drawing	Desenho de baixa latência
 	LZW Compression	Compressão LZW
 	Mac	Mac
+	Machine:	Máquina:
 swatch	Magenta	Magenta
 	Magenta Glow	Brilho magenta
 	Magenta Laser	Laser magenta
@@ -2782,6 +2880,7 @@ swatch	Magenta	Magenta
 	Magic Wand Options	Opções da varinha mágica
 	Magic Wand Settings	Configurações da varinha mágica
 	Magic Wand Tool	Ferramenta Varinha mágica
+	Magnifies or reduces the view.	Amplia ou reduz a visualização.
 	Maintain Envelope Shape	Manter forma do envelope
 	Make	Criar
 	Make a theme on Create and save it.	Crie um tema em Criar e salve-o.
@@ -2804,6 +2903,8 @@ swatch	Magenta	Magenta
 	Make Intertwine	Criar entrelaçamento
 	Make Live Paint	Criar pintura dinâmica
 	Make Mask	Criar máscara
+	Make Numbers Sequence	Criar sequência de números
+	Make Numbers Sequence…	Criar sequência de números…
 	Make Opacity Mask	Criar máscara de opacidade
 	Make Partial Cut Line	Transformar em linha de meio-corte
 	Make Pattern	Criar padrão
@@ -2821,25 +2922,63 @@ swatch	Magenta	Magenta
 	Make with Top Object	Criar com objeto superior
 	Make with Warp…	Criar com distorção…
 	Make/Release Clipping Mask	Criar/liberar máscara de recorte
+	Makes a series of steps between two or more objects.	Cria uma série de etapas entre dois ou mais objetos.
+	Makes the document tabs taller and their names larger.	Deixa as guias dos documentos mais altas e os nomes delas maiores.
+	Makes the interface larger or smaller; art on the canvas keeps its size at the same zoom.	Aumenta ou diminui a interface; a arte na tela mantém o tamanho com o mesmo zoom.
+	Make…	Criar…
+	Making the Concept to Vector styles	Criando os estilos de Conceito para vetor
+	Malayalam	Malaiala
+digits	Malayalam	Malaiala
+	Mana Glow	Mana
 	Manage Presets	Gerenciar predefinidos
+	Manage Profiles	Gerenciar perfis
 	Manage Toolbars	Gerenciar barras de ferramentas
 	Manage Toolbars…	Gerenciar barras de ferramentas…
 	Manage Workspaces	Gerenciar espaços de trabalho
 	Manage Workspaces…	Gerenciar espaços de trabalho…
+	Managed by the launch options (--control).	Gerenciado pelas opções de inicialização (--control).
+@msg	manifest is not UTF-8	o manifesto não está em UTF-8
+@msg	manifest is too long (limit {MAX_MANIFEST_BYTES} bytes)	o manifesto é longo demais (limite {MAX_MANIFEST_BYTES} bytes)
+@msg	manifest is {_1} bytes (limit {MAX_MANIFEST_BYTES})	o manifesto tem {_1} bytes (limite {MAX_MANIFEST_BYTES})
+@msg	manifest is {size} bytes (limit {MAX_MANIFEST_BYTES})	o manifesto tem {size} bytes (limite {MAX_MANIFEST_BYTES})
+	Manifest name: {name}	Nome no manifesto: {name}
+@msg	manifest: {e}	manifesto: {e}
 	Manually	Manualmente
 	Map Art	Mapear ilustração
+@msg	Map Art maps symbols onto Extrude & Bevel (Classic) and Revolve (Classic)	Mapear ilustração mapeia símbolos em Extrusão e bisel (clássico) e Revolver (clássico)
+	Map Art surface	Superfície de Mapear ilustração
 	Map Art…	Mapear ilustração…
+	Map Graphic	Mapear gráfico
+	Map Markers	Marcadores de mapa
+	Mapped graphic	Gráfico mapeado
+	Mapped graphics	Gráficos mapeados
+	Marathi	Marati
+	Margin	Margem
+	Margin:	Margem:
+@msg	margin: a {m} pt margin leaves no imageable area on the paper	margin: uma margem de {m} pt não deixa área imprimível no papel
 	Mark as trapped	Marcar como sobreimpresso
+	Mark Bounds of Each	Marcar limites de cada um
+	Mark Bounds of Each…	Marcar limites de cada um…
 	Mark Data Points	Marcar pontos de dados
 	Mark Older Files as [Converted] When Opened	Marcar arquivos antigos como [Converted] ao abrir
 	Mark Tutorial Step	Marcar etapa do tutorial
+	Marked Missing Links	Links marcados como ausentes
 	Marker…	Marcador…
 	Marks	Marcas
 	Marks and Bleed	Marcas e sangria
 	Marks and Bleeds	Marcas e sangrias
+	Marquee Selection	Seleção retangular
 @msg	mask art ends outside a mask dictionary	a arte da máscara termina fora de um dicionário de máscara
+	Match	Corresponder
+@msg	match applies only with scope {scopes}	match só se aplica com scope {scopes}
 	Match Case	Diferenciar maiúsculas de minúsculas
+@msg	match must be a paint as the document stores it	match deve ser uma pintura tal como o documento a armazena
+	Match Objects	Corresponder objetos
+	Match Objects…	Corresponder objetos…
 	Match User Interface Brightness	Corresponder ao brilho da interface do usuário
+@msg	Matches replaced: {n}	Correspondências substituídas: {n}
+	Matching fonts	Fontes correspondentes
+	Materials	Materiais
 	Materials…	Materiais…
 	Matte:	Fosco:
 	Max Ascender	Ascendente máx.

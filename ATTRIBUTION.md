@@ -836,6 +836,15 @@ Migrates seven Hebrew labels from [DesignCraft #3006](https://github.com/storyto
 
 Migrates seven Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2), four verbatim and three AI-assisted refinements. The official DesignCraft source b5b5019509f6078e40a7c873d24c96151137ebf6, crates/ui-egui/src/panels/interactive.rs, establishes that PDF outline refers to the bookmark tree and articles are created from selected objects. Shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
 
+## VectorCraft: Brazilian Portuguese rows, part 41 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `the subpath is closed or too short to cl…` to `There is no
+window to show the dialog in.`; the English was checked against `vectorcraft@a12ab85c`. 73 carry over the
+wording of the `pt-br` catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7`) by VectorCraft contributors. The other 66 were translated with Claude Code for Lucas
+Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
+review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## DesignCraft: clarify Hebrew tab-stop controls
 
 Six AI-assisted corrections to existing draft rows, consistent with the Hebrew WordCraft catalog terminology for tab stops. Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/panels/tabs.rs, distinguishes tab-stop alignment and removal from editing tab characters; the Repeat Tab regression test shows additional stops at equal intervals. No new keys or draft status changes. Independent native-speaker and live RTL review remain pending.

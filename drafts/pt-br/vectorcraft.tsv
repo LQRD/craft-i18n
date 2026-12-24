@@ -1,0 +1,140 @@
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	the subpath is closed or too short to close
+@msg	the superclass is not a constructor
+@msg	the surface has no map
+@msg	the SVG expands to more than {0} nested SVG images
+@msg	the SVG expands to more than {0} objects
+@msg	the SVG expands to more than {0} objects, more than the {1} MB of memory available has room for
+@msg	The SVG file is larger than 16 MB
+@msg	the SVG file is larger than {MAX_IMPORT_BYTES} bytes
+@msg	the SVG filter can't be drawn: check its primitives and their inputs
+@msg	the SVG Filter dialog is gone
+@msg	the SVG filter has no primitives
+@msg	the SVG filter is too large once its attributes are written out
+@msg	the SVG filter isn't valid XML: {e}
+@msg	the SVG has no drawable objects
+@msg	the SVG's style sheets take too long to match
+@msg	the SVG's styles expand to more than {0} MB
+@msg	the SVGZ file unpacks to more than {_1} MB
+	The swatch could not be kept because another swatch has its name and color.
+@msg	the swatch exchange file holds more than {ASE_MAX_ENTRIES} colors and groups
+@msg	the swatch exchange file is cut short
+	The swatch no longer exists.
+@msg	the Swatch Options dialog is gone
+@msg	the symbols are nested too deeply to expand their instances
+	The system matches the window to the display's colors.
+@msg	the tab stops were not set
+@msg	the tag was not added
+	The target must be gradientStop
+@msg	the template name can't be empty
+@msg	the template name isn't usable as a file name
+@msg	the text file is too large to place as type (at most {_1} MB)
+@msg	the text frame is not {_1} type
+@msg	the text is empty
+@msg	the text is in another document than the style
+@msg	the text is longer than 16 KiB
+@msg	the text is over {_1} MB
+	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.
+@msg	the text of type given as `truncated` can't be changed
+@msg	the text's transform cannot be measured
+@msg	the texture's opacity could not be drawn
+@msg	the title is too long
+@msg	the tool name is too long
+@msg	the toolbar `{_1}` has no button for `{id}`
+@msg	the toolbar `{toolbar}` is in another workspace
+@msg	the top object must be a path
+@msg	the tracing has no recorded options
+@msg	the tracing's options are damaged
+@msg	the trailer has no size
+@msg	the Transform dialog is closed
+@msg	the Transform dialog was replaced
+@msg	the Transform Each dialog is closed
+@msg	the transformation has a value too large for a number
+@msg	the transformation is singular and would flatten the object
+@msg	the transformation would take the object past the canvas
+@msg	the two frames are already in one story: the link would make a loop or reorder it
+@msg	the type holds more than {MAX_TEXT_TOTAL} bytes of text
+@msg	the type object is flattened to nothing
+@msg	the typed array does not fit in the buffer
+	The unit for new documents from built-in sizes other than pixel sizes and for opened files that record no unit; choosing one here and clicking OK also sets the active document's units.
+@msg	the value bind was called on is not a function
+@msg	the value is a primitive
+@msg	the value is not a constructor
+@msg	the value is not a function
+@msg	the value is not a generator object
+@msg	the value is not a valid XML name
+@msg	the value is not an XML attribute name
+@msg	the value is not iterable
+@msg	the value of axis `{tag}` must be a number or null
+@msg	the variable is bound to more than {MAX_LISTED} objects
+@msg	the variable is in another document
+@msg	the variable library declares more than {MAX_LIBRARY_DATASETS} data sets
+@msg	the variable library declares more than {MAX_LIBRARY_ENTITIES} entities
+@msg	the variable library declares more than {MAX_LIBRARY_VARIABLES} variables
+@msg	the variable library is larger than {MAX_LIBRARY_BYTES} bytes
+@msg	the variable library's document type declaration holds something other than entities of plain text
+@msg	the vector masks of 1 layer weren't applied
+@msg	the vector masks of {n} layers weren't applied
+	The VECTORCRAFT_TITLEBAR environment variable chooses the title bar while it is set.
+@msg	the view does not fit in the buffer
+@msg	the weeding lines cross the art's outlines too many times to measure; use fewer lines
+@msg	the weeding lines pass too close to too many outline segments to measure; use fewer lines or a smaller gap
+@msg	the weeding lines would be more than {max_pieces} pieces
+@msg	the window has no dock
+@msg	the window has not drawn a frame
+@msg	the window launch identity was already selected
+@msg	the wireframe has more than {MAX_WIRE_EDGES} edges
+@msg	the Word document has more than {_1} MB of formatting properties, too many to place
+@msg	the Word document has more than {MAX_PAGES} pages of properties, too many to place
+@msg	the Word document has more than {MAX_RUNS} runs of character or paragraph properties, too many to place
+@msg	the Word document has too much text or formatting to place as type (at most {MAX_PARAGRAPHS} paragraphs, {MAX_RUNS} runs and {_1} MB of text)
+@msg	the Word document has too much text to place as type (at most {_1} MB)
+@msg	the Word document is encrypted or protected with a password; save it without one to place it
+@msg	the Word document is too large to place (its {name} stream holds more than {_1} MB)
+@msg	the Word document was saved by Word 6.0 or Word 95, which VectorCraft doesn't read; save it as a Word 97-2003 document
+@msg	the Word document's text is made of more than {MAX_PIECES} pieces, too many to place
+	The workspace file has no name
+@msg	the written PDF has no catalog
+@msg	the written PDF has no cross-reference table
+@msg	the written PDF's metadata can't be edited
+@msg	the {_1} file holds no records
+@msg	the {_1} header is damaged
+@msg	the {_1} plate can't be read: {e}
+@msg	the {_1} plate lies outside the file
+@msg	the {_1} slider has no field `{field}`
+@msg	the {kind} tool has no options
+@msg	the {kind} tool has no size dialog
+	The {language} Language pack is installed.
+	The {language} Language pack is removed.
+@msg	the {locale} pack is still installing
+@msg	the {name} profile can't be read: {e}
+@msg	The {name} profile could not be read, so the new document has the default settings: {reason}
+@msg	the {name} profile's [Normal Character Style] has attributes charStyle.new does not take
+@msg	the {tab} tab has no button for `action` {action}
+@msg	the {what} is too long
+	Theme colors
+@msg	there are no colour swatches to draw
+@msg	there is already a design named `{name}`
+@msg	there is already a design named `{to}`
+@msg	there is already a toolbar named `{name}`
+@msg	there is already a toolbar named `{to}`
+@msg	there is no action set “{_1}”
+@msg	there is no artboard for the sheet
+@msg	there is no artboard {i}
+@msg	there is no banner to mark
+@msg	there is no clock here
+@msg	there is no clock here: give `time` (Unix seconds)
+	There is no current fill.
+@msg	There is no default printer: set PrintOptions.printerName
+@msg	there is no key store
+	There is no Language pack for {language} yet.
+@msg	there is no Language pack for {locale}
+@msg	there is no library: create one first
+@msg	there is no room for the results to the right of the image
+@msg	there is no script engine named {name}
+@msg	there is no script palette {id}
+@msg	there is no window to ask in
+	There is no window to show New Document in.
+	There is no window to show Proof Setup in.
+	There is no window to show the dialog in
+@msg	There is no window to show the dialog in.

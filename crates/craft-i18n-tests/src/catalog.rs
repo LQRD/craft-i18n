@@ -91,7 +91,29 @@ fn parse_row(line: usize, text: &str, forms: usize) -> Result<Row, String> {
             }
         }
     }
+    // An `@id` row has no English to compare with.
+    if row.context != "@id"
+        && let Some(token) = leaked_token(&row.source, &row.translation)
+    {
+        return Err(format!(
+            "{token:?} is not in the source text; it looks like a machine translation's stand-in for a placeholder; put the {{name}} back in its place and delete it"
+        ));
+    }
     Ok(row)
+}
+
+/// A word the source text lacks, in the shape machine translation masks `{name}` with: five or more
+/// ASCII capitals, digits and `_`, with a digit inside (`PXXYZ0END`, `__PH0__`).
+fn leaked_token<'a>(source: &str, translation: &'a str) -> Option<&'a str> {
+    let in_word = |c: char| c.is_ascii_alphanumeric() || c == '_';
+    translation.split(|c| !in_word(c)).find(|word| {
+        word.len() >= 5
+            && !word.contains(|c: char| c.is_ascii_lowercase())
+            && word.contains(|c: char| c.is_ascii_digit())
+            && !word.starts_with(|c: char| c.is_ascii_digit())
+            && !word.ends_with(|c: char| c.is_ascii_digit())
+            && !source.contains(word)
+    })
 }
 
 /// An `@msg` source text with `{` is a template whose placeholders match any text. The apps skip
@@ -231,6 +253,25 @@ mod tests {
                 problems[0].starts_with(&format!("line {line}:")),
                 "{text:?}: {problems:?}"
             );
+        }
+    }
+
+    #[test]
+    fn leaked_machine_translation_tokens_are_refused() {
+        for text in [
+            "\tClip {n}\tمقطع PXXYZ0END {n}\n",
+            "\tClip {n}\tClip __PH0__ {n}\n",
+            "@plural\t{n} a|{n} b\t{n} x|XPH1X {n} y\n",
+        ] {
+            let problems = read_catalog(text, 2).1;
+            assert_eq!(problems.len(), 1, "{text:?}: {problems:?}");
+        }
+        // A code the English has, and one that ends in its number, are ordinary text.
+        for text in [
+            "\tUse BT2020NC\tUtiliser BT2020NC\n",
+            "\tJIS 2004 forms\tJIS2004 字形\n",
+        ] {
+            assert_eq!(read_catalog(text, 2).1, Vec::<String>::new(), "{text:?}");
         }
     }
 

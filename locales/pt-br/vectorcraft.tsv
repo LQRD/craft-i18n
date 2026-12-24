@@ -2334,7 +2334,7 @@ effect	Horizontal	Horizontal
 	How many minutes pass between recovery copies while Automatically Save Recovery Data is on.	Quantos minutos passam entre cópias de recuperação enquanto Salvar dados de recuperação automaticamente está ativado.
 	How many of the fonts used last, from 1 to 15, Type › Recent Fonts and the font lists show, newest first.	Quantas das últimas fontes usadas, de 1 a 15, Texto › Fontes recentes e as listas de fontes mostram, da mais recente para a mais antiga.
 	How many parts each major grid square is divided into; Snap to Grid snaps to these parts, even when the zoom hides their lines.	Em quantas partes cada quadrado principal da grade é dividido; Ajustar à grade ajusta a essas partes, mesmo quando o zoom esconde as linhas delas.
-	How many worker threads draw the artwork; with Automatic Render Threads on, the count VECTORCRAFT_RENDER_THREADS gives when it is set, otherwise one for each processor thread VectorCraft may use, at most 64 (none when it may use only one), and with 0, none. The web version always uses none.	Quantas threads de trabalho desenham a arte; com Threads de renderização automáticas ativado, a quantidade que VECTORCRAFT_RENDER_THREADS fornece quando definida; caso contrário, uma para cada thread de processador que o VectorCraft pode usar, no máximo 64 (nenhuma quando pode usar apenas uma), e com 0, nenhuma. A versão web sempre não usa nenhuma.
+	How many worker threads draw the artwork; with Automatic Render Threads on, the count VECTORCRAFT_RENDER_THREADS gives when it is set, otherwise one for each processor thread VectorCraft may use, at most 64 (none when it may use only one), and with 0, none. The web version always uses none.	Quantas threads de trabalho desenham a arte; com Threads de renderização automáticas ativado, a quantidade que VECTORCRAFT_RENDER_THREADS fornece quando definida; caso contrário, uma para cada thread de processador que o VectorCraft pode usar, no máximo 64 (nenhuma quando pode usar apenas uma), e com 0, nenhuma. A versão web nunca usa nenhuma.
 	How near on screen the pointer or a dragged point must come to art for Smart Guides to snap to it; the distance is the same at every zoom.	Quão perto na tela o ponteiro ou um ponto arrastado precisa chegar da arte para que as guias inteligentes se ajustem a ela; a distância é a mesma em qualquer zoom.
 	How near, in pixels, a point must come to an anchor or ruler guide for Snap to Point to snap it; with Smart Guides on, Smart Guides' Snapping Tolerance applies instead.	Quão perto, em pixels, um ponto precisa chegar de um ponto de ancoragem ou guia de régua para que Ajustar ao ponto o ajuste; com as Guias inteligentes ativadas, vale a Tolerância de ajuste delas.
 	How near, in pixels, the pointer must be to an object, anchor or handle for a click to select it.	Quão perto, em pixels, o ponteiro precisa estar de um objeto, ponto de ancoragem ou alça para que um clique o selecione.
@@ -2345,8 +2345,8 @@ effect	Horizontal	Horizontal
 	HTML and Images	HTML e imagens
 @msg	HTML Text applies to object slices of type only	Texto HTML se aplica somente a fatias de objeto de texto
 	Hue	Tom
-	Hue Clockwise	Tom em sentido horário
-	Hue Counterclockwise	Tom em sentido anti-horário
+	Hue Clockwise	Matiz em sentido horário
+	Hue Counterclockwise	Matiz em sentido anti-horário
 	Hue Jitter	Variação do matiz
 	Hue ring	Anel de tom
 	Hue/Saturation	Matiz/saturação
@@ -2473,7 +2473,7 @@ liquify-kind	images	imagens
 	Include Action Steps	Incluir etapas da ação
 	Include all profiles	Incluir todos os perfis
 	Include All Subdirectories	Incluir todos os subdiretórios
-	Include an editing copy for other applications. Requires one artboard and the whole document.	Incluir uma cópia de edição para outros aplicativos. Exige uma prancheta e o documento inteiro.
+	Include an editing copy for other applications. Requires one artboard and the whole document.	Incluir uma cópia de edição para outros aplicativos. Exige uma única prancheta e o documento inteiro.
 	Include Artboard Fill	Incluir preenchimento da prancheta
 	Include Blacks with CMY:	Incluir pretos com CMY:
 	Include Bleed	Incluir sangria

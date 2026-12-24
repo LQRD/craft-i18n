@@ -399,6 +399,13 @@ their labels. After review in craft-i18n#211, Diagram in `ar`, `bg`, `de`, `et` 
 was changed to a schema/scheme word so it no longer repeats the Chart label. In `sv` it
 equals Chart ("Diagram") by choice, confirmed by @FredApps, a native speaker, in
 craft-i18n#211. In `da` and `hu` it still equals Chart, pending a native speaker's choice.
+## PdfCraft: Brazilian Portuguese rows (2026-12-24)
+
+80 rows of `locales/pt-br/pdfcraft.tsv`, from `A CMap maps a character code to a CID ab…` to `Turn off to keep
+the page display, such…`; the English was checked against `pdfcraft@63e48483`. They were translated with Claude
+Code for Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
+native-speaker review of these rows is recorded. 80 are listed in `drafts/pt-br/pdfcraft.tsv`.
+
 ## PhotoCraft: Rotate View Left and Right from photocraft#4931
 
 Photocraft #4931, submitted by @FredApps, carried translations of "Rotate View Left" and

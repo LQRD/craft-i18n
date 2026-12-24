@@ -4280,7 +4280,13 @@ swatch	Rose	Rosê
 	Rulers & Grids	Réguas e grades
 	Run Length	Run length
 	Run Plug-in	Executar plug-in
+	Run Script	Executar script
+	Run Startup Scripts	Executar scripts de inicialização
+	Run these commands on the document: {ids}	Executar estes comandos no documento: {ids}
+@msg	run(input, params) returned no output object	run(input, params) não retornou nenhum objeto de saída
+@msg	Running a script	Executando um script
 	Runs code the checker can't read	Executa código que a verificação não consegue ler
+	Runs the scripts in the Startup Scripts folder when VectorCraft starts and before each script from File › Scripts; not in Safe Mode.	Executa os scripts da pasta Startup Scripts quando o VectorCraft é iniciado e antes de cada script em Arquivo › Scripts; não no Modo de segurança.
 swatch	Rust	Ferrugem
 	Safe Mode	Modo de segurança
 @msg	Safe Mode is on: plug-ins don't load or run until VectorCraft starts normally	O Modo de segurança está ativado: os plug-ins não são carregados nem executados até que o VectorCraft seja iniciado normalmente
@@ -4290,13 +4296,20 @@ swatch	Rust	Ferrugem
 	Same file	Mesmo arquivo
 	Same item as a later row	Mesmo item de uma linha posterior
 	Same size	Mesmo tamanho
+	Sample	Amostra
 	Sample Color	Colher cor
 	Sample Color from Screen	Amostrar cor da tela
+	Sample Key Color from Brush Preview	Colher cor-chave da visualização do pincel
+	Sample Text:	Texto de amostra:
+@msg	sampled text would exceed the canvas (coordinates out of range)	o texto com a amostra aplicada excederia a tela (coordenadas fora do intervalo)
+	Sand	Areia
 swatch	Sand	Areia
 	Sans Serif / Gothic	Sem serifa / gótico
+	Sanskrit	Sânscrito
 	Saturate	Saturar
 	Saturate…	Saturar…
 	Saturation and brightness	Saturação e brilho
+	Saturation Jitter	Variação da saturação
 	Save a Copy	Salvar uma cópia
 	Save a Timestamped Copy	Salvar uma cópia com data e hora
 	Save Actions…	Salvar ações…
@@ -4305,18 +4318,26 @@ swatch	Sand	Areia
 	Save as New Preset…	Salvar como novo predefinido…
 	Save as PDF…	Salvar como PDF…
 	Save as preset:	Salvar como predefinido:
+	Save As Preset…	Salvar como predefinição…
 	Save as Template…	Salvar como modelo…
 	Save Brush Library	Salvar biblioteca de pincéis
 	Save Brush Library…	Salvar biblioteca de pincéis…
 	Save Brushes…	Salvar pincéis…
+@msg	Save canceled	Salvamento cancelado
+	Save Changes	Salvar alterações
+	Save Changes to File Automatically	Salvar alterações no arquivo automaticamente
 	Save changes to {name}	Salvar alterações em {name}
 	Save color group to Swatch panel	Salvar grupo de cores no painel Amostras
+	Save Color Group to Swatches	Salvar grupo de cores em Amostras
+	Save Color Table	Salvar tabela de cores
 	Save Colors as Swatches	Salvar cores como amostras
 	Save Document	Salvar documento
 	Save Document Info…	Salvar informações do documento…
 	Save Document Preset	Salvar predefinido de documento
 	Save each artboard to a separate file	Salvar cada prancheta em um arquivo separado
+	Save Every	Salvar a cada
 	Save Export Preset	Salvar predefinição de exportação
+	Save Files Opened by the Host Page Back Under Their Name	Salvar arquivos abertos pela página hospedeira de volta com o mesmo nome
 	Save for Office Documents	Salvar para documentos do Office
 	Save for Office Documents…	Salvar para documentos do Office…
 	Save for Web	Salvar para a Web
@@ -4326,6 +4347,8 @@ swatch	Sand	Areia
 	Save for Web Settings	Configurações de salvar para a Web
 @msg	Save for Web settings: {e}	Configurações de salvar para a Web: {e}
 @msg	Save for Web: the image is empty	Salvar para a Web: a imagem está vazia
+	Save Gradient Preset	Salvar predefinição de gradiente
+	Save Gradient Preset…	Salvar predefinição de gradiente…
 	Save Graphic Style Library	Salvar biblioteca de estilos gráficos
 	Save Graphic Style Library…	Salvar biblioteca de estilos gráficos…
 	Save Grid as Preset	Salvar grade como predefinido
@@ -4340,11 +4363,13 @@ swatch	Sand	Areia
 	Save Preset…	Salvar predefinido…
 	Save Print Preset	Salvar predefinido de impressão
 	Save Prominent Colors	Salvar cores proeminentes
+	Save Proof Setup…	Salvar configuração de prova…
 	Save Recovery Data	Salvar dados de recuperação
 	Save Save for Web Preset	Salvar predefinido de salvar para a Web
 	Save selected colors as swatches	Salvar cores selecionadas como amostras
 	Save Selection	Salvar seleção
 	Save Selection…	Salvar seleção…
+	Save sends a document the hosting page opened back to the page under the file's name and in its format; a file VectorCraft can't save back still asks. Off, the first Save asks for a name and a format.	Salvar envia um documento aberto pela página hospedeira de volta à página, com o nome e o formato do arquivo; um arquivo que o VectorCraft não consegue salvar de volta ainda pergunta. Quando desativado, o primeiro Salvar pede um nome e um formato.
 	Save Summary…	Salvar resumo…
 	Save Swatch Library	Salvar biblioteca de amostras
 	Save Swatch Library…	Salvar biblioteca de amostras…
@@ -4352,6 +4377,7 @@ swatch	Sand	Areia
 	Save Symbol Library…	Salvar biblioteca de símbolos…
 	Save Symbols…	Salvar símbolos…
 	Save the current layout under this name	Salvar o layout atual sob este nome
+@msg	save the document first: copy puts the file in its folder	salve o documento primeiro: copy coloca o arquivo na pasta dele
 	Save the document first?	Salvar o documento primeiro?
 @msg	save the document with Save As before Save and Close	salve o documento com Salvar como antes de Salvar e fechar
 	Save the selected preset to a file	Salvar o predefinido selecionado em um arquivo
@@ -4360,6 +4386,7 @@ swatch	Sand	Areia
 	Save theme to My Themes	Salvar tema em Meus temas
 	Save these settings as a preset	Salvar estas configurações como um predefinido
 	Save these settings as a print preset	Salvar estas configurações como um predefinido de impressão
+	Save to File Every	Salvar no arquivo a cada
 	Save to Swatches	Salvar nas amostras
 	Save To:	Salvar em:
 	Save Transparency Flattener Preset	Salvar predefinido de achatamento de transparência
@@ -4367,10 +4394,15 @@ swatch	Sand	Areia
 	Save Variable Library…	Salvar biblioteca de variáveis…
 @msg	Save writes {_1}, not {_2}: use document.export for other formats	Salvar grava {_1}, não {_2}: use document.export para outros formatos
 @msg	Save writes {_1}, not {_2}: use file.saveAsTemplate to write it	Salvar grava {_1}, não {_2}: use file.saveAsTemplate para gravá-lo
+@msg	saveAs options must be IllustratorSaveOptions, EPSSaveOptions or PDFSaveOptions	as opções de saveAs devem ser IllustratorSaveOptions, EPSSaveOptions ou PDFSaveOptions
 	SAVED	SALVO
+	Saved names can only be edited in the document this dialog was opened for.	Os nomes salvos só podem ser editados no documento para o qual esta caixa de diálogo foi aberta.
 @msg	saved panel layout is invalid; reset the workspace first	o layout de painéis salvo é inválido; redefina o espaço de trabalho primeiro
+	Saved Proof Setups	Configurações de prova salvas
+@msg	saved proof setups need the preferences folder, which this run doesn't have	as configurações de prova salvas precisam da pasta de preferências, que esta execução não tem
 	Saved recovery data for {title}	Dados de recuperação salvos para {title}
 @msg	Saved recovery data for {title}	Dados de recuperação de {title} salvos
+	Saved Selection	Seleção salva
 	Saved Selection 1	Seleção salva 1
 	Saved Selection 10	Seleção salva 10
 	Saved Selection 11	Seleção salva 11
@@ -4399,6 +4431,7 @@ swatch	Sand	Areia
 	Saved Selections	Seleções salvas
 @msg	Saved to User Defined: {_1}	Salvo em Definido pelo usuário: {_1}
 	Saved to User Defined: {}	Salvo em Definido pelo usuário: {}
+	Saved View	Visualização salva
 	Saved View 1	Visualização salva 1
 	Saved View 10	Visualização salva 10
 	Saved View 11	Visualização salva 11
@@ -4425,6 +4458,8 @@ swatch	Sand	Areia
 	Saved View 8	Visualização salva 8
 	Saved View 9	Visualização salva 9
 	Saved Views	Visualizações salvas
+@msg	Saved {_1}	{_1} salvo
+@msg	Saved {name}	{name} salvo
 	Saved {n} files beside {path}	{n} arquivos salvos ao lado de {path}
 @msg	Saved {n} files beside {path}	{n} arquivos salvos ao lado de {path}
 	Saved {path}	{path} salvo
@@ -4439,15 +4474,22 @@ swatch	Sand	Areia
 	Saving recovery data for {}	Salvando dados de recuperação de {}
 @msg	Saving {_1}	Salvando {_1}
 	Saving {}	Salvando {}
+	Scale (%):	Escala (%):
+@msg	scale `{s}`: a factor such as 2x, a width (100w), a height (100h) or a resolution (72ppi)	scale `{s}`: um fator como 2x, uma largura (100w), uma altura (100h) ou uma resolução (72ppi)
 	Scale Artwork with Artboard	Dimensionar arte com a prancheta
+	Scale by Percentage…	Dimensionar por porcentagem…
 	Scale Corners	Dimensionar cantos
 	Scale Cursor Proportional to UI	Dimensionar cursor proporcionalmente à interface
 	Scale Design	Redimensionar design
 	Scale in Perspective	Dimensionar em perspectiva
 	Scale Lineweights	Dimensionar espessuras de linha
+	Scale mode	Modo de escala
+@msg	scale must be a number above 0, at most 64	scale deve ser um número acima de 0, no máximo 64
 @msg	scale must be a number from {_1} to {_2}, not {_3}	a escala deve ser um número de {_1} a {_2}, não {_3}
 @msg	scale must be a number from {_1} to {_2}, not {s}	a escala deve ser um número de {_1} a {_2}, não {s}
 @msg	Scale must be drawing:real, for example 1:10	A escala deve ser desenho:real, por exemplo 1:10
+@msg	scale must be non-zero	scale deve ser diferente de zero
+	Scale Presets	Predefinições de escala
 	Scale Proportionately	Dimensionar proporcionalmente
 @msg	Scale ratio must be between 1:1000000 and 1000000:1	A proporção da escala deve estar entre 1:1000000 e 1000000:1
 	Scale Strokes & Effects	Dimensionar traçados e efeitos
@@ -4461,10 +4503,18 @@ swatch	Sand	Areia
 	Scale X:	Escala X:
 	Scale Y	Escala Y
 	Scale Y:	Escala Y:
+@msg	scale: give one percentage, or the same width and height, while scale.linked is on (linked: false scales them apart)	scale: informe uma única porcentagem, ou a mesma largura e altura, enquanto scale.linked estiver ativado (linked: false as dimensiona separadamente)
+	Scale: Maximum	Escala: máxima
+	Scale: Mode	Escala: modo
+@msg	scale: width ({_1}%) and height ({_2}%) must be equal while scale.linked is on	scale: a largura ({_1}%) e a altura ({_2}%) devem ser iguais enquanto scale.linked estiver ativado
+@msg	scaleTypeValue must be {range} with ExportForScreensScaleType.{how}	scaleTypeValue deve ser {range} com ExportForScreensScaleType.{how}
+@msg	scaleX and scaleY must not be 0	scaleX e scaleY não podem ser 0
 	Scale…	Escala…
 	Scaling:	Dimensionamento:
 	Scallop	Vieira
+liquify-tool	Scallop	Vieira
 	Scallop Tool	Ferramenta Vieira
+	Scallops	Festões
 	Scans:	Varreduras:
 	Scatter	Dispersão
 	Scatter Brush	Pincel de dispersão
@@ -4473,48 +4523,134 @@ swatch	Sand	Areia
 	Scatter Graph Tool	Ferramenta Gráfico de dispersão
 	Scatter Shapes	Formas de dispersão
 	Scatter:	Dispersão:
+@msg	scheme tint needs a `swatch`: a global or spot color swatch	o matiz do esquema precisa de um `swatch`: uma amostra de cor global ou spot
 	Scissors	Tesoura
 	Scissors Tool	Ferramenta Tesoura
+@msg	scope applies to a click: leave out points	scope se aplica a um clique: não inclua points
+@msg	scope each and paths go together: paths lists entries of ids and path, in place of ids, path and folder	scope each e paths andam juntos: paths lista entradas com ids e path, no lugar de ids, path e folder
+@msg	scope missingInFolder takes path: the folder of that file is searched for the other missing links	scope missingInFolder recebe path: os outros vínculos ausentes são procurados na pasta desse arquivo
+@msg	scope must be "one", "connected" or "samePaint"	scope deve ser "one", "connected" ou "samePaint"
+@msg	scope must be selection or all (got {other})	scope deve ser selection ou all (recebido {other})
+@msg	scope {v} is not each|selected|all|missingInFolder	scope {v} não é each|selected|all|missingInFolder
+	Scratches	Arranhões
+preflight-output	Screen	Tela
 	Screen (72 ppi)	Tela (72 ppi)
 	Screen Light	Luz de tela
 	Screen Mode	Modo de tela
 	Screen Mode Controls	Controles de modo de tela
+	Screen:	Peneira:
+	Screening	Reticulagem
 	Screens	Telas
 	Scribble Fill	Preenchimento rabiscado
+@msg	scribble is too long	o rabisco é longo demais
 	Scribble…	Rabisco…
 	Script / Brush	Script / pincel
+	Script Alert	Alerta do script
+	Script Console	Console de scripts
+	Script File Access	Acesso do script a arquivos
+@msg	Script file access denied	Acesso ao arquivo de script negado
+@msg	Script file access denied: {_1}	Acesso ao arquivo de script negado: {_1}
+@msg	Script file access denied: {_1} isn't valid text	Acesso ao arquivo de script negado: {_1} não é um texto válido
+@msg	Script file access denied: {path}	Acesso do script a arquivos negado: {path}
+@msg	Script file access is unavailable on the web	O acesso a arquivos de script não está disponível na web
+@msg	Script file access revoked	Acesso do script a arquivos revogado
+@msg	Script file access to the app's own folders is not allowed	O script não pode acessar as pastas do próprio aplicativo
+@msg	Script file cannot be decoded	Não é possível decodificar o arquivo de script
+@msg	Script file cannot encode the text	O arquivo do script não consegue codificar o texto
+@msg	Script file could not be read	Não foi possível ler o arquivo de script
+@msg	Script file could not be written	Não foi possível gravar o arquivo do script
+@msg	Script file dialogs need a person to answer them	As caixas de diálogo de arquivo do script precisam de uma pessoa para respondê-las
+@msg	Script file does not exist	O arquivo de script não existe
+@msg	Script file exceeds 8 MiB	O arquivo de script excede 8 MiB
+@msg	Script file hidden setting cannot be changed	A configuração de oculto do arquivo do script não pode ser alterada
+@msg	Script file is not a regular file	O arquivo de script não é um arquivo comum
+@msg	Script file is not open	O arquivo de script não está aberto
+@msg	Script file is not open for writing	O arquivo do script não está aberto para gravação
+@msg	script file is not UTF-8 text: {value}	o arquivo de script não é texto UTF-8: {value}
+@msg	Script file is open for writing	O arquivo de script está aberto para gravação
+@msg	Script file is read-only	O arquivo de script é somente leitura
+@msg	script file is too large: {specifier}	o arquivo de script é grande demais: {specifier}
+@msg	Script file name is already in use	O nome do arquivo do script já está em uso
+@msg	Script file name must be a name without a folder	O nome do arquivo do script deve ser um nome sem pasta
+@msg	Script file open mode must be r, w, e or a	O modo de abertura do arquivo de script deve ser r, w, e ou a
+@msg	Script file path exceeds 32,767 characters	O caminho do arquivo de script excede 32.767 caracteres
+@msg	Script file path is not valid UTF-8	O caminho do arquivo de script não é UTF-8 válido
+@msg	Script file permission can be kept only for a script run from a file	A permissão de arquivos só pode ser mantida para um script executado a partir de um arquivo
+@msg	Script file permission could not be saved	Não foi possível salvar a permissão de arquivos do script
+@msg	script file read refused: {specifier}	leitura do arquivo de script recusada: {specifier}
+@msg	Script files cannot be opened in another application	Arquivos de script não podem ser abertos em outro aplicativo
+@msg	Script files cannot make aliases	Os arquivos do script não podem criar aliases
+@msg	Script folder has more than 2,048 entries	A pasta de script tem mais de 2.048 entradas
+@msg	Script folder is a file	A pasta de scripts é um arquivo
+@msg	Script folder is not empty	A pasta do script não está vazia
+@msg	Script folder mask takes too many steps to match	A máscara de pasta de script exige etapas demais para corresponder
+@msg	Script has 256 files open	O script tem 256 arquivos abertos
+	Script Palette Event	Evento de paleta de script
+@msg	script source limit reached (32 MiB)	limite de código-fonte de scripts atingido (32 MiB)
+	Scroll	Rolagem
 	Scroll Sideways with Cmd/Ctrl + Wheel	Rolar na horizontal com Cmd/Ctrl + roda
+	Scroll Sideways with Command + Wheel	Rolar para os lados com Command + roda
+	Scroll Sideways with Ctrl + Wheel	Rolar para os lados com Ctrl + roda
+	Scrollwork	Voluta
 	Scrub Numeric Fields by Dragging	Ajustar campos numéricos arrastando
+	Scrunch:	Amontoar:
 	Sea Glass	Vidro do mar
 	Seafoam	Espuma do mar
 	Search All	Pesquisar em tudo
 	Search artboards	Pesquisar pranchetas
 	Search Backwards	Pesquisar para trás
+	Search commands	Pesquisar comandos
+	Search Commands	Pesquisar comandos
 	Search commands and tools	Pesquisar comandos e ferramentas
 	Search commands and tools…	Pesquisar comandos e ferramentas…
+	Search commands, tools, panels and effects	Pesquisar comandos, ferramentas, painéis e efeitos
 	Search Commands…	Pesquisar comandos…
 	Search Fonts Folder	Pesquisar na pasta Fonts
+	Search images	Pesquisar imagens
+	Search menus	Pesquisar nos menus
 	Search Preferences	Pesquisar nas preferências
+	Search settings	Pesquisar configurações
 @msg	searching a folder isn't available on the web	pesquisar em uma pasta não está disponível na web
 	Searching…	Pesquisando…
 @msg	Second measured segment no longer exists	O segundo segmento medido não existe mais
 	Secondary	Secundária
+@msg	seconds must be a whole number from 1 to 60	seconds deve ser um número inteiro de 1 a 60
 	Section Symbol	Símbolo de seção
+	Seed:	Semente:
+	Segment Angle	Ângulo do segmento
+@msg	segment does not exist	o segmento não existe
+	Segmented color wheel	Roda de cores segmentada
 @msg	select (or target) objects whose appearance isn't basic	selecione (ou direcione) objetos cuja aparência não seja básica
+	Select a 3D object to map the graphic onto it.	Selecione um objeto 3D para mapear o gráfico nele.
 @msg	select a blend	selecione uma mesclagem
 @msg	select a blend or give `id`	selecione uma mesclagem ou informe seu `id`
+@msg	select a blend to set easing or color shift	selecione uma mesclagem para definir a suavização ou o deslocamento de cor
+	Select a character with the Type tool to see its alternates.	Selecione um caractere com a ferramenta Texto para ver as alternativas.
 @msg	select a clip group	selecione um grupo de recorte
+@msg	select a color group in the Swatches panel, or pass group	selecione um grupo de cores no painel Amostras ou passe group
+@msg	select a compound shape	selecione uma forma composta
+@msg	select a crease, partial cut or perforation line that is neither locked nor hidden	selecione uma linha de vinco, de meio-corte ou de perfuração que não esteja bloqueada nem oculta
+@msg	Select a dimension first	Selecione uma cota primeiro
+@msg	select a flare	selecione um brilho de lente
 @msg	select a gradient mesh	selecione uma malha de gradiente
+@msg	select a graph	selecione um gráfico
+@msg	select a layer	selecione uma camada
 @msg	select a linked image: an embedded one has no file	selecione uma imagem vinculada: uma incorporada não tem arquivo
 @msg	select a Live Paint group	selecione um grupo de Pintura dinâmica
+	Select a parametric shape to edit it. With none selected, these set the next shape.	Selecione uma forma paramétrica para editá-la. Sem seleção, estes valores valem para a próxima forma.
 @msg	select a path	selecione um caminho
+@msg	select a path that is neither locked nor hidden: text, images and symbol instances can't have a fold line role	selecione um caminho que não esteja bloqueado nem oculto: texto, imagens e instâncias de símbolo não podem ter função de linha de dobra
+@msg	select a path, a compound path or an embedded image	selecione um caminho, um caminho composto ou uma imagem incorporada
 @msg	select a repeat	selecione uma repetição
+@msg	select a Shaper group	selecione um grupo do Formador
 @msg	select a stroke with a variable width	selecione um traçado com largura variável
 @msg	select a symbol instance	selecione uma instância de símbolo
 	Select a text object	Selecione um objeto de texto
+@msg	select a text object	selecione um objeto de texto
 	Select a text object to edit its character attributes.	Selecione um objeto de texto para editar seus atributos de caractere.
 	Select a text object to edit its paragraph attributes.	Selecione um objeto de texto para editar seus atributos de parágrafo.
 	Select a text object to set its tab stops.	Selecione um objeto de texto para definir suas paradas de tabulação.
+	Select Affected Objects	Selecionar objetos afetados
 	Select All Art on Layer	Selecionar toda a arte na camada
 	Select All Artboards	Selecionar todas as pranchetas
 	Select All Assets	Selecionar todos os ativos
@@ -4528,7 +4664,10 @@ swatch	Sand	Areia
 	Select an image to see its Link Info.	Selecione uma imagem para ver suas Informações do link.
 	Select an image to trace	Selecione uma imagem para traçar
 @msg	select an Image Trace object	selecione um objeto de Traçado de imagem
+@msg	select an image with a color mask	selecione uma imagem com uma máscara de cor
+@msg	select an image, or pass id	selecione uma imagem, ou passe id
 @msg	select an Intertwine group	selecione um grupo entrelaçado
+@msg	select an object (or pass `id`)	selecione um objeto (ou passe `id`)
 @msg	select an object in perspective	selecione um objeto em perspectiva
 @msg	select an Objects on Path group	selecione um grupo de objetos no caminho
 	Select Anchors	Selecionar pontos de ancoragem

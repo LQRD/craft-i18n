@@ -796,6 +796,15 @@ Migrates 12 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/de
 
 Migrates 17 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 3666f253d356324cf0523bb2cd385209a4505d55); 14 verbatim, 3 AI-assisted wording refinements. Exact English keys checked in official DesignCraft b216db5047b0161b4a3ab6830048fd4532af1727, crates/ui-egui/src/package_dialog.rs. Shared and pending shared rows excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
 
+## VectorCraft: Brazilian Portuguese rows, part 33 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `select an object with a 3D effect` to `Several menu items
+match. Choose one fro…`; the English was checked against `vectorcraft@a12ab85c`. 90 carry over the wording of
+the `pt-br` catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7`) by VectorCraft contributors. The other 49 were translated with Claude Code for Lucas
+Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
+review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## DesignCraft: Hebrew PDF and batch export controls (existing catalog migration)
 
 Migrates 19 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 3666f253d356324cf0523bb2cd385209a4505d55); 13 verbatim, six AI-assisted wording refinements. English keys verified against official DesignCraft f64cd7e36966ea668aee5a0a1288653989b303db, crates/ui-egui/src/dialogs/export_forms.rs and export_batch_dialog.rs. Shared and pending shared rows excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.

@@ -4530,72 +4530,173 @@ swatch	Sand	Areia
 @msg	select an Image Trace object	selecione um objeto de Traçado de imagem
 @msg	select an Intertwine group	selecione um grupo entrelaçado
 @msg	select an object in perspective	selecione um objeto em perspectiva
+@msg	select an object with a 3D effect	selecione um objeto com um efeito 3D
+@msg	select an object with a 3D effect (or give its ids)	selecione um objeto com um efeito 3D (ou informe seus ids)
+@msg	select an object with a 3D effect, or give its id in ids	selecione um objeto com um efeito 3D, ou informe o id dele em ids
+@msg	select an object with a freeform gradient	selecione um objeto com um gradiente de forma livre
+@msg	select an object with an opacity mask	selecione um objeto com uma máscara de opacidade
 @msg	select an Objects on Path group	selecione um grupo de objetos no caminho
+	Select an SVG filter	Selecione um filtro SVG
+@msg	select an SVG filter	selecione um filtro SVG
+	Select an unselected path when the Width tool or its Width Point Edit dialog changes its variable-width stroke. Turn this off to keep the previous selection instead.	Seleciona um caminho não selecionado quando a ferramenta Largura ou sua caixa de diálogo Edição de ponto de largura altera o traçado de largura variável. Desative esta opção para manter a seleção anterior.
+@msg	select anchor points or segments first	selecione primeiro pontos de ancoragem ou segmentos
 	Select Anchors	Selecionar pontos de ancoragem
+	Select and Zoom	Selecionar e ampliar
+@msg	select another anchor point to align to the key anchor	selecione outro ponto de ancoragem para alinhar ao ponto de ancoragem principal
 	Select Appearance Item	Selecionar item de aparência
+@msg	select area type	selecione texto de área
+@msg	select area type (text in a frame)	selecione texto de área (texto em uma moldura)
+@msg	select area type and closed paths (at least one area type object)	selecione texto de área e caminhos fechados (pelo menos um objeto de texto de área)
+@msg	select area type whose first line can fit its frame	selecione texto de área cuja primeira linha caiba na moldura
 	Select Art	Selecionar arte
 	Select art and choose Object › Pattern › Make.	Selecione arte e escolha Objeto › Padrão › Criar.
 	Select art and click New Symbol to make one.	Selecione arte e clique em Novo símbolo para criar um.
 	Select art and use New Brush to make one.	Selecione arte e use Novo pincel para criar um.
+	Select Art of Highlighted Rows	Selecionar a arte das linhas realçadas
+	Select art of {row}	Selecionar a arte de {row}
 	Select art to make a scatter, art or pattern brush.	Selecione uma arte para criar um pincel de dispersão, de arte ou de padrão.
 @msg	select artwork (or a colour group) to recolor	selecione uma arte-final (ou um grupo de cores) para recolorir
+	Select Artwork on Canvas	Selecionar arte na tela
+@msg	select artwork to add its colours	selecione a arte para adicionar as cores dela
 	Select artwork to apply effects	Selecione a arte para aplicar efeitos
+@msg	select artwork to make a group of its colours	selecione a arte para criar um grupo com as cores dela
+	Select artwork to open a dialog with Map Art	Selecione a arte para abrir uma caixa de diálogo com Mapear ilustração
+@msg	select artwork to recolor	selecione a arte a recolorir
+@msg	select artwork to recolour, or give a colour `group`	selecione a arte a recolorir, ou informe um `group` de cores
 @msg	select at least two objects	selecione pelo menos dois objetos
+	Select at least two objects to blend.	Selecione pelo menos dois objetos para mesclar.
+@msg	select at most 2000 circles to bridge	selecione no máximo 2000 círculos para unir
+@msg	select at most {MAX_SHAPES} objects to nest	selecione no máximo {MAX_SHAPES} objetos para encaixar
 	Select Bound Object	Selecionar objeto vinculado
 	Select by Artboards	Selecionar por pranchetas
 	Select by Artboards…	Selecionar por pranchetas…
 	Select by Color	Selecionar por cor
+	Select by Color Kind	Selecionar por tipo de cor
+	Select by Link Status	Selecionar por status do vínculo
+	Select by Link Status…	Selecionar por status do vínculo…
 	Select by Note	Selecionar por nota
 	Select Data Set	Selecionar conjunto de dados
+@msg	Select dimensions to update	Selecione cotas para atualizar
+	Select Embedded	Selecionar incorporadas
+@msg	select exactly two objects	selecione exatamente dois objetos
+@msg	select exactly two path ends to join	selecione exatamente duas extremidades de caminho para unir
 	Select Fills	Selecionar preenchimentos
 	Select Freeform Point	Selecionar ponto livre
 	Select Gradient Stop	Selecionar parada de gradiente
 	Select Guides	Selecionar guias
+@msg	Select horizontal point or area type whose text fits	Selecione texto de ponto ou de área horizontal cujo texto caiba
+	Select Inside Unfilled Shapes	Selecionar dentro de formas sem preenchimento
+@msg	select instances of one symbol	selecione instâncias de um único símbolo
 	Select Last Selection Tool	Selecionar última ferramenta de seleção
+	Select Linked	Selecionar vinculadas
+@msg	select members of a compound shape	selecione membros de uma forma composta
+	Select Missing	Selecionar ausentes
+	Select Modified	Selecionar modificadas
+	Select Newly Drawn Objects	Selecionar objetos recém-desenhados
 	Select Object	Selecionar objeto
+	Select Object on Path	Selecionar objeto no caminho
 	Select Object: {note}	Selecionar objeto: {note}
+@msg	select objects or give `color`	selecione objetos ou informe `color`
+@msg	select objects or give ids	selecione objetos ou informe ids
+	Select objects to adjust their colors.	Selecione objetos para ajustar suas cores.
+@msg	select objects to align to the guide	selecione objetos para alinhar à guia
+	Select objects to find the swatches nearest their colors.	Selecione objetos para localizar as amostras mais próximas de suas cores.
 	Select objects to see their CSS, or Generate CSS for the whole document.	Selecione objetos para ver seu CSS, ou use Gerar CSS para o documento inteiro.
 @msg	select objects, not layers	selecione objetos, não camadas
+	Select objects, then pick an object type to give them a 3D effect.	Selecione objetos e escolha um tipo de objeto para dar a eles um efeito 3D.
 	Select Object…	Selecionar objeto…
+	Select one character with the Type tool first.	Primeiro selecione um caractere com a ferramenta Texto.
+@msg	select one generated art object	selecione um único objeto de arte gerada
+@msg	select one image or an unexpanded Image Trace object	selecione uma única imagem ou um objeto de traçado de imagem não expandido
+@msg	select one image or pass id	selecione uma imagem ou passe id
+@msg	select one Intertwine group	selecione um grupo de Entrelaçar
+@msg	select one layer, group or object to rename	selecione uma camada, um grupo ou um objeto para renomear
+@msg	select one object	selecione um objeto
 @msg	select one path, or give its `id`	selecione um caminho ou informe seu `id`
+@msg	select one whole path or compound path	selecione um caminho inteiro ou um caminho composto
+@msg	Select only dimensions	Selecione somente cotas
+@msg	select only one path	selecione apenas um caminho
+@msg	select open paths to close	selecione caminhos abertos para fechar
 	Select outlined text, then Find Matching Fonts.	Selecione texto contornado e depois use Localizar fontes correspondentes.
 	Select Path	Selecionar caminho
+@msg	select paths	selecione caminhos
+	Select Paths Edited with Width Tool	Selecionar caminhos editados com a ferramenta Largura
 @msg	select paths or anchor points	selecione caminhos ou pontos de ancoragem
+@msg	select paths or compound paths	selecione caminhos ou caminhos compostos
 @msg	select paths to join	selecione caminhos para unir
 @msg	select paths with dashed strokes to expand	selecione caminhos com traçado tracejado para expandir
 @msg	select paths, or segments, to divide	selecione caminhos ou segmentos para dividir
+@msg	select plain rectangles, ellipses or regular polygons to convert	selecione retângulos, elipses ou polígonos regulares simples para converter
+@msg	Select point type	Selecione texto de ponto
+@msg	select rows or objects to collect	selecione linhas ou objetos para coletar
 	Select Same Tint %	Selecionar mesmo tom %
 	Select Segments	Selecionar segmentos
+@msg	select segments, or paths, to add points to	selecione segmentos, ou caminhos, aos quais adicionar pontos
+	Select Shade	Selecionar tonalidade
 	Select Shaper Face	Selecionar face do formador
 	Select Similar Objects	Selecionar objetos semelhantes
 	Select Similar Options	Opções de seleção de semelhantes
 	Select Slices	Selecionar fatias
 @msg	select some type first	selecione algum texto primeiro
+@msg	select something to export	selecione algo para exportar
+@msg	select something to export (or turn off selectedOnly)	selecione algo para exportar (ou desative selectedOnly)
 	Select Strokes	Selecionar traçados
 	Select styled art and click New Graphic Style.	Selecione arte estilizada e clique em Novo estilo gráfico.
+	Select Symbol Instance Part	Selecionar parte da instância de símbolo
 	Select text	Selecione texto
 	Select Text by Font	Selecionar texto por fonte
 	Select text or click into text with the Type tool to insert glyphs	Selecione texto ou clique em um texto com a ferramenta Texto para inserir glifos
 @msg	Select text or click into text with the Type tool to insert glyphs	Selecione texto ou clique em um texto com a ferramenta Texto para inserir glifos
+@msg	select text to redefine the style from	selecione o texto a partir do qual redefinir o estilo
 	Select text to set its OpenType features.	Selecione texto para definir seus recursos OpenType.
 	Select the art (and, on top of it, the mask object)	Selecione a arte (e, por cima dela, o objeto da máscara)
+@msg	select the art and, on top of it, the mask object	selecione a arte e, sobre ela, o objeto de máscara
+@msg	select the art for the design	selecione a arte para o projeto
+@msg	select the art for the pattern tile	selecione a arte para o ladrilho do padrão
+@msg	select the art to add first	selecione primeiro a arte a adicionar
+@msg	select the art to collect (or give its ids)	selecione a arte a coletar (ou informe os ids dela)
 @msg	select the art to export first	selecione primeiro a arte a exportar
 @msg	select the art to repeat	selecione a arte a repetir
+@msg	select the art to weed	selecione a arte a descascar
 @msg	select the artwork to warp	selecione a arte-final a deformar
+@msg	select the banner, or mark every artboard	selecione o banner ou marque todas as pranchetas
+@msg	select the content and a path on top	selecione o conteúdo e um caminho por cima
+@msg	select the images to relink, or pass ids	selecione as imagens a revincular, ou passe ids
+@msg	select the images, or pass ids	selecione as imagens, ou passe ids
+@msg	select the linked images or placed documents, or pass ids	selecione as imagens vinculadas ou os documentos colocados, ou passe ids
+@msg	select the object to copy from	selecione o objeto do qual copiar
+@msg	select the objects (or give their ids)	selecione os objetos (ou informe os ids deles)
+@msg	select the objects to attach to the path	selecione os objetos a anexar ao caminho
+@msg	select the objects to bind	selecione os objetos a vincular
 @msg	select the objects to transform in perspective	selecione os objetos a transformar em perspectiva
+	Select the original artwork to export it, or reopen Text Export Options.	Selecione a arte original para exportá-la ou reabra as Opções de exportação de texto.
+	Select the original blends before applying these options.	Selecione as mesclagens originais antes de aplicar estas opções.
+	Select the original image to create the mosaic.	Selecione a imagem original para criar o mosaico.
 	Select Tool	Ferramenta Seleção
 @msg	select two closed paths	selecione dois caminhos fechados
 @msg	select two open path ends, or two open paths, to average and join	selecione duas extremidades de caminhos abertos, ou dois caminhos abertos, para calcular a média e unir
+@msg	select two or more circles to bridge	selecione dois ou mais círculos para unir
+@msg	select two or more circles to bridge: {why}	selecione dois ou mais círculos para unir com ponte: {why}
 @msg	select two or more graphic styles to merge	selecione dois ou mais estilos gráficos para mesclar
 @msg	select two or more objects to distribute	selecione dois ou mais objetos para distribuir
+@msg	select two or more objects to intertwine	selecione dois ou mais objetos para entrelaçar
 	Select two or more objects, or a group	Selecione dois ou mais objetos, ou um grupo
+@msg	Select two or more objects, or a group	Selecione dois ou mais objetos, ou um grupo
+@msg	Select two or more one-line point type objects on one baseline to combine	Selecione dois ou mais objetos de texto de ponto de uma linha na mesma linha de base para combiná-los
+@msg	Select two or more one-line point type objects to join	Selecione dois ou mais objetos de texto de ponto de uma linha para uni-los
+@msg	select two or more slices to combine	selecione duas ou mais fatias para combinar
+@msg	select two or three paths or compound paths	selecione dois ou três caminhos ou caminhos compostos
 @msg	select type in perspective	selecione texto em perspectiva
+@msg	select type on a path or area type	selecione texto em um caminho ou texto de área
 	Select Unused	Selecionar não utilizados
+	Select what the drawing and type tools make: shapes, arcs, spirals, flares, Pencil, Paintbrush and Blob Brush strokes, Smart Connector lines, Pen and Curvature paths once you finish them, and type once you stop typing, including from a size dialog. Turn this off to keep the previous selection instead.	Seleciona o que as ferramentas de desenho e de texto criam: formas, arcos, espirais, brilhos de lente, traçados de Lápis, Pincel de pintura e Pincel de mancha, linhas do Conector inteligente, caminhos de Caneta e Curvatura quando você os termina, e texto quando você para de digitar, inclusive a partir de uma caixa de diálogo de tamanho. Desative esta opção para manter a seleção anterior.
 	Select › Same › Fill Color, Stroke Color and Fill & Stroke match only the same tint of a global or spot swatch, not any tint of it.	Selecionar › Igual › Cor de preenchimento, Cor do traçado e Preenchimento e traçado encontram apenas o mesmo tom de uma amostra global ou de cor spot, não qualquer tom dela.
 	Selected Artboards: {n}	Pranchetas selecionadas: {n}
 	Selected Artwork	Arte selecionada
 	Selected Brushes Only	Somente pincéis selecionados
 	Selected Instances	Instâncias selecionadas
+@msg	selected must be a PathPointSelection value	selected deve ser um valor PathPointSelection
+@msg	selected objects must be in a layer or group without live structural roles	os objetos selecionados devem estar em uma camada ou grupo sem funções estruturais dinâmicas
 	Selected Slices	Fatias selecionadas
 	Selected Styles Only	Somente estilos selecionados
 	Selected Styles Only (0)	Somente estilos selecionados (0)
@@ -4604,22 +4705,42 @@ swatch	Sand	Areia
 	Selected Swatches Only (0)	Somente amostras selecionadas (0)
 	Selected Symbols Only	Somente símbolos selecionados
 	Selected Text Only	Somente texto selecionado
+	Selected: {n}, Total number of files to export: {m}	Selecionados: {n}, número total de arquivos a exportar: {m}
 	Selection & Anchor Display	Exibição de seleção e pontos de ancoragem
+@msg	selection `{m}`: one or each	selection `{m}`: one ou each
 	Selection Colors	Cores da seleção
 @msg	selection has no bounds	a seleção não tem limites
 	Selection Only	Somente seleção
+	Selection Size in Units	Tamanho da seleção em unidades
+	Selection Tools	Ferramentas de seleção
 	Selection:	Seleção:
+@msg	selection: give an item of this list, its index or null	selection: informe um item desta lista, seu índice ou null
+	Selects anchor points and path segments to reshape a path.	Seleciona pontos de ancoragem e segmentos de caminho para remodelar um caminho.
+	Selects whole objects and groups to move, resize or rotate them.	Seleciona objetos e grupos inteiros para movê-los, redimensioná-los ou girá-los.
+@msg	selectTool needs a tool name, as a string	selectTool precisa de um nome de ferramenta, como string
+	Send	Enviar
+	Send PDF directly (bypass driver)	Enviar PDF diretamente (ignorar o driver)
 	Send to Back	Enviar para o fundo
 	Send to Current Layer	Enviar para a camada atual
+	Sending to a cutter is experimental: it has not been tried on a machine yet.	O envio para uma plotter de recorte é experimental: ainda não foi testado em uma máquina.
+	Sending to a cutter needs the desktop app: export the cut file instead.	O envio para uma plotter de recorte precisa do aplicativo para desktop: em vez disso, exporte o arquivo de corte.
+	Sending: {sent} of {total} bytes.	Enviando: {sent} de {total} bytes.
 	Sends messages to other apps	Envia mensagens a outros aplicativos
 @msg	Sent to {_1}	Enviado para {_1}
+	Sent {bytes} bytes to the cutter.	{bytes} bytes enviados à plotter de recorte.
+@msg	Sent “{title}” to {to}	“{title}” enviado para {to}
+@msg	Sent “{title}” to {to}. The spooler replied: {note}	“{title}” enviado para {to}. Resposta da fila de impressão: {note}
 	Sentence case	Tipo sentença
 	Separate colors into rows	Separar cores em linhas
 	Separate Scales	Escalas separadas
 	Separate several keywords with commas.	Separe várias palavras-chave com vírgulas.
+	Separate the words with commas.	Separe as palavras com vírgulas.
 	Separations	Separações
 	Separations list the document's inks here: one page per ink that prints.	As separações listam as tintas do documento aqui: uma página por tinta que imprime.
 	Separations Preview	Visualização de separações
+	Serbian: Cyrillic	Sérvio: cirílico
+	Serbian: Latin	Sérvio: latino
+	Serial Port:	Porta serial:
 	Serialize Document	Serializar documento
 	Serif / Mincho	Com serifa / Mincho
 	Server-side (.map)	Lado do servidor (.map)
@@ -4628,12 +4749,14 @@ swatch	Sand	Areia
 	Set Alignment, Keep Position:	Definir alinhamento, manter posição:
 	Set Anchor	Definir ponto de ancoragem
 	Set Anchors	Definir pontos de ancoragem
+	Set As Base Color	Definir como cor base
 	Set as Default	Definir como padrão
 	Set base color	Definir cor base
 	Set base color to the current color	Definir cor base para a cor atual
 	Set Bounds	Definir limites
 	Set Corners	Definir cantos
 	Set Corners…	Definir cantos…
+	Set Current Color As Base Color	Definir cor atual como cor base
 	Set Current Layer	Definir camada atual
 	Set Fold Angle	Definir ângulo de dobra
 	Set Fold Angle…	Definir ângulo de dobra…
@@ -4641,18 +4764,34 @@ swatch	Sand	Areia
 	Set History Limit…	Definir limite do histórico…
 	Set Keyboard Shortcut	Definir atalho de teclado
 	Set Mesh Point Color	Definir cor do ponto de malha
+	Set New Art Appearance	Definir aparência da nova arte
 	Set Options	Opções do conjunto
 	Set Options…	Opções do conjunto…
+	Set Panel View	Definir visualização do painel
 	Set Preference	Definir preferência
+	Set Saved State	Definir estado salvo
 	Set Selection	Definir seleção
 	Set Size of Each	Definir tamanho de cada um
 	Set Size of Each…	Definir tamanho de cada um…
 	Set Slice Rectangle	Definir retângulo de fatia
 	Set Tab Stops	Definir paradas de tabulação
 	Set Text	Definir texto
+	Set the current fill or stroke to the selected color	Definir o preenchimento ou traçado atual para a cor selecionada
 	Set the selected color to the current color	Definir a cor selecionada para a cor atual
 	Set Zoom	Definir zoom
+	Set {n}	Conjunto {n}
+@msg	setBooleanPreference needs true or false	setBooleanPreference precisa de true ou false
+@msg	setEntirePath needs an array of [x, y] points	setEntirePath precisa de uma matriz de pontos [x, y]
+@msg	setEntirePath takes at most {MAX_POINTS} points	setEntirePath aceita no máximo {MAX_POINTS} pontos
+@msg	setIntegerPreference needs a whole number	setIntegerPreference precisa de um número inteiro
+@msg	setRealPreference needs a finite number	setRealPreference precisa de um número finito
+	Sets the direction and length of a gradient.	Define a direção e o comprimento de um degradê.
+@msg	setStringPreference needs a string	setStringPreference precisa de uma string
+	Setting description	Descrição da configuração
+@msg	settings is an object of document.exportForScreens params	settings é um objeto com parâmetros de document.exportForScreens
+@msg	settings must be an object	settings deve ser um objeto
 	Setup…	Configuração…
+	Several menu items match. Choose one from the list.	Vários itens de menu correspondem. Escolha um da lista.
 	Shade Artwork	Sombrear ilustração
 	Shades	Sombras
 	Shades of Gray	Tons de cinza

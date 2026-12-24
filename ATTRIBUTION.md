@@ -424,6 +424,15 @@ Also adds five info-icon tooltip and note strings of the same window (the mesh p
 format and UV tile hints, and the note that choosing or reimporting a mesh recomputes all channels) to the same nine
 catalogs, with the same AI-assisted origin and no native-speaker review.
 
+## DeckCraft: Brazilian Portuguese rows beyond craft-i18n#816, part 1 of 2 (2026-12-24)
+
+163 rows of `locales/pt-br/deckcraft.tsv`, from `(notes)` to `Inside Vertical Border`: strings the DeckCraft
+catalog in craft-i18n#816 does not have. The English was checked against `deckcraft@d188f9f8`, and for 4
+shared-widget rows against `craft-libs@38fd6de2`. Lucas Batista (@batistalucasv), a native speaker, wrote and
+reviewed them with AI assistance for craft-i18n#644 to craft-i18n#647, from the plain meaning of the English
+(clean-room). 1 of them was corrected afterwards with Claude Code and has not been reviewed since; it is listed
+in `drafts/pt-br/deckcraft.tsv`.
+
 ## PhotoCraft workspace recovery
 
 The two panel layout recovery messages were migrated from PhotoCraft commit `786d033ec` for `ar`, `cs`, `da`, `de`, `el`, `es`, `fi`, `fr`, `hi`, `hu`, `id`, `it`, `ja`, `ko`, `nb`, `nl`, `pl`, `pt-br`, `ru`, `sv`, `tr`, `uk`, `vi`, `zh-hans`, `zh-hant`. The sentence break and the Russian wording were edited with Codex assistance. No native-speaker review is recorded.

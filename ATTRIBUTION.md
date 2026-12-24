@@ -862,8 +862,8 @@ Two AI-assisted refinements of existing Hebrew draft rows. Official DesignCraft 
 
 ## VectorCraft: Brazilian Portuguese rows, part 46 of 48 (2026-12-24)
 
-139 rows of `locales/pt-br/vectorcraft.tsv`, from `{_1} can't go beside the source object` to `{key}: unknown
-setting '{k}' (a paint ta…`; the English was checked against `vectorcraft@a12ab85c`. 79 carry over the wording
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `{_1} can't go beside the source object` to ``{key}: unknown
+setting `{k}` (a paint takes {_1})``; the English was checked against `vectorcraft@a12ab85c`. 79 carry over the wording
 of the `pt-br` catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
 (`vectorcraft@776c04d7`) by VectorCraft contributors. The other 60 were translated with Claude Code for Lucas
 Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker

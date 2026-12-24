@@ -104,6 +104,15 @@ the English meaning and the call sites, with an independent AI review pass; @Los
 Czech speaker and made the final call on the wording. Not yet proofread by another native speaker.
 Keys that other open pull requests add are left to them.
 
+## Craft Anything: Brazilian Portuguese rows, part 1 of 3 (2026-12-24)
+
+115 rows of `locales/pt-br/craft-anything.tsv`, from `(1 picture and 1 video attached)` to `Device log`; the
+English was checked against `craft-anything@a19c1194`. 75 carry over the wording of
+`crates/ui-egui/src/i18n/pt-br/core.tsv` by Craft Anything contributors at `craft-anything@a19c1194`. The other
+40 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
+(clean-room), AI-assisted. No native-speaker review of these rows is recorded. 115 are listed in
+`drafts/pt-br/craft-anything.tsv`.
+
 ## WordCraft: the Assistant, Nib
 
 Martin Ball (@benandez) contributed the rows for WordCraft's Assistant, Nib (its tips, sayings and

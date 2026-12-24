@@ -5487,7 +5487,7 @@ file-filter	Tracing presets	Predefinições de traçado
 	Tracing the colors…	Traçando as cores…
 @msg	TracingObject.expandTracing(true) is not implemented	TracingObject.expandTracing(true) não está implementado
 @msg	TracingOptions requires fills or strokes	TracingOptions exige preenchimentos ou traçados
-@msg	TracingOptions.loadFromPreset: no built-in or saved preset has that name	TracingOptions.loadFromPreset: nenhuma predefinição nativa ou salva tem esse nome
+@msg	TracingOptions.loadFromPreset: no built-in or saved preset has that name	TracingOptions.loadFromPreset: nenhuma predefinição integrada ou salva tem esse nome
 @msg	TracingOptions.palette must be a string	TracingOptions.palette deve ser uma string
 @msg	TracingOptions.tracingMode has no value for this tracing's mode	TracingOptions.tracingMode não tem valor para o modo deste traçado de imagem
 @msg	TracingOptions.tracingMode must be a TracingModeType value	TracingOptions.tracingMode deve ser um valor de TracingModeType
@@ -5612,8 +5612,8 @@ liquify-kind	type	texto
 	Type a sample text.	Digite um texto de exemplo.
 	Type becomes outlines, and strokes a CAD line can't draw become filled shapes.	O texto vira contornos, e os traçados que uma linha CAD não pode desenhar viram formas preenchidas.
 @msg	type characters have no opacity of their own: add a fill or stroke with the Appearance panel's Add New Fill or Add New Stroke	os caracteres do texto não têm opacidade própria: adicione um preenchimento ou traçado com Adicionar novo preenchimento ou Adicionar novo traçado do painel Aparência
-@msg	type dimension cannot be represented with this text transform	a cota de texto não pode ser representada com esta transformação de texto
-@msg	type dimension must be finite	a cota de texto deve ser finita
+@msg	type dimension cannot be represented with this text transform	a dimensão do texto não pode ser representada com esta transformação de texto
+@msg	type dimension must be finite	a dimensão do texto deve ser finita
 	Type is written as glyph outlines, which need no fonts.	O texto é gravado como contornos de glifos, que não precisam de fontes.
 @msg	type must be static or dynamic, not {v}	type deve ser static ou dynamic, não {v}
 @msg	type needs at least one run	o texto precisa de pelo menos um trecho
@@ -5652,8 +5652,8 @@ diagnostics	ui	interface
 @msg	ui.character.set needs value	ui.character.set precisa de value
 @msg	ui.character.{action} needs {name}	ui.character.{action} precisa de {name}
 @msg	ui.dock `{operation}` is not available in VectorCraft	ui.dock `{operation}` não está disponível no VectorCraft
-@msg	ui.glyphs.glyphForm needs a form	ui.glyphs.glyphForm precisa de um form
-@msg	ui.glyphs.show needs a category	ui.glyphs.show precisa de um category
+@msg	ui.glyphs.glyphForm needs a form	ui.glyphs.glyphForm precisa de uma forma
+@msg	ui.glyphs.show needs a category	ui.glyphs.show precisa de uma categoria
 	Umber	Terra de sombra
 	Unbind Variable	Desassociar variável
 	Underpainting	Pintura de base

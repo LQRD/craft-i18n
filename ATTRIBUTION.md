@@ -671,10 +671,15 @@ listed in `drafts/te/common.tsv` for review in Weblate's shared component.
 
 ## VectorCraft: Brazilian Portuguese rows, part 20 of 48 (2026-12-24)
 
-139 rows of `locales/pt-br/vectorcraft.tsv`, from `Hide Corner Widget for Angles Greater Than` to `invalid
-brush: {e}`; the English was checked against `vectorcraft@a12ab85c`. 73 carry over the wording of the `pt-br`
-catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by
-VectorCraft contributors. The other 66 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `Hide Corner Widget for Angles Greater Than` to
+`invalid brush: {e}`. The English was checked against `vectorcraft@a12ab85c`, and for 3 shared-widget rows
+against `craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 71 keep the wording of VectorCraft's own `pt-br`
+catalog, as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 2 more started from that wording and were reworded
+in review, AI-assisted. The other 66 were translated with Claude Code for Lucas Batista (@batistalucasv) from
 the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 

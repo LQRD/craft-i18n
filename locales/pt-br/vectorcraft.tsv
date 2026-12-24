@@ -205,8 +205,8 @@ swatch	[Registration]	[Registro]
 @msg	`defaultsOnly` cannot be combined with `ids`, `id` or `item`	`defaultsOnly` não pode ser combinado com `ids`, `id` ou `item`
 @msg	`defaultsOnly` cannot be combined with `ids`, `reverse` or `append`	`defaultsOnly` não pode ser combinado com `ids`, `reverse` ou `append`
 @msg	`depth` and `childLimit` slice the summary: pass `summary: true`	`depth` e `childLimit` recortam o resumo: passe `summary: true`
-@msg	`design` is a design name, or null for plain columns	`design` é o nome de um projeto, ou null para colunas simples
-@msg	`design` is a design name, or null for the default marker	`design` é o nome de um projeto, ou null para o marcador padrão
+@msg	`design` is a design name, or null for plain columns	`design` é o nome de um design, ou null para colunas simples
+@msg	`design` is a design name, or null for the default marker	`design` é o nome de um design, ou null para o marcador padrão
 @msg	`destination` must be `none`, `saveAndClose` or `folder`	`destination` deve ser `none`, `saveAndClose` ou `folder`
 @msg	`destinationFolder` is required when destination is `folder`	`destinationFolder` é obrigatório quando o destino é `folder`
 @msg	`detail` must be a whole number from 0 to 100	`detail` deve ser um número inteiro de 0 a 100
@@ -223,7 +223,7 @@ swatch	[Registration]	[Registro]
 @msg	`dither` must be true or false	`dither` deve ser verdadeiro ou falso
 @msg	`ditherAmount` must be a number from 0 to 100	`ditherAmount` deve ser um número de 0 a 100
 @msg	`documentData` is {size} bytes (limit {MAX_DOCUMENT_DATA})	`documentData` tem {size} bytes (limite {MAX_DOCUMENT_DATA})
-@msg	`each` is the value one design stands for, more than 0	`each` é o valor que um projeto representa, maior que 0
+@msg	`each` is the value one design stands for, more than 0	`each` é o valor que um design representa, maior que 0
 @msg	`effects` must be an array of at most {MAX_LOOK_EFFECTS} records	`effects` deve ser uma lista de no máximo {MAX_LOOK_EFFECTS} registros
 @msg	`end` must be "start" or "end"	`end` deve ser "start" ou "end"
 @msg	`ends` applies to joining exactly two paths	`ends` se aplica à união de exatamente dois caminhos

@@ -4523,7 +4523,7 @@ liquify-tool	Scallop	Vieira
 	Scatter Graph Tool	Ferramenta Gráfico de dispersão
 	Scatter Shapes	Formas de dispersão
 	Scatter:	Dispersão:
-@msg	scheme tint needs a `swatch`: a global or spot color swatch	o matiz do esquema precisa de um `swatch`: uma amostra de cor global ou spot
+@msg	scheme tint needs a `swatch`: a global or spot color swatch	o tom do esquema precisa de um `swatch`: uma amostra de cor global ou spot
 	Scissors	Tesoura
 	Scissors Tool	Ferramenta Tesoura
 @msg	scope applies to a click: leave out points	scope se aplica a um clique: não inclua points
@@ -4538,7 +4538,7 @@ preflight-output	Screen	Tela
 	Screen Light	Luz de tela
 	Screen Mode	Modo de tela
 	Screen Mode Controls	Controles de modo de tela
-	Screen:	Peneira:
+	Screen:	Opacidade:
 	Screening	Reticulagem
 	Screens	Telas
 	Scribble Fill	Preenchimento rabiscado

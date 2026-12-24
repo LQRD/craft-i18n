@@ -293,7 +293,7 @@
 	Load Plug-ins Through Helper...	Carregar plug-ins pelo auxiliar...
 	Local Copies Folder	Pasta das cópias locais
 	Local copies: {} files, {} of {} GB; {} queued, {} skipped	Cópias locais: {} arquivos, {} de {} GB; {} na fila, {} ignorados
-	Localize Network Footage	Copiar mídia de rede localmente
+	Localize Network Footage	Copiar material de rede localmente
 	Lock Aspect Ratio	Bloquear proporção
 	Lock Aspect Ratio to {}	Bloquear proporção em {}
 	Lock Markers	Bloquear marcadores
@@ -332,8 +332,8 @@
 	Match Grain	Igualar granulação
 	Match System	Seguir o sistema
 	Material	Material
-	Matte Choker	Contrator de matte
-	Matte color (premultiplied)	Cor do matte (pré-multiplicada)
+	Matte Choker	Contrator de máscara
+	Matte color (premultiplied)	Cor da máscara (pré-multiplicada)
 	Matte with Layer Above	Usar camada acima como máscara
 	Matte with Layer Below	Usar camada abaixo como máscara
 	Maximize Panel	Maximizar painel
@@ -389,9 +389,9 @@
 	My Custom RGB...	Meu RGB personalizado...
 	NAME	NOME
 	Nested sequences	Sequências aninhadas
-	Network Footage	Mídia de rede
-	Network Footage Locations	Locais de mídia de rede
-	Network footage: {}	Mídia de rede: {}
+	Network Footage	Material de rede
+	Network Footage Locations	Locais de material de rede
+	Network footage: {}	Material de rede: {}
 	New Comp from Selection	Nova composição a partir da seleção
 	New Comp from Selection...	Nova composição a partir da seleção...
 	New Composition	Nova composição
@@ -438,7 +438,7 @@
 	Noise HLS	Ruído HLS
 	Noise HLS Auto	Ruído HLS automático
 	Noise Type:	Tipo de ruído:
-	Non-Sequence Footage	Mídia que não é sequência
+	Non-Sequence Footage	Material que não é sequência
 	None (leave them out)	Nenhum (deixá-los de fora)
 	Not applied: tick it in the list to add it.	Não aplicado: marque-o na lista para adicionar.
 	Not assigned	Não atribuído
@@ -460,8 +460,8 @@
 	OCIO Look Transform	Transformação de look OCIO
 	OMF (.omf, audio)	OMF (.omf, áudio)
 	OPENED	ABERTO
-	Object Matte	Matte de objeto
-	Object Matte Tool	Ferramenta Matte de objeto
+	Object Matte	Máscara de objeto
+	Object Matte Tool	Ferramenta Máscara de objeto
 	Object {}	Objeto {}
 	Object {} ({})	Objeto {} ({})
 	Obsolete	Obsoletos

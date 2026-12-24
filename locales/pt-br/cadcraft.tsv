@@ -634,12 +634,16 @@ menu	Modify	Modificar
 	New style	Novo estilo
 	New Viewports...	Novos viewports...
 	New VP Freeze	Congelar em novo VP
+	New...	Novo...
 	No alias file loaded. REINIT replaces these aliases with a file's.	Nenhum arquivo de aliases carregado. O REINIT substitui estes aliases pelos de um arquivo.
+	No block matches the filter.	Nenhum bloco corresponde ao filtro.
 	No blocks defined in this drawing.	Nenhum bloco definido neste desenho.
 	No contributor data was built into this copy.	Nenhum dado de colaboradores foi incluído nesta cópia.
+	No drawing needed a new recovery copy.	Nenhum desenho precisava de uma nova cópia de recuperação.
 	No external references are attached.	Nenhuma referência externa está anexada.
 	No model credits were built into this copy.	Nenhum crédito de modelos foi incluído nesta cópia.
 	No objects selected	Nenhum objeto selecionado
+	No objects selected and no command running:	Nenhum objeto selecionado e nenhum comando em execução:
 	No plot style tables.	Nenhuma tabela de estilos de plotagem.
 	No saved layer states	Nenhum estado de camada salvo
 	No supported 3D mouse found	Nenhum mouse 3D compatível encontrado
@@ -649,6 +653,7 @@ menu	Modify	Modificar
 	Not Found	Não encontrado
 	Not loaded	Não carregada
 	Nothing found	Nothing found
+	Nothing needed autosaving.	Nada precisava ser salvo automaticamente.
 	Numbered list	Lista numerada
 	Object grouping	Agrupamento de objetos
 	Object selection limit for display of grips	Limite de seleção de objetos para exibir pinças
@@ -664,21 +669,25 @@ menu	Modify	Modificar
 	objects	objetos
 	Objects	Objetos
 	Objects on locked layers	Objetos em camadas bloqueadas
+	Objects selected and no command running:	Objetos selecionados e nenhum comando em execução:
 	Oblique	Oblíqua
 	Offset	Offset
 	On/Off	Ativar/desativar
 	One of the Crafting Apps by the ArtCraft team and community.	Um dos Crafting Apps da equipe e da comunidade ArtCraft.
 	Only in this drawing: {n}	Somente neste desenho: {n}
 	Only in {name}: {n}	Somente em {name}: {n}
+	Only the first {n} are shown.	Apenas os primeiros {n} são exibidos.
 	Oops	Restaurar objetos apagados
 	Open (⌘O)	Abrir (⌘O)
 	Open a drawing first.	Abra um desenho primeiro.
 	Open and Save	Abrir e salvar
 	Open in Block Editor	Abrir no editor de blocos
+	Open Library...	Abrir biblioteca...
 	Open Sample Drawing	Abrir desenho de exemplo
 	Open sample drawing	Abrir desenho de exemplo
 	Open Xref	Abrir referência externa
 	Open...	Abrir...
+	Opened drawings have no file name: save them to keep them.	Os desenhos abertos não têm nome de arquivo: salve-os para mantê-los.
 	Operator:	Operador:
 	Opposite corner	Canto oposto
 	Options...	Opções...
@@ -695,7 +704,10 @@ menu	Modify	Modificar
 	Overlay	Sobreposição
 	Overline	Sobrelinha
 	Override	Substituir
+	Override Current Style: {style}	Substituir estilo atual: {style}
+	Override...	Substituir...
 	overrides built-in	substitui o integrado
+	Page number	Número da página
 	Page Setup Manager	Gerenciador de configurações de página
 	Page Setup Manager...	Gerenciador de configurações de página...
 	Pan	Pan
@@ -707,17 +719,23 @@ menu	Modify	Modificar
 	PAPER	PAPEL
 	Paper size	Tamanho do papel
 	Paper Space	Espaço do papel
+	Paper units	Unidades do papel
 	Parallel	Paralelo
 	Parameters Manager	Gerenciador de parâmetros
 	Parametric	Paramétrico
 	Parsecs	Parsecs
+	Part of CADCraft failed, and the app kept running.	Uma parte do CADCraft falhou, e o aplicativo continuou em execução.
+	Part of CADCraft keeps failing, so it can't continue.	Uma parte do CADCraft continua falhando, por isso ele não pode continuar.
 	Paste as Block	Colar como bloco
+	Paste Table	Colar tabela
 	Paste to Command Line	Colar na linha de comando
 	Paste to Original Coordinates	Colar nas coordenadas originais
 	Path Array	Matriz em trajetória
 	Perpendicular	Perpendicular
+	Pick center	Indicar centro
 	Pick point	Indicar ponto
 	Pickbox size	Tamanho do quadrado de seleção
+	Place this configuration's viewports in the layout	Colocar no layout os viewports desta configuração
 	Plot	Plotar
 	Plot (click: do not plot)	Plotar (clique para não plotar)
 	Plot area	Área de plotagem
@@ -757,6 +775,7 @@ menu	Modify	Modificar
 	Precision	Precisão
 	Preview	Visualizar
 	Previous Layer	Camada anterior
+	Primary Units	Unidades principais
 	Primitives	Primitivas
 	Print...	Imprimir...
 	Printer/plotter	Impressora/plotter
@@ -782,13 +801,16 @@ menu	Modify	Modificar
 	Raster Image Reference...	Referência de imagem raster...
 	Raster Images	Imagens raster
 	Ray	Semirreta
+	Read the library again	Ler a biblioteca novamente
 	Read-only	Somente leitura
+	Reading the library...	Lendo a biblioteca...
 	Realtime	Tempo real
 	Reassociate Dimensions	Reassociar cotas
 	Recalculate Table Formulas	Recalcular fórmulas da tabela
 	Recent Commands	Comandos recentes
 	Recent Input	Entradas recentes
 	Recover...	Recuperar...
+	Recovery copies of {k} drawings with unsaved changes were autosaved.	Cópias de recuperação de {k} desenhos com alterações não salvas foram salvas automaticamente.
 	Rectangular Array	Matriz retangular
 	Rectangular snap	Snap retangular
 	Redo (⇧⌘Z)	Refazer (⇧⌘Z)
@@ -804,7 +826,9 @@ menu	Modify	Modificar
 	Relative to last segment	Relativo ao último segmento
 	Release the 3D mouse to calibrate its resting position	Solte o mouse 3D para calibrar sua posição de repouso
 	Reload All	Recarregar tudo
+	Remove from the list	Remover da lista
 	Remove Leader	Remover linha de chamada
+	Remove Style Overrides	Remover substituições de estilo
 	Remove the viewport override	Remover a substituição do viewport
 	Remove Vertex	Remover vértice
 	Rename Dimension Style	Renomear estilo de cota
@@ -813,12 +837,15 @@ menu	Modify	Modificar
 	Rename Layout	Renomear layout
 	Rename Text Style	Renomear estilo de texto
 	Rename...	Renomear...
+	Repeat last command	Repetir o último comando
+	Repeat Placement	Repetir posicionamento
 	Repeat {command}	Repetir {command}
 	Replace	Replace
 	Replace All	Replace All
 	Replace Block...	Substituir bloco...
 	Replace with:	Replace with:
 	Replacement text	Replacement text
+	Report: {}	Relatório: {}
 	Requires a point (x,y, @dx,dy or @d<a).	Requer um ponto (x,y, @dx,dy ou @d<a).
 	Reset keeps the interface language.	A redefinição mantém o idioma da interface.
 	Reset Palettes	Redefinir paletas
@@ -829,12 +856,19 @@ menu	Modify	Modificar
 	Reverse zoom direction	Inverter a direção do zoom
 	Revision Cloud	Nuvem de revisão
 	Revolve	Revolver
+	Right-Click Customization	Personalização do clique com o botão direito
+	Right-Click Customization...	Personalização do clique com o botão direito...
+	Rotate items	Rotacionar itens
+	Row elevation	Elevação das linhas
+	Row spacing	Espaçamento entre linhas
+	Run ALIASEDIT with the file's contents using its text parameter.	Execute ALIASEDIT com o conteúdo do arquivo usando o parâmetro text.
 	Run Script...	Executar script...
 	S	S
 	Sample output	Amostra de saída
 	Save (⌘S)	Salvar (⌘S)
 	Save alias	Salvar alias
 	Save Anyway	Salvar mesmo assim
+	Save as New Style...	Salvar como novo estilo...
 	Save As...	Salvar como...
 	Save Block	Salvar bloco
 	Save Block As	Salvar bloco como
@@ -846,8 +880,13 @@ menu	Modify	Modificar
 	Save new drawings as	Salvar novos desenhos como
 	Save Reference Edits	Salvar alterações da referência
 	Save State	Salvar estado
+	Save to current style	Salvar no estilo atual
+	Save your work and restart CADCraft. Recovery copies are offered at the next start if needed.	Salve seu trabalho e reinicie o CADCraft. Se necessário, as cópias de recuperação serão oferecidas na próxima inicialização.
+	Save your work. Autosave tries again after the SAVETIME interval; its folder is in Options.	Salve seu trabalho. O salvamento automático tentará novamente após o intervalo SAVETIME; a pasta dele está em Opções.
+	Saved model space configurations to place in this layout	Configurações salvas do espaço do modelo para colocar neste layout
 	Saved Path	Caminho salvo
 	Saving {name} will remove content	Salvar {name} removerá conteúdo
+	Scale factor	Fator de escala
 	Scale List...	Lista de escalas...
 	Scientific	Científico
 	Screen magnifiers, screen readers and recorders follow the system cursor.	Ampliadores de tela, leitores de tela e gravadores acompanham o cursor do sistema.
@@ -855,7 +894,7 @@ menu	Modify	Modificar
 	Search for layer	Pesquisar camada
 	Search for parameter	Pesquisar parâmetro
 	Search for pattern	Pesquisar padrão
-	Searches the current space.	Searches the current space.
+	Searches the current space.	Pesquisa no espaço atual.
 	Second and next points:	Segundo ponto e seguintes:
 	Select 2D polyline	Selecione a polilinha 2D
 	Select a 2D polyline.	Selecione uma polilinha 2D.
@@ -876,6 +915,7 @@ menu	Modify	Modificar
 	Select a line, circle, arc or polyline segment.	Selecione uma linha, círculo, arco ou segmento de polilinha.
 	Select a line.	Selecione uma linha.
 	Select a polyline.	Selecione uma polilinha.
+	Select a text object with the height to match	Selecione um objeto de texto com a altura a igualar
 	Select a text, mtext, attribute definition or dimension.	Selecione um texto, mtext, definição de atributo ou cota.
 	Select an annotation object	Selecione um objeto de anotação
 	Select an arc or circle	Selecione um arco ou círculo
@@ -912,6 +952,7 @@ menu	Modify	Modificar
 	Select object to trim or shift-select to extend	Selecione o objeto a aparar ou use Shift para estender
 	Select objects	Selecione objetos
 	Select objects (crossing window first corner)	Selecione objetos (primeiro canto da janela de captura)
+	Select objects first	Selecione objetos primeiro
 	Select objects first, then choose a command	Selecione os objetos primeiro e depois escolha um comando
 	Select objects to array.	Selecione os objetos para a matriz.
 	Select objects to stretch by crossing-window or crossing-polygon...	Selecione os objetos a esticar por janela de captura ou polígono de captura...
@@ -953,6 +994,9 @@ menu	Modify	Modificar
 	Set View	Definir vista
 	Settings...	Configurações...
 	Sheet Books to PDF...	Livros de folhas em PDF...
+	Shortcut Menu	Menu de atalho
+	Shortcut Menu: always enabled	Menu de atalho: sempre ativado
+	Shortcut Menu: enabled when command options are present	Menu de atalho: ativado quando houver opções de comando
 	Show	Exibir
 	Show All	Exibir tudo
 	Show All Constraint Bars	Exibir todas as barras de restrição
@@ -965,11 +1009,13 @@ menu	Modify	Modificar
 	Show Layer List	Exibir lista de camadas
 	Show Quick Properties for selected objects	Mostrar propriedades rápidas para os objetos selecionados
 	Show System Cursor	Exibir cursor do sistema
+	Show this configuration's viewports	Mostrar os viewports desta configuração
 	Show/Hide Lineweight	Exibir/ocultar espessura de linha
 	Show/Hide Transparency	Exibir/ocultar transparência
 	Single Line Text	Texto de linha única
 	Single Point	Ponto único
 	Single...	Único...
+	Small Icons	Ícones pequenos
 	Smooth	Suave
 	Snap	Snap
 	Snap and Grid	Snap e grade
@@ -1059,6 +1105,7 @@ menu	Modify	Modificar
 	Specify location for new vertex	Especifique a posição do novo vértice
 	Specify minimum length of arc	Especifique o comprimento mínimo do arco
 	Specify new end point	Especifique o novo ponto final
+	Specify new height	Especifique a nova altura
 	Specify new location for marked vertex	Especifique a nova posição do vértice marcado
 	Specify new width for all segments	Especifique a nova largura para todos os segmentos
 	Specify next point	Especifique o próximo ponto
@@ -1123,6 +1170,7 @@ menu	Modify	Modificar
 	Start	Início
 	Start angle	Ângulo inicial
 	Start Width	Largura inicial
+	Start with	Começar com
 	Start X	X inicial
 	Start Y	Y inicial
 	Start, Center, Angle	Início, centro, ângulo
@@ -1133,12 +1181,14 @@ menu	Modify	Modificar
 	Start, End, Radius	Início, fim, raio
 	Stretch Vertex	Esticar vértice
 	Style: Standard	Estilo: Standard
+	Styles in use	Estilos em uso
 	Surveyor's Units	Unidades de topografia
 	SVG drawings (SVG, SVGZ)	Desenhos SVG (SVG, SVGZ)
 	Sweep	Varredura
 	Switch between model space in a viewport and paper space	Alternar entre o espaço do modelo em um viewport e o espaço do papel
 	Switch Drawing	Alternar desenho
 	Switch Layout	Alternar layout
+	Symbols and Arrows	Símbolos e setas
 	Symmetric	Simétrico
 	Synchronize Attributes	Sincronizar atributos
 	Synchronize Multiple-scale Positions	Sincronizar posições de múltiplas escalas
@@ -1146,6 +1196,7 @@ menu	Modify	Modificar
 	Table Cell Style	Estilo da célula da tabela
 	Table Style...	Estilo de tabela...
 	Table...	Tabela...
+	Tag	Etiqueta
 	Tan, Tan, Radius	Tan, tan, raio
 	Tan, Tan, Tan	Tan, tan, tan
 	Tangent	Tangente
@@ -1157,21 +1208,31 @@ menu	Modify	Modificar
 	Text override	Substituição de texto
 	Text style	Estilo de texto
 	Text Style...	Estilo de texto...
-	Text to find	Text to find
+	Text to find	Texto a localizar
 	Thaw All Layers	Descongelar todas as camadas
 	Thaw Layer	Descongelar camada
 	The aperture is how near the cursor must come to a point for an object snap to find it.	A abertura é o quanto o cursor precisa se aproximar de um ponto para que o snap a objetos o encontre.
 	The current file doesn't look whole, so {name} stays as it is and the current file will be replaced.	O arquivo atual não parece íntegro, portanto {name} permanecerá como está e o arquivo atual será substituído.
 	The current file is kept as {name} until the next save.	O arquivo atual será mantido como {name} até o próximo salvamento.
+	The drawing changed. Close the window and open it again.	O desenho mudou. Feche a janela e abra-a novamente.
+	The drawing this window was opened for is closed; nothing was imported.	O desenho para o qual esta janela foi aberta está fechado; nada foi importado.
+	The graphics device stopped working (a driver reset or a GPU that stopped responding). CADCraft can't draw again until it restarts.	O dispositivo gráfico parou de funcionar (uma redefinição do driver ou uma GPU que parou de responder). O CADCraft não consegue desenhar novamente até ser reiniciado.
+	The graphics driver reported an error{times}. CADCraft kept running, but the drawing may not display correctly.	O driver gráfico relatou um erro{times}. O CADCraft continuou em execução, mas o desenho pode não ser exibido corretamente.
 	There is nothing here yet.	Ainda não há nada aqui.
+	This block is already in the drawing, so its definition is used.	Este bloco já está no desenho, então sua definição é usada.
 	This drawing	Este desenho
+	This drawing has no blocks with attributes.	Este desenho não tem blocos com atributos.
+	This drawing has no blocks.	Este desenho não tem blocos.
+	This drawing has no named viewport configurations.	Este desenho não tem configurações de viewports nomeadas.
 	This format can't keep these objects yet: {objects}.	Este formato ainda não pode manter estes objetos: {objects}.
+	This library has no drawings or blocks.	Esta biblioteca não tem desenhos nem blocos.
 	Time-sensitive right-click: a quick click is Enter, holding opens the menu	Clique direito sensível ao tempo: um clique rápido é Enter; mantê-lo pressionado abre o menu
 	To	A
 	To get started, create or open a drawing.	Para começar, crie ou abra um desenho.
 	Toggle PICKADD (off: each pick replaces the selection)	Alternar PICKADD (desativado: cada seleção substitui a anterior)
 	Toggle PICKADD (on: picks add to the selection)	Alternar PICKADD (ativado: cada seleção é adicionada à anterior)
 	Tolerance...	Tolerância...
+	Tolerances	Tolerâncias
 	Tool Bar	Barra de ferramentas
 	Tool Sets	Conjuntos de ferramentas
 	TOP	SUPERIOR
@@ -1186,12 +1247,17 @@ menu	Modify	Modificar
 	Turn All Layers On	Ligar todas as camadas
 	Turn Off Layer	Desligar camada
 	Turn On Layer	Ligar camada
+	Turn on time-sensitive right-click	Ativar o clique com o botão direito sensível ao tempo
 	Turn Quick Properties off (QPMODE)	Desativar propriedades rápidas (QPMODE)
 	Turned off, a right-click while a command runs always opens the shortcut menu.	Se desativado, um clique direito enquanto um comando está em execução sempre abre o menu de atalho.
+	Turned off, a right-click while a command runs does what Right-Click Customization sets for Command mode.	Quando desativado, um clique com o botão direito durante um comando faz o que a Personalização do clique com o botão direito define para o Modo de comando.
+	Turned off, CADCraft never offers an update on its own; Help ▸ Check for Updates… still looks.	Quando desativado, o CADCraft nunca oferece uma atualização por conta própria; Ajuda ▸ Verificar atualizações… continua procurando.
 	Type a command	Digite um comando
 	Type an alias name.	Digite um nome de alias.
+	Type something to find	Digite algo para localizar
 	Type text; Enter starts a new paragraph	Digite o texto; Enter inicia um novo parágrafo
 	UCS Icon	Ícone do SCU
+	UCS Icon at Origin	Ícone do UCS na origem
 	Undo (⌘Z)	Desfazer (⌘Z)
 	Unisolate Layer	Desfazer isolamento da camada
 	Unitless	Adimensional
@@ -1204,6 +1270,7 @@ menu	Modify	Modificar
 	Unlock Layer	Desbloquear camada
 	Unlock viewport	Desbloquear viewport
 	Unmerge Cells	Desfazer mesclagem de células
+	Unnamed	Sem nome
 	Unreferenced	Sem referência
 	Unresolved	Não resolvida
 	Unsaved Layer State	Estado de camada não salvo
@@ -1217,8 +1284,11 @@ menu	Modify	Modificar
 	Use object linetype	Usar o tipo de linha do objeto
 	Use object lineweight	Usar a espessura de linha do objeto
 	Use System Setting	Usar configuração do sistema
+	Use the PDF's line widths	Usar as espessuras de linha do PDF
 	User Parameters	Parâmetros do usuário
 	User Preferences	Preferências do usuário
+	Values typed at the command line work too	Valores digitados na linha de comando também funcionam
+	Variable	Variável
 	Version 2000	Versão 2000
 	Version 2004	Versão 2004
 	Version 2007	Versão 2007
@@ -1243,13 +1313,17 @@ menu	View	Exibir
 	W	O
 	WCS	SCM
 	WCS ⌄	SCM ⌄
+	What one paper-space unit is on this layout	Quanto vale uma unidade do espaço do papel neste layout
 	When a command is active	Quando um comando está ativo
 	When no command is active	Quando nenhum comando está ativo
+	While a command runs, a quick click is Enter and a longer click opens the shortcut menu.	Durante um comando, um clique rápido equivale a Enter e um clique mais longo abre o menu de atalho.
+	While a command runs:	Durante um comando:
 	Whole words	Whole words
 	Width factor	Fator de largura
 	Window <	Janela <
 	Window selection color:	Cor da seleção por janela:
 	Wipeout	Máscara
+	With no command running, a quick click repeats the last command or runs what was typed.	Sem nenhum comando em execução, um clique rápido repete o último comando ou executa o que foi digitado.
 	Working Set	Conjunto de trabalho
 	Workspace Switching	Troca de espaço de trabalho
 	Write Block	Gravar bloco
@@ -1277,11 +1351,16 @@ menu	View	Exibir
 	{alias} is already defined; select it and use Edit.	{alias} já está definido; selecione-o e use Editar.
 	{command} is an unknown command.	{command} é um comando desconhecido.
 	{contributors} · {commits}	{contributors} · {commits}
+	{count} differences	{count} diferenças
 	{count} more types	Mais {count} tipos
 	{kind} (constraint {id})	{kind} (restrição {id})
 	{kind} constraint {name} = {expression}  (double-click to edit)	Restrição {kind} {name} = {expression}  (clique duas vezes para editar)
 	{name}: {distance} < {angle}°	{name}: {distance} < {angle}°
 @plural	{n} contributor|{n} contributors	{n} colaborador|{n} colaboradores
+	{n} more warnings; see the command line.	Mais {n} avisos; veja a linha de comando.
+@plural	{n} object selected|{n} objects selected	{n} objeto selecionado|{n} objetos selecionados
+@plural	{n} object|{n} objects	{n} objeto|{n} objetos
+	{objects} written to "{path}".	{objects} gravados em "{path}".
 	ƒx  New User Parameter	ƒx  Novo parâmetro do usuário
 	ΔLOC	Δlinhas
 	−Bin	−bin

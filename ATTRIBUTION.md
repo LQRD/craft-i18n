@@ -93,6 +93,13 @@ storytold/wordcraft#3570) in `bg`, `cs`, `da`, `de`, `es`, `et`, `fr`, `hr`, `hu
 `zh-hant`, AI-assisted with Claude Code and written from the English meaning. `ro` is by a native
 speaker; no native-speaker review is recorded for the other 25.
 
+## Shared strings: Brazilian Portuguese command and key names (2026-12-24)
+
+5 rows of `locales/pt-br/common.tsv`, from `kbd.down` to `menu.panelMoveTo`; the English was checked against
+`craft-libs@8f1676e2`. They were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
+meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. They are
+`@id` rows or strings other locales hold in `common.tsv`, which a draft list cannot name.
+
 ## WordCraft: Czech rows for strings added since the cutover
 
 @Losminek added 70 `cs` rows to `locales/cs/wordcraft.tsv` for WordCraft strings the code looks up

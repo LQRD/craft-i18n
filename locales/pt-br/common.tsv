@@ -1330,3 +1330,8 @@ unit	{n} TiB	{n} TiB
 @id	comments.emptyHint	Escolha uma ferramenta de anotação ou digite acima.
 @id	age.justNow	Agora mesmo
 @id	age.yesterday	Ontem
+@id	kbd.down	Para baixo
+@id	kbd.up	Para cima
+@id	menu.panelAutoCollapse	Recolher painéis de ícones automaticamente
+@id	menu.panelCollapseToIcons	Recolher em ícones
+@id	menu.panelMoveTo	Mover painel para

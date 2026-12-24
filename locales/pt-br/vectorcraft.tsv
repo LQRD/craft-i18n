@@ -5856,7 +5856,7 @@ liquify-tool	Warp	Distorcer
 	Warp Options	Opções de distorção
 	Warp Tool	Ferramenta Distorcer
 	Warped Checks	Xadrez deformado
-@msg	warpStyle can only edit an applied Warp effect	warpStyle só pode editar um efeito de Deformação aplicado
+@msg	warpStyle can only edit an applied Warp effect	warpStyle só pode editar um efeito Distorcer aplicado
 	Washed Blue	Azul lavado
 	Watch 184×224	Relógio 184×224
 	Watch 198×242	Relógio 198×242
@@ -5938,7 +5938,7 @@ swatch	White, Black	Branco, preto
 	Wireframe	Aramado
 	With a selection tool, outlines the unselected object under the pointer in its layer color while you are not dragging.	Com uma ferramenta de seleção, contorna o objeto não selecionado sob o ponteiro com a cor da camada dele enquanto você não arrasta.
 	With Fade Region Outside Artboard on, the area outside the artboards stays dark while you drag with the Artboard tool.	Com Escurecer região fora da prancheta ativado, a área fora das pranchetas continua escura enquanto você arrasta com a ferramenta Prancheta.
-@msg	with New Art Has Basic Appearance off, new art takes the selected object's appearance: deselect it or turn the option on	com Nova arte com aparência básica desativado, a arte nova recebe a aparência do objeto selecionado: desfaça a seleção dele ou ative a opção
+@msg	with New Art Has Basic Appearance off, new art takes the selected object's appearance: deselect it or turn the option on	com a opção Nova arte tem aparência básica desativada, a arte nova recebe a aparência do objeto selecionado: desfaça a seleção dele ou ative a opção
 @msg	with no hem and no grommets there is nothing to mark	sem bainha e sem ilhoses não há nada para marcar
 	With one symbol instance selected, the Transform panel uses the symbol's registration point as its reference point.	Com uma instância de símbolo selecionada, o painel Transformar usa o ponto de registro do símbolo como ponto de referência.
 	With one whole object selected and no key, they use the artboard.	Com um só objeto inteiro selecionado e sem objeto-chave, usam a prancheta.

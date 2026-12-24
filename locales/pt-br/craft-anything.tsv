@@ -79,7 +79,7 @@
 	This tool takes no settings.	Esta ferramenta não requer parâmetros.
 	This view arrives with the next engines. The Hex and Result views work today.	Esta visualização estará disponível com as próximas engines. As visualizações Hexadecimal e Resultado já funcionam.
 	Tip: press Ctrl/⌘ K to run any tool.	Dica: pressione Ctrl/⌘ K para executar qualquer ferramenta.
-	Tools may now run code from what you open without asking. Turn this back on unless you're sure.	As ferramentas agora podem executar código dos arquivos abertos sem perguntar. Reative esta opção, a menos que tenha certeza.
+	Tools may now run code from what you open without asking. Turn this back on unless you're sure.	As ferramentas agora podem executar código do que você abre, sem perguntar. Reative esta opção, a menos que tenha certeza.
 	Tools that run code from a target or change a phone always ask first, unless you allowed them for a project.	Ferramentas que executam código de um alvo ou alteram um celular sempre pedem autorização, exceto quando você já as autorizou para um projeto.
 	Turn off an AI	Desativar uma IA
 	Turn on an AI	Ativar uma IA

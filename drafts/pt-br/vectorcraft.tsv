@@ -1,0 +1,140 @@
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	executeMenuCommand: no command {id}
+@msg	executeMenuCommand: unknown menu command "{name}"
+@msg	exit isolation mode before filling artboards
+@msg	exit isolation mode first
+	Expand as Wireframes
+@msg	expanded SVG styles exceed the import size limit
+@msg	expected an object of align parameters
+@msg	expected {count} paragraph styles, one per paragraph
+@msg	export `{name}`: {e}
+	Export All Open Documents
+	Export All Open Documents as PDF
+	Export All Open Documents as SVG
+	Export Asset…
+	Export Composite Fonts
+	Export Cut File
+	Export Export Presets
+	Export for Screens also shows Export Preset with Save and Delete buttons, Folders in place of Create Sub-folders, Insert for filename tokens, Start at, an example file name and a Preset list for the format rows; off, it shows the standard controls only.
+	Export for Screens: Show Extended Options
+	Export presets
+file-filter	Export presets
+@msg	export presets file is larger than {MAX_PRESET_FILE_BYTES} bytes
+	Export Preset…
+	Export {count} Assets…
+@msg	exportForScreens has nothing to export: itemToExport names no artboards, no assets and not the document
+@msg	exportForScreens needs a Folder
+@msg	ExportForScreensItemToExport.artboards `{r}` is not a range of artboard numbers
+@msg	exportText must be editable or appearance
+@msg	exportType must be movieClip or graphic, not `{s}`
+@msg	ExportType.{other} is not available yet
+	Exposure…
+@msg	extend end must be "start" or "end"
+@msg	extend needs id
+	Extension Lines
+@msg	extension {e} is listed twice
+@msg	extension {e}: use 1-16 lower-case letters and digits, without the dot
+	External
+	External References
+	Extrude
+	Eyedropper Options…
+	Eyedropper: click the art to sample the point's colour
+	Eyedropper: click the source image to sample the ignored color
+	Facet Diamond
+	Facet Sweep
+	Fail
+	Fan Sweep
+arrowhead	Feather
+@msg	featureChanges lists at most {MAX_FEATURE_CHANGES} tags
+@msg	featureChanges must be a list of tags
+@msg	features lists at most {max} tags
+@msg	features must be a list of tags
+@msg	feConvolveMatrix's order
+@msg	feMorphology's radius
+	Fern
+@msg	feTurbulence's numOctaves is at most {MAX_OCTAVES}
+	ff, fi, ffi Ligatures
+	ff, fl, ffl Ligatures
+	Fidelity
+@msg	fidelity must be 0..100
+@msg	field `choice` takes `replace` or `ignore`, got {value}
+@msg	field `picks` takes a list, got {value}
+@msg	field `picks` takes {missing} paths or nulls, got {value}
+@msg	field `xrefPaths`: external reference names longer than {_1} bytes are not read
+@msg	field `xrefPaths`: the drawing has no external reference `{name}`
+@msg	field `xrefPaths`: this request may read fewer files than the dialog, so it can't locate references
+@msg	field `xrefPaths`: two different paths are given for the external reference `{_1}`
+@msg	field `{field}` takes a string, got {value}
+@msg	field `{field}` takes true or false, got {value}
+@msg	field `{field}`: OK is waiting for its import
+	Figures
+	File + Data Set Name
+	File + Number
+@msg	File exceeds scoped read limit
+	File Info can only change the document it was opened for.
+	File Name and Date
+@msg	file name too long to zip: {_1}
+@msg	file name too long to zip: {name}
+	File or Device:
+	File SHA-256: {hash}
+	File {n} of {total}
+@msg	file.info gave no fields
+@msg	File.length: the length must be a finite number, 0 or more
+@msg	File.seek: the mode must be 0, 1 or 2
+@msg	File.seek: the position must be a finite number
+@msg	File: the host gave no path
+	Filename Pattern
+@msg	fileNamePrefix is too long
+@msg	fileNamePrefix must be a string
+@msg	files can't be read here
+@msg	files must be {name, dataBase64}
+	Filigree Arrow
+	Fill Area
+@msg	Fill Area: no enclosed area under the pointer
+	Fill Line
+@msg	fill on a symbol instance must be a solid color or none
+	Fill the Artboard
+	Fill: click to edit the gradient, Shift-click for the color mixer
+@msg	finally table {t} out of range
+	Find In
+	Find more font matches
+	Find the selected colors in the artwork
+	Finding printers. PDF File and Done are available.
+	Findings
+	Fine Grain
+	Fine Hatching
+	Fine Stipple
+@msg	finish `{id}` first (see learn.finish)
+@msg	finish editing the pattern before filling artboards
+@msg	finish editing the pattern first
+@msg	finish editing the symbol before filling artboards
+	Finish the active edit before applying Bullets and Numbering.
+	Finish the active edit before applying Split Into Grid.
+@msg	finish the active edit before applying Transform Each
+	Finish the active edit before confirming.
+	Finish the active edit first.
+	Finish the current edit before applying Blend Options.
+	Finish the current edit before applying the effect
+	Finish the current edit before applying the effects
+	Finish the current edit before changing this swatch
+	Finish the current edit before converting its images
+	Finish the current edit before drawing the flare
+	Finish tutorial
+	Finished
+	Finnish
+@msg	fit must be none|autoHeight|shrinkText|block, got {id}
+	Fit to Corners and Ends
+	Fixed Number of Digits
+	Flag
+@msg	flags cannot be given with a RegExp object
+	Flat
+	Flat Sweep
+@msg	flattener must be an object of flattener options, not {v}
+	Flattener options
+	Flattener Preset
+@msg	flattener.{k} is not a flattener option
+@msg	flattener: {e}
+@msg	flattenerPreset `{name}`: high, medium, low or a saved one (see flattener.presets.list)
+@msg	flattens the object to a line or a point
+	Flex Ribbon
+@msg	flipProfile must be along|across, got {o}

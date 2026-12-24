@@ -625,6 +625,15 @@ message with an unclosed `{` stays out of this catalog.
 Three rows take VectorCraft's Swedish Pathfinder wording from `vectorcraft@811b38c731`.
 Both command labels use `Kontur`, as does the warning about removing unpainted artwork.
 
+## VectorCraft: Brazilian Portuguese rows, part 17 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `executeMenuCommand: no command {id}` to `flipProfile must be
+along`; the English was checked against `vectorcraft@a12ab85c`. 75 carry over the wording of the `pt-br` catalog
+in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by
+VectorCraft contributors. The other 64 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## VectorCraft: Hebrew rows from vectorcraft#11845 (2026-12-12)
 
 59 rows of `locales/he/vectorcraft.tsv` (58 interface rows and the `@id` row `file.close`) come from the

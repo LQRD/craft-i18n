@@ -886,10 +886,10 @@ native speaker.
 
 ## WordCraft: Brazilian Portuguese rows, part 2 of 2 (2026-12-24)
 
-80 rows of `locales/pt-br/wordcraft.tsv`, from `No line` to `{status} (not compared: {items})`; the English was
+78 rows of `locales/pt-br/wordcraft.tsv`, from `No line` to `{status} (not compared: {items})`; the English was
 checked against `wordcraft@cc361f18`. They were translated with Claude Code for Lucas Batista (@batistalucasv)
 from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is
-recorded. 80 are listed in `drafts/pt-br/wordcraft.tsv`.
+recorded. 78 are listed in `drafts/pt-br/wordcraft.tsv`.
 
 ## VectorCraft Chinese interface additions (vectorcraft#12810)
 

@@ -5275,35 +5275,174 @@ file-filter	Templates	Modelos
 @msg	the layer or group is locked	a camada ou o grupo está bloqueado
 @msg	the layer to flatten into is hidden	a camada de destino do achatamento está oculta
 @msg	the Layers panel's search, filter or Show Layers Only hides its row	a pesquisa, o filtro ou Mostrar somente camadas do painel Camadas oculta a linha dele
+@msg	the list {_1} has no item {k}	a lista {_1} não tem o item {k}
+@msg	the main script engine is new for each run and is never kept, so it cannot be dropped	o mecanismo de script principal é novo a cada execução e nunca é mantido, por isso não pode ser descartado
+@msg	the manifest in the `{MANIFEST_SECTION}` custom section must give `abi` as {ABI_VERSION}, the ABI version this host implements	o manifesto na seção personalizada `{MANIFEST_SECTION}` deve informar `abi` como {ABI_VERSION}, a versão da ABI que este host implementa
+@msg	the margin leaves no room on the sheet	a margem não deixa espaço na folha
+@msg	the margin, gap and columns leave no room for a font on the artboard	a margem, o espaço e as colunas não deixam lugar para uma fonte na prancheta
+@msg	the marks would go outside the isolated art: exit isolation mode first	as marcas ficariam fora da arte isolada: saia primeiro do modo de isolamento
+@msg	the marks would reach past the edge of the canvas (±{MAX_COORD} pt)	as marcas ultrapassariam a borda da tela (±{MAX_COORD} pt)
+@msg	the mask would hide every pixel	a máscara ocultaria todos os pixels
+@msg	the matrix cannot be applied exactly to this image	a matriz não pode ser aplicada com exatidão a esta imagem
+@msg	the matrix gives the image no area	a matriz não deixa área nenhuma para a imagem
+@msg	the matrix has a value too large for a number	a matriz tem um valor grande demais para um número
+@msg	the matrix is singular and cannot be inverted	a matriz é singular e não pode ser invertida
+@msg	the matrix puts the image outside the canvas	a matriz coloca a imagem fora da tela
+@msg	the memory for the array buffer could not be allocated	não foi possível alocar a memória para o buffer de matriz
+@msg	the menu command is too long	o comando de menu é longo demais
+@msg	the metadata template contains no data	o modelo de metadados não contém dados
+	The metadata template is larger than 8 MB.	O modelo de metadados tem mais de 8 MB.
+@msg	the method needs an XML value	o método precisa de um valor XML
+@msg	the module doesn't have the SHA-256 `hash` gives: nothing was installed	o módulo não tem o SHA-256 indicado em `hash`: nada foi instalado
+@msg	the module has more than one `{MANIFEST_SECTION}` custom section	o módulo tem mais de uma seção personalizada `{MANIFEST_SECTION}`
+@msg	the module imports `env.{name}` with another type than the host's: it is {signature}	o módulo importa `env.{name}` com um tipo diferente do tipo do host: o do host é {signature}
+@msg	the module imports `env.{name}`, which a plug-in may use only at plug-in API level {PROGRESS_API} (`api` {PROGRESS_API}) and with the permission `{permission}`	o módulo importa `env.{name}`, que um plug-in só pode usar no nível de API de plug-in {PROGRESS_API} (`api` {PROGRESS_API}) e com a permissão `{permission}`
+@msg	the module lists `events`, so it must export `vc_event` with the type (param i32 i32) (result i32)	o módulo lista `events`, portanto deve exportar `vc_event` com o tipo (param i32 i32) (result i32)
+@msg	the module must export `{name}` with the type {signature}	o módulo deve exportar `{name}` com o tipo {signature}
+@msg	the module must export its linear memory as `memory`	o módulo deve exportar sua memória linear como `memory`
+@msg	the module reacts to no events	o módulo não reage a nenhum evento
+@msg	the module's table section could not be read	não foi possível ler a seção de tabelas do módulo
+	The most undo steps each document keeps; lowering it drops the oldest steps when you click OK. Steps can also go sooner when they use too much memory.	O número máximo de etapas de desfazer que cada documento guarda; um número menor remove as etapas mais antigas quando você clica em OK. Etapas também podem sair antes quando usam memória demais.
+	The mouse wheel with Cmd/Ctrl held scrolls the canvas sideways.	A roda do mouse com Cmd/Ctrl pressionado rola a tela para os lados.
+	The mouse wheel zooms the canvas instead of scrolling it.	A roda do mouse aplica zoom na tela em vez de rolá-la.
+@msg	the name `{name}` isn't UTF-8 and was read as {label}: if it looks wrong, open the file with another legacyNameEncoding	o nome `{name}` não está em UTF-8 e foi lido como {label}: se parecer errado, abra o arquivo com outro legacyNameEncoding
+@msg	the name `{name}` isn't UTF-8, and parts of it aren't valid {label} either: open the file with another legacyNameEncoding	o nome `{name}` não está em UTF-8, e partes dele também não são {label} válido: abra o arquivo com outro legacyNameEncoding
 	The name in the save panel was “{typed}”; VectorCraft added the file type's extension. Replacing the file overwrites its contents.	O nome no painel de salvamento era “{typed}”, e o VectorCraft adicionou a extensão do tipo de arquivo. Substituir o arquivo sobrescreve o conteúdo.
+@msg	the name is empty	o nome está vazio
+@msg	the name is too long	o nome é longo demais
+@msg	the New Document profile {profile} could not be read: {reason}	não foi possível ler o perfil de Novo documento {profile}: {reason}
+@msg	the note is empty	a nota está vazia
+@msg	the note is longer than 1,024 bytes	a nota tem mais de 1.024 bytes
+@msg	the note is too long	a nota é longa demais
 @msg	the object already has an opacity mask	o objeto já tem uma máscara de opacidade
+@msg	the object cannot be {what}: it did not stop being extensible	o objeto não pode ser {what}: ele não deixou de ser extensível
 @msg	the object has no 3D effect (Extrude & Bevel, Revolve, Inflate or Rotate)	o objeto não tem efeito 3D (Extrusão e bisel, Revolver, Inflar ou Girar)
+@msg	the object has no bounds	o objeto não tem limites
+@msg	the object has no content a variable can drive	o objeto não tem conteúdo que uma variável possa controlar
+@msg	the object has no fill, stroke or effect	o objeto não tem preenchimento, traçado nem efeito
 @msg	the object has no geometry	o objeto não tem geometria
+@msg	the object has no graphic style (pass `name`)	o objeto não tem estilo gráfico (passe `name`)
 @msg	the object has no opacity mask	o objeto não tem máscara de opacidade
 @msg	the object has no stroke	o objeto não tem traçado
+@msg	the object has no {what} to scale	o objeto não tem {what} para redimensionar
 @msg	the object is beyond the plane's horizon	o objeto está além do horizonte do plano
+@msg	the object is hidden or locked	o objeto está oculto ou bloqueado
+@msg	the object is not an editable parametric shape	o objeto não é uma forma paramétrica editável
+@msg	the object is not extensible	o objeto não é extensível
+@msg	the object is outside the isolated group	o objeto está fora do grupo isolado
 @msg	the object isn't in perspective	o objeto não está em perspectiva
 @msg	the object isn't on a perspective plane	o objeto não está em um plano de perspectiva
+@msg	the object was not made	o objeto não foi criado
 @msg	the object would cross the horizon of the perspective plane	o objeto cruzaria o horizonte do plano de perspectiva
+@msg	the objects don't match the plan	os objetos não correspondem ao plano
 @msg	the Objects on Path group is hidden or locked	o grupo Objetos no caminho está oculto ou bloqueado
+@msg	the objects to change are no longer in the document	os objetos a alterar não estão mais no documento
+	The objects were changed, deleted or locked. Reopen Raster Settings to continue.	Os objetos foram alterados, excluídos ou bloqueados. Reabra as Configurações de rasterização para continuar.
 @msg	the objects would leave the grid	os objetos sairiam da grade
+@msg	the offset is outside the bounds of the DataView	o deslocamento está fora dos limites do DataView
+@msg	the offset must not be negative	o deslocamento não deve ser negativo
+@msg	the open and permissions passwords must differ	a senha de abertura e a de permissões devem ser diferentes
+@msg	the open dialog has no Reset	a caixa de diálogo aberta não tem o botão Redefinir
+@msg	the open edit could not be settled	não foi possível concluir a edição aberta
+@msg	the operand stack overflowed	a pilha de operandos estourou
 @msg	the operator looks for a mark on the stack and finds none	o operador procura uma marca na pilha e não encontra nenhuma
 @msg	the operator needs more values than the stack holds	o operador precisa de mais valores do que a pilha contém
+@msg	the optimised image can't be read back: {e}	a imagem otimizada não pode ser lida de volta: {e}
+@msg	the options must be a {class} object	as opções devem ser um objeto {class}
+@msg	the options must be an object	as opções devem ser um objeto
+@msg	the options must be an {_1} object	as opções devem ser um objeto {_1}
+@msg	the output	a saída
+@msg	the output holds `{kind}`, which the importer's `outputKinds` doesn't list	a saída contém `{kind}`, que `outputKinds` do plug-in de importação não lista
 @msg	the package came back damaged	o pacote voltou danificado
 	The page as it prints	A página como ela imprime
+@msg	the page has no area	a página não tem área
+@msg	the page of artboard {n} is {size}, longer than PDF's page limit of 14,400 pt (200 in): it is written with a UserUnit of {unit}, so apps that ignore UserUnit show it that many times smaller	a página da prancheta {n} tem {size}, mais que o limite de página do PDF de 14.400 pt (200 in): ela é gravada com um UserUnit de {unit}, então apps que ignoram UserUnit a mostram essa quantidade de vezes menor
+@msg	the page of artboard {n} is {size}, longer than PDF's page limit of 14,400 pt (200 in): {label} pages are written without a UserUnit, in points, and apps that keep to the limit cut the page to 200 in	a página da prancheta {n} tem {size}, mais que o limite de página do PDF de 14.400 pt (200 in): páginas {label} são gravadas sem UserUnit, em pontos, e apps que respeitam o limite cortam a página em 200 in
+@msg	the page of artboard {n} is {size}, too long and narrow for PDF's page sides of 3 to 14,400 units: it is written with a UserUnit of {unit}, which keeps the short side at 3 units or more, and apps that keep to the limit cut the long side to 14,400 units	a página da prancheta {n} tem {size}, longa e estreita demais para os lados de página do PDF, de 3 a 14.400 unidades: ela é gravada com uma UserUnit de {unit}, que mantém o lado menor em 3 unidades ou mais, e os apps que seguem o limite cortam o lado maior em 14.400 unidades
+@msg	the page's type in an unread object's box isn't in its page art	o texto da página na caixa de um objeto não lido não está na arte da página
+@msg	the palette has no control named {_1}	a paleta não tem nenhum controle chamado {_1}
+@msg	the panels are not hidden	os painéis não estão ocultos
+@msg	the parameters are larger than the {MAX_PARAMS_BYTES} bytes a generated art object keeps	os parâmetros são maiores que os {MAX_PARAMS_BYTES} bytes que um objeto de arte gerada mantém
+@msg	the parameters or body do not form one function	os parâmetros ou o corpo não formam uma única função
+@msg	the params must be an object, not {got}	os parâmetros devem ser um objeto, não {got}
+@msg	the parent must be a layer or sublayer	o pai deve ser uma camada ou subcamada
+	The pasted colors come from a document whose {model} profile is “{from}”; this document's is “{to}”.	As cores coladas vêm de um documento com o perfil {model} “{from}”; o deste documento é “{to}”.
+@msg	the pasted SVG filter {name} draws differently from the document's filter of that name, and no free name fits it	o filtro SVG colado {name} desenha de modo diferente do filtro do documento com esse nome, e nenhum nome livre serve para ele
+@msg	the path can't be extended	o caminho não pode ser estendido
+@msg	the path can't be inside one of the objects to attach	o caminho não pode estar dentro de um dos objetos a anexar
+	The path dialog is closed.	A caixa de diálogo de caminho está fechada.
+@msg	the path has a corner there, so it has no single curvature	o caminho tem um canto nesse ponto, então não tem uma curvatura única
+@msg	the path has a cusp there, so it has no single curvature	o caminho tem uma cúspide nesse ponto, então não tem uma curvatura única
+@msg	the path has no anchor points	o caminho não tem pontos de ancoragem
+@msg	the path has no open subpath	o caminho não tem subcaminho aberto
 @msg	the path has no point to continue from	o caminho não tem um ponto a partir do qual continuar
+@msg	the path has no segments to measure	o caminho não tem segmentos para medir
+@msg	the path has no {key} to overprint	o caminho não tem {key} para sobreimprimir
+@msg	the path is empty	o caminho está vazio
+@msg	the path is hidden or locked, or cannot be selected here	o caminho está oculto ou bloqueado, ou não pode ser selecionado aqui
+@msg	the path is locked or hidden	o caminho está bloqueado ou oculto
+@msg	the path is straight there, so no circle matches its curvature	o caminho é reto nesse ponto, então nenhum círculo corresponde à sua curvatura
+@msg	the path is too long	o caminho é longo demais
+@msg	the path is too short to remove a point from	o caminho é curto demais para remover um ponto
+@msg	the path is too short to shorten that much	o caminho é curto demais para ser encurtado tanto assim
+@msg	the path of object {id} would not be finite	o caminho do objeto {id} não seria finito
+@msg	the path was not made	o caminho não foi criado
+@msg	the paths are too many or too tangled to find where they cross	os caminhos são muitos ou emaranhados demais para encontrar onde se cruzam
+@msg	the paths are too many or too tangled to find where they cross (at most 10000 segments)	caminhos demais, ou emaranhados demais, para encontrar seus cruzamentos (no máximo 10000 segmentos)
+@msg	the paths have nothing to merge there	os caminhos não têm nada a mesclar aqui
+@msg	the paths have too many anchors to edit at once	os caminhos têm pontos de ancoragem demais para editar de uma vez
 @msg	The paths overlap, so they have no internal tangents	Os caminhos se sobrepõem, então eles não têm tangentes internas
+@msg	the PCX file is cut short	o arquivo PCX está incompleto
+@msg	the PCX file's header is damaged	o cabeçalho do arquivo PCX está danificado
 @msg	the PDF has no pages	o PDF não tem páginas
 @msg	the PDF is no longer loaded	o PDF não está mais carregado
 @msg	the PDF is password-protected: give its password	o PDF é protegido por senha: informe a senha
+@msg	the PDF part couldn't be read ({_1}): the file opened from its editing data	não foi possível ler a parte PDF ({_1}): o arquivo foi aberto a partir dos seus dados de edição
 @msg	the PDF password is wrong	a senha do PDF está incorreta
+@msg	the PDF security settings were saved without their passwords: give openPassword or permissionsPassword again, or security without passwordRequired to export unprotected	as configurações de segurança do PDF foram salvas sem as senhas: informe openPassword ou permissionsPassword novamente, ou security sem passwordRequired para exportar sem proteção
+@msg	the pen table holds more than 255 pens	a tabela de canetas contém mais de 255 canetas
+	The Pen tool previews the next segment from the last anchor to the pointer before you click.	A ferramenta Caneta mostra uma prévia do próximo segmento, do último ponto de ancoragem até o ponteiro, antes do clique.
+@msg	the perspective grid is hidden	a grade de perspectiva está oculta
+	The perspective plane is missing	O plano de perspectiva está ausente
+@msg	the picked object is not found	o objeto escolhido não foi encontrado
+@msg	the PICT file is damaged	o arquivo PICT está danificado
+@msg	the picture has no objects	a figura não tem objetos
+	The pictures the tools are shown with: Classic, the tool icons of version 0.24, or Current.	As imagens com que as ferramentas são mostradas: Clássico, os ícones de ferramentas da versão 0.24, ou Atual.
+@msg	The pieces of a hinge are not on one straight line.	As partes de uma dobradiça não estão em uma única linha reta.
+@msg	the Pixar file is cut short	o arquivo Pixar está incompleto
+@msg	the Pixar file's header is damaged	o cabeçalho do arquivo Pixar está danificado
+@msg	the Pixar file's image data is damaged	os dados de imagem do arquivo Pixar estão danificados
+@msg	the pixel buffer doesn't match the image size	o buffer de pixels não corresponde ao tamanho da imagem
+@msg	the place cursor that asked for these import options is no longer loaded	o cursor de inserção que pediu estas opções de importação não está mais carregado
+@msg	the Placement Options target is missing	o destino das Opções de posicionamento está ausente
+@msg	the plates can't be kept	as placas não podem ser mantidas
+	The plug-in is computing…	O plug-in está processando…
+@msg	the plug-in store can't be locked	não é possível bloquear o repositório de plug-ins
 	The plug-in writes the whole document.	O plug-in grava todo o documento.
+@msg	the plug-in's grant can't be removed from the plug-in store	a permissão do plug-in não pode ser removida do armazenamento de plug-ins
+@msg	the point in `points` is on `center`	o ponto em `points` está sobre `center`
 @msg	The point lies inside the path, so it has no tangents	O ponto está dentro do caminho, então ele não tem tangentes
+@msg	the point to transform about must be a Transformation value	o ponto em torno do qual transformar deve ser um valor Transformation
+@msg	The point type has no transform to reset	O texto de ponto não tem transformação a redefinir
+@msg	The point type is aligned that way already	O texto de ponto já está alinhado assim
 @msg	the pointer is beyond the plane's horizon	o ponteiro está além do horizonte do plano
+@msg	the position table does not match the instructions	a tabela de posições não corresponde às instruções
+@msg	the preferences are not readable	as preferências não podem ser lidas
+@msg	The preferences file is larger than 1 MB	O arquivo de preferências tem mais de 1 MB
+@msg	The preferences file is not valid UTF-8	O arquivo de preferências não é um UTF-8 válido
 	the preset	o predefinido
+@msg	the preset editor gave no name	o editor de predefinições não informou nenhum nome
+@msg	the preset {_1} is not a grid of that type	a predefinição {_1} não é uma grade desse tipo
+@msg	the preset's name is too long	o nome da predefinição é longo demais
 @msg	the preview image is empty	a imagem de visualização está vazia
+	The preview leaves out part of this style	A visualização omite parte deste estilo
+@msg	the preview: {e}	a visualização: {e}
 @msg	the print job has no data	o trabalho de impressão não tem dados
+@msg	The print service cannot apply a paper keyword for this job.	O serviço de impressão não consegue aplicar uma palavra-chave de papel a este trabalho.
+	The Print Tiling tool placed the pages (uncheck to place them with the placement again)	A ferramenta Tesselação de impressão posicionou as páginas (desmarque para posicioná-las novamente com o posicionamento)
 	The Print Tiling tool placed the pages.	A ferramenta Tesselação de impressão colocou as páginas.
+@msg	The printer {_1} is no longer installed: the script's print jobs were not sent	A impressora {_1} não está mais instalada: os trabalhos de impressão do script não foram enviados
+@msg	The printer's paper sizes are still loading; try Print again in a moment.	Os tamanhos de papel da impressora ainda estão sendo carregados; tente Imprimir novamente daqui a pouco.
 @msg	the program asks for a resource that isn't defined	o programa solicita um recurso que não está definido
 @msg	the program ends a dictionary it didn't begin	o programa encerra um dicionário que não iniciou
 @msg	the program goes past one of the reader's limits	o programa ultrapassa um dos limites do leitor

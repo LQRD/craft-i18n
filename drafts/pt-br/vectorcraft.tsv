@@ -1,0 +1,140 @@
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	the list {_1} has no item {k}
+@msg	the main script engine is new for each run and is never kept, so it cannot be dropped
+@msg	the manifest in the `{MANIFEST_SECTION}` custom section must give `abi` as {ABI_VERSION}, the ABI version this host implements
+@msg	the margin leaves no room on the sheet
+@msg	the margin, gap and columns leave no room for a font on the artboard
+@msg	the marks would go outside the isolated art: exit isolation mode first
+@msg	the marks would reach past the edge of the canvas (±{MAX_COORD} pt)
+@msg	the mask would hide every pixel
+@msg	the matrix cannot be applied exactly to this image
+@msg	the matrix gives the image no area
+@msg	the matrix has a value too large for a number
+@msg	the matrix is singular and cannot be inverted
+@msg	the matrix puts the image outside the canvas
+@msg	the memory for the array buffer could not be allocated
+@msg	the menu command is too long
+@msg	the metadata template contains no data
+	The metadata template is larger than 8 MB.
+@msg	the method needs an XML value
+@msg	the module doesn't have the SHA-256 `hash` gives: nothing was installed
+@msg	the module has more than one `{MANIFEST_SECTION}` custom section
+@msg	the module imports `env.{name}` with another type than the host's: it is {signature}
+@msg	the module imports `env.{name}`, which a plug-in may use only at plug-in API level {PROGRESS_API} (`api` {PROGRESS_API}) and with the permission `{permission}`
+@msg	the module lists `events`, so it must export `vc_event` with the type (param i32 i32) (result i32)
+@msg	the module must export `{name}` with the type {signature}
+@msg	the module must export its linear memory as `memory`
+@msg	the module reacts to no events
+@msg	the module's table section could not be read
+	The most undo steps each document keeps; lowering it drops the oldest steps when you click OK. Steps can also go sooner when they use too much memory.
+	The mouse wheel with Cmd/Ctrl held scrolls the canvas sideways.
+	The mouse wheel zooms the canvas instead of scrolling it.
+@msg	the name `{name}` isn't UTF-8 and was read as {label}: if it looks wrong, open the file with another legacyNameEncoding
+@msg	the name `{name}` isn't UTF-8, and parts of it aren't valid {label} either: open the file with another legacyNameEncoding
+@msg	the name is empty
+@msg	the name is too long
+@msg	the New Document profile {profile} could not be read: {reason}
+@msg	the note is empty
+@msg	the note is longer than 1,024 bytes
+@msg	the note is too long
+@msg	the object cannot be {what}: it did not stop being extensible
+@msg	the object has no bounds
+@msg	the object has no content a variable can drive
+@msg	the object has no fill, stroke or effect
+@msg	the object has no graphic style (pass `name`)
+@msg	the object has no {what} to scale
+@msg	the object is hidden or locked
+@msg	the object is not an editable parametric shape
+@msg	the object is not extensible
+@msg	the object is outside the isolated group
+@msg	the object was not made
+@msg	the objects don't match the plan
+@msg	the objects to change are no longer in the document
+	The objects were changed, deleted or locked. Reopen Raster Settings to continue.
+@msg	the offset is outside the bounds of the DataView
+@msg	the offset must not be negative
+@msg	the open and permissions passwords must differ
+@msg	the open dialog has no Reset
+@msg	the open edit could not be settled
+@msg	the operand stack overflowed
+@msg	the optimised image can't be read back: {e}
+@msg	the options must be a {class} object
+@msg	the options must be an object
+@msg	the options must be an {_1} object
+@msg	the output
+@msg	the output holds `{kind}`, which the importer's `outputKinds` doesn't list
+@msg	the page has no area
+@msg	the page of artboard {n} is {size}, longer than PDF's page limit of 14,400 pt (200 in): it is written with a UserUnit of {unit}, so apps that ignore UserUnit show it that many times smaller
+@msg	the page of artboard {n} is {size}, longer than PDF's page limit of 14,400 pt (200 in): {label} pages are written without a UserUnit, in points, and apps that keep to the limit cut the page to 200 in
+@msg	the page of artboard {n} is {size}, too long and narrow for PDF's page sides of 3 to 14,400 units: it is written with a UserUnit of {unit}, which keeps the short side at 3 units or more, and apps that keep to the limit cut the long side to 14,400 units
+@msg	the page's type in an unread object's box isn't in its page art
+@msg	the palette has no control named {_1}
+@msg	the panels are not hidden
+@msg	the parameters are larger than the {MAX_PARAMS_BYTES} bytes a generated art object keeps
+@msg	the parameters or body do not form one function
+@msg	the params must be an object, not {got}
+@msg	the parent must be a layer or sublayer
+	The pasted colors come from a document whose {model} profile is “{from}”; this document's is “{to}”.
+@msg	the pasted SVG filter {name} draws differently from the document's filter of that name, and no free name fits it
+@msg	the path can't be extended
+@msg	the path can't be inside one of the objects to attach
+	The path dialog is closed.
+@msg	the path has a corner there, so it has no single curvature
+@msg	the path has a cusp there, so it has no single curvature
+@msg	the path has no anchor points
+@msg	the path has no open subpath
+@msg	the path has no segments to measure
+@msg	the path has no {key} to overprint
+@msg	the path is empty
+@msg	the path is hidden or locked, or cannot be selected here
+@msg	the path is locked or hidden
+@msg	the path is straight there, so no circle matches its curvature
+@msg	the path is too long
+@msg	the path is too short to remove a point from
+@msg	the path is too short to shorten that much
+@msg	the path of object {id} would not be finite
+@msg	the path was not made
+@msg	the paths are too many or too tangled to find where they cross
+@msg	the paths are too many or too tangled to find where they cross (at most 10000 segments)
+@msg	the paths have nothing to merge there
+@msg	the paths have too many anchors to edit at once
+@msg	the PCX file is cut short
+@msg	the PCX file's header is damaged
+@msg	the PDF part couldn't be read ({_1}): the file opened from its editing data
+@msg	the PDF security settings were saved without their passwords: give openPassword or permissionsPassword again, or security without passwordRequired to export unprotected
+@msg	the pen table holds more than 255 pens
+	The Pen tool previews the next segment from the last anchor to the pointer before you click.
+@msg	the perspective grid is hidden
+	The perspective plane is missing
+@msg	the picked object is not found
+@msg	the PICT file is damaged
+@msg	the picture has no objects
+	The pictures the tools are shown with: Classic, the tool icons of version 0.24, or Current.
+@msg	The pieces of a hinge are not on one straight line.
+@msg	the Pixar file is cut short
+@msg	the Pixar file's header is damaged
+@msg	the Pixar file's image data is damaged
+@msg	the pixel buffer doesn't match the image size
+@msg	the place cursor that asked for these import options is no longer loaded
+@msg	the Placement Options target is missing
+@msg	the plates can't be kept
+	The plug-in is computing…
+@msg	the plug-in store can't be locked
+@msg	the plug-in's grant can't be removed from the plug-in store
+@msg	the point in `points` is on `center`
+@msg	the point to transform about must be a Transformation value
+@msg	The point type has no transform to reset
+@msg	The point type is aligned that way already
+@msg	the position table does not match the instructions
+@msg	the preferences are not readable
+@msg	The preferences file is larger than 1 MB
+@msg	The preferences file is not valid UTF-8
+@msg	the preset editor gave no name
+@msg	the preset {_1} is not a grid of that type
+@msg	the preset's name is too long
+	The preview leaves out part of this style
+@msg	the preview: {e}
+@msg	The print service cannot apply a paper keyword for this job.
+	The Print Tiling tool placed the pages (uncheck to place them with the placement again)
+@msg	The printer {_1} is no longer installed: the script's print jobs were not sent
+@msg	The printer's paper sizes are still loading; try Print again in a moment.

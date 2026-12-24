@@ -161,6 +161,14 @@ Latin), requested by Nasser (@nasserfq) and written with Claude Code (AI-assiste
 meaning of the English, in the terminology already used by the file. No other product's
 localisation was consulted. No native-speaker review is recorded for these rows.
 
+## DesignCraft: Brazilian Portuguese rows, part 2 of 3 (2026-12-24)
+
+128 rows of `locales/pt-br/designcraft.tsv`, from `Go To Next Page` to `Pages:`; the English was checked against
+`designcraft@ccbf05b3`. 125 carry over the wording of `crates/ui-egui/src/i18n/pt_br.rs` by DesignCraft
+contributors at `designcraft@ccbf05b3`. The other 3 were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 128 are listed in `drafts/pt-br/designcraft.tsv`.
+
 ## WordCraft manual Viewing mode (Romanian)
 
 Bogdan Claudiu Petanec (@multipointmaster-glitch), with Codex assistance,

@@ -1,0 +1,140 @@
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	`{panel}` has no display sizes to cycle
+@msg	`{path}` goes with `{key}`: "assign" only
+@msg	`{path}` is nested too deeply
+@msg	`{path}` must be {expected}, not {got}
+@msg	`{pid}` does not make vector art
+@msg	`{pid}` does not take an image
+@msg	`{pid}` takes no prompt
+@msg	`{pid}` takes no prompt and makes vector art only
+@msg	`{raw}` can't name a character set (1 to {COMPOSITE_NAME_MAX} characters, no control characters)
+@msg	`{raw}` can't name a composite font (1 to {COMPOSITE_NAME_MAX} characters, no control characters)
+@msg	`{raw}` can't name a Kinsoku set (1 to {KINSOKU_NAME_MAX} characters, no control characters, not None, Hard or Soft)
+@msg	`{swatch}` needs a global or spot base swatch `{base}`
+@msg	`{s}`: the step's references copy in more than {_1} MB of values
+@msg	`{tag}` is not an axis tag: a tag is four characters, such as "wght"
+@msg	`{tag}` is not an OpenType feature the panel sets
+@msg	`{to}` is empty or already used
+@msg	`{var_key}` must be from {_1} to {most}
+@msg	`{what}` is longer than {MAX_TEXT} bytes
+@msg	`{what}` must be text
+@msg	`{word}` isn't in the custom dictionary
+@msg	`{w}` is not a position: give {_1}
+@msg	`{w}` takes no operands
+@msg	A 3D effect on a group or layer goes on the group itself, not on its fill or stroke
+@msg	a 3D effect on a group's fill or stroke draws nothing
+@msg	a 3D effect on a group's fill or stroke draws nothing to export
+@msg	a \\u escape needs four hexadecimal digits
+@msg	a batch preview cannot switch documents
+@msg	a bitmap of {w} × {h} pixels is too large to draw
+@msg	a blend's input objects can't leave their blend input: to restack the blend, select the whole blend
+@msg	a blur's stdDeviation
+@msg	a brush applies to a PathItem only
+@msg	a brush does not apply to a guide, a clipping path or a path in a compound path or compound shape
+@msg	a brush named `{nn}` exists
+@msg	a button label has at most {MAX_LABEL} characters
+@msg	a change's `value` must be a string, a number or null
+@msg	a change's `value` must be a string, a number, or for a list an item index or null
+@msg	a class can extend only a constructor or null
+@msg	a class constructor cannot be called without 'new'
+	A click inside a closed shape with no fill selects the shape when nothing else is there, unless Object Selection by Path Only is on or the view is Outline; off, a click that hits nothing else starts a selection box.
+@msg	a click takes no `value`
+@msg	a clipping path can't change its place in the stacking order
+@msg	a clipping path does not go into a compound path; release the clipping mask first
+@msg	a close takes no `control` and no `value`
+@msg	a CMap has too many mappings
+@msg	a CMYK image can't take a color mask
+@msg	a CMYK image has no transparency to set
+@msg	a color (a string, [r, g, b] or an object)
+@msg	a color component
+@msg	a color default must be a color object or a hex string such as "#3a7bd5"
+@msg	a color group holds solid colors only, and {_1} is not one
+@msg	a color object or a hex string such as "#3a7bd5"
+@msg	a composite font keeps at most {CUSTOM_SETS_MAX} character sets
+@msg	a compound path holds only paths
+@msg	a container of the listed objects is gone
+@msg	a content stream can't be read
+@msg	a content stream isn't a stream
+@msg	a control is not a value
+@msg	A crease does not divide two panels.
+@msg	A crease ends inside a panel.
+@msg	A crease lies outside the cut outline, wholly or in part.
+@msg	a curved bridge is always connected: leave `connect` out or set it true
+@msg	A cut line and a crease lie on top of each other.
+@msg	A cut line ends without meeting another cut line.
+@msg	A cut-out area holds other fold lines or another blank.
+	A data set needs a name
+@msg	a derived class constructor must return an object or undefined
+@msg	a design holds at most {_1} objects
+@msg	a design needs a name
+@msg	a dictionary grew too large
+@msg	A dimension's arrowhead is a built-in stroke arrowhead
+@msg	a discontinuous width point keeps its place
+@msg	a document as the relative object is not available yet
+@msg	a document has at most {max} artboards
+@msg	a document holds at most {_1} SVG filters
+@msg	a document holds at most {_1} SVG filters, and applying a default filter adds it
+@msg	a document keeps at most {_1} graph designs
+@msg	a document keeps at most {_1} saved selections
+@msg	a document keeps at most {_1} views
+@msg	a document keeps at most {COMPOSITE_FONTS_MAX} composite fonts
+@msg	a document keeps at most {KINSOKU_SETS_MAX} Kinsoku sets
+@msg	a document links at most {MAX_SVG_SCRIPTS} JavaScript files
+@msg	a document with unsaved changes has no recovery copy
+@msg	a drag or an undo group is open; finish it before running a script
+@msg	a DXF or DWG drawing has one origin: pass useArtboards: true for one drawing per artboard
+@msg	a failed command changed undo steps that could not be put back, so the script was stopped
+@msg	a feConvolveMatrix filter's order is {x}×{y}, which overflows the kernel-size multiply usvg makes
+	A file saved by an older VectorCraft version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.
+@msg	A fold line is on a non-printing layer.
+@msg	a font's data is too large
+@msg	a font's subroutines are too large
+@msg	a frame cannot be linked to itself
+@msg	a frame of either story is hidden or locked
+@msg	a frame of the story is hidden or locked
+@msg	a freeform gradient holds at most {MAX_ITEMS} points and lines
+@msg	a freeform gradient line names a point it doesn't have
+@msg	a function declaration without a name
+@msg	a function type exceeds the limit of {MAX_FUNC_TYPE_VALUES} parameters
+@msg	a function type exceeds the limit of {MAX_FUNC_TYPE_VALUES} results
+@msg	A gap between cut lines is too narrow to tell apart.
+@msg	A gap between cut lines was closed.
+@msg	a generated art object's plug-in id or parameters are damaged, so its art can't be drawn again: the art stays as it is
+@msg	a generator always gets the usual budget: leave `budget` out
+@msg	a generator function is not a constructor
+@msg	a generator instruction outside a generator function
+@msg	a generator returns `objects`, not `{key}`
+@msg	a generator's objects are new: leave `id` out
+@msg	a gradient needs 1-{MAX_ITEMS} stops
+@msg	a gradient preset is already called {n}
+	A gradient stop or point must be selected
+@msg	a graph's records don't end where they should: its art was read as it is
+@msg	A graphic draws at most {MAX_PIECES} fills and strokes: simplify the symbol's art
+@msg	A graphic's art holds too many objects: simplify the symbol's art
+@msg	A graphic's art may be nested at most {MAX_LEVELS} levels deep: simplify the symbol's art
+@msg	A graphic's art may nest symbols at most {MAX_NESTING} levels deep: simplify the symbol's art
+@msg	a group crosses a multi-layer mask
+@msg	a guide has no curvature circle
+@msg	a heavy filter runs in the background, so it can't declare `commands`
+@msg	a host function returned a Symbol in a realm without Symbol
+@msg	a host function waited for its result where the run cannot pause
+@msg	a host value has too many entries
+@msg	a host value is nested too deep
+@msg	a host value names an object of a host class wrongly
+@msg	a host value names the unknown class {name}
+@msg	a JavaScript plug-in can't list the permission `{name}`: of the host's permissions it may list `progress`
+@msg	a JavaScript plug-in makes no command calls
+@msg	a JavaScript plug-in's manifest gives `runtime` "js"
+@msg	A joint does not close by {gap} pt.
+@msg	A later effect reshapes the 3D object's paths; showing the shaded faces instead
+@msg	a layer can't be merged into its own sublayer
+@msg	a layer cannot go into itself
+@msg	a layer goes above or below another layer, not a document
+@msg	a layer of the .pcraft document doesn't cover its canvas
+@msg	a layer of the PSD file is too large to read
+@msg	a layer's form box isn't an array
+@msg	a layer's form can't be read
+@msg	a layer's form has no box
+@msg	a layer's form has no dictionary
+@msg	a layer's name cannot be empty
+@msg	a layer's name has at most {MAX_LAYER_NAME} characters

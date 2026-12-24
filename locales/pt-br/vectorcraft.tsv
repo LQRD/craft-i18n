@@ -202,37 +202,176 @@ swatch	[Registration]	[Registro]
 @msg	`{name}` is no recovery entry name	`{name}` não é o nome de uma entrada de recuperação
 @msg	`{name}` isn't a colour swatch	`{name}` não é uma amostra de cor
 @msg	`{other}` doesn't trace an image	`{other}` não traça uma imagem
+@msg	`{panel}` has no display sizes to cycle	`{panel}` não tem tamanhos de exibição para alternar
+@msg	`{path}` goes with `{key}`: "assign" only	`{path}` só acompanha `{key}`: "assign"
+@msg	`{path}` is nested too deeply	`{path}` está aninhado com profundidade excessiva
 @msg	`{path}` must be a bool or an object of bools	`{path}` deve ser um booleano ou um objeto de booleanos
+@msg	`{path}` must be {expected}, not {got}	`{path}` deve ser {expected}, não {got}
+@msg	`{pid}` does not make vector art	`{pid}` não cria arte vetorial
+@msg	`{pid}` does not take an image	`{pid}` não aceita uma imagem
+@msg	`{pid}` takes no prompt	`{pid}` não aceita prompt
+@msg	`{pid}` takes no prompt and makes vector art only	`{pid}` não aceita prompt e cria somente arte vetorial
+@msg	`{raw}` can't name a character set (1 to {COMPOSITE_NAME_MAX} characters, no control characters)	`{raw}` não pode ser o nome de um conjunto de caracteres (de 1 a {COMPOSITE_NAME_MAX} caracteres, sem caracteres de controle)
+@msg	`{raw}` can't name a composite font (1 to {COMPOSITE_NAME_MAX} characters, no control characters)	`{raw}` não pode nomear uma fonte composta (de 1 a {COMPOSITE_NAME_MAX} caracteres, sem caracteres de controle)
+@msg	`{raw}` can't name a Kinsoku set (1 to {KINSOKU_NAME_MAX} characters, no control characters, not None, Hard or Soft)	`{raw}` não pode ser o nome de um conjunto Kinsoku (de 1 a {KINSOKU_NAME_MAX} caracteres, sem caracteres de controle, diferente de None, Hard ou Soft)
+@msg	`{swatch}` needs a global or spot base swatch `{base}`	`{swatch}` precisa de uma amostra base global ou spot `{base}`
 @msg	`{s}` is not a colour (#rrggbb or a preset name)	`{s}` não é uma cor (#rrggbb ou o nome de uma predefinição)
+@msg	`{s}`: the step's references copy in more than {_1} MB of values	`{s}`: as referências da etapa copiam mais de {_1} MB de valores
+@msg	`{tag}` is not an axis tag: a tag is four characters, such as "wght"	`{tag}` não é uma tag de eixo: uma tag tem quatro caracteres, como "wght"
+@msg	`{tag}` is not an OpenType feature the panel sets	`{tag}` não é um recurso OpenType que o painel define
 @msg	`{text}`: step {i}'s result has no such value (write $$ for a literal $)	`{text}`: o resultado da etapa {i} não tem esse valor (escreva $$ para um $ literal)
 @msg	`{text}`: there is no step {i} before this one (steps count from 0; write $$ for a literal $)	`{text}`: não há etapa {i} antes desta (as etapas contam a partir de 0; escreva $$ para um $ literal)
 @msg	`{tool}` isn't a freehand tool	`{tool}` não é uma ferramenta de mão livre
 @msg	`{tool}` isn't a Liquify tool	`{tool}` não é uma ferramenta de Liquidificar
+@msg	`{to}` is empty or already used	`{to}` está vazio ou já está em uso
 @msg	`{to}` is not an available name	`{to}` não é um nome disponível
+@msg	`{var_key}` must be from {_1} to {most}	`{var_key}` deve ser de {_1} a {most}
 @msg	`{what}` closes nothing	`{what}` não fecha nada
 @msg	`{what}` closes something it didn't open	`{what}` fecha algo que não abriu
+@msg	`{what}` is longer than {MAX_TEXT} bytes	`{what}` tem mais de {MAX_TEXT} bytes
+@msg	`{what}` must be text	`{what}` deve ser texto
+@msg	`{word}` isn't in the custom dictionary	`{word}` não está no dicionário personalizado
+@msg	`{w}` is not a position: give {_1}	`{w}` não é uma posição: informe {_1}
+@msg	`{w}` takes no operands	`{w}` não aceita operandos
+@msg	A 3D effect on a group or layer goes on the group itself, not on its fill or stroke	Um efeito 3D em um grupo ou camada se aplica ao próprio grupo, não ao seu preenchimento ou traçado
+@msg	a 3D effect on a group's fill or stroke draws nothing	um efeito 3D no preenchimento ou traçado de um grupo não desenha nada
+@msg	a 3D effect on a group's fill or stroke draws nothing to export	um efeito 3D no preenchimento ou traçado de um grupo não desenha nada para exportar
+@msg	a \\u escape needs four hexadecimal digits	um escape \\u precisa de quatro dígitos hexadecimais
+@msg	a batch preview cannot switch documents	uma prévia de lote não pode trocar de documento
 @msg	a bitmap is empty	um bitmap está vazio
 @msg	a bitmap is too large to read	um bitmap é grande demais para ser lido
+@msg	a bitmap of {w} × {h} pixels is too large to draw	um bitmap de {w} × {h} pixels é grande demais para desenhar
+@msg	a blend's input objects can't leave their blend input: to restack the blend, select the whole blend	os objetos de entrada de uma mesclagem não podem sair da entrada da mesclagem: para reordenar a mesclagem, selecione a mesclagem inteira
+@msg	a blur's stdDeviation	stdDeviation de um desfoque
 @msg	a bristle brush has no options of its own on a path	um pincel de cerdas não tem opções próprias em um caminho
 @msg	a bristle brush name can have at most {max} characters: `{name}` has {count}	um nome de pincel de cerdas pode ter no máximo {max} caracteres: `{name}` tem {count}
 @msg	A browser with WebGPU or WebGL2 is required.	É necessário um navegador com WebGPU ou WebGL2.
+@msg	a brush applies to a PathItem only	um pincel se aplica somente a um PathItem
+@msg	a brush does not apply to a guide, a clipping path or a path in a compound path or compound shape	um pincel não se aplica a uma guia, a um caminho de recorte nem a um caminho em um caminho composto ou forma composta
+@msg	a brush named `{nn}` exists	já existe um pincel chamado `{nn}`
+@msg	a button label has at most {MAX_LABEL} characters	o rótulo de um botão tem no máximo {MAX_LABEL} caracteres
 @msg	a calculation has no result, as in a division by zero	um cálculo não tem resultado, como em uma divisão por zero
+@msg	a change's `value` must be a string, a number or null	o `value` de uma alteração deve ser uma string, um número ou null
+@msg	a change's `value` must be a string, a number, or for a list an item index or null	o `value` de uma alteração deve ser uma string, um número ou, para uma lista, um índice de item ou null
+@msg	a class can extend only a constructor or null	uma classe só pode estender um construtor ou null
+@msg	a class constructor cannot be called without 'new'	o construtor de uma classe não pode ser chamado sem 'new'
+	A click inside a closed shape with no fill selects the shape when nothing else is there, unless Object Selection by Path Only is on or the view is Outline; off, a click that hits nothing else starts a selection box.	Um clique dentro de uma forma fechada sem preenchimento seleciona a forma quando não há mais nada ali, a menos que Selecionar objetos somente pelo caminho esteja ativado ou a visualização seja Contorno; desativado, um clique que não atinge mais nada inicia uma caixa de seleção.
 	A click selects a filled object only on its path, not inside its fill.	Um clique seleciona um objeto preenchido só no caminho, não dentro do preenchimento.
+@msg	a click takes no `value`	um clique não aceita `value`
 @msg	a clipping path can't be attached to a path	um caminho de recorte não pode ser anexado a um caminho
+@msg	a clipping path can't change its place in the stacking order	um caminho de recorte não pode mudar de posição na ordem de empilhamento
 @msg	a clipping path can't take objects	um caminho de recorte não pode receber objetos
+@msg	a clipping path does not go into a compound path; release the clipping mask first	um caminho de recorte não entra em um caminho composto; libere primeiro a máscara de recorte
+@msg	a close takes no `control` and no `value`	um fechamento não aceita `control` nem `value`
+@msg	a CMap has too many mappings	um CMap tem mapeamentos demais
+@msg	a CMYK image can't take a color mask	uma imagem CMYK não pode ter uma máscara de cor
+@msg	a CMYK image has no transparency to set	uma imagem CMYK não tem transparência para definir
+@msg	a color (a string, [r, g, b] or an object)	uma cor (uma string, [r, g, b] ou um objeto)
+@msg	a color component	um componente de cor
+@msg	a color default must be a color object or a hex string such as "#3a7bd5"	uma cor padrão deve ser um objeto de cor ou uma string hexadecimal como "#3a7bd5"
+@msg	a color group holds solid colors only, and {_1} is not one	um grupo de cores contém somente cores sólidas, e {_1} não é uma delas
+@msg	a color object or a hex string such as "#3a7bd5"	um objeto de cor ou uma string hexadecimal como "#3a7bd5"
 @msg	a colour index is 0 to {_1}, not {n}	um índice de cor vai de 0 a {_1}, não {n}
 @msg	a colour is an index, #rrggbb or a preset name, not {v}	uma cor é um índice, #rrggbb ou o nome de uma predefinição, não {v}
+@msg	a composite font keeps at most {CUSTOM_SETS_MAX} character sets	uma fonte composta mantém no máximo {CUSTOM_SETS_MAX} conjuntos de caracteres
+@msg	a compound path holds only paths	um caminho composto contém somente caminhos
+@msg	a container of the listed objects is gone	um contêiner dos objetos listados não existe mais
+@msg	a content stream can't be read	não é possível ler um fluxo de conteúdo
+@msg	a content stream isn't a stream	um fluxo de conteúdo não é um fluxo
+@msg	a control is not a value	um controle não é um valor
+@msg	A crease does not divide two panels.	Uma linha de vinco não divide dois painéis.
+@msg	A crease ends inside a panel.	Uma linha de vinco termina dentro de um painel.
+@msg	A crease lies outside the cut outline, wholly or in part.	Uma linha de vinco está total ou parcialmente fora do contorno de corte.
+@msg	a curved bridge is always connected: leave `connect` out or set it true	uma ponte curva está sempre conectada: omita `connect` ou defina-o como true
+@msg	A cut line and a crease lie on top of each other.	Uma linha de corte e uma de vinco estão sobrepostas.
+@msg	A cut line ends without meeting another cut line.	Uma linha de corte termina sem encontrar outra linha de corte.
+@msg	A cut-out area holds other fold lines or another blank.	Uma área recortada contém outras linhas de dobra ou outra planificação.
+	A data set needs a name	Um conjunto de dados precisa de um nome
+@msg	a derived class constructor must return an object or undefined	o construtor de uma classe derivada deve retornar um objeto ou undefined
+@msg	a design holds at most {_1} objects	um projeto contém no máximo {_1} objetos
+@msg	a design needs a name	um projeto precisa de um nome
+@msg	a dictionary grew too large	um dicionário ficou grande demais
+@msg	A dimension's arrowhead is a built-in stroke arrowhead	A ponta de seta de uma cota é uma ponta de seta de traçado integrada
+@msg	a discontinuous width point keeps its place	um ponto de largura descontínuo mantém sua posição
+@msg	a document as the relative object is not available yet	um documento como objeto relativo ainda não está disponível
+@msg	a document has at most {max} artboards	um documento tem no máximo {max} pranchetas
+@msg	a document holds at most {_1} SVG filters	um documento contém no máximo {_1} filtros SVG
+@msg	a document holds at most {_1} SVG filters, and applying a default filter adds it	um documento contém no máximo {_1} filtros SVG, e aplicar um filtro padrão o adiciona
+@msg	a document keeps at most {_1} graph designs	um documento mantém no máximo {_1} projetos de gráfico
+@msg	a document keeps at most {_1} saved selections	um documento mantém no máximo {_1} seleções salvas
+@msg	a document keeps at most {_1} views	um documento mantém no máximo {_1} vistas
+@msg	a document keeps at most {COMPOSITE_FONTS_MAX} composite fonts	um documento contém no máximo {COMPOSITE_FONTS_MAX} fontes compostas
+@msg	a document keeps at most {KINSOKU_SETS_MAX} Kinsoku sets	um documento mantém no máximo {KINSOKU_SETS_MAX} conjuntos Kinsoku
+@msg	a document links at most {MAX_SVG_SCRIPTS} JavaScript files	um documento vincula no máximo {MAX_SVG_SCRIPTS} arquivos JavaScript
 @msg	a document needs at least one artboard	um documento precisa de pelo menos uma prancheta
 @msg	a document needs at least one layer	um documento precisa de pelo menos uma camada
+@msg	a document with unsaved changes has no recovery copy	um documento com alterações não salvas não tem cópia de recuperação
+@msg	a drag or an undo group is open; finish it before running a script	há um arraste ou um grupo de desfazer aberto; conclua-o antes de executar um script
+@msg	a DXF or DWG drawing has one origin: pass useArtboards: true for one drawing per artboard	um desenho DXF ou DWG tem uma única origem: informe useArtboards: true para um desenho por prancheta
+@msg	a failed command changed undo steps that could not be put back, so the script was stopped	um comando que falhou alterou etapas de desfazer que não puderam ser restauradas, então o script foi interrompido
+@msg	a feConvolveMatrix filter's order is {x}×{y}, which overflows the kernel-size multiply usvg makes	a ordem de um filtro feConvolveMatrix é {x}×{y}, o que estoura a multiplicação do tamanho do kernel feita pelo usvg
 	A file dialog is open: choose there first	Há uma caixa de diálogo de arquivos aberta: escolha nela primeiro
 	A File per Object	Um arquivo por objeto
+	A file saved by an older VectorCraft version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	Um arquivo salvo por uma versão anterior do VectorCraft abre com [Converted] após o nome, e Salvar pergunta onde salvá-lo; desativado, Salvar substitui o arquivo.
 	A File…	Um arquivo…
+@msg	A fold line is on a non-printing layer.	Uma linha de dobra está em uma camada não imprimível.
+@msg	a font's data is too large	os dados de uma fonte são grandes demais
+@msg	a font's subroutines are too large	as sub-rotinas de uma fonte são grandes demais
+@msg	a frame cannot be linked to itself	um quadro não pode ser vinculado a si mesmo
+@msg	a frame of either story is hidden or locked	um quadro de um dos textos encadeados está oculto ou bloqueado
+@msg	a frame of the story is hidden or locked	um quadro do texto encadeado está oculto ou bloqueado
+@msg	a freeform gradient holds at most {MAX_ITEMS} points and lines	um gradiente de forma livre contém no máximo {MAX_ITEMS} pontos e linhas
 @msg	a freeform gradient keeps at least one point	um gradiente de forma livre mantém pelo menos um ponto
+@msg	a freeform gradient line names a point it doesn't have	uma linha do gradiente de forma livre nomeia um ponto que o gradiente não tem
+@msg	a function declaration without a name	uma declaração de função sem nome
+@msg	a function type exceeds the limit of {MAX_FUNC_TYPE_VALUES} parameters	um tipo de função excede o limite de {MAX_FUNC_TYPE_VALUES} parâmetros
+@msg	a function type exceeds the limit of {MAX_FUNC_TYPE_VALUES} results	um tipo de função excede o limite de {MAX_FUNC_TYPE_VALUES} resultados
+@msg	A gap between cut lines is too narrow to tell apart.	Uma lacuna entre linhas de corte é estreita demais para ser distinguida.
+@msg	A gap between cut lines was closed.	Uma lacuna entre linhas de corte foi fechada.
+@msg	a generated art object's plug-in id or parameters are damaged, so its art can't be drawn again: the art stays as it is	o id de plug-in ou os parâmetros de um objeto de arte gerado estão danificados, por isso a arte não pode ser redesenhada: ela permanece como está
+@msg	a generator always gets the usual budget: leave `budget` out	um gerador sempre recebe o orçamento habitual: omita `budget`
+@msg	a generator function is not a constructor	uma função geradora não é um construtor
+@msg	a generator instruction outside a generator function	uma instrução de gerador fora de uma função geradora
+@msg	a generator returns `objects`, not `{key}`	um gerador retorna `objects`, não `{key}`
+@msg	a generator's objects are new: leave `id` out	os objetos de um gerador são novos: omita `id`
+@msg	a gradient needs 1-{MAX_ITEMS} stops	um gradiente precisa de 1-{MAX_ITEMS} paradas
 @msg	a gradient needs at least two stops	um gradiente precisa de pelo menos duas paradas
+@msg	a gradient preset is already called {n}	já existe uma predefinição de gradiente chamada {n}
+	A gradient stop or point must be selected	Uma parada ou um ponto de gradiente deve estar selecionado
+@msg	a graph's records don't end where they should: its art was read as it is	os registros de um gráfico não terminam onde deveriam: sua arte foi lida como está
+@msg	A graphic draws at most {MAX_PIECES} fills and strokes: simplify the symbol's art	Um gráfico desenha no máximo {MAX_PIECES} preenchimentos e traçados: simplifique a arte do símbolo
 @msg	a graphic style named `{to}` already exists	já existe um estilo gráfico chamado `{to}`
+@msg	A graphic's art holds too many objects: simplify the symbol's art	A arte de um gráfico contém objetos demais: simplifique a arte do símbolo
+@msg	A graphic's art may be nested at most {MAX_LEVELS} levels deep: simplify the symbol's art	A arte de um gráfico pode ser aninhada em no máximo {MAX_LEVELS} níveis: simplifique a arte do símbolo
+@msg	A graphic's art may nest symbols at most {MAX_NESTING} levels deep: simplify the symbol's art	A arte de um gráfico pode aninhar símbolos em no máximo {MAX_NESTING} níveis: simplifique a arte do símbolo
+@msg	a group crosses a multi-layer mask	um grupo atravessa uma máscara de várias camadas
+@msg	a guide has no curvature circle	uma guia não tem círculo de curvatura
+@msg	a heavy filter runs in the background, so it can't declare `commands`	um filtro pesado é executado em segundo plano, então não pode declarar `commands`
+@msg	a host function returned a Symbol in a realm without Symbol	uma função do host retornou um Symbol em um realm sem Symbol
+@msg	a host function waited for its result where the run cannot pause	uma função do host esperou por seu resultado em um ponto em que a execução não pode pausar
+@msg	a host value has too many entries	um valor do host tem entradas demais
+@msg	a host value is nested too deep	um valor do host está aninhado em níveis demais
+@msg	a host value names an object of a host class wrongly	um valor do host indica incorretamente um objeto de uma classe do host
+@msg	a host value names the unknown class {name}	um valor do host indica a classe desconhecida {name}
+@msg	a JavaScript plug-in can't list the permission `{name}`: of the host's permissions it may list `progress`	um plug-in JavaScript não pode listar a permissão `{name}`: das permissões do host, ele pode listar `progress`
+@msg	a JavaScript plug-in makes no command calls	um plug-in JavaScript não chama comandos
+@msg	a JavaScript plug-in's manifest gives `runtime` "js"	o manifesto de um plug-in JavaScript indica `runtime` "js"
+@msg	A joint does not close by {gap} pt.	Uma junção não fecha por {gap} pt.
 @msg	a key object sits on that point	há um objeto-chave nesse ponto
+@msg	A later effect reshapes the 3D object's paths; showing the shaded faces instead	Um efeito posterior remodela os caminhos do objeto 3D; mostrando as faces sombreadas em vez disso
 	A later row takes this shortcut	Uma linha posterior usa este atalho
+@msg	a layer can't be merged into its own sublayer	uma camada não pode ser mesclada em sua própria subcamada
+@msg	a layer cannot go into itself	uma camada não pode entrar em si mesma
 @msg	a layer couldn't be read	não foi possível ler uma camada
+@msg	a layer goes above or below another layer, not a document	uma camada fica acima ou abaixo de outra camada, não de um documento
+@msg	a layer of the .pcraft document doesn't cover its canvas	uma camada do documento .pcraft não cobre a tela dele
+@msg	a layer of the PSD file is too large to read	uma camada do arquivo PSD é grande demais para ser lida
+@msg	a layer's form box isn't an array	a caixa do formulário de uma camada não é uma matriz
+@msg	a layer's form can't be read	não é possível ler o formulário de uma camada
+@msg	a layer's form has no box	o formulário de uma camada não tem caixa
+@msg	a layer's form has no dictionary	o formulário de uma camada não tem dicionário
+@msg	a layer's name cannot be empty	o nome de uma camada não pode estar vazio
+@msg	a layer's name has at most {MAX_LAYER_NAME} characters	o nome de uma camada tem no máximo {MAX_LAYER_NAME} caracteres
 	A legacy .ai file holds one artboard: each artboard you check is saved as a separate file.	Um arquivo .ai legado contém uma prancheta: cada prancheta marcada é salva como um arquivo separado.
 @msg	a line or other open path that encloses no area contributes no area to the compound shape; to include it, apply Object › Path › Outline Stroke to it first	uma linha ou outro caminho aberto que não envolve nenhuma área não acrescenta nenhuma área à forma composta; para incluí-lo, aplique primeiro Objeto › Caminho › Contornar traçado a ele
 @msg	a line or other open path that encloses no area does not change the result's shape; to include it, apply Object › Path › Outline Stroke to it first	uma linha ou outro caminho aberto que não envolve nenhuma área não altera a forma do resultado; para incluí-lo, aplique primeiro Objeto › Caminho › Contornar traçado a ele

@@ -2172,7 +2172,7 @@ cameraRaw	Masking	Mascaramento
 	Match Zoom	Corresponder zoom
 	Math Symbols	Símbolos matemáticos
 	Matte	Halo
-	Matte Color	Cor de fundo
+	Matte Color	Cor do halo
 	Matting	Halo
 	Max Offset	Deslocamento máximo
 	Max Radius	Raio máximo
@@ -2505,7 +2505,7 @@ cameraRaw	Open	Abrir
 	Open the release page to choose an installer for your system.	Abra a página da versão para escolher um instalador para o seu sistema.
 	Opened Files	Arquivos abertos
 	Opened {name}	Aberto: {name}
-cameraRaw	Opened {name}	Aberto {name}
+cameraRaw	Opened {name}	Aberto: {name}
 	Opened {url}	Aberto: {url}
 	OpenGL	OpenGL
 	Opening	Abrindo
@@ -2932,7 +2932,7 @@ fontWeight	Regular	Normal
 	Remove after each stroke	Remover após cada traço
 	Remove All	Remover tudo
 	Remove All Pins	Remover todos os alfinetes
-	Remove area after a single stroke	Remover a área após cada traço
+	Remove area after a single stroke	Remover a área após um único traço
 	Remove Black Matte	Remover halo preto
 	Remove from Favorites	Remover dos favoritos
 	Remove from Recent	Remover dos recentes

@@ -1,0 +1,140 @@
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+	Draws the grid as lines, or as dots along the major gridlines at each subdivision.
+	Draws the grid behind the artwork; off, the grid is drawn over it.
+	Drop Script Engine
+	Dry Drag
+	Dry Run
+	Dry run: {lines} commands, {bytes} bytes. Nothing was sent.
+	Duotone
+	Duotone…
+	Duplicate Brushes
+	Duplicate Effects
+@msg	duplicate field `{key}`
+	Duplicate Fill
+	Duplicate Items
+@msg	duplicate needs a relative object for an insertionLocation
+@msg	duplicate object id {id} in `ids`
+	Duplicate Set
+	Duplicate Stroke
+@msg	Duplicating a path inside a compound path is not available yet
+	Dusk
+	DWG Options
+@msg	DWG version `{_1}` can't be written: use {_2}
+@msg	DWG: the file is cut short
+@msg	dx and dy give the arrow's direction
+@msg	dx and dy must be finite
+@msg	dx and dy must be numbers
+	DXF and DWG Drawings
+@msg	DXF doesn't take it (see document.formats)
+@msg	dxf fitTo must be [width, height], positive
+@msg	dxf must be an object of DXF import options
+@msg	dxf scale must be a positive number up to {_1}, not {s}
+@msg	dxf unit `{u}`: a unit such as mm, cm, in or pt
+@msg	dxf xrefPaths: `{name}` must name an external reference and give a file's path
+@msg	dxf xrefPaths: `{name}` names a reference another entry gives a different file
+	Dynamic Symbol
+@msg	each dash length must be a number from 0 to {MAX_DASH_LENGTH}
+@msg	each dash length must be from 0 to 1000000 points
+	Each data set saves over the same file, which keeps only the last data set.
+	Each Design Represents
+@msg	each font needs a name
+@msg	each format is an object {format, scale?, suffix?}
+@msg	each item needs an id
+@msg	each light must be an object
+@msg	each match needs `kind`
+@msg	each match needs a `name`
+@msg	each number of `{k}` must be from {min} to {max}
+@msg	each of `fonts` is {family, style?}; 1 to 1000 of them
+@msg	each of `items` is {kind, item}
+@msg	each of `items` is {{id, corners?}} with an object id, not {it}
+@msg	each of `words` takes id, start and end, not `{k}`
+@msg	each of `{GRAPHICS}` must be an object
+@msg	each of `{GRAPHICS}` needs `symbol`, the name of a symbol
+@msg	each of `{MAP_ART}` must be an object
+@msg	each of `{MAP_ART}` needs `surface`, a whole number from 1 to {MAX_MAP_SURFACE}
+@msg	each of `{MAP_ART}` needs `symbol`, the name of a symbol
+@msg	each path chunk must contain 1 to 4096 points
+@msg	each pick is {{at: [x, y]}} or {{rect: [x0, y0, x1, y1]}} (got {v})
+@msg	each piece needs a `path`
+@msg	each row needs `from`
+	Each run may take up to {minutes} minutes and do {times} times the work other plug-ins may. It runs in the background, and you can cancel it.
+@msg	each set needs a name
+	Each Slice
+@msg	each stop needs a position
+@msg	each subpath needs an anchors array
+@msg	each weight must be a number of 0 or more (got {v})
+	Ease Arc Ends Toward the Chord
+@msg	easingType must be easeIn, easeOut, easeInOut or easeOutIn
+	Echo
+	Edge Length:
+	Edit Character Style
+	Edit Effect…
+	Edit Generated Art
+	Edit Generated Art…
+	Edit Original with:
+	Edit Paragraph Style
+	Edit Points Only
+	Edit Points Only…
+	Edit Profile
+	Edit SVG Filter
+	Edit the point
+	Edit type set in fonts that aren't available?
+	Editable EPS
+	Editable EPS requires the whole document with one artboard
+@msg	editingData must be true or false
+@msg	editingData must be true, false or "always"
+@msg	edits overlap
+@msg	edits too large
+@msg	effects of objects whose appearances differ can't be moved together
+@msg	ellipse with inscribed true is not available yet
+	Ellipses
+	Embedded Images
+@msg	embedded must be true or false
+	Embedded Profile Mismatch
+@msg	embeddedFonts must be true or false
+	embedding allowed
+	embedding for editing
+	embedding for preview and print
+	embedding not allowed
+	Ember
+@msg	empty header in column {_1}
+	Enable In-Menu Font Previews
+	Enable Rubber Band For
+	Enclosing Lasso
+	Enclosing Lasso Tool
+@msg	encoding `{_1}`: utf8 or utf16
+	End
+@msg	end
+	Ended at a host limit
+	Ended at a limit
+	Ended by an internal fault
+	Ended with an error
+@msg	ends must be two of "first" and "last"
+	Energy Beams
+	Engraving
+	Entry:
+@msg	EPS doesn't take it (see document.formats)
+@msg	EPS flattener: {e}
+	EPS has no alpha transparency, and Overprints sets whether overprints are kept.
+@msg	EPS Options is no longer open
+@msg	EPS options: {e}
+@msg	EPS Save writes all artwork: use document.export for selected-only EPS
+@msg	EPS {field} `{s}`: {allowed}
+@msg	Error.prototype.toString was called on a value that is not an object
+@msg	Error: {e}
+	Escape Deselects
+	Escape without modifier keys deselects everything when no tool, drag, mode, rotated view or full screen mode is using it.
+	estimated memory {memory}
+@msg	event size ({len} bytes, limit {max})
+	Events
+	Every few minutes, keeps a recovery copy of each document with unsaved changes made since its last copy; off, no timed copies are made.
+@msg	every map is in use
+@msg	every numbered name for the copy is taken
+@msg	every numbered name for the result is taken
+@msg	every numbered name for {name} is taken in that folder
+	Every Other Column
+	Every Other Row
+@msg	every pixel matches the background: no image would be left
+	Every Style
+	Exceptions
+@msg	executeMenuCommand needs a menu command, as a string

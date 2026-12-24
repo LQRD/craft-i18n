@@ -590,6 +590,16 @@ their wording. AI assistance is not stated for these rows, and no native-speaker
 2,372 of them are listed in `drafts/he/vectorcraft.tsv`; the other 16 are strings that other locales hold in
 their `common.tsv`, and a draft list cannot name an override of a shared string.
 
+## VectorCraft: Brazilian Portuguese rows, part 16 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `Draws the grid as lines, or as dots alon…` to
+`executeMenuCommand needs a menu command,…`; the English was checked against `vectorcraft@a12ab85c`. 78 carry
+over the wording of the `pt-br` catalog in
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by VectorCraft
+contributors. The other 61 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
+meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 139 are
+listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## VectorCraft: Swedish rows from vectorcraft#8834 (2026-12-12)
 
 This changes 8,593 rows of `locales/sv/vectorcraft.tsv`. 8,569 come from `crates/ui-egui/src/i18n/sv.tsv` in

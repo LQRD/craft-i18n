@@ -1318,7 +1318,7 @@ swatch	Cyan Green	Verde-ciano
 	Data…	Dados…
 	Date (YYYY-MM-DD)	Data (AAAA-MM-DD)
 	Date (YYYYMMDD)	Data (AAAAMMDD)
-@msg	date `{d}`: YYYY-MM-DD	data `{d}`: YYYY-MM-DD
+@msg	date `{d}`: YYYY-MM-DD	data `{d}`: AAAA-MM-DD
 @msg	Date.prototype method called on a value that is not a Date object	Método de Date.prototype chamado em um valor que não é um objeto Date
 @msg	Date.prototype[Symbol.toPrimitive] was called on a value that is not an object	Date.prototype[Symbol.toPrimitive] foi chamado em um valor que não é um objeto
 @msg	Date.prototype[Symbol.toPrimitive] was given a hint that is not "string", "number" or "default"	Date.prototype[Symbol.toPrimitive] recebeu uma indicação que não é "string", "number" nem "default"
@@ -1441,14 +1441,14 @@ swatch	Cyan Green	Verde-ciano
 	Delete the graphic style “{name}”?	Excluir o estilo gráfico “{name}”?
 	Delete the library “{name}”?	Excluir a biblioteca “{name}”?
 	Delete the selected brushes?	Excluir os pincéis selecionados?
-	Delete the selected items and their artwork?	Excluir os itens selecionados e suas ilustrações?
+	Delete the selected items and their artwork?	Excluir os itens selecionados e sua arte?
 	Delete the selected symbol?	Excluir o símbolo selecionado?
 	Delete the selected symbols?	Excluir os símbolos selecionados?
 	Delete Theme	Excluir tema
 	Delete theme	Excluir tema
 	Delete these {count} swatches and groups?	Excluir estas {count} amostras e grupos?
 	Delete these {n} graphic styles?	Excluir estes {n} estilos gráficos?
-	Delete this layer and its artwork?	Excluir esta camada e sua ilustração?
+	Delete this layer and its artwork?	Excluir esta camada e sua arte?
 	Delete this saved preset	Excluir este predefinido salvo
 	Delete this {n} graphic style?	Excluir este {n} estilo gráfico?
 @plural	Delete this {n} graphic style?|Delete these {n} graphic styles?	Excluir este {n} estilo gráfico?|Excluir estes {n} estilos gráficos?
@@ -1557,7 +1557,7 @@ digits	Devanagari	Devanágari
 	Dither	Pontilhado
 	Dither Amount:	Intensidade do pontilhado:
 	Dither:	Dither:
-	Divide and Outline Will Remove Unpainted Artwork	Dividir e Contorno removem a ilustração sem pintura
+	Divide and Outline Will Remove Unpainted Artwork	Dividir e Contorno removem a arte sem pintura
 	Divide Horizontally Into	Dividir horizontalmente em
 @msg	divide into 1 to {MAX_PIECES} slices	divida em 1 a {MAX_PIECES} fatias
 	Divide into Dashes	Dividir em traços

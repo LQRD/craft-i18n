@@ -180,7 +180,7 @@ swatch	[Registration]	[Registro]
 @msg	`tint` must be a number (%)	`tint` deve ser um número (%)
 @msg	`tint` needs a global or spot colour	`tint` precisa de uma cor global ou spot
 @msg	`to` is already threaded	`to` já está encadeado
-@msg	`to` is the design's new name	`to` é o novo nome do projeto
+@msg	`to` is the design's new name	`to` é o novo nome do design
 @msg	`to` must be "corner" or "smooth"	`to` deve ser "corner" ou "smooth"
 @msg	`to` must be [x, y]	`to` deve ser [x, y]
 @msg	`to` must be a closed path, area type or type on a path other than `from`	`to` deve ser um caminho fechado, texto de área ou texto em um caminho diferente de `from`
@@ -251,7 +251,7 @@ swatch	[Registration]	[Registro]
 @msg	`{_1}`: the document has no Kinsoku set named `{f}`	`{_1}`: o documento não tem um conjunto Kinsoku chamado `{f}`
 @msg	`{_1}`: U+{_2} is a control character or past U+FFFF	`{_1}`: U+{_2} é um caractere de controle ou está além de U+FFFF
 @msg	`{_1}`: {_2} is set in `{font}`, a composite font	`{_1}`: {_2} usa `{font}`, uma fonte composta
-@msg	`{action}` is no save command	`{action}` não é um comando de salvamento
+@msg	`{action}` is no save command	`{action}` não é um comando de salvar
 @msg	`{area}` is no recovery area name	`{area}` não é o nome de uma área de recuperação
 @msg	`{base}` is larger than {_1} MB	`{base}` tem mais de {_1} MB
 @msg	`{base}` is not in the DCS file's folder	`{base}` não está na pasta do arquivo DCS
@@ -306,8 +306,8 @@ swatch	[Registration]	[Registro]
 @msg	`{KEY}` entry {n}: {_1} is not a type object	entrada {n} de `{KEY}`: {_1} não é um objeto de texto
 @msg	`{key}` has no colours	`{key}` não tem cores
 @msg	`{key}` holds more than {MAX_EDIT_WORDS} words	`{key}` contém mais de {MAX_EDIT_WORDS} palavras
-@msg	`{key}` is a design name	`{key}` é o nome de um projeto
-@msg	`{key}` is a design name or a list of them	`{key}` é o nome de um projeto ou uma lista deles
+@msg	`{key}` is a design name	`{key}` é o nome de um design
+@msg	`{key}` is a design name or a list of them	`{key}` é o nome de um design ou uma lista deles
 @msg	`{key}` is built in and can't be deleted	`{key}` é integrado e não pode ser excluído
 @msg	`{KEY}` is empty	`{KEY}` está vazio
 @msg	`{key}` is longer than {MAX_NAME} characters	`{key}` tem mais de {MAX_NAME} caracteres

@@ -471,7 +471,7 @@ format has no `@msgplural` context.
 139 rows of `locales/pt-br/vectorcraft.tsv`, from `'circle' is past the last circle found (…` to `'hAlign' must
 be default, left, center o…`; the English was checked against `vectorcraft@a12ab85c`. 97 carry over the wording
 of the `pt-br` catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
-(`vectorcraft@776c04d7`) by VectorCraft contributors. The other 42 were translated with Claude Code for Lucas
+(`vectorcraft@776c04d7`) by VectorCraft contributors; their AI-assistance status is not recorded here. The other 42 were translated with Claude Code for Lucas
 Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
 review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 

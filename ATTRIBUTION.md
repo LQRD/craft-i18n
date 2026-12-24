@@ -142,6 +142,14 @@ Arabic (`ar`) rows in `locales/ar/wordcraft.tsv` whose counted noun had one form
 (the status bar read "4 من 4 كلمة"), so they read correctly for any count: the noun first as a
 label, or the partitive `{n} من …`. The translator, a native speaker, read the 12 reworded rows and approved them.
 
+## DesignCraft: Brazilian Portuguese rows, part 1 of 3 (2026-12-24)
+
+128 rows of `locales/pt-br/designcraft.tsv`, from `(Paragraph Font)` to `Go To Last Page`; the English was
+checked against `designcraft@ccbf05b3`. 125 carry over the wording of `crates/ui-egui/src/i18n/pt_br.rs` by
+DesignCraft contributors at `designcraft@ccbf05b3`. The other 3 were translated with Claude Code for Lucas
+Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
+review of these rows is recorded. 128 are listed in `drafts/pt-br/designcraft.tsv`.
+
 ## WordCraft: Romanian wording corrections
 
 Bogdan Claudiu Petanec (@multipointmaster-glitch) contributed ten Romanian wording corrections

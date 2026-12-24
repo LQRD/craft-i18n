@@ -27,13 +27,13 @@
 	Set up a brain…	Configurar uma IA…
 	Set up a builder	Configurar um agente de programação
 	Show a build's activity	Mostrar a atividade de criação
-	Show pinned builds	Mostrar versões fixadas
+	Show pinned builds	Mostrar criações fixadas
 	Show the Raw tab	Mostrar a aba Raw
 	showing the newest {n}	mostrando os {n} mais recentes
 	Simple: say what you want and it's handled for you. Advanced: every tool, the evidence and the logs.	Simples: descreva o que deseja e o aplicativo cuida do resto. Avançado: acesso a todas as ferramentas, evidências e logs.
 	Start with Simple mode; you can set up AI later in Settings.	Comece no modo Simples; você pode configurar a IA depois, nas Configurações.
 	Starts it and reads its tools, without adding it.	Inicia e lê as ferramentas, sem adicionar.
-	Stop a pinned build	Parar uma versão fixada
+	Stop a pinned build	Parar uma criação fixada
 	Stop waiting	Parar de esperar
 	Stopped the sign-in.	O login foi interrompido.
 	streaming	recebendo em tempo real
@@ -67,7 +67,7 @@
 	The plugin's test failed.	O teste do plugin falhou.
 	The sign-in window was closed. Studies of this site will use what it saved.	A janela de login foi fechada. Os estudos deste site usarão o que ela salvou.
 	There's no AI brain set up yet, so here's what the built-in engines found:	Nenhuma IA está configurada; veja o que as engines integradas encontraram:
-	This build stopped part-way	A criação desta versão foi interrompida
+	This build stopped part-way	Esta criação foi interrompida no meio
 	This is outside what the builder may do on its own. Nothing happens until you say so.	Esta ação está fora do que o agente pode fazer sozinho. Nada acontece até você autorizar.
 	This model can't call tools, so builds ask it in plain text, which works less well.	Este modelo não consegue chamar ferramentas, então as criações pedem isso em texto simples, o que não funciona tão bem.
 	This project's usage record couldn't be read, so what its builds spent isn't known.	Não foi possível ler o registro de uso deste projeto, então não se sabe quanto as criações dele gastaram.
@@ -102,7 +102,7 @@
 	We didn't find an AI on this computer yet	Ainda não encontramos uma IA neste computador
 	Websites: every page must give its controls a name, its pictures an alt attribute and say its language, even where the original doesn't. A floor, not an accessibility audit.	Sites: toda página precisa dar nome aos controles, um atributo alt às imagens e informar o idioma, mesmo que o original não faça isso. É um mínimo, não uma auditoria de acessibilidade.
 	What an AI is sent and sends back shows here as it happens: messages, tool calls with their JSON, tool results and summaries. Secrets are hidden. It stays on this computer.	O que é enviado a uma IA e o que ela devolve aparece aqui em tempo real: mensagens, chamadas de ferramentas com o JSON delas, resultados de ferramentas e resumos. Os segredos ficam ocultos. Tudo permanece neste computador.
-	What happened in this build	O que aconteceu nesta versão
+	What happened in this build	O que aconteceu nesta criação
 	What the builder may do without asking you, in this project.	O que o agente pode fazer sem perguntar a você, neste projeto.
 	What tools find is saved here; nothing runs again to show it.	O que as ferramentas encontram fica salvo aqui; nada é executado de novo para mostrar.
 	Whatever Settings → AI builds with.	A IA definida para criar projetos em Configurações → IA.

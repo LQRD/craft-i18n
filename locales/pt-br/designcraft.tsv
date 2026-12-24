@@ -71,7 +71,7 @@
 	Color Mode:	Modo de cor:
 	Color Type:	Tipo de cor:
 	Colors and Inks	Cores e tintas
-	Colors and Inks: {process} process, {spot} spot	Cores e tintas: {process} de escala, {spot} especiais
+	Colors and Inks: {process} process, {spot} spot	Cores e tintas: processo {process}, especiais {spot}
 	Column Separator	Separador de coluna
 	Column Width	Largura da coluna
 	Column spacing	Espaçamento entre colunas

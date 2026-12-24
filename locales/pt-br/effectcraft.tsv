@@ -359,8 +359,8 @@
 	In	Entrada
 	Inner/Outer Key	Chave interna/externa
 	Interpret As Linear Light	Interpretar como luz linear
-	Interpret Premultiplied - Matted With Color	Interpretar como pré-multiplicado - com matte de cor
-	Interpret Straight - Unmatted	Interpretar como direto - sem matte
+	Interpret Premultiplied - Matted With Color	Interpretar como pré-multiplicado - com máscara de cor
+	Interpret Straight - Unmatted	Interpretar como direto - sem máscara
 	Invert Alpha	Inverter alfa
 	Iris Wipe	Cortina em íris
 	JavaScript with the After Effects scripting object model — try app.project.numItems	JavaScript com o modelo de objetos de script do After Effects — experimente app.project.numItems

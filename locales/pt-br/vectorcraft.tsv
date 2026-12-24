@@ -5277,8 +5277,8 @@ file-filter	Templates	Modelos
 @msg	the default printer	a impressora padrão
 	The defaults are applied when you click OK in Preferences. Cancel there keeps your current preferences.	Os padrões são aplicados quando você clica em OK em Preferências. Cancelar ali mantém suas preferências atuais.
 @msg	the deferred paste is no longer available	a colagem adiada não está mais disponível
-@msg	the design is too big to draw at every data point of this graph	o projeto é grande demais para ser desenhado em cada ponto de dados deste gráfico
-@msg	the design is too big to draw in every column of this graph	o projeto é grande demais para ser desenhado em cada coluna deste gráfico
+@msg	the design is too big to draw at every data point of this graph	o design é grande demais para ser desenhado em cada ponto de dados deste gráfico
+@msg	the design is too big to draw in every column of this graph	o design é grande demais para ser desenhado em cada coluna deste gráfico
 @msg	the destination layer holds a clipping mask	a camada de destino contém uma máscara de recorte
 @msg	the dialog has no control named {_1}	a caixa de diálogo não tem nenhum controle chamado {_1}
 @msg	the dialog has no control {id}	a caixa de diálogo não tem o controle {id}

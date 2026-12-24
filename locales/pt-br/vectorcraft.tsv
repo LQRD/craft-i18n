@@ -255,7 +255,7 @@ swatch	[Registration]	[Registro]
 @msg	a change's `value` must be a string, a number, or for a list an item index or null	o `value` de uma alteração deve ser uma string, um número ou, para uma lista, um índice de item ou null
 @msg	a class can extend only a constructor or null	uma classe só pode estender um construtor ou null
 @msg	a class constructor cannot be called without 'new'	o construtor de uma classe não pode ser chamado sem 'new'
-	A click inside a closed shape with no fill selects the shape when nothing else is there, unless Object Selection by Path Only is on or the view is Outline; off, a click that hits nothing else starts a selection box.	Um clique dentro de uma forma fechada sem preenchimento seleciona a forma quando não há mais nada ali, a menos que Selecionar objetos somente pelo caminho esteja ativado ou a visualização seja Contorno; desativado, um clique que não atinge mais nada inicia uma caixa de seleção.
+	A click inside a closed shape with no fill selects the shape when nothing else is there, unless Object Selection by Path Only is on or the view is Outline; off, a click that hits nothing else starts a selection box.	Um clique dentro de uma forma fechada sem preenchimento seleciona a forma quando não há mais nada ali, a menos que Seleção de objetos somente por caminho esteja ativada ou a visualização seja Contorno; desativado, um clique que não atinge mais nada inicia uma caixa de seleção.
 	A click selects a filled object only on its path, not inside its fill.	Um clique seleciona um objeto preenchido só no caminho, não dentro do preenchimento.
 @msg	a click takes no `value`	um clique não aceita `value`
 @msg	a clipping path can't be attached to a path	um caminho de recorte não pode ser anexado a um caminho

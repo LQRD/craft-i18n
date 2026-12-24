@@ -5377,7 +5377,7 @@ file-filter	Templates	Modelos
 @msg	this built-in cannot be subclassed	não é possível criar subclasses deste objeto nativo
 @msg	this CDR drawing can't be read ({why})	não é possível ler este desenho do CDR ({why})
 @msg	this CMX file can't be read ({why})	não é possível ler este arquivo CMX ({why})
-	This desktop draws the window's title bar with this option on or off while VectorCraft Title Bar on Every Desktop is off.	Enquanto Barra de título do VectorCraft em todas as áreas de trabalho estiver desativada, esta área de trabalho desenha a barra de título da janela com esta opção ativada ou desativada.
+	This desktop draws the window's title bar with this option on or off while VectorCraft Title Bar on Every Desktop is off.	Enquanto Barra de título do VectorCraft em todos os ambientes de desktop estiver desativada, esta área de trabalho desenha a barra de título da janela com esta opção ativada ou desativada.
 	This dialog was opened in a different document.	Esta caixa de diálogo foi aberta em outro documento.
 	This document already has a swatch named “{name}” with another color.	Este documento já tem uma amostra chamada “{name}” com outra cor.
 @msg	This effect	Este efeito
@@ -5570,10 +5570,10 @@ file-filter	Templates	Modelos
 @msg	toolbar (a toolbar's name) is required: only toolbars made with New Toolbar hold commands	toolbar (o nome de uma barra de ferramentas) é obrigatório: só barras criadas com Nova barra de ferramentas contêm comandos
 @msg	toolbar (a toolbar's name) must be a string	toolbar (o nome de uma barra de ferramentas) deve ser uma string
 @msg	toolbar name can't be empty	o nome da barra de ferramentas não pode ficar vazio
-	Toolbar: Add Command	Barra de ferramentas: adicionar comando
+	Toolbar: Add Command	Barra de ferramentas: Adicionar comando
 	Toolbar: Add Tool	Barra de ferramentas: Adicionar ferramenta
 	Toolbar: Advanced / Basic	Barra de ferramentas: Avançada / básica
-	Toolbar: Remove Command	Barra de ferramentas: remover comando
+	Toolbar: Remove Command	Barra de ferramentas: Remover comando
 	Toolbar: Remove Tool	Barra de ferramentas: Remover ferramenta
 	Toolbar: Reset	Barra de ferramentas: Redefinir
 	Toolbar: Show Controls	Barra de ferramentas: Mostrar controles

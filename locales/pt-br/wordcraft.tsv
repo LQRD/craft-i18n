@@ -419,7 +419,7 @@ numerals	Arabic	Arábicos
 	Change to Level 7	Alterar para Nível 7
 	Change to Level 8	Alterar para Nível 8
 	Change to Level 9	Alterar para Nível 9
-	Change to Level {n}	Alterar para nível {n}
+	Change to Level {n}	Alterar para Nível {n}
 	Change to:	Alterar para:
 	Change\nChart Type	Alterar tipo\nde gráfico
 	Change\nColors	Alterar\ncores
@@ -1006,7 +1006,7 @@ numerals	Context	Contexto
 	Font color:	Cor da fonte:
 	Font Dialog	Diálogo de fonte
 	Font: {font}	Fonte: {font}
-	Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you.	As fontes têm termos de licença. Leia os termos da editora na página de download: cabe a você cumpri-los.
+	Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you.	As fontes têm termos de licença. Leia os termos de quem publica a fonte na página de download: cabe a você cumpri-los.
 	Font…	Fonte…
 	Footer	Rodapé
 	Footnote and Endnote	Nota de rodapé e nota de fim
@@ -1328,7 +1328,7 @@ numerals	Hindi	Hindi
 	Italy	Itália
 	Item Color	Cor do item
 	Its dictionary couldn't be read: {reason}	Não foi possível ler o dicionário dele: {reason}
-	Its licence limits who may use it: read the terms first.	A licença limita quem pode usá-la: leia os termos primeiro.
+	Its licence limits who may use it: read the terms first.	A licença desta fonte limita quem pode usá-la: leia os termos primeiro.
 	Jamaica	Jamaica
 	Join Lines	Unir linhas
 	Join the ArtCraft community on Discord	Junte-se à comunidade ArtCraft no Discord
@@ -1339,7 +1339,7 @@ numerals	Hindi	Hindi
 	Justification	Alinhamento
 	Justification of a display equation	Alinhamento de uma equação destacada
 	Justified	Justificado
-	Justify low	Justificar baixo
+	Justify low	Justificação baixa
 	Kazakhstan	Cazaquistão
 	Keep Lines Together	Manter linhas juntas
 	Keep lines together	Manter linhas juntas
@@ -1367,7 +1367,7 @@ numerals	Hindi	Hindi
 	Large\nOperator	Operador\ngrande
 	Largest Only	Somente o lado mais largo
 	Lasso Select	Seleção com laço
-	Lasso selection	Seleção a laço
+	Lasso selection	Seleção com laço
 	Last Column	Última coluna
 	Last Modified	Última modificação
 	Last Name	Sobrenome

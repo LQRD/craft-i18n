@@ -523,8 +523,8 @@
 	Reduce Project	Reduzir projeto
 	Reference Frame:	Quadro de referência:
 	Refine Edge Tool	Ferramenta Refinar borda
-	Refine Hard Matte	Refinar matte rígido
-	Refine Soft Matte	Refinar matte suave
+	Refine Hard Matte	Refinar máscara rígida
+	Refine Soft Matte	Refinar máscara suave
 	Refresh List	Atualizar lista
 	Region of Interest	Região de interesse
 	Relink Missing Footage...	Revincular material ausente...
@@ -568,7 +568,7 @@
 	Reset to Saved Layout	Redefinir para o layout salvo
 	Reshape	Remodelar
 	Resize floating panel	Redimensionar painel flutuante
-	Resolution/Down Sample Factor	Fator de resolução/subamostragem
+	Resolution/Down Sample Factor	Fator de resolução/redução
 	Resolution/Down Sample Factor Popup	Menu de resolução / fator de redução
 	Responsive Design — Time	Design responsivo — Tempo
 	Restore Panel Size	Restaurar tamanho do painel
@@ -592,7 +592,7 @@
 	Rotation...	Rotação...
 	Roto Brush	Pincel de rotoscopia
 	Roto Brush & Refine Edge	Pincel de rotoscopia e Refinar borda
-	Roto Brush 2.0 and 3.0 use the model chosen here (Version 1.0 always uses the classic engine). Models are open source, downloaded only when you ask, and checked against their published SHA-256.	Roto Brush 2.0 e 3.0 usam o modelo escolhido aqui (a versão 1.0 sempre usa o mecanismo clássico). Os modelos são de código aberto, baixados somente quando você solicita, e verificados com o SHA-256 publicado.
+	Roto Brush 2.0 and 3.0 use the model chosen here (Version 1.0 always uses the classic engine). Models are open source, downloaded only when you ask, and checked against their published SHA-256.	O Pincel de rotoscopia 2.0 e 3.0 usa o modelo escolhido aqui (a versão 1.0 sempre usa o mecanismo clássico). Os modelos são de código aberto, baixados somente quando você solicita, e verificados com o SHA-256 publicado.
 	Roto Brush Tool	Ferramenta Pincel de rotoscopia
 	RotoBezier	RotoBézier
 	Roughen Edges	Bordas ásperas
@@ -662,7 +662,7 @@
 	Select a layer to apply to	Selecione uma camada para aplicar
 	Select a layer to see its effects	Selecione uma camada para ver seus efeitos
 	Select a layer to see its properties	Selecione uma camada para ver suas propriedades
-	Select a layer with a mask or shape path (or the path property), or Puppet pins.	Selecione uma camada com máscara ou caminho de forma (ou a propriedade de caminho), ou pinos de Puppet.
+	Select a layer with a mask or shape path (or the path property), or Puppet pins.	Selecione uma camada com máscara ou caminho de forma (ou a propriedade de caminho), ou pinos de marionete.
 	Select a text layer	Selecione uma camada de texto
 	Select an item in the Project panel	Selecione um item no painel Projeto
 	Select an item to see its details	Selecione um item para ver os detalhes
@@ -675,7 +675,7 @@
 	Separate Dimensions	Separar dimensões
 	Separate Dimensions (Position)	Separar dimensões (Posição)
 	Separate Fields	Separar campos
-	Sequence Footage	Mídia em sequência
+	Sequence Footage	Material em sequência
 	Sequence Layers	Sequenciar camadas
 	Sequence Layers...	Sequenciar camadas...
 	Serrated Wipe	Cortina serrilhada

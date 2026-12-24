@@ -805,7 +805,7 @@ swatch	Brown	Marrom
 @msg	can't parse shortcut `{c}`	não foi possível interpretar o atalho `{c}`
 @msg	can't parse shortcut `{s}` for `{k}`	não foi possível interpretar o atalho `{s}` de `{k}`
 @msg	can't parse shortcut `{text}`	não é possível interpretar o atalho `{text}`
-@msg	can't place `{_1}`: {e}	não é possível inserir `{_1}`: {e}
+@msg	can't place `{_1}`: {e}	não é possível colocar `{_1}`: {e}
 @msg	can't place `{name}`: not a format VectorCraft reads (see document.formats)	não é possível colocar `{name}`: não é um formato que o VectorCraft lê (veja document.formats)
 	Can't print these settings: see the Summary	Não é possível imprimir estas configurações: veja o Resumo
 @msg	can't read back the written PDF: {e}	não é possível reler o PDF gravado: {e}
@@ -826,7 +826,7 @@ swatch	Brown	Marrom
 	Cancel Key Object	Cancelar objeto-chave
 	Cancel Opening	Cancelar abertura
 	Cancel Pattern Editing	Cancelar edição de padrão
-	Cancel Place	Cancelar inserção
+	Cancel Place	Cancelar colocação
 	Cancel Plug-in Run	Cancelar execução do plug-in
 	Cancel Save	Cancelar salvamento
 	Cancel Send	Cancelar envio
@@ -848,7 +848,7 @@ swatch	Brown	Marrom
 @msg	cannot declare function {ident}	não é possível declarar a função {ident}
 @msg	cannot declare variable {ident}	não é possível declarar a variável {ident}
 @msg	cannot define property '{key}': {why}	não é possível definir a propriedade '{key}': {why}
-@msg	cannot define property '{name}' of a typed array	não é possível definir a propriedade '{name}' de uma matriz tipado
+@msg	cannot define property '{name}' of a typed array	não é possível definir a propriedade '{name}' de uma matriz tipada
 @msg	cannot delete a clipping path while its group or layer keeps other objects; release the clipping mask first: {list}	não é possível excluir um caminho de recorte enquanto o grupo ou a camada dele mantém outros objetos; libere a máscara de recorte primeiro: {list}
 @msg	cannot delete hidden or locked objects: {_1}	não é possível excluir objetos ocultos ou bloqueados: {_1}
 @msg	cannot delete hidden or locked objects: {list}	não é possível excluir objetos ocultos ou bloqueados: {list}
@@ -857,7 +857,7 @@ swatch	Brown	Marrom
 @msg	cannot delete hidden or locked type: {list}	não é possível excluir texto oculto ou bloqueado: {list}
 @msg	cannot delete PathItem {_1}: its id also names another object	não é possível excluir PathItem {_1}: o id dele também identifica outro objeto
 @msg	cannot delete property '{key}'	não é possível excluir a propriedade '{key}'
-@msg	cannot delete property '{key}' of a typed array	não é possível excluir a propriedade '{key}' de uma matriz tipado
+@msg	cannot delete property '{key}' of a typed array	não é possível excluir a propriedade '{key}' de uma matriz tipada
 @msg	cannot delete property '{key}': the proxy's deleteProperty trap returned false	não é possível excluir a propriedade '{key}': a armadilha deleteProperty do proxy retornou false
 @msg	cannot destructure {what}	não é possível desestruturar {what}
 @msg	cannot distort a zero-size bounding box	não é possível distorcer uma caixa delimitadora de tamanho zero
@@ -872,7 +872,7 @@ swatch	Brown	Marrom
 @msg	Cannot edit {class} {_1}: it is on a locked artboard	Não é possível editar {class} {_1}: está em uma prancheta bloqueada
 @msg	Cannot edit {class} {_1}: it, or a layer or group it is in, is hidden or locked	Não é possível editar {class} {_1}: o item, ou uma camada ou grupo que o contém, está oculto ou bloqueado
 @msg	Cannot edit {name} {_1}: {why}	Não é possível editar {name} {_1}: {why}
-	Cannot End Line	Não pode terminar linha
+	Cannot End Line	Proibido no fim da linha
 @msg	Cannot make PathItem {_1} a guide: it is a clipping path	Não é possível transformar PathItem {_1} em guia: é um caminho de recorte
 @msg	cannot move an object into itself	não é possível mover um objeto para dentro de si mesmo
 @msg	Cannot move PathItem {_1}: it is hidden or locked	Não é possível mover PathItem {_1}: ele está oculto ou bloqueado
@@ -886,12 +886,12 @@ swatch	Brown	Marrom
 @msg	Cannot select PathItem {_1}	Não é possível selecionar PathItem {_1}
 @msg	Cannot select PathItem {_1}: guides are locked	Não é possível selecionar PathItem {_1}: as guias estão bloqueadas
 @msg	Cannot select {name} {_1}	Não é possível selecionar {name} {_1}
-@msg	cannot set a property of {base}	não é possível gravar uma propriedade de {base}
-@msg	cannot set property '{key}' of {base}	não é possível gravar a propriedade '{key}' de {base}
+@msg	cannot set a property of {base}	não é possível definir uma propriedade de {base}
+@msg	cannot set property '{key}' of {base}	não é possível definir a propriedade '{key}' de {base}
 @msg	Cannot set {what}: new art's pattern `{pattern}` has a placement of its own, which is not available yet	Não é possível definir {what}: o padrão `{pattern}` da nova arte tem um posicionamento próprio, o que ainda não está disponível
 @msg	Cannot set {what}: new art's pattern `{pattern}` is not in this document	Não é possível definir {what}: o padrão `{pattern}` da nova arte não está neste documento
 @msg	cannot split an open path at its end point	não é possível dividir um caminho aberto em sua extremidade
-	Cannot Start Line	Não pode iniciar linha
+	Cannot Start Line	Proibido no início da linha
 @msg	cannot test whether a revoked proxy is an array	não é possível testar se um proxy revogado é uma matriz
 @msg	cannot use super property '{name}': the home object has no prototype	não é possível usar a propriedade super '{name}': o objeto de origem não tem protótipo
 @msg	Cannot write to the location of “{name}”; choose where to save it	Não é possível gravar no local de “{name}”; escolha onde salvá-lo

@@ -7,9 +7,9 @@
 #   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
 #   Lines starting with # and blank lines are ignored. A missing entry shows in English.
 #
-# Clean room: every entry was written from the plain meaning of the English text in ordinary
-# computing vocabulary. No other product's localisation, string table or translated UI was
-# consulted or copied; add entries the same way.
+# Clean room: equivalent translations were reused from Craft Anything's own catalog;
+# new entries were written from the plain meaning of the English text. No external product's
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
 
 	(1 picture and 1 video attached)	(1 imagem e 1 vídeo anexados)
 	(1 picture and {n} videos attached)	(1 imagem e {n} vídeos anexados)

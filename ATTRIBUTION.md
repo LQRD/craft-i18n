@@ -515,12 +515,16 @@ because draft lists cannot contain `@id` rows. The RTF start message has no row,
 
 ## VectorCraft: Brazilian Portuguese rows, part 7 of 48 (2026-12-24)
 
-139 rows of `locales/pt-br/vectorcraft.tsv`, from `'{panel}' has no display sizes to cycle` to `a layer's name
-has at most {MAX_LAYER_NA…`; the English was checked against `vectorcraft@a12ab85c`. 82 carry over the wording
-of the `pt-br` catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
-(`vectorcraft@776c04d7`) by VectorCraft contributors. The other 57 were translated with Claude Code for Lucas
-Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
-review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `` `{panel}` has no display sizes to cycle `` to
+`a layer's name has at most {MAX_LAYER_NAME} characters`. The English was checked against
+`vectorcraft@a12ab85c`. 82 keep the wording of VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. The other 57 were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
+native-speaker review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## ArtCraft Launcher: Hebrew launcher updates, navigation and Linux package notices (2026-11-21)
 

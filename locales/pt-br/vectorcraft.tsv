@@ -159,13 +159,152 @@ swatch	[Registration]	[Registro]
 @msg	`freeform.points` must be an array	`freeform.points` deve ser uma matriz
 @msg	`gradient` must be an object	`gradient` deve ser um objeto
 @msg	`group` must be the Objects on Path group of `member` and `target`	`group` deve ser o grupo Objetos no caminho de `member` e `target`
+@msg	`handles` is empty	`handles` está vazio
+@msg	`handles` must be an array	`handles` deve ser uma matriz
+@msg	`help` must be 1-{MAX_HELP} printable characters	`help` deve ter 1-{MAX_HELP} caracteres imprimíveis
+@msg	`helpUrl` must be an https:// address of at most {MAX_HELP_URL} bytes	`helpUrl` deve ser um endereço https:// de no máximo {MAX_HELP_URL} bytes
+@msg	`id` is an object id, not {v}	`id` é um id de objeto, não {v}
+@msg	`id` is not a path	`id` não é um caminho
 @msg	`id` is the step reference {r}, which only `run` and `command_batch` resolve	`id` é a referência de etapa {r}, que somente `run` e `command_batch` resolvem
+@msg	`id` must be a node id	`id` deve ser um id de nó
+@msg	`id` must be an effect id of 1-{MAX_EFFECT_ID} bytes	`id` deve ser um id de efeito de 1-{MAX_EFFECT_ID} bytes
+@msg	`id` must be an object id	`id` deve ser um id de objeto
+@msg	`id` must be an object id, not {v}	`id` deve ser um id de objeto, não {v}
+@msg	`id` must be area type or type on a path	`id` deve ser texto de área ou texto em um caminho
+@msg	`id` must be the id of an input object	`id` deve ser o id de um objeto de entrada
+@msg	`ids` must be an array of non-negative integer object ids	`ids` deve ser uma matriz de ids de objeto inteiros não negativos
 @msg	`ids` must be an array of object ids, not {v}	`ids` deve ser uma matriz de ids de objeto, não {v}
+@msg	`ids` must contain non-negative integer object ids	`ids` deve conter ids de objeto inteiros não negativos
 @msg	`ids` must name Objects on Path groups or objects in them	`ids` deve indicar grupos Objetos no caminho ou objetos dentro deles
+@msg	`ids` names an object twice	`ids` indica um objeto duas vezes
+@msg	`ids` takes at most {MAX_INSPECT_IDS} ids	`ids` aceita no máximo {MAX_INSPECT_IDS} ids
+@msg	`imageMap` must be none, rectangle or polygon	`imageMap` deve ser none, rectangle ou polygon
+@msg	`importer` must be a plug-in format id (see document.formats)	`importer` deve ser o id de formato de um plug-in (consulte document.formats)
+@msg	`includeArtboardFill` must be true or false	`includeArtboardFill` deve ser true ou false
+@msg	`includeSubdirs` must be true or false	`includeSubdirs` deve ser true ou false
+@msg	`independent` and `symmetric` cannot both be true	`independent` e `symmetric` não podem ser ambos true
+@msg	`index` and `outIndex` must be the two halves of one discontinuous width point	`index` e `outIndex` devem ser as duas metades de um mesmo ponto de largura descontínuo
+@msg	`index` must be a point index	`index` deve ser um índice de ponto
+@msg	`index` must be a whole number	`index` deve ser um número inteiro
+@msg	`index` must be a whole number or null	`index` deve ser um número inteiro ou null
+@msg	`index` must be the index of an applied SVG filter	`index` deve ser o índice de um filtro SVG aplicado
+@msg	`indices` must be a non-empty array of item indices	`indices` deve ser uma matriz não vazia de índices de itens
+@msg	`inputs` lists `{shown}` twice	`inputs` lista `{shown}` duas vezes
+@msg	`inputs` names an unknown object kind `{shown}`: use type, image or symbolInstance	`inputs` cita um tipo de objeto desconhecido `{shown}`: use type, image ou symbolInstance
+@msg	`inputs` needs `api` 2 or later	`inputs` exige `api` 2 ou posterior
+@msg	`inputs` needs the permission `doc.read`	`inputs` exige a permissão `doc.read`
+@msg	`inside` must be #rrggbb, the name of a swatch with a plain color, or empty for white, not {v}	`inside` deve ser #rrggbb, o nome de uma amostra com uma cor simples, ou vazio para branco, não {v}
+@msg	`installed` must be true, false or null	`installed` deve ser true, false ou null
+@msg	`installed` takes a `path`, not a `source`	`installed` aceita um `path`, não um `source`
+@msg	`item` needs `index`	`item` precisa de `index`
+@msg	`items` is a list of {kind, item}	`items` é uma lista de {kind, item}
+@msg	`items` is empty	`items` está vazio
+@msg	`items` must be a list of {id, points}	`items` deve ser uma lista de {id, points}
+@msg	`items` must be a list of {{id, anchors?}}, not {v}	`items` deve ser uma lista de {{id, anchors?}}, não {v}
+@msg	`items` must be an array of {id, anchors}	`items` deve ser uma matriz de {id, anchors}
+@msg	`items` must be an array of {{id, corners?}}, not {v}	`items` deve ser uma matriz de {{id, corners?}}, não {v}
+@msg	`job` must be a job number from conceptVector.generate	`job` deve ser um número de tarefa de conceptVector.generate
+@msg	`join` must be "miter", "round" or "bevel"	`join` deve ser "miter", "round" ou "bevel"
+@msg	`join` must be true or false	`join` deve ser true ou false
+@msg	`kashida` must be "none", "short", "medium", "long" or "stylistic"	`kashida` deve ser "none", "short", "medium", "long" ou "stylistic"
+@msg	`keepArt` applies only to a new symbol	`keepArt` se aplica somente a um símbolo novo
+@msg	`keepModel` must be true or false	`keepModel` deve ser true ou false
+@msg	`kerningBefore` belongs to a line's first character, not to a character style (text.setRangeStyle sets it)	`kerningBefore` pertence ao primeiro caractere de uma linha, não a um estilo de caractere (text.setRangeStyle o define)
+@msg	`kind` is one of {_1}	`kind` é um de {_1}
+@msg	`kind` must be "line" or "paragraph", not {other}	`kind` deve ser "line" ou "paragraph", não {other}
+@msg	`kind` must be "round", "invertedRound" or "chamfer", not {v}	`kind` deve ser "round", "invertedRound" ou "chamfer", não {v}
+@msg	`kind` must be `text`, `visibility`, `image` or `graph`	`kind` deve ser `text`, `visibility`, `image` ou `graph`
+@msg	`kind` must be a string	`kind` deve ser uma string
+@msg	`kind` must be image, noImage or htmlText	`kind` deve ser image, noImage ou htmlText
+@msg	`kind` must be one of: rectangle, ellipse, polygon, star, ring, arrow, cross, heart, gear, bubble	`kind` deve ser um destes: rectangle, ellipse, polygon, star, ring, arrow, cross, heart, gear, bubble
+@msg	`kind` must be spotColors, colorEffects, rgbImages, cmykImages or grayImages	`kind` deve ser spotColors, colorEffects, rgbImages, cmykImages ou grayImages
+@msg	`kinds` must be a list of issue kinds	`kinds` deve ser uma lista de tipos de problema
+@msg	`kinsoku_set` goes with `kinsoku` Hard: give `kinsoku` as `hard` or leave it out	`kinsoku_set` acompanha o `kinsoku` Duro: informe `kinsoku` como `hard` ou omita-o
+@msg	`kinsoku_set` needs the name of one of the document's Kinsoku sets	`kinsoku_set` precisa do nome de um dos conjuntos Kinsoku do documento
+@msg	`kinsoku_set`: the document has no Kinsoku set named `{name}`	`kinsoku_set`: o documento não tem um conjunto Kinsoku chamado `{name}`
+@msg	`kinsoku` must be "none", "hard", "soft" or the name of a Kinsoku set of the document (type.kinsokuSets.list)	`kinsoku` deve ser "none", "hard", "soft" ou o nome de um conjunto Kinsoku do documento (type.kinsokuSets.list)
+@msg	`kinsokuType` must be "pushInFirst", "pushOutFirst" or "pushOutOnly"	`kinsokuType` deve ser "pushInFirst", "pushOutFirst" ou "pushOutOnly"
+@msg	`label` and `group` must be 1-{MAX_LABEL} printable characters	`label` e `group` devem ter 1-{MAX_LABEL} caracteres imprimíveis
+@msg	`label` must be a non-empty name of at most 200 characters	`label` deve ser um nome não vazio de no máximo 200 caracteres
+@msg	`label` must be a string	`label` deve ser uma string
+@msg	`language` must be a language name or tag, such as "Turkish" or "tr"	`language` deve ser um nome ou uma tag de idioma, como "Turkish" ou "tr"
+@msg	`layer` must be a string	`layer` deve ser uma string
+@msg	`layer` must be at most {MAX_NAME} characters	`layer` deve ter no máximo {MAX_NAME} caracteres
+@msg	`layer` must not be empty	`layer` não pode estar vazio
+@msg	`leader` must be a string	`leader` deve ser uma string
+@msg	`leadingModel` must be "romanBaseline" or "emBoxTop"	`leadingModel` deve ser "romanBaseline" ou "emBoxTop"
+@msg	`length` must be a number of at most 1000000 pt either way	`length` deve ser um número de no máximo 1000000 pt em qualquer sentido
+@msg	`level` must be a number from 0 to 100	`level` deve ser um número de 0 a 100
+@msg	`level` must be from 0 to 100	`level` deve ser de 0 a 100
+@msg	`level` must be one of {_1}	`level` deve ser um destes: {_1}
 @msg	`library` is a library id or name (see {list})	`library` é o id ou o nome de uma biblioteca (veja {list})
+@msg	`library` must be a library id or name	`library` deve ser o id ou o nome de uma biblioteca
+@msg	`limit` must be a whole number from 1 to {MAX_SIMILAR}	`limit` deve ser um número inteiro de 1 a {MAX_SIMILAR}
+@msg	`line` must be true or false	`line` deve ser true ou false
+@msg	`linear` must be true or false	`linear` deve ser true ou false
+@msg	`lineWidth` must be a number, not {w}	`lineWidth` deve ser um número, não {w}
+@msg	`lineWidth` must be from {min} to {max} pt, not {w}	`lineWidth` deve ser de {min} a {max} pt, não {w}
+@msg	`link` and `independent` cannot both be true	`link` e `independent` não podem ser true ao mesmo tempo
+@msg	`link` and `symmetric` cannot both be true	`link` e `symmetric` não podem ser ambos true
+@msg	`link` places a handle: give `handle`	`link` posiciona uma alça: informe `handle`
+@msg	`locale` (a language tag like nl) is required	`locale` (uma etiqueta de idioma como nl) é obrigatório
+@msg	`margin` must be 0 or more	`margin` deve ser 0 ou mais
+@msg	`match` must be distance or channels	`match` deve ser distance ou channels
+@msg	`max` must be 1 to {MAX_SUGGESTIONS}	`max` deve ser de 1 a {MAX_SUGGESTIONS}
+@msg	`max` must be 1 to {MAX_WORDS}	`max` deve ser de 1 a {MAX_WORDS}
+@msg	`maxFuel` must be a whole number from 1 to {_1}	`maxFuel` deve ser um número inteiro de 1 a {_1}
+@msg	`maxLength` must be 1-{MAX_TEXT}, and the default no longer	`maxLength` deve ser 1-{MAX_TEXT}, e o valor padrão não pode ser mais longo
+@msg	`message` has {chars} characters; at most {MAX_CHARS} are allowed	`message` tem {chars} caracteres; no máximo {MAX_CHARS} são permitidos
+@msg	`message` is required	`message` é obrigatório
+@msg	`message` must be a string	`message` deve ser uma string
+@msg	`message` must have a character other than whitespace	`message` deve ter algum caractere que não seja espaço em branco
 @msg	`method` must be classic or perceptual	`method` deve ser clássico ou perceptivo
+@msg	`method` must be classic, perceptual, hue-clockwise or hue-counterclockwise	`method` deve ser classic, perceptual, hue-clockwise ou hue-counterclockwise
+@msg	`method` must be userDefined, average or random, not {v}	`method` deve ser userDefined, average ou random, não {v}
+@msg	`min` and `max` go with scheme tint or gray	`min` e `max` acompanham o scheme tint ou gray
+@msg	`min` is greater than `max`	`min` é maior que `max`
+@msg	`minAnchors` and `maxAnchors` must be whole numbers	`minAnchors` e `maxAnchors` devem ser números inteiros
+@msg	`minAngle` ({min_angle}°) can't be more than `maxAngle` ({max_angle}°)	`minAngle` ({min_angle}°) não pode ser maior que `maxAngle` ({max_angle}°)
+@msg	`minItems` and `maxItems` must be 0-{MAX_LIST}, `maxItems` at least 1, and the default that many	`minItems` e `maxItems` devem ser 0-{MAX_LIST}, `maxItems` pelo menos 1, e o valor padrão deve ter essa quantidade
 @msg	`mode` applies to freeform gradients	`mode` se aplica a gradientes de forma livre
+@msg	`mode` must be "free", "keepAngles" or "symmetric"	`mode` deve ser "free", "keepAngles" ou "symmetric"
+@msg	`mode` must be "handles", "straight" or "smooth"	`mode` deve ser "handles", "straight" ou "smooth"
+@msg	`mode` must be "straight", "bezier" or "arc"	`mode` deve ser "straight", "bezier" ou "arc"
+@msg	`mode` must be a blend mode, such as "multiply" or "screen"	`mode` deve ser um modo de mesclagem, como "multiply" ou "screen"
 @msg	`mode` must be grayscale, rgb, hsb, cmyk or websafe	`mode` deve ser grayscale, rgb, hsb, cmyk ou websafe
+@msg	`mode` must be one of {_1}	`mode` deve ser um de {_1}
+@msg	`name` is empty	`name` está vazio
+@msg	`name` is longer than {MAX_NAME} characters	`name` tem mais de {MAX_NAME} caracteres
+@msg	`name` must be 1-64 printable characters	`name` deve ter 1-64 caracteres imprimíveis
+@msg	`name` must be a name	`name` deve ser um nome
+@msg	`name` must be a name that is not empty	`name` deve ser um nome não vazio
+@msg	`name` must be a profile's id or label	`name` deve ser o id ou o rótulo de um perfil
+@msg	`name` must be a string	`name` deve ser uma string
+@msg	`name` must be the name of a script engine	`name` deve ser o nome de um mecanismo de script
+@msg	`name` must not be empty	`name` não deve ficar vazio
+@msg	`names` is a list of preset names	`names` é uma lista de nomes de predefinições
+@msg	`names` lists preset names	`names` lista nomes de predefinições
+@msg	`names` must be a list of names	`names` deve ser uma lista de nomes
+@msg	`names` must be a list of swatch names	`names` deve ser uma lista de nomes de amostras
+@msg	`names` must be an array of preset names	`names` deve ser uma matriz de nomes de predefinições
+@msg	`names` must be an array of style names	`names` deve ser uma matriz de nomes de estilos
+@msg	`names` must hold preset names	`names` deve conter nomes de predefinições
+@msg	`neighbor` must be area type or type on a path	`neighbor` deve ser texto de área ou texto em um caminho
+@msg	`new` is a design name, or true	`new` é o nome de um projeto, ou true
+@msg	`newName` is empty	`newName` está vazio
+@msg	`notation` must be hex, hexAlpha, rgb, hsl, oklch or cmyk	`notation` deve ser hex, hexAlpha, rgb, hsl, oklch ou cmyk
+@msg	`notice` must be a string with visible text	`notice` deve ser uma string com texto visível
+@msg	`objects` must list object indexes in increasing order, each below {count}	`objects` deve listar índices de objetos em ordem crescente, cada um menor que {count}
+@msg	`offset` must be 0 or more	`offset` deve ser 0 ou mais
+@msg	`opacity` must be a number	`opacity` deve ser um número
+@msg	`opacity` must be a number from 0 to 1	`opacity` deve ser um número de 0 a 1
+@msg	`opacity` must be a number from 0 to 100	`opacity` deve ser um número de 0 a 100
+@msg	`opacity` must be true or false	`opacity` deve ser true ou false
+@msg	`origin` must be [x, y] in points	`origin` deve ser [x, y] em pontos
+@msg	`output` must be "vector"	`output` deve ser "vector"
+@msg	`outputKinds` lists `{shown}` twice	`outputKinds` lista `{shown}` duas vezes
+@msg	`outputKinds` names an unknown kind `{shown}`: use type, image, layer or artboard	`outputKinds` indica um tipo desconhecido `{shown}`: use type, image, layer ou artboard
+@msg	`outputKinds` needs plug-in API level {OUTPUT_KINDS_API}: give `api` {OUTPUT_KINDS_API}	`outputKinds` exige o nível de API de plug-ins {OUTPUT_KINDS_API}: informe `api` {OUTPUT_KINDS_API}
 @msg	`sampleSize` must be 1, 3 or 5	`sampleSize` deve ser 1, 3 ou 5
 @msg	`stops` must be an array	`stops` deve ser uma matriz
 @msg	`svg` must be an object of SVG options (see document.formats)	`svg` deve ser um objeto com opções de SVG (veja document.formats)

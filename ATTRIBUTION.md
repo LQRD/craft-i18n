@@ -468,12 +468,17 @@ format has no `@msgplural` context.
 
 ## VectorCraft: Brazilian Portuguese rows, part 2 of 48 (2026-12-24)
 
-139 rows of `locales/pt-br/vectorcraft.tsv`, from `'circle' is past the last circle found (…` to `'hAlign' must
-be default, left, center o…`; the English was checked against `vectorcraft@a12ab85c`. 97 carry over the wording
-of the `pt-br` catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
-(`vectorcraft@776c04d7`) by VectorCraft contributors; their AI-assistance status is not recorded here. The other 42 were translated with Claude Code for Lucas
-Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
-review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `` `circle` is past the last circle found ({found}) `` to
+`` `hAlign` must be default, left, center or right ``. The English was checked against `vectorcraft@a12ab85c`.
+94 keep the wording of VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 3 more started from that wording and were reworded
+in review, AI-assisted. The other 42 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## CADCraft & StencilCraft: `pt-br` parity additions
 

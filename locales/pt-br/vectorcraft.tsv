@@ -4102,12 +4102,12 @@ diagnostics	render	renderização
 	Rendered	Renderizado
 	Rendering intent:	Intenção de renderização:
 	Reopen Apply SVG Filter after reverting the drawing	Reabra Aplicar filtro SVG depois de reverter o desenho
-	Reopen Convert to Indexed Color after reverting the drawing	Reabra Converter para cor indexada depois de reverter o desenho
+	Reopen Convert to Indexed Color after reverting the drawing	Reabra Converter para cores indexadas depois de reverter o desenho
 	Reopen Create Object Mosaic after Undo, Redo or a canceled edit.	Reabra Criar mosaico de objetos depois de Desfazer, Refazer ou de uma edição cancelada.
 	Reopen Document Setup after reverting the drawing.	Reabra Configuração do documento depois de reverter o desenho.
 	Reopen File Info after reverting the drawing	Reabra Informações do arquivo depois de reverter o desenho
 	Reopen Placement Options after Undo, Redo or a canceled edit.	Reabra Opções de posicionamento depois de Desfazer, Refazer ou de uma edição cancelada.
-	Reopen Raster Settings after Undo, Redo or a canceled edit.	Reabra Configurações de rasterização depois de Desfazer, Refazer ou de uma edição cancelada.
+	Reopen Raster Settings after Undo, Redo or a canceled edit.	Reabra Configurações de raster depois de Desfazer, Refazer ou de uma edição cancelada.
 	Reopen Rearrange Artboards after reverting the drawing	Reabra Reorganizar pranchetas depois de reverter o desenho
 	Reopen Symbolism Tools Options after reverting the drawing	Reabra Opções das ferramentas de simbolismo depois de reverter o desenho
 	Reopen the color adjustment after reverting the drawing	Reabra o ajuste de cor depois de reverter o desenho
@@ -4217,7 +4217,7 @@ liquify-kind	repeats	repetições
 	Reshape Spine Segment	Remodelar segmento da coluna
 	Reshape Tool	Ferramenta Remodelar
 	Reshape Type Area	Remodelar área de texto
-	Reshape Type Path	Remodelar texto no caminho
+	Reshape Type Path	Remodelar caminho de texto
 	Resize	Redimensionar
 	Resize Artboard	Redimensionar prancheta
 	Resize Slice	Redimensionar fatia
@@ -4231,7 +4231,7 @@ liquify-kind	repeats	repetições
 @msg	resolution must be between 1 and 2400 ppi	resolution deve estar entre 1 e 2400 ppi
 	resolution unavailable	resolução indisponível
 @msg	resolutions must be between 1 and 2400 ppi	as resoluções devem estar entre 1 e 2400 ppi
-	Resource Nodes	Pontos de recursos
+	Resource Nodes	Nós de recursos
 	Responsive	Responsivo
 	Restore every preference to its default (applied on OK)	Restaurar toda preferência ao padrão (aplicado em OK)
 	Restore Frame	Restaurar quadro

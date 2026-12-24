@@ -17,7 +17,7 @@
 	Each request is billed to the key's account.	Cada solicitação é cobrada na conta da chave.
 	Engines and settings	Engines e configurações
 	Enter a whole number, or 0 for no limit.	Digite um número inteiro, ou 0 para não ter limite.
-	Every build of this project.	Todas as versões geradas neste projeto.
+	Every build of this project.	Todas as criações deste projeto.
 	Every tool as well: a workbench with functions, bytes, references and evidence.	Acesso a todas as ferramentas, em uma bancada com funções, bytes, referências e evidências.
 	failed	falhou
 	Find in-page MCP tools	Localizar ferramentas MCP na página
@@ -37,7 +37,7 @@
 	Ghidra {version}: {path}, from {source}.	Ghidra {version}: {path}, de {source}.
 	Ghidra's install is incomplete.	A instalação do Ghidra está incompleta.
 	Ghidra, a free reverse-engineering tool from the NSA, gives Deep mode richer decompiled code and types.	O Ghidra, uma ferramenta gratuita de engenharia reversa da NSA, oferece ao modo Profundo código descompilado e tipos mais detalhados.
-	Hide pinned builds	Ocultar versões fixadas
+	Hide pinned builds	Ocultar criações fixadas
 	Hold to the floor	Exigir o mínimo
 	How should the builder use them?	Como o agente deve usá-los?
 	In Deep mode this one takes a game's own files out after the study. Click to stop.	No modo Profundo, esta opção extrai os arquivos do próprio jogo após o estudo. Clique para desativar.
@@ -47,9 +47,9 @@
 	It answered with {n} tools: {names}.	Ele respondeu com {n} ferramentas: {names}.
 	It answered, with no tools.	Ele respondeu, sem nenhuma ferramenta.
 	Its context window is only {tokens} tokens, so long builds may not fit.	A janela de contexto dele tem só {tokens} tokens, então criações longas podem não caber.
-	Keep it in the sidebar to open any time, whatever later builds change.	Mantenha esta versão na barra lateral para abri-la a qualquer momento, mesmo depois de gerar novas versões.
-	Keep the build as it is and stop offering to carry on.	Manter a versão atual e parar de sugerir a continuação do trabalho.
-	Keeps this version exactly as it is now. Later builds can't change or break it, and anything it saves stays with the copy.	Preserva esta versão exatamente como está, sem que novas versões a alterem ou prejudiquem seu funcionamento. Os arquivos que ela salvar ficam junto da cópia.
+	Keep it in the sidebar to open any time, whatever later builds change.	Mantenha esta criação na barra lateral para abri-la a qualquer momento, mesmo depois de novas criações.
+	Keep the build as it is and stop offering to carry on.	Manter a criação como está e parar de sugerir a continuação do trabalho.
+	Keeps this version exactly as it is now. Later builds can't change or break it, and anything it saves stays with the copy.	Preserva esta versão exatamente como está, sem que novas criações a alterem ou prejudiquem seu funcionamento. Os arquivos que ela salvar ficam junto da cópia.
 	Keyed archive	Arquivo serializado com chaves
 	Lets the builder make realistic 3D models and textures for games, {model} a model, with a {budget} budget per project.	Permite ao agente gerar modelos 3D e texturas realistas para jogos, a {model} por modelo, com orçamento de {budget} por projeto.
 	List an agent's models	Listar os modelos de um agente
@@ -57,9 +57,9 @@
 	List engines	Listar engines
 	List JS runtime targets	Listar alvos do ambiente JavaScript
 	List open targets	Listar alvos abertos
-	List pinned builds	Listar versões fixadas
+	List pinned builds	Listar criações fixadas
 	List questions about a build	Listar perguntas sobre uma criação
-	Live: the project's latest build	Sempre atualizada: a versão mais recente do projeto
+	Live: the project's latest build	Sempre atualizada: a criação mais recente do projeto
 	Log	Log
 	Longer than shown here: Copy takes all of it.	É mais longo do que o mostrado aqui: Copiar leva tudo.
 	Look again	Procurar novamente
@@ -87,7 +87,7 @@
 	Nothing found yet. We look for coding agents (Claude Code, Codex, Gemini CLI: many need no API key once you sign in), API keys and local model servers (llama.cpp, LM Studio). One on another port or computer can be added on the Custom endpoint tab.	Nada encontrado ainda. Procuramos agentes de programação (Claude Code, Codex, Gemini CLI: muitos não precisam de chave de API depois que você entra), chaves de API e servidores de modelos locais (llama.cpp, LM Studio). Um servidor em outra porta ou em outro computador pode ser adicionado na aba Endpoint personalizado.
 	Nothing here with these filters.	Nada aqui com estes filtros.
 	Nothing recorded yet	Nada registrado ainda
-	Open a pinned build	Abrir uma versão fixada
+	Open a pinned build	Abrir uma criação fixada
 	Open an engine's app	Abrir o aplicativo de uma engine
 	Open another target	Abrir outro alvo
 	Open in its own window	Abrir em janela própria
@@ -97,29 +97,29 @@
 	Pause the build first, then delete the project.	Pause a criação antes de excluir o projeto.
 	Pause the build first.	Pause a criação primeiro.
 	Pictures and videos	Imagens e vídeos
-	Pin a build	Fixar uma versão
-	Pin a project's build	Fixar uma versão do projeto
-	Pin this build	Fixar esta versão
-	Pinned builds	Versões fixadas
-	pinned builds couldn't be read: {}	não foi possível carregar as versões fixadas: {}
+	Pin a build	Fixar uma criação
+	Pin a project's build	Fixar uma criação do projeto
+	Pin this build	Fixar esta criação
+	Pinned builds	Criações fixadas
+	pinned builds couldn't be read: {}	não foi possível carregar as criações fixadas: {}
 	Plan connecting agent apps	Planejar a conexão com aplicativos de agentes
 	Plugin added. Read its tools to start using them.	Plugin adicionado. Carregue as ferramentas dele para começar a usá-las.
 	Plugins add tools Craft Anything offers as its own: MCP servers (a command or an address; read their tools after adding) or WebAssembly components (a .wasm file, which can't touch your files or the network).	Plugins acrescentam ferramentas ao Craft Anything: servidores MCP, definidos por um comando ou endereço, ou componentes WebAssembly em um arquivo .wasm, sem acesso aos seus arquivos ou à rede. Depois de adicionar um servidor MCP, carregue as ferramentas dele.
 	Plugins read. Their new tools are offered from the next start.	Ferramentas dos plugins carregadas. Elas estarão disponíveis na próxima inicialização.
-	Projects and builds	Projetos e versões
+	Projects and builds	Projetos e criações
 	Providers	Provedores
 	Raw agent stream	Fluxo bruto do agente
 	Read AI settings	Consultar configurações de IA
 	Read its tools	Carregar ferramentas do plugin
-	Read pinned builds	Consultar versões fixadas
+	Read pinned builds	Consultar criações fixadas
 	Read the conversation	Ler a conversa
 	Read the plugin's tools	Carregar as ferramentas do plugin
 	Reading the conversation	Lendo a conversa
 	Recreated games are built with the original's own engine when it's here (Unity, Unreal or Godot), else Unity, and Rust as the last resort.	Jogos recriados usam a engine do original quando disponível (Unity, Unreal ou Godot); caso contrário, usam Unity e, em último caso, Rust.
-	Remove a pinned build	Remover uma versão fixada
+	Remove a pinned build	Remover uma criação fixada
 	Remove an AI	Remover uma IA
 	Remove the attachment	Remover o anexo
-	Rename a pinned build	Renomear uma versão fixada
+	Rename a pinned build	Renomear uma criação fixada
 	Requests per minute	Solicitações por minuto
 	Reset UI scale	Redefinir a escala da interface
 	Retry these words while the question is still waiting. If it has ended, keep them for your next message.	Tente enviar estas palavras de novo enquanto a pergunta ainda aguarda resposta. Se ela já tiver sido encerrada, guarde-as para a sua próxima mensagem.

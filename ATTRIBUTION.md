@@ -669,6 +669,15 @@ Weblate export after VectorCraft's cutover. The three shared entries
 (`Artboard`, `Artboards`, and `Export As…`) are in `locales/te/common.tsv` and
 listed in `drafts/te/common.tsv` for review in Weblate's shared component.
 
+## VectorCraft: Brazilian Portuguese rows, part 20 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `Hide Corner Widget for Angles Greater Than` to `invalid
+brush: {e}`; the English was checked against `vectorcraft@a12ab85c`. 73 carry over the wording of the `pt-br`
+catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by
+VectorCraft contributors. The other 66 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## WordCraft recent document dates
 
 OpenAI Codex assisted with four translations in each of the 38 WordCraft catalogs

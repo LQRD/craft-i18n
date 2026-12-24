@@ -96,7 +96,7 @@
 	Add captions	Adicionar legendas
 	Add Chapter Marker…	Adicionar marcador de capítulo…
 	Add color	Adicionar cor
-	Add Color Grading to clip	Adicionar gradação de cor ao clipe
+	Add Color Grading to clip	Adicionar gradação de cores ao clipe
 	Add Custom Color	Adicionar cor personalizada
 	Add custom color…	Adicionar cor personalizada…
 	Add Edit	Adicionar edição
@@ -209,7 +209,7 @@
 	Application shortcuts work whatever panel has focus	Os atalhos do aplicativo funcionam em qualquer painel que esteja em foco
 	Apply a cut at each detected cut point	Aplicar um corte em cada ponto de corte detectado
 	Apply Audio Transition	Aplicar transição de áudio
-	Apply Color Grading Preset	Aplicar predefinição de gradação de cor
+	Apply Color Grading Preset	Aplicar predefinição de gradação de cores
 	Apply Default Audio Transition	Aplicar a transição de áudio padrão
 	Apply Default Transitions	Aplicar transições padrão
 	Apply Default Transitions to Selection	Aplicar transições padrão à seleção
@@ -610,10 +610,10 @@
 	Color Distortion	Distorção de cor
 	Color Dodge	Superexposição de cor
 	Color Emboss	Relevo colorido
-	Color Grading	Gradação de cor
-	Color Grading Preset Thumbnails	Miniaturas de predefinições de gradação de cor
-	Color Grading Presets	Predefinições de gradação de cor
-	Color Grading Section	Seção de gradação de cor
+	Color Grading	Gradação de cores
+	Color Grading Preset Thumbnails	Miniaturas de predefinições de gradação de cores
+	Color Grading Presets	Predefinições de gradação de cores
+	Color Grading Section	Seção de gradação de cores
 	Color Key	Chave de cor
 	Color Management · {n} item	Gerenciamento de cores · {n} item
 	Color Management · {n} items	Gerenciamento de cores · {n} itens
@@ -1133,7 +1133,7 @@
 	Font family	Família de fontes
 	Font Style	Estilo da fonte
 	Fonts used in the project:	Fontes usadas no projeto:
-	For color management parameters, go to the Settings tab in the Color Grading panel.	Para os parâmetros de gerenciamento de cores, vá até a guia Configurações do painel Gradação de cor.
+	For color management parameters, go to the Settings tab in the Color Grading panel.	Para os parâmetros de gerenciamento de cores, vá até a guia Configurações do painel Gradação de cores.
 	For color management parameters, go to the Settings tab in the Lumetri Color panel.	Para os parâmetros de gerenciamento de cores, vá até a guia Configurações do painel Cor Lumetri.
 	Forest	Floresta
 	Format and size	Formato e tamanho

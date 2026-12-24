@@ -4565,7 +4565,7 @@ swatch	Sand	Areia
 @msg	select artwork to recolour, or give a colour `group`	selecione a arte a recolorir, ou informe um `group` de cores
 @msg	select at least two objects	selecione pelo menos dois objetos
 	Select at least two objects to blend.	Selecione pelo menos dois objetos para mesclar.
-@msg	select at most 2000 circles to bridge	selecione no máximo 2000 círculos para unir
+@msg	select at most 2000 circles to bridge	selecione no máximo 2000 círculos para unir com ponte
 @msg	select at most {MAX_SHAPES} objects to nest	selecione no máximo {MAX_SHAPES} objetos para encaixar
 	Select Bound Object	Selecionar objeto vinculado
 	Select by Artboards	Selecionar por pranchetas
@@ -4609,7 +4609,7 @@ swatch	Sand	Areia
 @msg	select one generated art object	selecione um único objeto de arte gerada
 @msg	select one image or an unexpanded Image Trace object	selecione uma única imagem ou um objeto de traçado de imagem não expandido
 @msg	select one image or pass id	selecione uma imagem ou passe id
-@msg	select one Intertwine group	selecione um grupo de Entrelaçar
+@msg	select one Intertwine group	selecione um único grupo entrelaçado
 @msg	select one layer, group or object to rename	selecione uma camada, um grupo ou um objeto para renomear
 @msg	select one object	selecione um objeto
 @msg	select one path, or give its `id`	selecione um caminho ou informe seu `id`
@@ -4651,7 +4651,7 @@ swatch	Sand	Areia
 	Select text to set its OpenType features.	Selecione texto para definir seus recursos OpenType.
 	Select the art (and, on top of it, the mask object)	Selecione a arte (e, por cima dela, o objeto da máscara)
 @msg	select the art and, on top of it, the mask object	selecione a arte e, sobre ela, o objeto de máscara
-@msg	select the art for the design	selecione a arte para o projeto
+@msg	select the art for the design	selecione a arte para o design
 @msg	select the art for the pattern tile	selecione a arte para o ladrilho do padrão
 @msg	select the art to add first	selecione primeiro a arte a adicionar
 @msg	select the art to collect (or give its ids)	selecione a arte a coletar (ou informe os ids dela)
@@ -4675,7 +4675,7 @@ swatch	Sand	Areia
 	Select Tool	Ferramenta Seleção
 @msg	select two closed paths	selecione dois caminhos fechados
 @msg	select two open path ends, or two open paths, to average and join	selecione duas extremidades de caminhos abertos, ou dois caminhos abertos, para calcular a média e unir
-@msg	select two or more circles to bridge	selecione dois ou mais círculos para unir
+@msg	select two or more circles to bridge	selecione dois ou mais círculos para unir com ponte
 @msg	select two or more circles to bridge: {why}	selecione dois ou mais círculos para unir com ponte: {why}
 @msg	select two or more graphic styles to merge	selecione dois ou mais estilos gráficos para mesclar
 @msg	select two or more objects to distribute	selecione dois ou mais objetos para distribuir

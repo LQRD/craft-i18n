@@ -5938,55 +5938,194 @@ swatch	Yellow Green	Verde-amarelado
 @msg	{key} must be a finite coordinate	{key} deve ser uma coordenada finita
 @msg	{key} must be an array of non-negative integer object ids	{key} deve ser uma matriz de IDs de objeto inteiros não negativos
 @msg	{key} must be Unix seconds (an integer) or null	{key} deve ser segundos Unix (um número inteiro) ou nulo
+@msg	{kind} files have no transparency, and the file would have {what}: flatten it first (object.flattenTransparency)	os arquivos {kind} não têm transparência, e o arquivo teria {what}: achate-a primeiro (object.flattenTransparency)
 	{kind} Gradient	Gradiente de {kind}
+@msg	{kind} images can't be opened (see document.formats)	as imagens {kind} não podem ser abertas (veja document.formats)
+@msg	{kind} options: {e}	opções de {kind}: {e}
+@msg	{kind} scale must be a positive number up to {_1}, not {scale}	a escala de {kind} deve ser um número positivo até {_1}, não {scale}
 	{kind} Style Options…	Opções de estilo de {kind}…
 	{kind}, {model}	{kind}, {model}
+@msg	{k} `{v}` is not one of the choices	{k} `{v}` não é uma das opções
+@msg	{k} has control characters	{k} tem caracteres de controle
+@msg	{k} has control characters or line breaks	{k} tem caracteres de controle ou quebras de linha
+@msg	{k} is too long (at most {MAX_TEXT} characters)	{k} é longo demais (no máximo {MAX_TEXT} caracteres)
+@msg	{k} must be > 0	{k} deve ser > 0
+@msg	{k} must be a number (pt) or a length such as "210 mm"	{k} deve ser um número (pt) ou um comprimento como "210 mm"
+@msg	{k} must be a number from {min} to {max}	{k} deve ser um número de {min} a {max}
+@msg	{k} must be a number or "auto"	{k} deve ser um número ou "auto"
+@msg	{k} must be a string	{k} deve ser uma string
+@msg	{k} must be text	{k} deve ser texto
+@msg	{k} must be true or false	{k} deve ser true ou false
+@msg	{k} must be {{size?, position?}}	{k} deve ser {{size?, position?}}
+@msg	{k}: a custom arrowhead's path needs an area to fill and at most {most} anchors and {most} subpaths, each anchor within {far} head units of its tip	{k}: o caminho de uma ponta de seta personalizada precisa de uma área para preencher e de no máximo {most} pontos de ancoragem e {most} subcaminhos, com cada ponto de ancoragem a até {far} unidades de ponta da extremidade dela
+@msg	{k}: bad custom arrowhead path: {e}	{k}: caminho de ponta de seta personalizada inválido: {e}
+@msg	{k}: bad custom arrowhead: {e}	{k}: ponta de seta personalizada inválida: {e}
+@msg	{k}: baseline must be {_1} to {_2}%	{k}: baseline deve estar entre {_1} e {_2}%
+@msg	{k}: can't read `{s}` as a length	{k}: não é possível ler `{s}` como um comprimento
+@msg	{k}: custom must be a name	{k}: custom deve ser um nome
+@msg	{k}: give a font	{k}: informe uma fonte
+@msg	{k}: only kana can be scaled at the center	{k}: só kana pode ser escalado a partir do centro
+@msg	{k}: only kana, roman and numerals can be scaled	{k}: só kana, roman e numerals podem ser escalados
+@msg	{k}: scale must be {_1} to {_2}%	{k}: a escala deve estar entre {_1} e {_2}%
+@msg	{k}: size must be {_1} to {_2}%	{k}: size deve estar entre {_1} e {_2}%
 @msg	{label} can't build a solid from an image: trace it first with Object › Image Trace › Make.	{label} não pode criar um sólido a partir de uma imagem: trace-a antes com Objeto › Traçado de imagem › Criar.
+@msg	{label} can't build a solid from the instance of symbol "{symbol}": the symbol's art isn't available	{label} não pode construir um sólido a partir da instância do símbolo “{symbol}”: a arte do símbolo não está disponível
 @msg	{label} currently requires a path or compound path. Convert type, images and groups to paths first.	{label} exige, por enquanto, um caminho ou caminho composto. Converta antes texto, imagens e grupos em caminhos.
+@msg	{label} currently requires a path, compound path, type, group, blend or symbol instance. Expand other objects first.	{label} exige, por enquanto, um caminho, caminho composto, texto, grupo, mesclagem ou instância de símbolo. Expanda antes os outros objetos.
+@msg	{label} draws no faces for this object	{label} não desenha nenhuma face para este objeto
+@msg	{label} draws the source art for this object instead of its 3D surface	{label} desenha a arte original deste objeto em vez da sua superfície 3D
+@msg	{label} failed: {e}	{label} falhou: {e}
+@msg	{label} files hold real numbers up to {max}, and the page of artboard {n}, {side} pt long, needs larger ones: choose PDF 1.6 or later without a PDF/X standard, or a smaller artboard	os arquivos {label} aceitam números reais de até {max}, e a página da prancheta {n}, com {side} pt, precisa de números maiores: escolha PDF 1.6 ou posterior sem padrão PDF/X, ou uma prancheta menor
 @msg	{label} keeps 1 of the document's {n} artboards: the file reopens with one. Turn on Preserve Editing Capabilities to keep them all.	{label} mantém 1 das {n} pranchetas do documento: o arquivo reabre com uma. Ative Preservar capacidades de edição para manter todas.
+@msg	{label} must be a number	{label} deve ser um número
+@msg	{label} must be a number at most {max}	{label} deve ser um número de no máximo {max}
+@msg	{label} must be a number from -1296 to 1296	{label} deve ser um número de -1296 a 1296
+@msg	{label} must be a number from 1 to 10000	{label} deve ser um número de 1 a 10000
+@msg	{label} must be a number from {min} to {max}	{label} deve ser um número de {min} a {max}
+@msg	{label} must be a number of at least 0.1	{label} deve ser um número de pelo menos 0,1
+@msg	{label} must be a whole number from {min} to {max}	{label} deve ser um número inteiro de {min} a {max}
+@msg	{label} must be at most {max} characters	{label} deve ter no máximo {max} caracteres
+@msg	{label} must be one character	{label} deve ser um único caractere
+@msg	{label} on a group needs paths, compound paths, type, groups, clipping groups, blends and symbol instances: release or expand its {what} first.	{label} em um grupo exige caminhos, caminhos compostos, texto, grupos, grupos de recorte, mesclagens e instâncias de símbolo: primeiro libere ou expanda estes itens: {what}.
+@msg	{label} on a group takes at most {MAX_MEMBERS} objects	{label} em um grupo aceita no máximo {MAX_MEMBERS} objetos
 @msg	{label} produced an empty result	{label} produziu um resultado vazio
+@msg	{LABEL} produced an empty result	{LABEL} produziu um resultado vazio
 @msg	{label} produced an empty result: a line or other open path encloses no area; to include it, apply Object › Path › Outline Stroke to it first	{label} produziu um resultado vazio: uma linha ou outro caminho aberto não envolve nenhuma área; para incluí-lo, aplique primeiro Objeto › Caminho › Contornar traçado a ele
+@msg	{label} requires a group holding a shape with at least two anchors	{label} exige um grupo com uma forma com pelo menos dois pontos de ancoragem
 @msg	{label} requires a shape with at least two anchors	{label} exige uma forma com pelo menos dois pontos de ancoragem
 @msg	{label}: lost track of a shape's style	{label}: perdeu o estilo de uma forma
 @msg	{label}: select paths	{label}: selecione caminhos
 @msg	{label}: select paths, compound paths, groups or text	{label}: selecione caminhos, caminhos compostos, grupos ou texto
+@msg	{label}: the clipping masks hide the selected art	{label}: as máscaras de recorte ocultam a arte selecionada
+@msg	{label}: {e} to cut with the open paths; select fewer paths	{label}: {e} para cortar com os caminhos abertos; selecione menos caminhos
 @msg	{label}…	{label}…
+	{language} spelling and hyphenation need a Language pack.	A ortografia e a hifenização de {language} precisam de um pacote de idioma.
+@msg	{len} bytes is over the {MAX_CATALOG_BYTES}-byte limit	{len} bytes excede o limite de {MAX_CATALOG_BYTES} bytes
+@msg	{MAX_WAITING} script palette events already wait; this one was not kept	já há {MAX_WAITING} eventos de paletas de script aguardando; este não foi mantido
+@msg	{message} (no window to ask in)	{message} (não há janela em que perguntar)
+@msg	{method} needs a File	{method} precisa de um File
+@msg	{METRICS} is not available now	{METRICS} não está disponível agora
+@msg	{mode_key} is one of {ERASER_MODES}, not `{id}`	{mode_key} é um de {ERASER_MODES}, não `{id}`
+@msg	{mode_key} is one of {ERASER_MODES}, not {other}	{mode_key} é um de {ERASER_MODES}, não {other}
+	{name} (document)	{name} (documento)
 	{name} (spot)	{name} (spot)
+@msg	{name} already has that name	{name} já tem esse nome
+@msg	{name} is a default SVG filter, and the document holds no copy of it to delete	{name} é um filtro SVG padrão, e o documento não tem nenhuma cópia dele para excluir
+@msg	{name} is built in and can't be deleted	{name} é integrado e não pode ser excluído
+@msg	{name} is built in and can't be renamed	{name} é nativo e não pode ser renomeado
+@msg	{name} is built in and cannot change	{name} é nativo e não pode ser alterado
+@msg	{name} is not a CMYK profile	{name} não é um perfil CMYK
+@msg	{name} is not a function	{name} não é uma função
+@msg	{name} is not an RGB profile	{name} não é um perfil RGB
+@msg	{name} Iterator.prototype.next was called on a value that is not a {name} Iterator	{name} Iterator.prototype.next foi chamado em um valor que não é um {name} Iterator
+@msg	{name} must be a finite number	{name} deve ser um número finito
+@msg	{name} must be a number	{name} deve ser um número
+@msg	{name} must be a TextFrame or null	{name} deve ser um TextFrame ou null
+@msg	{name} must be called with new	{name} deve ser chamado com new
+@msg	{name} must be from -1296 to 1296 points	{name} deve ser de -1296 a 1296 pontos
+@msg	{name} must be from 1 to 10000 percent	{name} deve ser de 1 a 10000 por cento
+@msg	{name} must be {range} (got {v})	{name} deve ser {range} (recebido {v})
+@msg	{name}.prototype.{method} was called on a value that is not a {name}	{name}.prototype.{method} foi chamado em um valor que não é um {name}
+@msg	{name}: `answers` has no answer left for this dialog	{name}: `answers` não tem mais respostas para esta caixa de diálogo
+@msg	{name}: a dialog cannot open inside a callback of a built-in function, a getter, a conversion or a file $.evalFile runs; call it from the script's own code	{name}: uma caixa de diálogo não pode abrir dentro de um callback de uma função interna, um getter, uma conversão ou um arquivo que $.evalFile executa; chame-a a partir do próprio código do script
 @msg	{name}: CRC mismatch	{name}: CRC não confere
+@msg	{name}: CRC or size mismatch	{name}: CRC ou tamanho não confere
+@msg	{name}: give a message	{name}: informe uma mensagem
+@msg	{name}: give the text the field starts with	{name}: informe o texto com que o campo começa
+@msg	{name}: larger than {MAX_FILE} bytes	{name}: maior que {MAX_FILE} bytes
 @msg	{name}: no local header	{name}: sem cabeçalho local
 @msg	{name}: no such recovery entry	{name}: entrada de recuperação inexistente
+@msg	{name}: only area type and type on a path can be threaded	{name}: somente texto de área e texto em caminho podem ser encadeados
+@msg	{name}: only this Affinity file's embedded preview could be read; use File › Open to see it with its warning, or export SVG or PDF from Affinity before placing	{name}: só foi possível ler a prévia incorporada deste arquivo do Affinity; use Arquivo › Abrir para vê-la com o aviso, ou exporte SVG ou PDF pelo Affinity antes de colocar
+@msg	{name}: the constructor property is not an object	{name}: a propriedade constructor não é um objeto
+@msg	{name}: the message is longer than 16 KiB	{name}: a mensagem tem mais de 16 KiB
+@msg	{name}: the next answer in `answers` is for {_1}, not {_2}	{name}: a próxima resposta em `answers` é para {_1}, não para {_2}
+@msg	{name}: the next answer in `answers` is for {_1}, not {name}	{name}: a próxima resposta em `answers` é para {_1}, não para {name}
+@msg	{name}: the text the field starts with is longer than 16 KiB	{name}: o texto com que o campo começa tem mais de 16 KiB
+@msg	{name}: the title is longer than 256 bytes	{name}: o título tem mais de 256 bytes
+@msg	{name}: the two frames are in different documents	{name}: os dois quadros estão em documentos diferentes
+@msg	{native}; its embedded preview can't be read either ({e})	{native}; a prévia incorporada também não pode ser lida ({e})
+@msg	{none} (give ids, id or item to edit an object's)	{none} (informe ids, id ou item para editar o de um objeto)
+@msg	{noun} {_1} cannot be distorted this way: it is being edited flat in Edit Text	{noun} {_1} não pode ser distorcido desta forma: está sendo editado sem distorção em Editar texto
+@msg	{noun} {_1} cannot be distorted this way: its corners would be too close together for a perspective map	{noun} {_1} não pode ser distorcido desta forma: os cantos ficariam próximos demais para um mapa de perspectiva
+@msg	{noun} {_1} cannot be distorted this way: its corners would cross the warp's horizon	{noun} {_1} não pode ser distorcido desta forma: os cantos cruzariam o horizonte da distorção
+@msg	{noun} {_1} cannot be distorted this way: its corners would not make a convex shape	{noun} {_1} não pode ser distorcido desta forma: os cantos não formariam uma figura convexa
+@msg	{n} adjustment layers were not applied	{n} camadas de ajuste não foram aplicadas
 @plural	{n} area highlighted|{n} areas highlighted	{n} área realçada|{n} áreas realçadas
 @plural	{n} color|{n} colors	{n} cor|{n} cores
+@plural	{n} column|{n} columns	{n} coluna|{n} colunas
+@plural	{n} earlier line dropped|{n} earlier lines dropped	{n} linha anterior descartada|{n} linhas anteriores descartadas
+@plural	{n} file in {folder} {note}. Show the package folder?|{n} files in {folder} {note}. Show the package folder?	{n} arquivo em {folder} {note}. Mostrar a pasta do pacote?|{n} arquivos em {folder} {note}. Mostrar a pasta do pacote?
+@plural	{n} file in {folder}. Show the package folder?|{n} files in {folder}. Show the package folder?	{n} arquivo em {folder}. Mostrar a pasta do pacote?|{n} arquivos em {folder}. Mostrar a pasta do pacote?
+@plural	{n} file|{n} files	{n} arquivo|{n} arquivos
+@msg	{n} fill layers were not drawn (a gradient or pattern fill, a color that can't be read, or a shape that stores no pixels)	{n} camadas de preenchimento não foram desenhadas (um preenchimento de gradiente ou de padrão, uma cor que não pode ser lida ou uma forma que não guarda pixels)
 @plural	{n} fill|{n} fills	{n} preenchimento|{n} preenchimentos
+@plural	{n} folder or file couldn't be read|{n} folders or files couldn't be read	{n} pasta ou arquivo não pôde ser lido|{n} pastas ou arquivos não puderam ser lidos
+@plural	{n} folder skipped, such as another app's or the system's folder or a hidden one|{n} folders skipped, such as other apps' and the system's folders and hidden ones	{n} pasta ignorada, como as de outros aplicativos e do sistema e as ocultas|{n} pastas ignoradas, como as de outros aplicativos e do sistema e as ocultas
+@plural	{n} folder|{n} folders	{n} pasta|{n} pastas
 @msg	{n} font file(s) are now in {folder}	{n} arquivo(s) de fonte agora está(ão) em {folder}
 @msg	{n} font file(s) are now in {folder}; {failed} couldn't be added: {reason}	{n} arquivo(s) de fonte agora está(ão) em {folder}; {failed} não pôde(puderam) ser adicionado(s): {reason}
 @msg	{n} font(s) aren't available here: their text shows in another font	{n} fonte(s) não está(ão) disponível(is) aqui: o texto delas aparece em outra fonte
 @plural	{n} glyph|{n} glyphs	{n} glifo|{n} glifos
+@plural	{n} host call|{n} host calls	{n} chamada ao host|{n} chamadas ao host
+@plural	{n} instance|{n} instances	{n} instância|{n} instâncias
+@msg	{n} layers clipped to fill layers that weren't drawn were left out	{n} camadas recortadas em camadas de preenchimento não desenhadas foram omitidas
+@msg	{n} layers clipped to the layer below came in unclipped: the merge needs more memory than allowed	{n} camadas recortadas na camada abaixo entraram sem recorte: a mesclagem precisa de mais memória do que o permitido
+@msg	{n} layers in blend modes VectorCraft doesn't have came in as Normal: the merge needs more memory than allowed	{n} camadas em modos de mesclagem que o VectorCraft não tem entraram como Normal: a mesclagem precisa de mais memória do que o permitido
+@msg	{n} layers were left out (hidden layers and the layers clipped to them)	{n} camadas foram omitidas (camadas ocultas e as camadas recortadas nelas)
 @plural	{n} Layer|{n} Layers	{n} camada|{n} camadas
+@plural	{n} line cut|{n} lines cut	{n} linha cortada|{n} linhas cortadas
+@plural	{n} linked file not found|{n} linked files not found	{n} arquivo vinculado não encontrado|{n} arquivos vinculados não encontrados
+@plural	{n} linked image changed on disk. Show the new version?|{n} linked images changed on disk. Show the new versions?	{n} imagem vinculada alterada no disco. Mostrar a nova versão?|{n} imagens vinculadas alteradas no disco. Mostrar as novas versões?
+@plural	{n} linked image changed since this document was saved. Show the new version?|{n} linked images changed since this document was saved. Show the new versions?	{n} imagem vinculada alterada desde que este documento foi salvo. Mostrar a nova versão?|{n} imagens vinculadas alteradas desde que este documento foi salvo. Mostrar as novas versões?
+	{n} match	{n} correspondência
+	{n} matches	{n} correspondências
 @plural	{n} more export waiting|{n} more exports waiting	Mais {n} exportação aguardando|Mais {n} exportações aguardando
+	{n} more paths follow.	Seguem-se mais {n} caminhos.
 @plural	{n} more rule: Export writes it.|{n} more rules: Export writes every one.	{n} regra a mais: Exportar a escreve.|{n} regras a mais: Exportar escreve cada uma.
+@plural	{n} more save waiting|{n} more saves waiting	Mais {n} salvamento aguardando|Mais {n} salvamentos aguardando
 @plural	{n} object highlighted|{n} objects highlighted	{n} objeto realçado|{n} objetos realçados
 	{n} objects selected	{n} objetos selecionados
 @plural	{n} Object|{n} Objects	{n} objeto|{n} objetos
 @plural	{n} part of the file wasn't read|{n} parts of the file weren't read	{n} parte do arquivo não foi lida|{n} partes do arquivo não foram lidas
+	{n} ppi	{n} ppp
 @plural	{n} PR|{n} PRs	{n} PR|{n} PRs
+@plural	{n} result|{n} results	{n} resultado|{n} resultados
+@plural	{n} row|{n} rows	{n} linha|{n} linhas
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} atalho está atribuído mais de uma vez|{n} atalhos estão atribuídos mais de uma vez
+@msg	{n} slices lie outside the canvas or have no size and were left out	{n} fatias ficam fora da tela de pintura ou não têm tamanho e foram omitidas
+@msg	{n} slices would lie outside the canvas and were left out	{n} fatias ficariam fora da tela de pintura e foram omitidas
 @plural	{n} star|{n} stars	{n} estrela|{n} estrelas
 @plural	{n} stroke|{n} strokes	{n} traçado|{n} traçados
+@msg	{n} type layers came in as pixels: the text isn't editable	{n} camadas de texto entraram como pixels: o texto não é editável
 @plural	{n} unnamed object left out: name it, or turn on Unnamed Objects in the panel menu.|{n} unnamed objects left out: name them, or turn on Unnamed Objects in the panel menu.	{n} objeto sem nome deixado de fora: nomeie-o, ou ative Objetos sem nome no menu do painel.|{n} objetos sem nome deixados de fora: nomeie-os, ou ative Objetos sem nome no menu do painel.
+@plural	{n} use|{n} uses	{n} uso|{n} usos
 	{pages} in all, {count} per copy	{pages} no total, {count} por cópia
 	{page} of {count}	{page} de {count}
+@msg	{paragraphs} paragraphs (limit {MAX_INPUT_RUNS})	{paragraphs} parágrafos (limite {MAX_INPUT_RUNS})
 @msg	{path} can't be found: relink it first	{path} não foi encontrado: revincule-o primeiro
 @msg	{path} is not a folder	{path} não é uma pasta
+@msg	{path}: copy takes a DCS file only when its plates are inside it; relink to it where its plate files are	{path}: copy só aceita um arquivo DCS quando as placas estão dentro dele; revincule-o no local onde estão os arquivos de placa
+@msg	{path}: could not be read	{path}: não foi possível ler
+@msg	{path}: invalid pixel buffer	{path}: buffer de pixels inválido
+@msg	{path}: larger than {_1} MB	{path}: mais de {_1} MB
 @msg	{path}: no file system here (pass dataBase64 to open; omit the path to get dataBase64)	{path}: nenhum sistema de arquivos aqui (passe dataBase64 para abrir; omita o caminho para obter dataBase64)
 @msg	{path}: not a file	{path}: não é um arquivo
+@msg	{path}: not a PNG, JPEG, WebP, TIFF or BMP image	{path}: não é uma imagem PNG, JPEG, WebP, TIFF ou BMP
 @msg	{path}: {e}	{path}: {e}
 	{people} contributors · {commits} commits	{people} colaboradores · {commits} commits
 	{percent}% opacity	{percent}% de opacidade
 	{ready} of {total} ready	{ready} de {total} prontos
+@msg	{reason} ({id}, {script} line {line}, column {column})	{reason} ({id}, {script} linha {line}, coluna {column})
+	{row} swatch	Amostra de {row}
+@msg	{saving} failed: {e}	{saving} falhou: {e}
 	{secs} sec	{secs} seg
+	{setting}: {page} page	{setting}: página {page}
 	{shortcut} with the tool sizes the brush	{shortcut} com a ferramenta dimensiona o pincel
+@msg	{source} is not a gradient	{source} não é um gradiente
 @msg	{status} ({e})	{status} ({e})
+@msg	{std} files are CMYK, and the file would have colours in {_1}	os arquivos {std} são CMYK, e o arquivo teria cores em {_1}
+@msg	{std} files embed their fonts, and the file would have one that isn't	os arquivos {std} incorporam as fontes, e o arquivo teria uma que não está incorporada
 	{title} (selection)	{title} (seleção)
 @msg	{tool} isn't in a toolbar group of several tools	{tool} não está em um grupo de barra de ferramentas com várias ferramentas
 	{tool} Options	Opções de {tool}

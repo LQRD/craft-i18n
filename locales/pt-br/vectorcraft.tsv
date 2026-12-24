@@ -3722,7 +3722,7 @@ file-filter	Perspective grid presets	Predefinições de grade de perspectiva
 @msg	pickColorFrom is "artwork" or "swatches", not {v}	pickColorFrom é "artwork" ou "swatches", não {v}
 	Picked Colors	Cores escolhidas
 	Picked files	Arquivos escolhidos
-@msg	PICT pictures are at most 32,767 points on a side	imagens PICT têm no máximo 32,767 pontos de lado
+@msg	PICT pictures are at most 32,767 points on a side	imagens PICT têm no máximo 32.767 pontos de lado
 	Pie End Angle	Ângulo final da fatia
 	Pie End Angle:	Ângulo final da fatia:
 	Pie Graph	Gráfico de pizza

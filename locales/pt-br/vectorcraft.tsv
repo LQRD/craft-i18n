@@ -5610,9 +5610,9 @@ diagnostics	ui	interface
 @msg	unknown grid colours `{name}` (one of {_1})	cores de grade desconhecidas `{name}` (uma de {_1})
 @msg	unknown gridType `{t}`	gridType desconhecido `{t}`
 @msg	unknown highlight `{h}`	destaque desconhecido `{h}`
-@msg	unknown highlight `{v}`	highlight desconhecido `{v}`
+@msg	unknown highlight `{v}`	destaque desconhecido `{v}`
 @msg	unknown intent `{intent}`	intenção desconhecida `{intent}`
-@msg	unknown intent `{i}`	intent desconhecido `{i}`
+@msg	unknown intent `{i}`	intenção desconhecida `{i}`
 @msg	unknown issue kind {id}	tipo de problema desconhecido {id}
 @msg	unknown issue kind {v}	tipo de problema desconhecido {v}
 @msg	unknown key '{k}'	chave desconhecida '{k}'
@@ -5640,7 +5640,7 @@ diagnostics	ui	interface
 @msg	unknown option `{path}.{k}`	opção desconhecida `{path}.{k}`
 @msg	unknown order `{o}`: toggle, front, forward, backward or back	order desconhecido `{o}`: toggle, front, forward, backward ou back
 @msg	unknown overprints `{o}` (preserve, simulate or discard)	sobreimpressões desconhecidas `{o}` (preserve, simulate ou discard)
-@msg	unknown overprints `{v}` (preserve, simulate or discard)	overprints desconhecido `{v}` (preserve, simulate ou discard)
+@msg	unknown overprints `{v}` (preserve, simulate or discard)	sobreimpressões desconhecidas `{v}` (preserve, simulate ou discard)
 @msg	unknown panel	painel desconhecido
 @msg	unknown panel `{panel}`	painel desconhecido `{panel}`
 @msg	unknown panel `{raw}`	painel desconhecido `{raw}`

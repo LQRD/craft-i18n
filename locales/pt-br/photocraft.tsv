@@ -3061,7 +3061,7 @@ smartSvg	Save to the opened SVG file. Each saved change becomes one undo step in
 	Scale Effects…	Dimensionar efeitos…
 	Scale Factor	Fator de escala
 	Scale Horizontally	Dimensionar horizontalmente
-	Scale Layer Effects	Redimensionar efeitos de camada
+	Scale Layer Effects	Dimensionar efeitos de camada
 	Scale or rotate the moved area, then press {key}	Dimensione ou gire a área movida e pressione {key}
 	Scale to Fit Media	Dimensionar para ajustar à mídia
 	Scale Units	Unidades de escala
@@ -3557,7 +3557,7 @@ smartSvg	SVG editor opened. Save the SVG to update this Smart Object.	Editor de 
 	Target Channel 8	Canal de destino 8
 	Target Channel 9	Canal de destino 9
 	Target Composite Channel	Canal de destino composto
-	Target Layer Mask	Máscara da camada de destino
+	Target Layer Mask	Definir máscara de camada como destino
 	Target Mode	Modo de destino
 	Target Path	Demarcador de destino
 	Target X	Alvo X
@@ -3610,7 +3610,7 @@ cameraRaw	Texture	Textura
 	The fill for this layer must be rasterized before proceeding. It will no longer be editable as a fill. Rasterize the fill?	Esta camada de preenchimento precisa ser rasterizada antes de continuar. O conteúdo do preenchimento não poderá mais ser editado. Rasterizar a camada?
 	The frame is locked	A moldura está bloqueada
 	The frame is unavailable	A moldura não está disponível
-	The GPU compositor is still being prepared	O compositor por GPU ainda está sendo preparado
+	The GPU compositor is still being prepared	O compositor de GPU ainda está sendo preparado
 	The GPU compositor wasn't used: {reason}	O compositor de GPU não foi usado: {reason}
 @plural	The gradient group “{group}” already exists ({n} gradient).|The gradient group “{group}” already exists ({n} gradients).	O grupo de degradês “{group}” já existe ({n} degradê).|O grupo de degradês “{group}” já existe ({n} degradês).
 	The gradient the Gradient tool paints with	O degradê com que a ferramenta Degradê pinta

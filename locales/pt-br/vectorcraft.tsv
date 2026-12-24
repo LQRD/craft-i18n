@@ -3252,7 +3252,7 @@ swatch	Magenta	Magenta
 @msg	no options	sem opções
 @msg	no Package dialog open	nenhuma caixa de diálogo Empacotar aberta
 @msg	no pages	sem páginas
-	No panel plug-ins installed	Nenhum painel plug-in instalado
+	No panel plug-ins installed	Nenhum plug-in de painel instalado
 @msg	no panels are docked on the {_1} side	nenhum painel está encaixado no lado {_1}
 @msg	No paragraph breaks to remove	Nenhuma quebra de parágrafo a remover
 @msg	no params	nenhum parâmetro

@@ -5762,7 +5762,7 @@ diagnostics	ui	interface
 	VectorCraft stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	O VectorCraft salva esta escolha, mas Copiar e Recortar ainda não usam um formato de área de transferência vetorial legada.
 	VectorCraft Swatches (.vcswatches)	Amostras do VectorCraft (.vcswatches)
 file-filter	VectorCraft Template	Modelo do VectorCraft
-	VectorCraft Title Bar on Every Desktop	Barra de título do VectorCraft em todas as áreas de trabalho
+	VectorCraft Title Bar on Every Desktop	Barra de título do VectorCraft em todos os ambientes de desktop
 	VectorCraft Uncoated CMYK (FOGRA52)	CMYK não revestido do VectorCraft (FOGRA52)
 	VectorCraft Updates	Atualizações do VectorCraft
 	VectorCraft Workspace	Espaço de trabalho do VectorCraft
@@ -5846,8 +5846,8 @@ variable-kind	Visibility	Visibilidade
 	Waiting for the cutter to find the registration marks…	Aguardando a plotter de recorte encontrar as marcas de registro…
 swatch	Walnut	Nogueira
 	Warichu Settings	Configurações de Warichu
-	Warichu Settings can only change the document where it was opened.	Configurações de Warichu só pode alterar o documento em que foi aberta.
-	Warichu Settings opens with Preview on, so the text shows each change as you make it. When the dialog closes, its Preview box is saved to this setting.	Configurações de Warichu abre com Visualizar ativado, para que o texto mostre cada alteração enquanto você a faz. Quando a caixa de diálogo é fechada, o estado da caixa Visualizar é salvo nesta configuração.
+	Warichu Settings can only change the document where it was opened.	A caixa de diálogo Configurações de Warichu só pode alterar o documento em que foi aberta.
+	Warichu Settings opens with Preview on, so the text shows each change as you make it. When the dialog closes, its Preview box is saved to this setting.	A caixa de diálogo Configurações de Warichu abre com Visualização ativada, para que o texto mostre cada alteração enquanto você a faz. Quando ela é fechada, o estado da caixa Visualização é salvo nesta configuração.
 	Warichu Settings…	Configurações de Warichu…
 	Warm	Quentes
 	Warm Gray	Cinza quente
@@ -5902,7 +5902,7 @@ liquify-tool	Warp	Distorcer
 	When you move anchor points, each curve with one moved end keeps its shape relative to its ends.	Ao mover pontos de ancoragem, cada curva com uma extremidade movida mantém sua forma em relação às extremidades.
 	When {app} is closed	Quando o {app} está fechado
 	Where a stroke is wider than a curve is tight, the inside of the stroke stops at the center of the curve, on the canvas, in Outline Stroke and in PDF, EPS and SVG exports.	Onde um traçado é mais largo que o raio de uma curva fechada, o lado interno do traçado para no centro da curva, na tela, em Contornar traçado e nas exportações PDF, EPS e SVG.
-	Whether the Selection tool's box selects objects it touches or only those fully inside; Drag Direction selects those inside on a drag to the right. E reverses it mid-drag.	Se a caixa da ferramenta Seleção seleciona os objetos que toca ou só os totalmente dentro; Direção do arrasto seleciona os de dentro ao arrastar para a direita. E inverte a regra durante o arrasto.
+	Whether the Selection tool's box selects objects it touches or only those fully inside; Drag Direction selects those inside on a drag to the right. E reverses it mid-drag.	Se a caixa da ferramenta Seleção seleciona os objetos que toca ou só os totalmente dentro; Direção do arrasto seleciona os de dentro ao arrastar para a direita. A tecla E inverte a regra durante o arrasto.
 	Which way the interface is laid out: Language follows the interface language, right to left for Arabic, Hebrew and Persian; Left to Right and Right to Left keep one direction for every language.	Para que lado a interface é disposta: Idioma segue o idioma da interface, da direita para a esquerda em árabe, hebraico e persa; Da esquerda para a direita e Da direita para a esquerda mantêm uma única direção em todos os idiomas.
 	While Let AI agents use this window and Allow Agent Control are on, AI apps on this computer can use this window through vectorcraft-cli mcp. Agents open and save files only in their agent folders, by default Documents/ArtCraft/Agents/VectorCraft.	Enquanto Permitir que agentes de IA usem esta janela e Permitir controle por agentes estiverem ativados, apps de IA neste computador podem usar esta janela por meio de vectorcraft-cli mcp. Os agentes abrem e salvam arquivos somente nas pastas de agentes, por padrão Documents/ArtCraft/Agents/VectorCraft.
 	While you drag a bracket of type on a circle or an ellipse, shows a tick every 5 degrees around it and snaps the bracket to a nearby tick.	Enquanto você arrasta um colchete de texto em um círculo ou uma elipse, mostra uma marcação a cada 5 graus ao redor e ajusta o colchete a uma marcação próxima.
@@ -5941,7 +5941,7 @@ swatch	White, Black	Branco, preto
 @msg	with New Art Has Basic Appearance off, new art takes the selected object's appearance: deselect it or turn the option on	com Nova arte com aparência básica desativado, a arte nova recebe a aparência do objeto selecionado: desfaça a seleção dele ou ative a opção
 @msg	with no hem and no grommets there is nothing to mark	sem bainha e sem ilhoses não há nada para marcar
 	With one symbol instance selected, the Transform panel uses the symbol's registration point as its reference point.	Com uma instância de símbolo selecionada, o painel Transformar usa o ponto de registro do símbolo como ponto de referência.
-	With one whole object selected and no key, they use the artboard.	Com um só objeto inteiro selecionado e sem chave, usam a prancheta.
+	With one whole object selected and no key, they use the artboard.	Com um só objeto inteiro selecionado e sem objeto-chave, usam a prancheta.
 	With something selected, holding Alt/Option over another object or an artboard shows the distances between it and the selection.	Com algo selecionado, manter Alt/Option pressionado sobre outro objeto ou uma prancheta mostra as distâncias entre ele e a seleção.
 	With the Direct Selection tool, the anchor under the pointer is highlighted.	Com a ferramenta Seleção direta, o ponto de ancoragem sob o ponteiro é realçado.
 	With the Selection tool, Cmd/Ctrl-click selects the object under the selected one at the pointer; each further click goes one object deeper.	Com a ferramenta Seleção, Cmd/Ctrl+clique seleciona o objeto abaixo do selecionado no ponteiro; cada clique seguinte desce mais um objeto.

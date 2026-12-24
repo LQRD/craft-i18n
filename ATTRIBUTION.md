@@ -861,7 +861,7 @@ Eight source-backed draft rows from [DesignCraft #3006](https://github.com/story
 139 rows of `locales/pt-br/vectorcraft.tsv`, from `variable '{name}' can't be saved in a va…` to `{_1} can't
 build solids from this art: i…`; the English was checked against `vectorcraft@a12ab85c`. 83 carry over the
 wording of the `pt-br` catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
-(`vectorcraft@776c04d7`) by VectorCraft contributors. The other 56 were translated with Claude Code for Lucas
+(`vectorcraft@776c04d7`) by VectorCraft contributors, AI assistance not stated. The other 56 were translated with Claude Code for Lucas
 Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
 review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 

@@ -6088,7 +6088,7 @@ swatch	Yellow Green	Verde-amarelado
 	{n} objects selected	{n} objetos selecionados
 @plural	{n} Object|{n} Objects	{n} objeto|{n} objetos
 @plural	{n} part of the file wasn't read|{n} parts of the file weren't read	{n} parte do arquivo não foi lida|{n} partes do arquivo não foram lidas
-	{n} ppi	{n} ppp
+	{n} ppi	{n} ppi
 @plural	{n} PR|{n} PRs	{n} PR|{n} PRs
 @plural	{n} result|{n} results	{n} resultado|{n} resultados
 @plural	{n} row|{n} rows	{n} linha|{n} linhas

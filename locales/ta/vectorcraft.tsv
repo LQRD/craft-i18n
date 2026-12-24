@@ -58,7 +58,7 @@
 	 to remove pins	 முள்களை அகற்ற
 	 to remove points	 புள்ளிகளை அகற்ற
 	 to sample a color	 ஒரு நிறத்தை மாதிரி எடுக்க
-	 to scale in perspective	 முன்னோக்கில் அளவிட
+	 to scale in perspective	 முன்னோக்கில் அளவு மாற்ற
 	 to search every command	 எந்தக் கட்டளையையும் தேட
 	 to select an artboard  |  	 ஒரு கலைப்பலகையைத் தேர்ந்தெடுக்க  |  
 	 to select more pins  |  	 மேலும் முள்களைத் தேர்ந்தெடுக்க  |  
@@ -157,7 +157,7 @@
 @msg	`{k}` must be [x, y]	`{k}` [x, y] ஆக இருக்க வேண்டும்
 @msg	`{name}` has no options	`{name}`-க்கு விருப்பங்கள் இல்லை
 @msg	`{name}` is a built-in workspace; choose another name	`{name}` ஓர் உள்ளமைந்த பணியிடம்; வேறு பெயரைத் தேர்ந்தெடுக்கவும்
-@msg	`{name}` is a process colour: tints apply to global and spot colours	`{name}` ஒரு செயல்முறை நிறம்: நிழல்கள் பொது மற்றும் புள்ளி நிறங்களுக்குப் பொருந்தும்
+@msg	`{name}` is a process colour: tints apply to global and spot colours	`{name}` ஒரு செயல்முறை நிறம்: வெளிர் சாயல்கள் பொது மற்றும் புள்ளி நிறங்களுக்குப் பொருந்தும்
 @msg	`{name}` is no recovery entry name	`{name}` ஒரு மீட்பு உள்ளீட்டின் பெயர் அல்ல
 @msg	`{name}` isn't a colour swatch	`{name}` ஒரு வண்ண மாதிரி அல்ல
 @msg	`{path}` must be a bool or an object of bools	`{path}` ஒரு bool ஆக அல்லது bool-களின் பொருளாக இருக்க வேண்டும்
@@ -988,7 +988,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Discard White Overprint in Output	வெளியீட்டில் வெள்ளை மேல்அச்சை நிராகரி
 @msg	Discarded {_1} recovered document(s)	{_1} மீட்கப்பட்ட ஆவணம்(கள்) நிராகரிக்கப்பட்டன
 	Discarded {} recovered document(s)	{} மீட்கப்பட்ட ஆவணம்(கள்) நிராகரிக்கப்பட்டன
-	Discretionary Hyphen	விருப்பத் தேர்வு சுருக்கக்குறி
+	Discretionary Hyphen	விருப்பத் தேர்வு இணைப்புக்குறி
 	Display All Blacks Accurately	அனைத்துக் கருப்பையும் துல்லியமாகக் காட்டு
 	Display All Blacks as Rich Black	அனைத்துக் கருப்பையும் ரிச் பிளாக்காகக் காட்டு
 	Display Bitmaps as Anti-aliased Images in Pixel Preview	பிக்சல் முன்காட்சியில் பிட்மேப்களை மென்மையாக்கப்பட்ட படங்களாகக் காட்டு
@@ -1012,7 +1012,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Divide Slices…	துண்டுகளைப் பிரி…
 	Divide Vertically Into	செங்குத்தாக இவ்வளவாகப் பிரி
 	Do Not Move	நகர்த்த வேண்டாம்
-	Do Not Scale	அளவிட வேண்டாம்
+	Do Not Scale	அளவு மாற்ற வேண்டாம்
 	Do you want to save the changes you made to “{name}”?	“{name}” இல் நீங்கள் செய்த மாற்றங்களைச் சேமிக்க விரும்புகிறீர்களா?
 @msg	docking action contains an unknown panel or an excessive split path	பொருத்தும் செயலில் அறியப்படாத பலகம் அல்லது அதிக அளவிலான பிரிப்புப் பாதை உள்ளது
 	Document Color Mode	ஆவண நிறப் பயன்முறை
@@ -1595,12 +1595,12 @@ file-filter	Flattener presets	தட்டையாக்கி முன்ன�
 	Horizontal:	கிடைமட்டம்:
 	How colours outside the press's gamut are separated.	அச்சகத்தின் வரம்புக்கு வெளியே உள்ள நிறங்கள் எவ்வாறு பிரிக்கப்படுகின்றன.
 	HTML and Images	HTML மற்றும் படங்கள்
-	Hyphen Limit:	சுருக்கக்குறி வரம்பு:
-	Hyphenate	சுருக்கக்குறி இடு
-	Hyphenate Capitalized Words	பெரிய எழுத்துச் சொற்களுக்கு சுருக்கக்குறி இடு
-	Hyphenation Zone:	சுருக்கக்குறி மண்டலம்:
-	Hyphenation…	சுருக்கக்குறி…
-	hyphens	சுருக்கக்குறிகள்
+	Hyphen Limit:	இணைப்புக்குறி வரம்பு:
+	Hyphenate	சொற்பிரிப்பு செய்
+	Hyphenate Capitalized Words	பெரிய எழுத்துச் சொற்களையும் சொற்பிரிப்பு செய்
+	Hyphenation Zone:	சொற்பிரிப்பு மண்டலம்:
+	Hyphenation…	சொற்பிரிப்பு…
+	hyphens	இணைப்புக்குறிகள்
 	ICC Profile	ICC சுயவிவரம்
 	ICF Bottom/Left	ICF கீழ்/இடது
 	ICF Top/Right	ICF மேல்/வலது
@@ -1658,7 +1658,7 @@ file-filter	Flattener presets	தட்டையாக்கி முன்ன�
 	Include Metadata	மெட்டாடேட்டாவைச் சேர்
 	Include non-printing layers	அச்சிடாத அடுக்குகளைச் சேர்
 	Include SVG Code	SVG குறியீட்டைச் சேர்
-	Include Swatches for Tints	நிழல்களுக்கான வண்ண மாதிரிகளைச் சேர்
+	Include Swatches for Tints	வெளிர் சாயல்களுக்கான வண்ண மாதிரிகளைச் சேர்
 	Include tagged source profiles	குறியிடப்பட்ட மூல சுயவிவரங்களைச் சேர்
 	Includes	உள்ளடக்கியவை
 	Includes itself	தன்னையே உள்ளடக்குகிறது
@@ -1906,8 +1906,8 @@ lighting	Light	ஒளி
 	Load Profile…	சுயவிவரத்தை ஏற்று…
 	Load SVG into Clipboard	SVG ஐ கிளிப்போர்டுக்கு ஏற்று
 	Load Text into Clipboard	உரையை கிளிப்போர்டுக்கு ஏற்று
-	Load Texture…	அமைப்பை ஏற்று…
-	Loaded Texture	ஏற்றப்பட்ட அமைப்பு
+	Load Texture…	இழையமைப்பை ஏற்று…
+	Loaded Texture	ஏற்றப்பட்ட இழையமைப்பு
 @msg	Loading VectorCraft…	VectorCraft ஏற்றப்படுகிறது…
 	Loads native code	சொந்தக் குறியீட்டை ஏற்றுகிறது
 	Local Libraries	உள்ளூர் நூலகங்கள்
@@ -1939,12 +1939,12 @@ lighting	Light	ஒளி
 	Make Clipping Mask	வெட்டி எடுத்தல் முகமூடியை உருவாக்கு
 	Make Compound Path	கூட்டுப் பாதையை உருவாக்கு
 	Make Compound Shape	கூட்டு வடிவத்தை உருவாக்கு
-	Make Dynamic	இயக்கவியல் ஆக்கு
+	Make Dynamic	மாறக்கூடியதாக்கு
 	Make Envelope	உறையை உருவாக்கு
-	Make Graph Dynamic	வரைபடத்தை இயக்கவியல் ஆக்கு
+	Make Graph Dynamic	வரைபடத்தை மாறக்கூடியதாக்கு
 	Make Guides	வழிகாட்டிகளை உருவாக்கு
 @msg	Make Guides: select paths	வழிகாட்டிகளை உருவாக்கு: பாதைகளைத் தேர்ந்தெடுக்கவும்
-	Make Image Dynamic	படத்தை இயக்கவியல் ஆக்கு
+	Make Image Dynamic	படத்தை மாறக்கூடியதாக்கு
 	Make Intertwine	பின்னிப்பிணைப்பை உருவாக்கு
 	Make Live Paint	நேரடி வண்ணத்தை உருவாக்கு
 	Make Mask	முகமூடியை உருவாக்கு
@@ -1953,10 +1953,10 @@ lighting	Light	ஒளி
 	Make Pixel Perfect	பிக்சல் துல்லியமாக்கு
 	Make Sides Equal	பக்கங்களை சமமாக்கு
 	Make Slice	துண்டை உருவாக்கு
-	Make Text Dynamic	உரையை இயக்கவியல் ஆக்கு
+	Make Text Dynamic	உரையை மாறக்கூடியதாக்கு
 	Make Text Wrap	உரை சுற்றலை உருவாக்கு
 	Make the bleed values differ	வெட்டு விளிம்பு மதிப்புகளை வேறுபடுத்து
-	Make Visibility Dynamic	தெரிவுநிலையை இயக்கவியல் ஆக்கு
+	Make Visibility Dynamic	தெரிவுநிலையை மாறக்கூடியதாக்கு
 	Make Visible	தெரியச் செய்
 	Make with Mesh…	வலையுடன் உருவாக்கு…
 	Make with Top Object	மேல் பொருளுடன் உருவாக்கு
@@ -2286,7 +2286,7 @@ lighting	Light	ஒளி
 	no variable to rename	பெயர் மாற்ற மாறி இல்லை
 @msg	node {_1} is not text	முனை {_1} உரை அல்ல
 @msg	Non-finite dimension	வரம்பற்ற அளவீடு
-	Nonbreaking Hyphen	முறிக்காத சுருக்கக்குறி
+	Nonbreaking Hyphen	முறிக்காத இணைப்புக்குறி
 	None (/)	எதுவுமில்லை (/)
 	None (Color Preview)	எதுவுமில்லை (நிற முன்காட்சி)
 	None (keep transparency)	எதுவுமில்லை (வெளிப்படைத்தன்மையை வைத்திரு)
@@ -2670,7 +2670,7 @@ file-filter	PDF-compatible .ai	PDF-இணக்கமான .ai
 	Preserve Spot Colors	புள்ளி நிறங்களைப் பாதுகாக்கவும்
 	Preserve Text Appearance	உரைத் தோற்றத்தைப் பாதுகாக்கவும்
 	Preserve Text Editability	உரைத் திருத்தும் தன்மையைப் பாதுகாக்கவும்
-	Preserve Tints	நிழல்களைப் பாதுகாக்கவும்
+	Preserve Tints	வெளிர் சாயல்களைப் பாதுகாக்கவும்
 	Preserve:	பாதுகாக்க:
 	PRESET DETAILS	முன்னமைவு விவரங்கள்
 	Preset Name	முன்னமைவு பெயர்
@@ -3138,23 +3138,23 @@ diagnostics	render	காட்சியாக்கு
 	Saving recovery data for {}	{} க்கான மீட்புத் தரவு சேமிக்கப்படுகிறது
 @msg	Saving {_1}	{_1} சேமிக்கப்படுகிறது
 	Saving {}	{} சேமிக்கப்படுகிறது
-	Scale Artwork with Artboard	கலைப்பலகையுடன் ஓவியத்தை அளவிடு
-	Scale Corners	மூலைகளை அளவிடு
-	Scale Cursor Proportional to UI	இடைமுகத்திற்கு ஏற்ப சுட்டியை அளவிடு
-	Scale Design	வடிவமைப்பை அளவிடு
-	Scale in Perspective	முன்னோக்கில் அளவிடு
-	Scale Lineweights	கோட்டுத் தடிமன்களை அளவிடு
-@msg	scale must be a number from {_1} to {_2}, not {_3}	அளவிடல் {_1} முதல் {_2} வரையிலான எண்ணாக இருக்க வேண்டும், {_3} அல்ல
-@msg	scale must be a number from {_1} to {_2}, not {s}	அளவிடல் {_1} முதல் {_2} வரையிலான எண்ணாக இருக்க வேண்டும், {s} அல்ல
+	Scale Artwork with Artboard	கலைப்பலகையுடன் ஓவியத்தின் அளவையும் மாற்று
+	Scale Corners	மூலைகளின் அளவை மாற்று
+	Scale Cursor Proportional to UI	இடைமுகத்திற்கு ஏற்ப சுட்டியின் அளவை மாற்று
+	Scale Design	வடிவமைப்பின் அளவை மாற்று
+	Scale in Perspective	முன்னோக்கில் அளவு மாற்று
+	Scale Lineweights	கோட்டுத் தடிமன்களின் அளவை மாற்று
+@msg	scale must be a number from {_1} to {_2}, not {_3}	அளவு விகிதம் {_1} முதல் {_2} வரையிலான எண்ணாக இருக்க வேண்டும், {_3} அல்ல
+@msg	scale must be a number from {_1} to {_2}, not {s}	அளவு விகிதம் {_1} முதல் {_2} வரையிலான எண்ணாக இருக்க வேண்டும், {s} அல்ல
 @msg	Scale must be drawing:real, for example 1:10	அளவுகோல் வரைதல்:உண்மை வடிவில் இருக்க வேண்டும், எடுத்துக்காட்டாக 1:10
-	Scale Proportionately	விகிதப்படி அளவிடு
+	Scale Proportionately	விகிதப்படி அளவு மாற்று
 @msg	Scale ratio must be between 1:1000000 and 1000000:1	அளவு விகிதம் 1:1000000 மற்றும் 1000000:1 இடையே இருக்க வேண்டும்
-	Scale Strokes & Effects	தீற்றுகளையும் விளைவுகளையும் அளவிடு
-	Scale Tints	நிழல்களை அளவிடு
-	Scale to Fit Artboard	கலைப்பலகையில் பொருந்துமாறு அளவிடு
+	Scale Strokes & Effects	தீற்றுகள் & விளைவுகள் அளவை மாற்று
+	Scale Tints	வெளிர் சாயல்களின் அளவை மாற்று
+	Scale to Fit Artboard	கலைப்பலகையில் பொருந்துமாறு அளவு மாற்று
 	Scale Tool	அளவுமாற்றுக் கருவி
-	Scale…	அளவிடு…
-	Scaling:	அளவிடுதல்:
+	Scale…	அளவு மாற்று…
+	Scaling:	அளவு மாற்றுதல்:
 	Scallop	அலை விளிம்பு
 	Scallop Tool	அலை விளிம்புக் கருவி
 	Scans:	ஸ்கேன்கள்:
@@ -3225,7 +3225,7 @@ diagnostics	render	காட்சியாக்கு
 @msg	select one path, or give its `id`	ஒரு பாதையைத் தேர்ந்தெடுக்கவும், அல்லது அதன் `id` ஐக் கொடுக்கவும்
 @msg	select paths or anchor points	பாதைகள் அல்லது நங்கூரப் புள்ளிகளைத் தேர்ந்தெடுக்கவும்
 @msg	select paths to join	இணைக்க வேண்டிய பாதைகளைத் தேர்ந்தெடுக்கவும்
-	Select Same Tint %	ஒரே நிழல் % ஐத் தேர்ந்தெடு
+	Select Same Tint %	ஒரே வெளிர் சாயல் % ஐத் தேர்ந்தெடு
 	Select Segments	பகுதிகளைத் தேர்ந்தெடு
 	Select Shaper Face	Shaper முகத்தைத் தேர்ந்தெடு
 	Select Slices	துண்டுகளைத் தேர்ந்தெடு
@@ -3283,7 +3283,7 @@ diagnostics	render	காட்சியாக்கு
 	Set the selected color to the current color	தேர்ந்த நிறத்தைத் தற்போதைய நிறமாக அமை
 	Set Zoom	பெரிதாக்கலை அமை
 	Setup…	அமைப்பு…
-	Shades	நிழல்கள்
+	Shades	அடர் சாயல்கள்
 	Shades of Gray	சாம்பல் நிழல்கள்
 	Shading	நிழலிடல்
 @msg	shadings of an unknown type were left out	அறியப்படாத வகை நிழலிடல்கள் விடப்பட்டன
@@ -3309,7 +3309,7 @@ diagnostics	render	காட்சியாக்கு
 	Shift to Color…	நிறத்திற்கு மாற்று…
 	Shift+Click	Shift+சொடுக்கு
 	Shift+Drag	Shift+இழு
-	Shifts the tints of global and spot colors; other colors stay.	பொது மற்றும் புள்ளி நிறங்களின் நிழல்களை மாற்றும்; பிற நிறங்கள் அப்படியே இருக்கும்.
+	Shifts the tints of global and spot colors; other colors stay.	பொது மற்றும் புள்ளி நிறங்களின் வெளிர் சாயல்களை மாற்றும்; பிற நிறங்கள் அப்படியே இருக்கும்.
 	Short	குறுகிய
 @msg	shortcut for `{k}` must be a string	`{k}` க்கான குறுக்குவழி ஒரு சரமாக இருக்க வேண்டும்
 	Show Active Plane Widget	செயலில் உள்ள தள விட்ஜெட்டைக் காட்டு
@@ -3371,7 +3371,7 @@ diagnostics	render	காட்சியாக்கு
 	Show Thumbnail View	சிறுபடக் காட்சியைக் காட்டு
 	Show Thumbnails	சிறுபடங்களைக் காட்டு
 	Show Tile Edge	ஓடு ஓரத்தைக் காட்டு
-	Show Tints/Shades	நிழல்கள்/நிழல்களின் நிழல்களைக் காட்டு
+	Show Tints/Shades	வெளிர்/அடர் சாயல்களைக் காட்டு
 	Show Tool Group Labels	கருவிக் குழு லேபிள்களைக் காட்டு
 	Show Transparency Grid	வெளிப்படைத்தன்மைக் கட்டத்தைக் காட்டு
 	Show Video Rulers	வீடியோ அளவுகோல்களைக் காட்டு
@@ -3606,7 +3606,7 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 	Target Contents	இலக்கின் உள்ளடக்கம்
 	Tate-chu-yoko	Tate-chu-yoko
 	Technical Drawing	தொழில்நுட்ப வரைபடம்
-	Temperature/Tint…	வெப்பநிலை/நிழல்…
+	Temperature/Tint…	வெப்பநிலை/சாயல்…
 	Template	வார்ப்புரு
 	Template literal not closed	வார்ப்புரு சொற்றொடர் மூடப்படவில்லை
 	Templates Folder	வார்ப்புருக் கோப்புறை
@@ -3625,9 +3625,9 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 	Text Wrap Options	உரை சுற்றல் விருப்பங்கள்
 	Text Wrap Options…	உரை சுற்றல் விருப்பங்கள்…
 @msg	Text Wrap: select a wrap object	உரை சுற்றல்: சுற்ற ஒரு பொருளைத் தேர்ந்தெடுக்கவும்
-	Texture Image	அமைப்புப் படம்
-	Texturizer	பரப்பமைப்பாக்கி
-	Texturizer…	அமைப்பாக்கி…
+	Texture Image	இழையமைப்புப் படம்
+	Texturizer	இழையமைப்பாக்கி
+	Texturizer…	இழையமைப்பாக்கி…
 	Thai	தாய்
 @msg	that document is no longer open	அந்த ஆவணம் இனி திறந்திருக்கவில்லை
 @msg	The 3D surface is too complex; simplify the shape	3D மேற்பரப்பு மிகவும் சிக்கலானது; வடிவத்தை எளிமையாக்கவும்
@@ -3678,7 +3678,7 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 @msg	The graphics were lost and couldn't be restarted.	வரைகலைகள் இழக்கப்பட்டன, அவற்றை மறுதொடக்கம் செய்ய முடியவில்லை.
 @msg	The graphics were lost and have been restarted	வரைகலைகள் இழக்கப்பட்டு மறுதொடக்கம் செய்யப்பட்டன
 @msg	the guide is on a hidden or locked layer	வழிகாட்டி மறைக்கப்பட்ட அல்லது பூட்டப்பட்ட அடுக்கில் உள்ளது
-@msg	the image can't be read as a texture	படத்தை அமைப்பாகப் படிக்க முடியாது
+@msg	the image can't be read as a texture	படத்தை இழையமைப்பாகப் படிக்க முடியாது
 @msg	the image has no usable size or position	படத்திற்குப் பயன்படுத்தக்கூடிய அளவோ நிலையோ இல்லை
 @msg	The image is {_1} × {_2} pixels, more than {LARGE_TRACE_SIDE} on a side: it is traced, but more slowly. A lower-fidelity preset or a smaller copy of the image traces faster.	படம் {_1} × {_2} பிக்சல்கள், ஒரு பக்கத்தில் {LARGE_TRACE_SIDE} க்கு மேல்: அது தடமறியப்படும், ஆனால் மெதுவாக. குறைந்த நம்பகத்தன்மை முன்னமைவு அல்லது படத்தின் சிறிய நகல் வேகமாகத் தடமறியும்.
 @msg	the image is {width} × {height} pixels, more than Image Trace takes ({max} megapixels)	படம் {width} × {height} பிக்சல்கள், படத் தடமறிதல் ஏற்கும் அளவை ({max} மெகாபிக்சல்கள்) விட அதிகம்
@@ -3781,8 +3781,8 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 	tile {number}	ஓடு {number}
 	Tiles are numbered across, then down; leave the range empty for every tile.	ஓடுகள் குறுக்கே, பிறகு கீழே என எண்ணிடப்படும்; ஒவ்வொரு ஓட்டிற்கும் வரம்பை காலியாக விடவும்.
 	Time (hhmmss)	நேரம் (hhmmss)
-	Tints	நிழல்கள்
-	Tints and Shades	நிழல்களும் நிழல்களின் நிழல்களும்
+	Tints	வெளிர் சாயல்கள்
+	Tints and Shades	வெளிர் சாயல்களும் அடர் சாயல்களும்
 	Tiny Lens	சிறு லென்ஸ்
 	Tip extends past the end point	நுனி முடிவுப் புள்ளியைத் தாண்டி நீள்கிறது
 	Tip on the end point	முடிவுப் புள்ளியில் நுனி
@@ -3896,7 +3896,7 @@ diagnostics	ui	இடைமுகம்
 	Unicode	Unicode
 	Unicode (UTF-16)	Unicode (UTF-16)
 	Unicode (UTF-8)	Unicode (UTF-8)
-	Uniformly Scaled	சீராக அளவிடப்பட்டது
+	Uniformly Scaled	சீராக அளவு மாற்றப்பட்டது
 	Unique	தனித்துவமான
 	Unite	ஒன்றாக்கு
 	Unite and Simplify	ஒன்றாக்கி எளிமையாக்கு
@@ -4059,7 +4059,7 @@ file-filter	VectorCraft Template	VectorCraft வார்ப்புரு
 	Vertical Type on a Path	பாதையில் செங்குத்து உரை
 	Vertical Type on a Path Tool	பாதையில் செங்குத்து உரைக் கருவி
 	Vertical:	செங்குத்து:
-	Vertically Scaled	செங்குத்தாக அளவிடப்பட்டது
+	Vertically Scaled	செங்குத்தாக அளவு மாற்றப்பட்டது
 	Video Banner 2560×1440	வீடியோ பேனர் 2560×1440
 	Video Thumbnail 1280×720	வீடியோ சிறுபடம் 1280×720
 	View Artboard Only	கலைப்பலகையை மட்டும் காட்டு
@@ -4274,8 +4274,8 @@ swatch	Azure	வான்நீலம்
 	Bas Relief…	தாழ் புடைப்புச்சிற்பம்…
 	Base Along:	அடிப்படை அச்சு:
 swatch	Black	கருப்பு
-	Black and white stay as they are. Dark colors become shades of the stroke color and light colors become tints of it.	கருப்பும் வெள்ளையும் அப்படியே இருக்கும். இருண்ட நிறங்கள் தீற்று நிறத்தின் அடர் நிழல்களாகவும், வெளிர் நிறங்கள் அதன் வெளிர் நிழல்களாகவும் மாறும்.
-	Black becomes the stroke color and white stays white. Other colors become tints of the stroke color by their lightness.	கருப்பு தீற்று நிறமாக மாறும், வெள்ளை வெள்ளையாகவே இருக்கும். பிற நிறங்கள் அவற்றின் வெளிர்த்தன்மைக்கு ஏற்ப தீற்று நிறத்தின் வெளிர் நிழல்களாக மாறும்.
+	Black and white stay as they are. Dark colors become shades of the stroke color and light colors become tints of it.	கருப்பும் வெள்ளையும் அப்படியே இருக்கும். இருண்ட நிறங்கள் தீற்று நிறத்தின் அடர் சாயல்களாகவும், வெளிர் நிறங்கள் அதன் வெளிர் சாயல்களாகவும் மாறும்.
+	Black becomes the stroke color and white stays white. Other colors become tints of the stroke color by their lightness.	கருப்பு தீற்று நிறமாக மாறும், வெள்ளை வெள்ளையாகவே இருக்கும். பிற நிறங்கள் அவற்றின் வெளிர்த்தன்மைக்கு ஏற்ப தீற்று நிறத்தின் வெளிர் சாயல்களாக மாறும்.
 swatch	Blue	நீலம்
 axis	Both	இரண்டும்
 	Bottom-Justified Tab	கீழ் சீரமைக்கப்பட்ட தாவல்
@@ -4472,8 +4472,8 @@ swatch	Rose	ரோஜா
 swatch	Rust	துரு
 swatch	Sand	மணல்
 	Save and Close	சேமித்து மூடு
-	Scale Text Attributes	உரைப் பண்புகளை அளவிடு
-@msg	Scale Text Attributes: selected type has no scale to bake	உரைப் பண்புகளை அளவிடு: தேர்ந்தெடுத்த உரையில் எழுத்து அளவுகளில் சேர்க்க அளவாக்கம் எதுவும் இல்லை
+	Scale Text Attributes	உரைப் பண்புகளின் அளவை மாற்று
+@msg	Scale Text Attributes: selected type has no scale to bake	உரைப் பண்புகளின் அளவை மாற்று: தேர்ந்தெடுத்த உரையில் எழுத்து அளவுகளில் சேர்க்க அளவாக்கம் எதுவும் இல்லை
 	Scale X	X அளவு விகிதம்
 	Scale X:	X அளவு விகிதம்:
 	Scale Y	Y அளவு விகிதம்

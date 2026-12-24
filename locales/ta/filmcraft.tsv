@@ -650,7 +650,7 @@
 	Cut to Camera 9	கேமரா 9 க்கு வெட்டு
 	Cutoff	கட்ஆஃப்
 	Cyan-teal shadows and warm highlights with a little more contrast	சற்று கூடுதல் மாறுபாட்டுடன் நீல-பச்சை நிழல்களும் வெதுவெதுப்பான ஒளிர்வுகளும்
-	Cycle (in Revolutions)	சுழற்சி (புரட்சிகளில்)
+	Cycle (in Revolutions)	சுழற்சி (சுற்றுகளில்)
 	Cycle Evolution	சுழற்சி பரிணாமம்
 	D1/DV NTSC (0.9091)	D1/DV NTSC (0.9091)
 	D1/DV PAL (1.0940)	D1/DV PAL (1.0940)
@@ -684,7 +684,7 @@
 	Default Input	இயல்புநிலை உள்ளீடு
 	Default language	இயல்புநிலை மொழி
 	Default location	இயல்புநிலை இடம்
-	Default Media Scaling	இயல்புநிலை ஊடக அளவிடல்
+	Default Media Scaling	இயல்புநிலை ஊடக அளவு மாற்றுதல்
 	Default Output	இயல்புநிலை வெளியீடு
 	Default paragraph direction	இயல்புநிலை பத்தித் திசை
 	Default subtitle and text font	வசனங்கள் மற்றும் உரையின் இயல்புநிலை எழுத்துரு
@@ -1154,14 +1154,14 @@
 	H.264 3840×2160 for video sharing sites, VBR 1 pass, 45 Mbps	வீடியோ பகிர்வுத் தளங்களுக்கான H.264 3840×2160, VBR 1 பாஸ், 45 Mbps
 	H.264 3840×2160, VBR 1 pass, 60 Mbps target, AAC 320 kbps	H.264 3840×2160, VBR 1 பாஸ், 60 Mbps இலக்கு, AAC 320 kbps
 	H.264 3840×2160, VBR 2 pass, 50 Mbps	H.264 3840×2160, VBR 2 பாஸ், 50 Mbps
-	H.264 9:16 portrait for short-form social video, scaled to fill, 12 Mbps	சமூக ஊடகக் குறுவீடியோக்களுக்கான H.264 9:16 செங்குத்து, நிரப்பும்படி அளவிடப்பட்டது, 12 Mbps
+	H.264 9:16 portrait for short-form social video, scaled to fill, 12 Mbps	சமூக ஊடகக் குறுவீடியோக்களுக்கான H.264 9:16 செங்குத்து, நிரப்பும்படி அளவு மாற்றப்பட்டது, 12 Mbps
 	H.264 at the sequence's frame size and rate; 0.05 bits per pixel	வரிசைத் தொகுப்பின் சட்டக அளவு மற்றும் வீதத்தில் H.264; ஒரு பிக்சலுக்கு 0.05 பிட்கள்
 	H.264 at the sequence's frame size and rate; 0.1 bits per pixel	வரிசைத் தொகுப்பின் சட்டக அளவு மற்றும் வீதத்தில் H.264; ஒரு பிக்சலுக்கு 0.1 பிட்கள்
 	H.264 at the sequence's frame size and rate; bitrate adapts to the frame size (0.2 bits per pixel)	வரிசைத் தொகுப்பின் சட்டக அளவு மற்றும் வீதத்தில் H.264; பிட்வீதம் சட்டக அளவுக்கு ஏற்ப மாறும் (ஒரு பிக்சலுக்கு 0.2 பிட்கள்)
 	H.265 (HEVC)	H.265 (HEVC)
 	Half Saturation	50% செறிவு
 	Handle Frames:	கூடுதல் சட்டகங்கள்:
-	Hard Clip	கடின துண்டு
+	Hard Clip	கடின துண்டிப்பு
 	Hard Limiter	கடின லிமிட்டர்
 	Hard Mono	முழுமையான ஒற்றை ஒலித் தடம்
 	Hard Sun	கடும் வெயில்
@@ -1309,11 +1309,11 @@
 	Iris Box	சதுரக் கண்விழி மாற்றம்
 	Iris Cross	சிலுவைக் கண்விழி மாற்றம்
 	Iris Diamond	வைரக் கண்விழி மாற்றம்
-	Iris Radius	வட்டக் கண்விழி மாற்றம்
+	Iris Radius	கருவிழி ஆரம்
 	Iris Rotation	கண்விழி மாற்றச் சுழற்சி
 	Iris Round	வட்டக் கண்விழி மாற்றம்
 	Iris Shape	கண்விழி மாற்ற வடிவம்
-	JetBrains Mono	JetBrains ஒற்றைத் தடம்
+	JetBrains Mono	JetBrains Mono
 	Join the ArtCraft Discord (discord.gg/artcraft)	ArtCraft Discord இல் சேரவும் (discord.gg/artcraft)
 	Join Through Edits	தொடர்ச்சியான வெட்டுகளை இணை
 	JPEG	JPEG
@@ -1576,7 +1576,7 @@
 	Mirror	கண்ணாடி
 	Mirror Alternate	மாற்று கண்ணாடி
 	Missing font replacement	இல்லாத எழுத்துருக்களுக்கான மாற்றீடு
-	MIT OR Apache-2.0. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).	MIT OR Apache-2.0. எழுத்துருக்கள்: Inter, Noto Serif மற்றும் JetBrains ஒற்றைத் தடம் (SIL OFL 1.1).
+	MIT OR Apache-2.0. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).	MIT OR Apache-2.0. எழுத்துருக்கள்: Inter, Noto Serif மற்றும் JetBrains Mono (SIL OFL 1.1).
 	Miter join	கூர்முனை இணைப்பு
 	Miter limit	கூர்முனை வரம்பு
 	Mix	கலவை
@@ -2225,18 +2225,18 @@
 	Saves this session's log and shows it in your file manager.	இந்த அமர்வின் பதிவைச் சேமித்து உங்கள் கோப்பு மேலாளரில் காட்டும்.
 	Scale (Degrees)	அளவு (பாகைகள்)
 	Scale Amount	அளவீட்டு அளவு
-	Scale Attribute Times	பண்புக்கூறு நேரங்களை அளவிடு
-	Scale From	இதிலிருந்து அளவிடு
-	Scale Height	உயரத்தை அளவிடு
+	Scale Attribute Times	பண்புக்கூறு நேரங்களின் அளவை மாற்று
+	Scale From	இதிலிருந்து அளவு மாற்று
+	Scale Height	உயரத்தின் அளவை மாற்று
 	Scale Match	அளவைப் பொருத்து
-	Scale motion effects proportionally when changing frame size	சட்டக அளவை மாற்றும்போது இயக்க விளைவுகளை விகிதாசாரமாக அளவிடு
-	Scale To	இதற்கு அளவிடு
-	Scale To Fill	நிரப்ப அளவிடு
-	Scale To Fit	பொருந்த அளவிடு
-	Scale to Frame Size	சட்டக அளவிற்கு அளவிடு
-	Scale to frame size	சட்டக அளவிற்கு அளவிடு
-	Scale Width	அகலத்தை அளவிடு
-	Scaling	அளவிடல்
+	Scale motion effects proportionally when changing frame size	சட்டக அளவை மாற்றும்போது இயக்க விளைவுகளின் அளவையும் விகிதப்படி மாற்று
+	Scale To	இதற்கு அளவு மாற்று
+	Scale To Fill	நிரப்பும்படி அளவு மாற்று
+	Scale To Fit	பொருந்தும்படி அளவு மாற்று
+	Scale to Frame Size	சட்டக அளவிற்கு அளவு மாற்று
+	Scale to frame size	சட்டக அளவிற்கு அளவு மாற்று
+	Scale Width	அகலத்தின் அளவை மாற்று
+	Scaling	அளவு மாற்றுதல்
 	Scan Lines	வருடல் கோடுகள்
 	Scene	காட்சி
 	Scene Edit Detection	காட்சித் தொகுப்பு கண்டறிதல்
@@ -2452,7 +2452,7 @@
 	Snap to grid	கட்டத்தில் ஒட்டு
 	Social Vertical 1080×1920	சமூக ஊடகச் செங்குத்து 1080×1920
 	Soft Clamp	மென்மையான கிளாம்ப்
-	Soft Clip	மென்மையான துண்டு
+	Soft Clip	மென் துண்டிப்பு
 	Soft Edges (Best Quality)	மென்மையான விளிம்புகள் (சிறந்த தரம்)
 	Soft Vignette	மென்மையான விளிம்பு மங்கல் விளைவு
 	Soft Wipe	மென்மையான துடைப்பழிவு
@@ -2503,7 +2503,7 @@
 	Stabilization	நிலைப்படுத்தல்
 	Stabilize Only	நிலைப்படுத்து மட்டும்
 	Stabilize, Crop	நிலைப்படுத்து, வெட்டிச் சுருக்கு
-	Stabilize, Crop, Auto-scale	நிலைப்படுத்து, வெட்டிச் சுருக்கு, தானாக அளவிடு
+	Stabilize, Crop, Auto-scale	நிலைப்படுத்து, வெட்டிச் சுருக்கு, தானாக அளவு மாற்று
 	Stabilize, Synthesize Edges	நிலைப்படுத்து, விளிம்புகளை உருவாக்கு
 	Stack	அடுக்கு
 	Stack Clips	துண்டுகளை அடுக்கு
@@ -2713,7 +2713,7 @@
 	Track Matte Key	தட மறைப்பு விசை
 	Track Select Backward Tool	பின்னோக்கி தடத் தேர்வுக் கருவி
 	Track Select Forward Tool	முன்னோக்கி தடத் தேர்வுக் கருவி
-	Track Selected Mask	தேர்ந்தெடுக்கப்பட்ட தட மறைப்பு
+	Track Selected Mask	தேர்ந்தெடுத்த முகமூடியைக் கண்காணி
 	Track selected mask backward	தேர்ந்தெடுத்த முகமூடியைப் பின்னோக்கிக் கண்காணி
 	Track selected mask backward 1 frame	தேர்ந்தெடுத்த முகமூடியை 1 சட்டகம் பின்னோக்கிக் கண்காணி
 	Track selected mask forward	தேர்ந்தெடுத்த முகமூடியை முன்னோக்கிக் கண்காணி

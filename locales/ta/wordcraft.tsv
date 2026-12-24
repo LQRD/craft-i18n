@@ -1070,7 +1070,7 @@ numerals	Hindi	இந்தி
 	Hyphenate words in CAPS	முழுதும் பெரிய எழுத்திலுள்ள சொற்களையும் சொற்பிரிப்பு செய்
 	Hyphenation Options…	சொற்பிரிப்பு விருப்பங்கள்…
 	Hyphenation zone:	சொற்பிரிப்பு மண்டலம்:
-	Hyphens (--) as dashes (—)	சுருக்கக்குறிகளை (--) நீள்கோடுகளாக (—)
+	Hyphens (--) as dashes (—)	இணைப்புக்குறிகளை (--) நீள்கோடுகளாக (—)
 	Hypotenuse	கர்ணம்
 	I promise it's saved. I checked. Twice.	சத்தியமாகச் சேமிக்கப்பட்டுவிட்டது. நான் சரிபார்த்தேன். இரண்டு முறை.
 	I'd write something myself, but I'm all nib and no ink.	நானே ஏதாவது எழுதியிருப்பேன், ஆனால் என்னிடம் முனை மட்டும்தான், மை இல்லை.
@@ -1311,7 +1311,7 @@ template	Letter	கடிதம்
 	Limit	எல்லை
 	Limit and	எல்லை மற்றும்
 	Limit and\nLog	எல்லை மற்றும்\nமடக்கை
-	Limit consecutive hyphens to:	அடுத்தடுத்த சுருக்கக்குறிகளின் வரம்பு:
+	Limit consecutive hyphens to:	அடுத்தடுத்த இணைப்புக்குறிகளின் வரம்பு:
 	Limit Example	எல்லை எடுத்துக்காட்டு
 	Limit formatting to a selection of styles	வடிவமைப்பைத் தேர்ந்தெடுத்த பாணிகளுக்கு மட்டும் வரம்பிடு
 	Line and Page Breaks	வரி மற்றும் பக்க முறிவுகள்
@@ -1544,7 +1544,7 @@ template	Letter	கடிதம்
 	No printers found. Configure a system printer or export a PDF.	அச்சுப்பொறிகள் எதுவும் கிடைக்கவில்லை. ஒரு கணினி அச்சுப்பொறியை உள்ளமைக்கவும் அல்லது PDF ஆக ஏற்றுமதி செய்யவும்.
 	No recovery copies.	மீட்பு நகல்கள் எதுவும் இல்லை.
 	No Reflection	பிரதிபலிப்பு இல்லை
-	No Scaling	அளவிடுதல் இல்லை
+	No Scaling	அளவு மாற்றுதல் இல்லை
 	No Shadow	நிழல் இல்லை
 	No Soft Edges	மென் விளிம்புகள் இல்லை
 	No sources yet.	இன்னும் மூலங்கள் எதுவும் இல்லை.
@@ -1556,7 +1556,7 @@ template	Letter	கடிதம்
 	No words yet. Add to Dictionary on a misspelled word puts it here.	இன்னும் சொற்கள் எதுவும் இல்லை. எழுத்துப்பிழையுள்ள சொல்லில் அகராதியில் சேர் என்பதைத் தேர்ந்தெடுத்தால் அது இங்கே சேர்க்கப்படும்.
 	No-Width Non Break	அகலமில்லா முறிக்காத குறி
 	No-Width Optional Break	அகலமில்லா விருப்ப முறிவு
-	Nonbreaking Hyphen	முறிக்காத சுருக்கக்குறி
+	Nonbreaking Hyphen	முறிக்காத இணைப்புக்குறி
 	Normal  {size} all	இயல்பான  அனைத்தும் {size}
 	Normal Indent	இயல்பான உள்தள்ளல்
 	Normal probability density	இயல்நிலை நிகழ்தகவு அடர்த்தி
@@ -1650,7 +1650,7 @@ spacing	Open	விசாலமான
 	Operator	செயற்குறி
 	Operator Structures	செயற்குறிக் கட்டமைப்புகள்
 	Operators	செயற்குறிகள்
-	Optional Hyphen	விருப்பச் சுருக்கக்குறி
+	Optional Hyphen	விருப்ப இணைப்புக்குறி
 	Or	அல்லது
 	Or save a copy in another format:	அல்லது ஒரு நகலை வேறொரு வடிவத்தில் சேமிக்கவும்:
 	Ordinals (1st) as superscript	வரிசை எண்களை (1st) மேலெழுத்தாக
@@ -2007,9 +2007,9 @@ spacing	Open	விசாலமான
 	Saving {name} was cancelled, so it is still open and nothing was lost.	{name} ஐச் சேமிப்பது ரத்துசெய்யப்பட்டது, எனவே அது இன்னும் திறந்தே உள்ளது, எதுவும் இழக்கப்படவில்லை.
 	Sayings	வாசகங்கள்
 	Sayings:	வாசகங்கள்:
-	Scale Drawing	வரைதலை அளவிடு
+	Scale Drawing	வரைதலின் அளவை மாற்று
 	Scale Font Sizes	எழுத்துரு அளவுகளை விகிதப்படி மாற்று
-	Scale to paper size	காகித அளவுக்கு அளவிடு
+	Scale to paper size	காகித அளவுக்கு அளவு மாற்று
 	Scatter	சிதறல்
 	Script	ஸ்கிரிப்ட்
 	Scroll ribbon left	ரிப்பனை இடதுபுறம் உருட்டு

@@ -1201,10 +1201,10 @@ dash style	Dash	கீற்று
 	Saved {name}	{name} சேமிக்கப்பட்டது
 	Saved {path}	{path} சேமிக்கப்பட்டது
 	Saving a copy needs a file picker, which this window doesn't have.	நகலைச் சேமிக்கக் கோப்புத் தேர்வி தேவை, ஆனால் இந்தச் சாளரத்தில் அது இல்லை.
-	Scale Height	உயரத்தை அளவிடு
+	Scale Height	உயரத்தின் அளவை மாற்று
 	Scale height	உயர அளவு விகிதம்
 	Scale height (%):	உயர அளவு விகிதம் (%):
-	Scale Width	அகலத்தை அளவிடு
+	Scale Width	அகலத்தின் அளவை மாற்று
 	Scale width	அகல அளவு விகிதம்
 	Scale width (%):	அகல அளவு விகிதம் (%):
 	Scale X	X அளவு விகிதம்
@@ -1537,7 +1537,7 @@ dash style	Dash	கீற்று
 	Very Tight	மிக இறுக்கமான
 	Very tight	மிக இறுக்கமான
 	Video from File…	கோப்பிலிருந்து காணொளி…
-	Volume	தொகுதி
+	Volume	ஒலியளவு
 	Vortex	நீர்ச்சுழல்
 	Waiting for the audience window…	பார்வையாளர் சாளரத்துக்காகக் காத்திருக்கிறது…
 	Warm matte	வெதுவெதுப்பான பளபளப்பற்ற பூச்சு

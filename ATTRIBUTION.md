@@ -578,7 +578,7 @@ English was checked against `vectorcraft@a12ab85c`. 85 carry over the wording of
 [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by VectorCraft
 contributors. The other 54 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
 meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 139 are
-listed in `drafts/pt-br/vectorcraft.tsv`.
+listed in `drafts/pt-br/vectorcraft.tsv`. One older row about Data Recovery now names the File Handling page as its label does.
 
 ## PhotoCraft Info panel labels (2026-11-17)
 

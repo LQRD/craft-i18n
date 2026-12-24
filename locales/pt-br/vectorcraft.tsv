@@ -5955,7 +5955,7 @@ swatch	Yellow Green	Verde-amarelado
 @msg	{_1} with linked images or an image map writes several files: use document.export	{_1} com imagens vinculadas ou um mapa de imagem grava vários arquivos: use document.export
 @msg	{_1} writes one file per artboard here: use document.export, or name one artboard	{_1} grava aqui um arquivo por prancheta: use document.export, ou indique uma prancheta
 @msg	{_1} × {_2} pixels is too large for GIF (at most 65535 pixels a side): lower the resolution	{_1} × {_2} pixels é grande demais para GIF (no máximo 65535 pixels por lado): reduza a resolução
-@msg	{_1} × {_2} pixels is too large for {_3} (at most {max} pixels a side): lower the scale	{_1} × {_2} pixels é grande demais para {_3} (no máximo {max} pixels de lado): reduza a escala
+@msg	{_1} × {_2} pixels is too large for {_3} (at most {max} pixels a side): lower the scale	{_1} × {_2} pixels é grande demais para {_3} (no máximo {max} pixels por lado): reduza a escala
 @msg	{_1}: no usable transform to/from sRGB	{_1}: nenhuma transformação utilizável de/para sRGB
 @msg	{_1}: not a JSON object	{_1}: não é um objeto JSON
 @msg	{_1}: not a plain file	{_1}: não é um arquivo comum
@@ -6072,7 +6072,7 @@ swatch	Yellow Green	Verde-amarelado
 @msg	{key} must name a panel that shows	{key} deve indicar um painel visível
 @msg	{key} must name a registered panel	{key} deve indicar um painel registrado
 @msg	{key}: `swatch` must be a swatch name	{key}: `swatch` deve ser o nome de uma amostra
-@msg	{key}: `tint` goes with a global or spot `swatch`	{key}: `tint` acompanha um `swatch` global ou spot
+@msg	{key}: `tint` goes with a global or spot `swatch`	{key}: `tint` acompanha uma `swatch` global ou spot
 @msg	{key}: at most {KINSOKU_CATEGORY_MAX} characters	{key}: no máximo {KINSOKU_CATEGORY_MAX} caracteres
 @msg	{key}: give color, none, swatch or gradient	{key}: informe color, none, swatch ou gradient
 @msg	{key}: U+{_1} is a control or space character	{key}: U+{_1} é um caractere de controle ou de espaço

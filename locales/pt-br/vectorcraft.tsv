@@ -2045,7 +2045,7 @@ file-filter	Flattener presets	Predefinidos de achatamento
 	Font Family, Style & Size	Família, estilo e tamanho da fonte
 	Font Family:	Família de fonte:
 	Font List	Lista de fontes
-	Font lists and the Type › Font menu show a sample of each font beside its name.	As listas de fontes e o menu Fonte mostram uma amostra de cada fonte ao lado do nome.
+	Font lists and the Type › Font menu show a sample of each font beside its name.	As listas de fontes e o menu Texto › Fonte mostram uma amostra de cada fonte ao lado do nome.
 	Font menus list each font by its English name; off, a font that also has a name in its own language shows that name.	Os menus de fontes listam cada fonte pelo nome em inglês; desativado, uma fonte que também tem um nome no próprio idioma mostra esse nome.
 	Font Names Containing:	Nomes de fonte que contêm:
 	Font Preview Size	Tamanho da visualização da fonte
@@ -2095,12 +2095,12 @@ file-filter	Flattener presets	Predefinidos de achatamento
 	Free Transform Tool	Ferramenta Transformação livre
 	Freeform	Forma livre
 	Freeform Gradient	Gradiente livre
-	Freeform gradient	Gradiente de forma livre
+	Freeform gradient	Gradiente livre
 @msg	freeform line {i} must be an array of point indices	a linha {i} de forma livre deve ser uma matriz de índices de pontos
 @msg	freeform line {i}: {e}	linha {i} de forma livre: {e}
 @msg	freeform point {i} needs `at` [x, y] and a valid `color`	o ponto {i} de forma livre precisa de `at` [x, y] e de uma `color` válida
 @msg	freeform point {i}: {e}	ponto {i} de forma livre: {e}
-	Freeze Edge	Congelamento
+	Freeze Edge	Congelar borda
 	Frequencies and angles are the output device's to apply.	Frequências e ângulos são do dispositivo de saída para aplicar.
 @msg	frequency must be between 1 and 300 lines per inch	frequency deve estar entre 1 e 300 linhas por polegada
 	Fresco	Afresco

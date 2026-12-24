@@ -650,8 +650,8 @@ speaker, and are listed in `drafts/hi/common.tsv`.
 
 ## VectorCraft: Brazilian Portuguese rows, part 18 of 48 (2026-12-24)
 
-139 rows of `locales/pt-br/vectorcraft.tsv`, from `Flips objects across an axis through a r…` to `give '{a}' and
-'{b}'`; the English was checked against `vectorcraft@a12ab85c`. 90 carry over the wording of the `pt-br` catalog
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `Flips objects across an axis through a r…` to ``give `{a}` and
+`{b}` ``; the English was checked against `vectorcraft@a12ab85c`. 90 carry over the wording of the `pt-br` catalog
 in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by
 VectorCraft contributors. The other 49 were translated with Claude Code for Lucas Batista (@batistalucasv) from
 the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.

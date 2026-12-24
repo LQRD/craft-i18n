@@ -373,11 +373,13 @@ The `texturecraft.tsv` catalogs for ar, de, es, fr, it, ja, ko, pt-br and zh-han
 
 ## FontCraft: Brazilian Portuguese rows (2026-12-24)
 
-115 rows of `locales/pt-br/fontcraft.tsv`, from `A source you add isn't reviewed: add onl…` to `{n} glyph`; the
-English was checked against `fontcraft@8822ac91`. They were translated with Claude Code for Lucas Batista
+115 rows of `locales/pt-br/fontcraft.tsv`, from
+`A source you add isn't reviewed: add only indexes you trust. Every font is still ch…` to `{n} glyph`. The
+English was checked against `fontcraft@8822ac91`, and for 26 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. They were translated with Claude Code for Lucas Batista
 (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
-these rows is recorded. 66 are listed in `drafts/pt-br/fontcraft.tsv`. The other 49 are `@id` rows or strings
-other locales hold in `common.tsv`, which a draft list cannot name.
+these rows is recorded. 66 are listed in `drafts/pt-br/fontcraft.tsv`. The other 49 `@id` rows cannot be named
+in a draft list.
 
 ## TextureCraft: layer, mask, brush, view and export controls (2026-11-17)
 

@@ -585,13 +585,13 @@ swatch	Aqua	Aqua
 	Auto Size	Tamanho automático
 	Auto Size New Area Type	Dimensionar automaticamente novo texto de área
 	Auto Spell Check	Verificação ortográfica automática
-	Auto-Between	Auto-entre
-	Auto-Centered	Auto-centralizado
+	Auto-Between	Intermediário automático
+	Auto-Centered	Centralizado automático
 	Auto-Collapse Iconic Panels	Recolher automaticamente painéis icônicos
-	Auto-Overlap	Auto-sobreposto
+	Auto-Overlap	Sobreposição automática
 	Auto-Rotate (turn the paper to each artboard)	Girar automaticamente (gire o papel para cada prancheta)
 	Auto-Simplify	Simplificar automaticamente
-	Auto-Sliced	Auto-fatiado
+	Auto-Sliced	Fatiado automático
 	Auto-Smooth	Suavizar automaticamente
 	Auto-Update Default	Atualizar o padrão automaticamente
 @msg	AutoCADColors.TrueColors needs AutoCADRelease18 or a later version	AutoCADColors.TrueColors precisa de AutoCADRelease18 ou de uma versão posterior

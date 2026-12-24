@@ -722,6 +722,15 @@ assistance, and no native-speaker review of the row is recorded, so `drafts/fr/v
 as a Draft. The row uses a plain space before the
 colon, as the two neighboring rows of the same warning do here.
 
+## VectorCraft: Brazilian Portuguese rows, part 23 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `matrix must be a Matrix with a finite {k}` to `Mist`; the
+English was checked against `vectorcraft@a12ab85c`. 104 carry over the wording of the `pt-br` catalog in
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by VectorCraft
+contributors. The other 35 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
+meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 139 are
+listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## Japanese Up and Down
 
 One corrected and three new `ja` rows: the shared `Down` ("下へ", the pair of `Up` "上へ"), the names of the

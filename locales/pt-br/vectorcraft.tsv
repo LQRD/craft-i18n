@@ -2841,22 +2841,35 @@ swatch	Magenta	Magenta
 	Match Case	Diferenciar maiúsculas de minúsculas
 	Match User Interface Brightness	Corresponder ao brilho da interface do usuário
 	Materials…	Materiais…
+@msg	matrix must be a Matrix with a finite {k}	matrix deve ser uma Matrix com {k} finito
+@msg	matrix must be finite and invertible, depth finite	matrix deve ser finita e invertível, e depth, finito
 	Matte:	Fosco:
+@msg	matte: {e}	fosco: {e}
 	Max Ascender	Ascendente máx.
 	Max Ascent/Descent	Altura/profundidade máx.
 	Max Count	Quantidade máxima
 	Max. Radius	Raio máx.
 	Maximize Editability	Maximizar editabilidade
+	Maximize Frame	Maximizar quadro
 	Maximum angle	Ângulo máximo
 	Maximum Editability	Máxima editabilidade
+	Maximum must be more than Minimum.	O máximo deve ser maior que o mínimo.
+	Maximum:	Máximo:
 	Measure & Inspect	Medir e inspecionar
 	Measure & Inspect Tool	Ferramenta Medir e inspecionar
 	Measure Tool	Ferramenta Medição
 	Measure Type by Glyph Bounds	Medir texto pelos limites do glifo
 @msg	Measured anchor no longer exists	O ponto de ancoragem medido não existe mais
+@msg	Measured path no longer exists	O caminho medido não existe mais
 @msg	Measured segment no longer exists	O segmento medido não existe mais
 	Measurement Labels	Rótulos de medição
+	Measures objects with their strokes and shape-changing effects for size, position and alignment; shadows, glows and blurs are not measured.	Mede os objetos com seus traçados e efeitos que mudam a forma para tamanho, posição e alinhamento; sombras, brilhos e desfoques não são medidos.
 	Media	Mídia
+	Media Controls	Controles de mídia
+	Media Length (mm):	Comprimento da mídia (mm):
+	Media Width (mm):	Largura da mídia (mm):
+	Media: {width} mm wide.	Mídia: {width} mm de largura.
+	Media: {width} × {length} mm.	Mídia: {width} × {length} mm.
 	Medium	Médio
 	Medium (150 ppi)	Média (150 ppi)
 	Medium Dark	Médio escuro
@@ -2865,13 +2878,23 @@ swatch	Magenta	Magenta
 	Medium Gray	Cinza médio
 	Medium Light	Médio claro
 	Medium Lines	Linhas médias
+	Medium Quality	Qualidade média
 	Medium Resolution	Média resolução
 	Medium Strokes	Traçados médios
 	Medium Thumbnail View	Exibição em miniaturas médias
 	Medium Thumbnails	Miniaturas médias
+@msg	member is for order front, forward, backward or back	member é para order front, forward, backward ou back
+	Memory	Memória
+@msg	memory budget	orçamento de memória
+@msg	memory budget (object {_1} needs {size} bytes of input, {left} left)	orçamento de memória (o objeto {_1} precisa de {size} bytes de entrada, restam {left})
+@msg	memory budget (the module's initial memory is {initial} bytes, limit {max_memory_bytes})	orçamento de memória (a memória inicial do módulo é de {initial} bytes, limite {max_memory_bytes})
+@msg	memory budget (the selection is too large to hand over)	orçamento de memória (a seleção é grande demais para ser entregue)
+	memory unavailable	memória indisponível
+	Menu bar	Barra de menus
 	Menu Commands	Comandos de menu
 	Menu commands	Comandos de menu
 	Menu Dialog	Diálogo de menu
+	Menu Item:	Item de menu:
 	Merge	Unir objetos
 	Merge colors into one row	Mesclar cores em uma linha
 	Merge Graphic Styles	Mesclar estilos gráficos
@@ -2884,35 +2907,151 @@ swatch	Magenta	Magenta
 	Merge Swatches	Mesclar amostras
 	Mesh Point Color	Cor do ponto de malha
 	Mesh Tool	Ferramenta Malha
+liquify-kind	meshes	malhas
+@msg	message must be text	message deve ser texto
+	Metadata Templates	Modelos de metadados
 	Metadata:	Metadados:
+	Metallic	Metálico
 	Metallic Gradients	Gradientes metálicos
 	Meters	Metros
 	Mezzotint	Meia-tinta
 	Mezzotint…	Meia-tinta…
 	Middle Eastern & South Asian Every-line Composer	Compositor de todas as linhas (Oriente Médio e Sul da Ásia)
 	Middle Eastern & South Asian Single-line Composer	Compositor de linha única (Oriente Médio e Sul da Ásia)
+	Midnight Layers	Camadas da meia-noite
 	Minify	Minificar
 	Minimal	Mínimo
 	Minimum angle	Ângulo mínimo
+	Minimum Dot	Ponto mínimo
 	Minimum must not exceed Desired, nor Desired Maximum.	O mínimo não pode passar do desejado, nem o desejado do máximo.
+	Minimum PPI:	PPI mínimo:
+	Minimum:	Mínimo:
+@msg	minPpi must be from 1 to 9600	minPpi deve ser de 1 a 9600
 	Mint Halo	Halo menta
+	Mint Layers	Camadas de menta
 	Minus Back	Minus Back
 	Minus Front	Minus Front
 	Mirror & Cut	Espelhar e cortar
 	Mirror & Cut Tool	Ferramenta Espelhar e cortar
+	Mirror Horizontally	Espelhar horizontalmente
 	Mirror Repeat	Repetição espelhada
+	Mirror Vertically	Espelhar verticalmente
+	missing	ausente
+@msg	missing `align`	`align` ausente
+@msg	missing `angle`	`angle` ausente
+@msg	missing `artboards`	falta `artboards`
+@msg	missing `at` [x, y]	falta `at` [x, y]
+@msg	missing `attrs`	falta `attrs`
+@msg	missing `color` or `opacity`	falta `color` ou `opacity`
+@msg	missing `colors`	falta `colors`
+@msg	missing `command`	`command` ausente
+@msg	missing `commands`	falta `commands`
+@msg	missing `dataBase64`	`dataBase64` ausente
+@msg	missing `destinationFolder`	falta `destinationFolder`
+@msg	missing `effect`	falta `effect`
+@msg	missing `effect` id	falta o id de `effect`
+@msg	missing `family`	falta `family`
+@msg	missing `field`	`field` ausente
 @msg	missing `folder`	falta `folder`
+@msg	missing `gid` (a glyph id, or null for the default glyph)	falta `gid` (um id de glifo, ou null para o glifo padrão)
+@msg	missing `group`	falta `group`
+@msg	missing `id`	falta `id`
 @msg	missing `id` (see plugin.list)	falta `id` (veja plugin.list)
+@msg	missing `id`: give one, or select one type object	falta `id`: informe um, ou selecione um objeto de texto
+@msg	missing `importer` (see document.formats)	falta `importer` (consulte document.formats)
+@msg	missing `index` (a point index, or null to clear)	falta `index` (um índice de ponto, ou null para limpar)
+@msg	missing `index` (a stop index, or null to clear)	falta `index` (um índice de parada, ou null para limpar)
+@msg	missing `index` (an item index or null)	falta `index` (um índice de item ou null)
+@msg	missing `item`	falta `item`
+@msg	missing `kind`	`kind` ausente
+@msg	missing `library`	falta `library`
+@msg	missing `library` (see brush.libraries)	falta `library` (consulte brush.libraries)
+@msg	missing `library` (see graphicStyle.libraries)	falta `library` (veja graphicStyle.libraries)
+@msg	missing `library` (see swatch.library.list)	falta `library` (veja swatch.library.list)
+@msg	missing `library` (see symbol.libraries)	falta `library` (consulte symbol.libraries)
+@msg	missing `map` (rows [{from, to}] or {current})	falta `map` (linhas [{from, to}] ou {current})
+@msg	missing `matrix` [a,b,c,d,e,f]	falta `matrix` [a,b,c,d,e,f]
 @msg	missing `name`	falta `name`
+@msg	missing `name` (see gradient.presets.list)	falta `name` (veja gradient.presets.list)
+@msg	missing `neighbor` (an id, or null to break the link)	`neighbor` ausente (um id, ou null para quebrar o vínculo)
+@msg	missing `newName` or `kind`	`newName` ou `kind` ausente
+@msg	missing `offset` (a distance in points)	falta `offset` (uma distância em pontos)
+@msg	missing `path`	falta `path`
+@msg	missing `path` (a path object id)	falta `path` (um id de objeto de caminho)
+@msg	missing `path` or `name`	`path` ou `name` ausente
+@msg	missing `path` or `name` with `dataBase64`	`path` ou `name` com `dataBase64` ausente
+@msg	missing `picks`	falta `picks`
+@msg	missing `provider` (see conceptVector.providers)	`provider` ausente (consulte conceptVector.providers)
+@msg	missing `role`	`role` ausente
+@msg	missing `rule`	falta `rule`
+@msg	missing `saved`: true or false	`saved` ausente: true ou false
+@msg	missing `source` id	falta o id de `source`
+@msg	missing `start` (the byte offset of a character)	falta `start` (o deslocamento em bytes de um caractere)
+@msg	missing `status`: linked, embedded, missing or modified	falta `status`: linked, embedded, missing ou modified
+@msg	missing `step` (see learn.show)	falta `step` (veja learn.show)
+@msg	missing `swatch`	`swatch` ausente
+@msg	missing `target` id	falta o id de `target`
+@msg	missing `text`	falta `text`
+@msg	missing `to`	falta `to`
+@msg	missing `to` (an index)	falta `to` (um índice)
+@msg	missing `to`: a non-negative integer	falta `to`: um inteiro não negativo
 @msg	missing `tool`	falta `tool`
+@msg	missing `tutorial` (see learn.list)	falta `tutorial` (veja learn.list)
+@msg	missing `type`	falta `type`
+@msg	missing `value`	falta `value`
+@msg	missing `word`	falta `word`
+@msg	missing `{key}`	falta `{key}`
+@msg	missing `{k}`	falta `{k}`
+@msg	missing `{path}`	falta `{path}`
+@msg	missing anchor	falta o ponto de ancoragem
+@msg	missing anchors	faltam os pontos de ancoragem
+@msg	missing anchors [[subpath, anchor]…]	faltam os pontos de ancoragem [[subpath, anchor]…]
+@msg	missing array `{key}`	falta a matriz `{key}`
+@msg	missing case	falta case
+@msg	missing color	falta a cor
+@msg	missing commands	faltam os comandos
+@msg	missing destination folder	falta a pasta de destino
+@msg	missing field `{key}`	falta o campo `{key}`
+	Missing font style; closest style will be used	Estilo de fonte ausente; o estilo mais próximo será usado
+	Missing font; fallback will be used	Fonte ausente; será usada uma fonte substituta
 	Missing Fonts	Fontes ausentes
 	Missing Fonts Dialog	Diálogo de fontes ausentes
+@msg	missing from	falta from
+	missing from the Brushes panel	ausente do painel Pincéis
+@msg	missing group	falta o grupo
+@msg	missing handles	alças ausentes
+@msg	missing id	falta o id
+@msg	missing id or ids	falta id ou ids
+@msg	missing ids	falta ids
 @msg	missing index	falta o índice
+@msg	missing indexes	falta indexes
 @msg	missing integer `{key}`	falta o número inteiro `{key}`
 	Missing Links from This Folder	Vínculos ausentes desta pasta
+@msg	missing matrix [a,b,c,d,e,f]	falta a matriz [a,b,c,d,e,f]
+@msg	missing name	falta o nome
+@msg	missing name (the style `from` replaces)	nome ausente (o estilo que `from` substitui)
 @msg	missing number `{key}`	falta o número `{key}`
+@msg	missing op	falta op
+@msg	missing or invalid `color`	`color` ausente ou inválido
+@msg	missing or unknown `tool`	`tool` ausente ou desconhecido
 @msg	missing panel layout	layout de painéis ausente
+@msg	missing point	falta o ponto
+@msg	missing point [x,y]	falta o ponto [x,y]
+@msg	missing point `{key}` ([x, y])	falta o ponto `{key}` ([x, y])
+@msg	missing points	faltam os pontos
+@msg	missing points [[x,y]…]	faltam os pontos [[x,y]…]
+	Missing Profile	Perfil ausente
+	Missing Profiles:	Perfis ausentes:
+@msg	missing segment	falta o segmento
+@msg	missing stops	faltam as paradas
+@msg	missing subpaths	faltam os subcaminhos
+@msg	missing target	falta o destino
+@msg	missing to	falta to
+@msg	missing value	valor ausente
+@msg	missing x, y	falta x, y
+	missing: shown in {family} {style}	ausente: exibida em {family} {style}
 	Missing: {path}	Faltando: {path}
+	Mist	Névoa
 	Miter	Ponta
 	Miter Join	Junção em mitra
 	Miter Limit	Limite da ponta

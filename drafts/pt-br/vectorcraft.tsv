@@ -1,0 +1,140 @@
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	matrix must be a Matrix with a finite {k}
+@msg	matrix must be finite and invertible, depth finite
+@msg	matte: {e}
+	Maximize Frame
+	Maximum must be more than Minimum.
+	Maximum:
+@msg	Measured path no longer exists
+	Measures objects with their strokes and shape-changing effects for size, position and alignment; shadows, glows and blurs are not measured.
+	Media Controls
+	Media Length (mm):
+	Media Width (mm):
+	Media: {width} mm wide.
+	Media: {width} × {length} mm.
+	Medium Quality
+@msg	member is for order front, forward, backward or back
+	Memory
+@msg	memory budget
+@msg	memory budget (object {_1} needs {size} bytes of input, {left} left)
+@msg	memory budget (the module's initial memory is {initial} bytes, limit {max_memory_bytes})
+@msg	memory budget (the selection is too large to hand over)
+	memory unavailable
+	Menu bar
+	Menu Item:
+liquify-kind	meshes
+@msg	message must be text
+	Metadata Templates
+	Metallic
+	Midnight Layers
+	Minimum Dot
+	Minimum PPI:
+	Minimum:
+@msg	minPpi must be from 1 to 9600
+	Mint Layers
+	Mirror Horizontally
+	Mirror Vertically
+	missing
+@msg	missing `align`
+@msg	missing `angle`
+@msg	missing `artboards`
+@msg	missing `at` [x, y]
+@msg	missing `attrs`
+@msg	missing `color` or `opacity`
+@msg	missing `colors`
+@msg	missing `command`
+@msg	missing `commands`
+@msg	missing `dataBase64`
+@msg	missing `destinationFolder`
+@msg	missing `effect`
+@msg	missing `effect` id
+@msg	missing `family`
+@msg	missing `field`
+@msg	missing `gid` (a glyph id, or null for the default glyph)
+@msg	missing `group`
+@msg	missing `id`
+@msg	missing `id`: give one, or select one type object
+@msg	missing `importer` (see document.formats)
+@msg	missing `index` (a point index, or null to clear)
+@msg	missing `index` (a stop index, or null to clear)
+@msg	missing `index` (an item index or null)
+@msg	missing `item`
+@msg	missing `kind`
+@msg	missing `library`
+@msg	missing `library` (see brush.libraries)
+@msg	missing `library` (see graphicStyle.libraries)
+@msg	missing `library` (see swatch.library.list)
+@msg	missing `library` (see symbol.libraries)
+@msg	missing `map` (rows [{from, to}] or {current})
+@msg	missing `matrix` [a,b,c,d,e,f]
+@msg	missing `name` (see gradient.presets.list)
+@msg	missing `neighbor` (an id, or null to break the link)
+@msg	missing `newName` or `kind`
+@msg	missing `offset` (a distance in points)
+@msg	missing `path`
+@msg	missing `path` (a path object id)
+@msg	missing `path` or `name`
+@msg	missing `path` or `name` with `dataBase64`
+@msg	missing `picks`
+@msg	missing `provider` (see conceptVector.providers)
+@msg	missing `role`
+@msg	missing `rule`
+@msg	missing `saved`: true or false
+@msg	missing `source` id
+@msg	missing `start` (the byte offset of a character)
+@msg	missing `status`: linked, embedded, missing or modified
+@msg	missing `step` (see learn.show)
+@msg	missing `swatch`
+@msg	missing `target` id
+@msg	missing `text`
+@msg	missing `to`
+@msg	missing `to` (an index)
+@msg	missing `to`: a non-negative integer
+@msg	missing `tutorial` (see learn.list)
+@msg	missing `type`
+@msg	missing `value`
+@msg	missing `word`
+@msg	missing `{key}`
+@msg	missing `{k}`
+@msg	missing `{path}`
+@msg	missing anchor
+@msg	missing anchors
+@msg	missing anchors [[subpath, anchor]…]
+@msg	missing array `{key}`
+@msg	missing case
+@msg	missing color
+@msg	missing commands
+@msg	missing destination folder
+@msg	missing field `{key}`
+	Missing font style; closest style will be used
+	Missing font; fallback will be used
+@msg	missing from
+	missing from the Brushes panel
+@msg	missing group
+@msg	missing handles
+@msg	missing id
+@msg	missing id or ids
+@msg	missing ids
+@msg	missing indexes
+@msg	missing matrix [a,b,c,d,e,f]
+@msg	missing name
+@msg	missing name (the style `from` replaces)
+@msg	missing op
+@msg	missing or invalid `color`
+@msg	missing or unknown `tool`
+@msg	missing point
+@msg	missing point [x,y]
+@msg	missing point `{key}` ([x, y])
+@msg	missing points
+@msg	missing points [[x,y]…]
+	Missing Profile
+	Missing Profiles:
+@msg	missing segment
+@msg	missing stops
+@msg	missing subpaths
+@msg	missing target
+@msg	missing to
+@msg	missing value
+@msg	missing x, y
+	missing: shown in {family} {style}
+	Mist

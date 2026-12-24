@@ -549,7 +549,7 @@ swatch	Amber	Âmbar
 @msg	an effect on a stroke returns only `strokes`	um efeito em um traçado retorna apenas `strokes`
 @msg	an element cannot be deleted	um elemento não pode ser excluído
 @msg	an embedded image of {_1} × {_2} pixels was reduced to {_3} × {_4} pixels to keep the layers	uma imagem incorporada de {_1} × {_2} pixels foi reduzida para {_3} × {_4} pixels para manter as camadas
-@msg	an empty artboard has no width or height to scale to	uma prancheta vazia não tem largura nem altura para servir de escala
+@msg	an empty artboard has no width or height to scale to	uma prancheta vazia não tem largura nem altura para as quais dimensionar
 @msg	an entry is not an object	uma entrada não é um objeto
 @msg	an exporter always gets an export's budget: leave `budget` out	um plug-in de exportação sempre recebe o orçamento de uma exportação: omita `budget`
 @msg	an exporter declares 1 to {MAX_EXTENSIONS} `extensions`	um plug-in de exportação declara de 1 a {MAX_EXTENSIONS} `extensions`
@@ -560,7 +560,7 @@ swatch	Amber	Âmbar
 @msg	an image is too large to draw	uma imagem é grande demais para desenhar
 @msg	an image of {_1} MB, at most {_2} MB	uma imagem de {_1} MB, no máximo {_2} MB
 @msg	an image of {declared_w} × {declared_h} pixels is too large to draw	uma imagem de {declared_w} × {declared_h} pixels é grande demais para desenhar
-@msg	an image of {sw} × {sh} pixels is too large to resample	uma imagem de {sw} × {sh} pixels é grande demais para redimensionar
+@msg	an image of {sw} × {sh} pixels is too large to resample	uma imagem de {sw} × {sh} pixels é grande demais para ser reamostrada
 @msg	an image of {width} × {height} pixels is too large to draw	uma imagem de {width} × {height} pixels é grande demais para desenhar
 @msg	an image of {w} × {h} pixels is shown at reduced size	uma imagem de {w} × {h} pixels é exibida em tamanho reduzido
 @msg	an image of {w} × {h} pixels is too large to change	uma imagem de {w} × {h} pixels é grande demais para ser alterada

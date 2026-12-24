@@ -5337,7 +5337,7 @@ file-filter	Templates	Modelos
 @msg	the objects don't match the plan	os objetos não correspondem ao plano
 @msg	the Objects on Path group is hidden or locked	o grupo Objetos no caminho está oculto ou bloqueado
 @msg	the objects to change are no longer in the document	os objetos a alterar não estão mais no documento
-	The objects were changed, deleted or locked. Reopen Raster Settings to continue.	Os objetos foram alterados, excluídos ou bloqueados. Reabra as Configurações de rasterização para continuar.
+	The objects were changed, deleted or locked. Reopen Raster Settings to continue.	Os objetos foram alterados, excluídos ou bloqueados. Reabra as Configurações de raster para continuar.
 @msg	the objects would leave the grid	os objetos sairiam da grade
 @msg	the offset is outside the bounds of the DataView	o deslocamento está fora dos limites do DataView
 @msg	the offset must not be negative	o deslocamento não deve ser negativo
@@ -5439,7 +5439,7 @@ file-filter	Templates	Modelos
 @msg	the preview: {e}	a visualização: {e}
 @msg	the print job has no data	o trabalho de impressão não tem dados
 @msg	The print service cannot apply a paper keyword for this job.	O serviço de impressão não consegue aplicar uma palavra-chave de papel a este trabalho.
-	The Print Tiling tool placed the pages (uncheck to place them with the placement again)	A ferramenta Tesselação de impressão posicionou as páginas (desmarque para posicioná-las novamente com o posicionamento)
+	The Print Tiling tool placed the pages (uncheck to place them with the placement again)	A ferramenta Tesselação de impressão colocou as páginas (desmarque para colocá-las com o posicionamento novamente)
 	The Print Tiling tool placed the pages.	A ferramenta Tesselação de impressão colocou as páginas.
 @msg	The printer {_1} is no longer installed: the script's print jobs were not sent	A impressora {_1} não está mais instalada: os trabalhos de impressão do script não foram enviados
 @msg	The printer's paper sizes are still loading; try Print again in a moment.	Os tamanhos de papel da impressora ainda estão sendo carregados; tente Imprimir novamente daqui a pouco.

@@ -1928,7 +1928,7 @@ arrowhead	Feather	Pena
 	Feather…	Penugem…
 @msg	featureChanges lists at most {MAX_FEATURE_CHANGES} tags	featureChanges lista no máximo {MAX_FEATURE_CHANGES} tags
 @msg	featureChanges must be a list of tags	featureChanges deve ser uma lista de tags
-@msg	features lists at most {max} tags	features aceita no máximo {max} marcas
+@msg	features lists at most {max} tags	features aceita no máximo {max} tags
 @msg	features must be a list of tags	features deve ser uma lista de tags
 @msg	feConvolveMatrix's order	order de feConvolveMatrix
 	Feet	Pés
@@ -2133,7 +2133,7 @@ arrowhead	Feather	Pena
 file-filter	Flattener presets	Predefinidos de achatamento
 	Flattener Preview	Visualização do achatamento
 @msg	flattener.{k} is not a flattener option	flattener.{k} não é uma opção de achatamento
-@msg	flattener: {e}	achatador: {e}
+@msg	flattener: {e}	achatamento: {e}
 @msg	flattenerPreset `{name}`: high, medium, low or a saved one (see flattener.presets.list)	flattenerPreset `{name}`: high, medium, low ou uma salva (veja flattener.presets.list)
 @msg	flattens the object to a line or a point	achata o objeto em uma linha ou um ponto
 	Flex Ribbon	Fita flexível

@@ -137,10 +137,14 @@ existing Swedish rows. No native-speaker review is recorded.
 
 ## ArtCraft Launcher: Brazilian Portuguese rows (2026-12-24)
 
-2 rows of `locales/pt-br/craft-launcher.tsv`, from `{name} was installed from the AUR ({pkg}…` to `{name} was
-installed from the {repo} rep…`; the English was checked against `craft-launcher@ad0fd3af`. 2 carry over the
-wording of `crates/ui-egui/src/i18n/pt-BR.tsv` by ArtCraft Launcher contributors at `craft-launcher@ad0fd3af`.
-No native-speaker review of these rows is recorded. 2 are listed in `drafts/pt-br/craft-launcher.tsv`.
+2 rows of `locales/pt-br/craft-launcher.tsv`, from
+`{name} was installed from the AUR ({pkg}). Update it with {cmd}` to
+`{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with…`. The English was checked
+against `craft-launcher@ad0fd3af`. 2 started from the wording of `crates/ui-egui/src/i18n/pt-BR.tsv` at
+`craft-launcher@ad0fd3af2cdcb5bc43b56deb27ff66ec17d57147`, under MIT OR Apache-2.0, by ArtCraft Launcher
+contributors. AI assistance for these rows is not stated there, and their credits stay in that file's history.
+They were reworded in review, AI-assisted. No native-speaker review of these rows is recorded. 2 are listed in
+`drafts/pt-br/craft-launcher.tsv`.
 
 ## WordCraft: Arabic number agreement
 

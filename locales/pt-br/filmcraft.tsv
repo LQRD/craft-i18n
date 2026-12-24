@@ -316,8 +316,8 @@
 	Automatically transcribe clips	Transcrever clipes automaticamente
 	Automation Keyframe Optimization	Otimização de quadros-chave de automação
 	AV1	AV1
-	AV1 1920×1080, VBR 1 pass, 14 Mbps target, AAC 320 kbps	AV1 1920×1080, VBR 1 passo, destino 14 Mbps, AAC 320 kbps
-	AV1 3840×2160, VBR 1 pass, 35 Mbps target, AAC 320 kbps	AV1 3840×2160, VBR 1 passo, destino 35 Mbps, AAC 320 kbps
+	AV1 1920×1080, VBR 1 pass, 14 Mbps target, AAC 320 kbps	AV1 1920×1080, VBR 1 passagem, 14 Mbps desejados, AAC 320 kbps
+	AV1 3840×2160, VBR 1 pass, 35 Mbps target, AAC 320 kbps	AV1 3840×2160, VBR 1 passagem, 35 Mbps desejados, AAC 320 kbps
 	AV1 needs a hardware encoder; none was found on this machine, and FilmCraft has no software AV1 encoder yet.	O AV1 precisa de um codificador por hardware; nenhum foi encontrado nesta máquina e o FilmCraft ainda não possui um codificador AV1 por software.
 	Average Data Rate	Taxa de dados média
 	Avid DNxHR	Avid DNxHR
@@ -959,7 +959,7 @@
 	Enable hardware two-pass / multipass rate control	Ativar controle de taxa de duas passagens / multipassagem por hardware
 	Enable HSL Secondary	Ativar HSL secundário
 	Enable language auto-detection	Ativar a detecção automática de idioma
-	Enable lookahead frame analysis	Ativar análise de quadros por pré-análise
+	Enable lookahead frame analysis	Ativar análise antecipada de quadros
 	Enable Mercury Transmit	Ativar Mercury Transmit
 	Enable ProRes hardware accelerated encoding, if available	Ativar a codificação ProRes acelerada por hardware, se disponível
 	Enable proxies	Ativar proxies
@@ -1133,7 +1133,7 @@
 	Font family	Família de fontes
 	Font Style	Estilo da fonte
 	Fonts used in the project:	Fontes usadas no projeto:
-	For color management parameters, go to the Settings tab in the Color Grading panel.	Para os parâmetros de gerenciamento de cores, acesse a aba Configurações no painel Gradação de cor.
+	For color management parameters, go to the Settings tab in the Color Grading panel.	Para os parâmetros de gerenciamento de cores, vá até a guia Configurações do painel Gradação de cor.
 	For color management parameters, go to the Settings tab in the Lumetri Color panel.	Para os parâmetros de gerenciamento de cores, vá até a guia Configurações do painel Cor Lumetri.
 	Forest	Floresta
 	Format and size	Formato e tamanho
@@ -1375,7 +1375,7 @@
 	Import a preset file…	Importar um arquivo de predefinição…
 	Import as Image Sequence	Importar como sequência de imagens
 	Import captions file…	Importar arquivo de legendas…
-	Import Captions…	Importar arquivo de legendas…
+	Import Captions…	Importar legendas…
 	Import From	Importar de
 	Import from Media Browser	Importar do navegador de mídia
 	Import Image Sequence…	Importar sequência de imagens…

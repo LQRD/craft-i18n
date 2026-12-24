@@ -306,7 +306,7 @@ swatch	[Registration]	[Registro]
 @msg	`{name}` is a file of its own, which can only be found next to the DCS file's path	`{name}` é um arquivo separado, que só pode ser encontrado ao lado do caminho do arquivo DCS
 @msg	`{name}` is a process colour: tints apply to global and spot colours	`{name}` é uma cor de processo: os matizes se aplicam a cores globais e spot
 @msg	`{name}` is a static symbol: set its Symbol Type to Dynamic first	`{name}` é um símbolo estático: defina primeiro o tipo de símbolo como Dinâmico
-@msg	`{name}` is a tint of `{base}`: edit `{base}` (a tint swatch only takes a new name)	`{name}` é um matiz de `{base}`: edite `{base}` (uma amostra de matiz só aceita um novo nome)
+@msg	`{name}` is a tint of `{base}`: edit `{base}` (a tint swatch only takes a new name)	`{name}` é um tom de `{base}`: edite `{base}` (uma amostra de tom só aceita um novo nome)
 @msg	`{name}` is a working space: choose another with edit.colorSettings first	`{name}` é um espaço de trabalho de cores: escolha outro com edit.colorSettings primeiro
 @msg	`{name}` is built in and stays	`{name}` é integrado e permanece
 @msg	`{name}` is no recovery entry name	`{name}` não é o nome de uma entrada de recuperação

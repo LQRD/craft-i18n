@@ -110,7 +110,7 @@
 	Which AI answers your questions	Qual IA responde às suas perguntas
 	Window / focus info	Informações da janela e do foco
 	Wireshark tools check	Verificar ferramentas do Wireshark
-	Without it, Deep mode uses Craft Anything's own decompiler, which is rougher.	Sem o Ghidra, o modo Profundo usa o descompilador integrado do Craft Anything, que produz resultados menos precisos.
+	Without it, Deep mode uses Craft Anything's own decompiler, which is rougher.	Sem ele, o modo Profundo usa o descompilador próprio do Craft Anything, que é mais rudimentar.
 	Workbench	Bancada
 	Wrap long lines	Quebrar linhas longas
 	Your brains	Suas IAs

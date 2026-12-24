@@ -1740,7 +1740,6 @@ certificate	Public key	பொது விசை
 	Rev. {rev}: Signed by an unknown signer	திருத். {rev}: அறியப்படாத கையொப்பமிடுபவர் கையொப்பமிட்டார்
 	Rev. {rev}: Signed by {name}	திருத். {rev}: {name} கையொப்பமிட்டார்
 	Reveal in File Explorer	File Explorer-இல் காட்டு
-	Reveal in Finder	Finder-இல் காட்டு
 	Reverse closed arrow	தலைகீழ் மூடிய அம்பு
 	Reverse open arrow	தலைகீழ் திறந்த அம்பு
 	Reverse pages	பக்கங்களைத் தலைகீழாக்கு
@@ -4110,7 +4109,7 @@ review-suggestion	Replacement text	மாற்றீட்டு உரை
 	Saving… {pct}%	சேமிக்கிறது… {pct}%
 	Scale corner {n}	மூலை {n} இல் அளவை மாற்று
 	Scale description	அளவுகோல் விளக்கம்
-	Scale object	பொருளை அளவுமாற்று
+	Scale object	பொருளின் அளவை மாற்று
 	Scan and text recognition	வருடலும் உரை அடையாளம் காணலும்
 	Scan correction	வருடல் திருத்தம்
 	Scan interrupted	வருடல் தடைபட்டது

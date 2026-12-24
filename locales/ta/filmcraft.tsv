@@ -52,7 +52,7 @@
 	59.94 fps Drop-Frame	59.94 fps தவிர்க்கப்பட்ட-சட்டகம்
 	59.94 fps Non Drop-Frame	59.94 fps தவிர்க்கப்படாத-சட்டகம்
 	A boxed label with a round pointer; move the label and the pointer follows.	வட்டச் சுட்டியுடன் கூடிய பெட்டி லேபிள்; லேபிளை நகர்த்தினால் சுட்டி அதைப் பின்தொடரும்.
-	A clean-room, pure-Rust non-linear video editor. Part of the ArtCraft family.	தூய Rust-இல் கிளீன்-ரூம் முறையில் உருவாக்கப்பட்ட நேர்கோட்டற்ற வீடியோ எடிட்டர். ArtCraft குடும்பத்தின் ஒரு பகுதி.
+	A clean-room, pure-Rust non-linear video editor. Part of the ArtCraft family.	தூய Rust-இல் கிளீன்-ரூம் முறையில் உருவாக்கப்பட்ட நேர்கோட்டற்ற காணொளி எடிட்டர். ArtCraft குடும்பத்தின் ஒரு பகுதி.
 	A cut sequence with transitions, effects and music	மாற்றங்கள், விளைவுகள், இசையுடன் கூடிய வெட்டு வரிசைத் தொகுப்பு
 	A file dialog is already open	கோப்பு உரையாடல் ஏற்கெனவே திறந்துள்ளது
 	A news-style line that crawls in from the right and leaves at the left.	வலப்புறத்திலிருந்து ஊர்ந்து வந்து இடப்புறம் வெளியேறும் செய்தி பாணி வரி.
@@ -99,7 +99,7 @@
 	Add Tracks	தடங்களைச் சேர்
 	Add tracks automatically when editing source clips onto the Timeline	மூல துண்டுகளை காலவரிசையில் தொகுக்கும்போது தடங்களைத் தானாகச் சேர்
 	Add Tracks…	தடங்களைச் சேர்…
-	Add video tracks	வீடியோ தடங்களைச் சேர்
+	Add video tracks	காணொளித் தடங்களைச் சேர்
 	Add/Remove Keyframe	முக்கியச் சட்டகமைச் சேர்/அகற்று
 	Added to the export queue	ஏற்றுமதி வரிசையில் சேர்க்கப்பட்டது
 	Additional Scale	கூடுதல் அளவு
@@ -118,8 +118,8 @@
 	Align Center Vertically	செங்குத்தாக மையத்தில் சீரமை
 	Align Timecode	காலக்குறியீட்டை சீரமை
 	Align to Grid	கட்டத்துடன் சீரமை
-	Align to Video Frame	வீடியோ சட்டகமுடன் சீரமை
-	Align to Video Frame as Group	வீடியோ சட்டகமுடன் குழுவாகச் சீரமை
+	Align to Video Frame	காணொளிச் சட்டகமுடன் சீரமை
+	Align to Video Frame as Group	காணொளிச் சட்டகமுடன் குழுவாகச் சீரமை
 	Align Top	மேலே சீரமை
 	All Cameras	அனைத்து கேமராக்கள்
 	All Empty Tracks	அனைத்து காலி தடங்கள்
@@ -183,11 +183,11 @@
 	Apply Default Transitions	இயல்புநிலை மாற்றங்களைப் பயன்படுத்து
 	Apply Default Transitions to Selection	தேர்வில் இயல்புநிலை மாற்றங்களைப் பயன்படுத்து
 	Apply Default Transitions to Selection (Shift+D)	தேர்வில் இயல்புநிலை மாற்றங்களைப் பயன்படுத்து (Shift+D)
-	Apply Default Video Transition	இயல்புநிலை வீடியோ மாற்றத்தைப் பயன்படுத்து
+	Apply Default Video Transition	இயல்புநிலை காணொளி மாற்றத்தைப் பயன்படுத்து
 	Apply Guide Template	வழிகாட்டி வார்ப்புருவைப் பயன்படுத்து
 	Apply Match	பொருத்தத்தைப் பயன்படுத்து
 	Apply to Selected Clips	தேர்ந்தெடுத்த துண்டுகளில் பயன்படுத்து
-	Apply Video Transition	வீடியோ மாற்றத்தைப் பயன்படுத்து
+	Apply Video Transition	காணொளி மாற்றத்தைப் பயன்படுத்து
 	APV	APV
 	APV 422-10	APV 422-10
 	APV 422-12	APV 422-12
@@ -328,7 +328,7 @@
 	Bits per Sample:	ஒரு மாதிரிக்கான பிட்கள்:
 	Black and white with crushed blacks and strong contrast	நசுக்கப்பட்ட கருப்புகளும் வலுவான மாறுபாடும் கொண்ட கருப்பு-வெள்ளை
 	Black Input Level	கருப்பு உள்ளீட்டு நிலை
-	Black Video…	கருப்பு வீடியோ…
+	Black Video…	கருப்பு காணொளி…
 	Bleach Bypass	ப்ளீச் பைபாஸ்
 	Bleach-bypass style: desaturated with hard contrast	ப்ளீச்-பைபாஸ் பாணி: நிறச்செறிவு குறைந்து, கடுமையான மாறுபாட்டுடன்
 	Blend	கலப்பு
@@ -388,7 +388,7 @@
 	Bulge Smoother	வீக்க மென்மையாக்கம்
 	Bump Height	புடைப்பு உயரம்
 	Burn Alpha	பர்ன் ஆல்பா
-	Burn Captions Into Video	வசனங்களை வீடியோவில் பதி
+	Burn Captions Into Video	வசனங்களை காணொளியில் பதி
 	Burn Chroma	பர்ன் குரோமா
 	Burn Color	பர்ன் நிறம்
 	Butt cap	தட்டை முனை
@@ -566,7 +566,7 @@
 	Composite on Original	அசல் மீது கம்போசிட் செய்
 	Composite on the GPU when available	கிடைக்கும்போது வரைகலைச் செயலாக்கியில் கம்போசிட் செய்
 	Composite Using	இதைப் பயன்படுத்தி கம்போசிட் செய்
-	Composite Video	கம்போசிட் வீடியோ
+	Composite Video	கம்போசிட் காணொளி
 	Compound Blur	கூட்டு மங்கல்
 	Compression Before Clipping	சிதைவுக்கு முன் சுருக்கம்
 	Compression Level	சுருக்க அளவு
@@ -674,7 +674,7 @@
 	Decrease Font Size by One Unit	எழுத்துரு அளவை ஒரு அலகு குறை
 	Decrease Leading by Five Units	வரியிடைவெளியை ஐந்து அலகுகள் குறை
 	Decrease Leading by One Unit	வரியிடைவெளியை ஒரு அலகு குறை
-	Decrease Video Tracks Height	வீடியோ தடங்களின் உயரத்தைக் குறை
+	Decrease Video Tracks Height	காணொளித் தடங்களின் உயரத்தைக் குறை
 	DeEss	டீ-எஸ்
 	DeEsser	டீ-எஸ்ஸர்
 	Default Audio Tracks	இயல்புநிலை ஆடியோ தடங்கள்
@@ -716,7 +716,7 @@
 	Delete Tracks	தடங்களை நீக்கு
 	Delete Tracks…	தடங்களை நீக்கு…
 	Delete Transcript	படியெடுப்பை நீக்கு
-	Delete Video Tracks	வீடியோ தடங்களை நீக்கு
+	Delete Video Tracks	காணொளித் தடங்களை நீக்கு
 	Deleted preset “{active}”	முன்னமைவு “{active}” நீக்கப்பட்டது
 	Deleted {n} file(s), {size}.	{n} கோப்பு(கள்) நீக்கப்பட்டன, {size}.
 	Demo Footage	டெமோ காட்சிகள்
@@ -747,7 +747,7 @@
 	Directional Blur	திசை மங்கல்
 	Directional Blur (Legacy)	திசை மங்கல் (பழைய பதிப்பு)
 	DirectX 12 only	DirectX 12 மட்டும்
-	Disable video output when in the background	பின்னணியில் இருக்கும்போது வீடியோ வெளியீட்டை முடக்கு
+	Disable video output when in the background	பின்னணியில் இருக்கும்போது காணொளி வெளியீட்டை முடக்கு
 	Disabled clips	முடக்கப்பட்ட துண்டுகள்
 	Discard take	டேக்கை நிராகரி
 	Discard Unsaved Changes	சேமிக்காத மாற்றங்களை நிராகரி
@@ -786,7 +786,7 @@
 	Drag an edit point to ripple trim; later clips move to keep the gap closed.	அலைவு ஒதுக்கீடு செய்ய தொகுப்புப் புள்ளியை இழுக்கவும்; இடைவெளி இல்லாமல் இருக்க பின்வரும் துண்டுகள் நகரும்.
 	Drag an edit point to roll it: the out of one clip and the in of the next move together.	ரோல் செய்ய தொகுப்புப் புள்ளியை இழுக்கவும்: ஒரு துண்டின் வெளிப் புள்ளியும் அடுத்ததன் உள் புள்ளியும் ஒன்றாக நகரும்.
 	Drag inward to round the corners	மூலைகளை வட்டமாக்க உள்நோக்கி இழுக்கவும்
-	Drag the edge of a music clip to remix it to the new duration at musically matching beats.	இசைக் துண்டை இசைக்கு ஏற்ற துடிப்புகளில் புதிய கால அளவிற்கு மறுகலக்க, அதன் விளிம்பை இழுக்கவும்.
+	Drag the edge of a music clip to remix it to the new duration at musically matching beats.	இசைத் துண்டை இசைக்கு ஏற்ற துடிப்புகளில் புதிய கால அளவிற்கு மறுகலக்க, அதன் விளிம்பை இழுக்கவும்.
 	Drag to scroll the timeline.	காலவரிசையை உருட்ட இழுக்கவும்.
 	Drag: move · Alt-click: smooth/corner · Cmd-click: delete	இழுத்தல்: நகர்த்து · Alt+சொடுக்கு: மென்மை/மூலை · Cmd+சொடுக்கு: நீக்கு
 	Drag: move · Alt-click: smooth/corner · Ctrl-click: delete	இழுத்தல்: நகர்த்து · Alt+சொடுக்கு: மென்மை/மூலை · Ctrl+சொடுக்கு: நீக்கு
@@ -1148,13 +1148,13 @@
 	Guide Templates	வழிகாட்டி வார்ப்புருக்கள்
 	GuitarSuite	GuitarSuite
 	H.264	H.264
-	H.264 1920×1080 for video sharing sites, VBR 1 pass, 16 Mbps	வீடியோ பகிர்வுத் தளங்களுக்கான H.264 1920×1080, VBR 1 பாஸ், 16 Mbps
+	H.264 1920×1080 for video sharing sites, VBR 1 pass, 16 Mbps	காணொளிப் பகிர்வுத் தளங்களுக்கான H.264 1920×1080, VBR 1 பாஸ், 16 Mbps
 	H.264 1920×1080, VBR 1 pass, 20 Mbps target, AAC 320 kbps	H.264 1920×1080, VBR 1 பாஸ், 20 Mbps இலக்கு, AAC 320 kbps
 	H.264 1920×1080, VBR 2 pass, 18 Mbps	H.264 1920×1080, VBR 2 பாஸ், 18 Mbps
-	H.264 3840×2160 for video sharing sites, VBR 1 pass, 45 Mbps	வீடியோ பகிர்வுத் தளங்களுக்கான H.264 3840×2160, VBR 1 பாஸ், 45 Mbps
+	H.264 3840×2160 for video sharing sites, VBR 1 pass, 45 Mbps	காணொளிப் பகிர்வுத் தளங்களுக்கான H.264 3840×2160, VBR 1 பாஸ், 45 Mbps
 	H.264 3840×2160, VBR 1 pass, 60 Mbps target, AAC 320 kbps	H.264 3840×2160, VBR 1 பாஸ், 60 Mbps இலக்கு, AAC 320 kbps
 	H.264 3840×2160, VBR 2 pass, 50 Mbps	H.264 3840×2160, VBR 2 பாஸ், 50 Mbps
-	H.264 9:16 portrait for short-form social video, scaled to fill, 12 Mbps	சமூக ஊடகக் குறுவீடியோக்களுக்கான H.264 9:16 செங்குத்து, நிரப்பும்படி அளவு மாற்றப்பட்டது, 12 Mbps
+	H.264 9:16 portrait for short-form social video, scaled to fill, 12 Mbps	சமூக ஊடகக் குறுங்காணொளிகளுக்கான H.264 9:16 செங்குத்து, நிரப்பும்படி அளவு மாற்றப்பட்டது, 12 Mbps
 	H.264 at the sequence's frame size and rate; 0.05 bits per pixel	வரிசைத் தொகுப்பின் சட்டக அளவு மற்றும் வீதத்தில் H.264; ஒரு பிக்சலுக்கு 0.05 பிட்கள்
 	H.264 at the sequence's frame size and rate; 0.1 bits per pixel	வரிசைத் தொகுப்பின் சட்டக அளவு மற்றும் வீதத்தில் H.264; ஒரு பிக்சலுக்கு 0.1 பிட்கள்
 	H.264 at the sequence's frame size and rate; bitrate adapts to the frame size (0.2 bits per pixel)	வரிசைத் தொகுப்பின் சட்டக அளவு மற்றும் வீதத்தில் H.264; பிட்வீதம் சட்டக அளவுக்கு ஏற்ப மாறும் (ஒரு பிக்சலுக்கு 0.2 பிட்கள்)
@@ -1168,7 +1168,7 @@
 	Hardware (AV1 has no software encoder)	வன்பொருள் (AV1 க்கு மென்பொருள் குறியாக்கி இல்லை)
 	Hardware (H.265 has no software encoder)	வன்பொருள் (H.265 க்கு மென்பொருள் குறியாக்கி இல்லை)
 	Hardware decoding	வன்பொருள் டிகோடிங்
-	Hardware decoding: Auto uses the system's video decoder (VideoToolbox on macOS, Media Foundation on Windows, VA-API or NVDEC for H.264 and HEVC on Linux) for the streams it supports, and FilmCraft's own decoder for everything else or if the hardware fails. Media that is already open keeps its decoder until it is reopened.	வன்பொருள் டிகோடிங்: தானியங்கு என்பது, ஆதரிக்கப்படும் ஸ்ட்ரீம்களுக்கு சிஸ்டத்தின் வீடியோ டிகோடரை (macOS இல் VideoToolbox, Windows இல் Media Foundation, Linux இல் H.264 மற்றும் HEVC க்கு VA-API அல்லது NVDEC) பயன்படுத்தும்; மற்ற அனைத்திற்கும் அல்லது வன்பொருள் தோல்வியடைந்தால் FilmCraft இன் சொந்த டிகோடரைப் பயன்படுத்தும். ஏற்கெனவே திறந்துள்ள ஊடகங்கள் மீண்டும் திறக்கப்படும் வரை தங்கள் டிகோடரையே வைத்திருக்கும்.
+	Hardware decoding: Auto uses the system's video decoder (VideoToolbox on macOS, Media Foundation on Windows, VA-API or NVDEC for H.264 and HEVC on Linux) for the streams it supports, and FilmCraft's own decoder for everything else or if the hardware fails. Media that is already open keeps its decoder until it is reopened.	வன்பொருள் டிகோடிங்: தானியங்கு என்பது, ஆதரிக்கப்படும் ஸ்ட்ரீம்களுக்கு சிஸ்டத்தின் காணொளி டிகோடரை (macOS இல் VideoToolbox, Windows இல் Media Foundation, Linux இல் H.264 மற்றும் HEVC க்கு VA-API அல்லது NVDEC) பயன்படுத்தும்; மற்ற அனைத்திற்கும் அல்லது வன்பொருள் தோல்வியடைந்தால் FilmCraft இன் சொந்த டிகோடரைப் பயன்படுத்தும். ஏற்கெனவே திறந்துள்ள ஊடகங்கள் மீண்டும் திறக்கப்படும் வரை தங்கள் டிகோடரையே வைத்திருக்கும்.
 	HD Anamorphic 1080 (1.333)	HD அனமார்பிக் 1080 (1.333)
 	HDR	HDR
 	HDR Graphics White (Nits)	HDR வரைகலை வெள்ளை (நிட்ஸ்)
@@ -1232,11 +1232,11 @@
 	Ignore Audio	ஆடியோவைப் புறக்கணி
 	Ignore Hours	மணிகளைப் புறக்கணி
 	Ignore Options	புறக்கணிப்பு விருப்பங்கள்
-	Ignore Video	வீடியோவைப் புறக்கணி
+	Ignore Video	காணொளியைப் புறக்கணி
 	Image Control	பட கட்டுப்பாடு
 	Image Overlay	பட மேலடுக்கு
 	Image Sequence	பட வரிசைத் தொகுப்பு
-	Immersive Video	ஆழ்நிலை வீடியோ
+	Immersive Video	ஆழ்நிலை காணொளி
 	Import a preset file…	முன்னமைவுக் கோப்பை இறக்குமதி செய்…
 	Import as Image Sequence	பட வரிசைத் தொகுப்பாக இறக்குமதி செய்
 	Import captions file…	வசனக் கோப்பை இறக்குமதி செய்…
@@ -1271,7 +1271,7 @@
 	Increase Font Size by One Unit	எழுத்துரு அளவை ஒரு அலகு அதிகரி
 	Increase Leading by Five Units	வரியிடைவெளியை ஐந்து அலகுகள் அதிகரி
 	Increase Leading by One Unit	வரியிடைவெளியை ஒரு அலகு அதிகரி
-	Increase Video Tracks Height	வீடியோ தடங்களின் உயரத்தை அதிகரி
+	Increase Video Tracks Height	காணொளித் தடங்களின் உயரத்தை அதிகரி
 	Indeterminate Media Timebase	நிர்ணயிக்கப்படாத ஊடக நேர அடிப்படை
 	Ingest	உள்வாங்கு
 	Ingest Settings	உள்வாங்கல் அமைப்புகள்
@@ -1305,14 +1305,14 @@
 	Invert Left	இடப்புறத்தைத் தலைகீழாக்கு
 	Invert Right	வலப்புறத்தைத் தலைகீழாக்கு
 	Inverted	தலைகீழ்
-	Iris	கண்விழி காட்சி மாற்றம்
-	Iris Box	சதுரக் கண்விழி மாற்றம்
-	Iris Cross	சிலுவைக் கண்விழி மாற்றம்
-	Iris Diamond	வைரக் கண்விழி மாற்றம்
+	Iris	கருவிழி காட்சி மாற்றம்
+	Iris Box	சதுரக் கருவிழி மாற்றம்
+	Iris Cross	சிலுவைக் கருவிழி மாற்றம்
+	Iris Diamond	வைரக் கருவிழி மாற்றம்
 	Iris Radius	கருவிழி ஆரம்
-	Iris Rotation	கண்விழி மாற்றச் சுழற்சி
-	Iris Round	வட்டக் கண்விழி மாற்றம்
-	Iris Shape	கண்விழி மாற்ற வடிவம்
+	Iris Rotation	கருவிழி மாற்றச் சுழற்சி
+	Iris Round	வட்டக் கருவிழி மாற்றம்
+	Iris Shape	கருவிழி மாற்ற வடிவம்
 	JetBrains Mono	JetBrains Mono
 	Join the ArtCraft Discord (discord.gg/artcraft)	ArtCraft Discord இல் சேரவும் (discord.gg/artcraft)
 	Join Through Edits	தொடர்ச்சியான வெட்டுகளை இணை
@@ -1469,7 +1469,7 @@
 	Mango	மாம்பழம்
 	Map Black To	கருப்பை இதற்கு வரைபடமாக்கு
 	Map White To	வெள்ளையை இதற்கு வரைபடமாக்கு
-	Maps full-range levels into 16–235 (video range) with a luma curve	லூமா வளைவு மூலம் முழு வரம்பு நிலைகளை 16–235 (வீடியோ வரம்பு) ஆக மாற்றுகிறது
+	Maps full-range levels into 16–235 (video range) with a luma curve	லூமா வளைவு மூலம் முழு வரம்பு நிலைகளை 16–235 (காணொளி வரம்பு) ஆக மாற்றுகிறது
 	Mark Clip	துண்டைக் குறி
 	Mark In	தொடக்கப் புள்ளியைக் குறி
 	Mark In (Hover Scrub)	தொடக்கப் புள்ளியைக் குறி (சுட்டி மேல் ஸ்க்ரப்)
@@ -1608,8 +1608,8 @@
 	Motion Tween	இயக்க ட்வீன்
 	Move All Audio Targets Down	அனைத்து ஆடியோ இலக்குகளையும் கீழே நகர்த்து
 	Move All Audio Targets Up	அனைத்து ஆடியோ இலக்குகளையும் மேலே நகர்த்து
-	Move All Video Targets Down	அனைத்து வீடியோ இலக்குகளையும் கீழே நகர்த்து
-	Move All Video Targets Up	அனைத்து வீடியோ இலக்குகளையும் மேலே நகர்த்து
+	Move All Video Targets Down	அனைத்து காணொளி இலக்குகளையும் கீழே நகர்த்து
+	Move All Video Targets Up	அனைத்து காணொளி இலக்குகளையும் மேலே நகர்த்து
 	Move clips to the lowest track possible	துண்டுகளைச் சாத்தியமான மிகக் கீழ் தடங்கிற்கு நகர்த்து
 	Move Selection Down	தேர்வைக் கீழே நகர்த்து
 	Move Selection End	தேர்வை முடிவுக்கு நகர்த்து
@@ -1621,11 +1621,11 @@
 	Move Selection Up	தேர்வை மேலே நகர்த்து
 	Move source clips to Processed Clips bin	மூல துண்டுகளைச் செயலாக்கிய துண்டுகள் கோப்புறைக்கு நகர்த்து
 	Movie	திரைப்படம்
-	Movie (audio and video)	திரைப்படம் (ஆடியோ மற்றும் வீடியோ)
+	Movie (audio and video)	திரைப்படம் (ஆடியோ மற்றும் காணொளி)
 	Movies, audio and stills from disk	வட்டிலிருந்து திரைப்படங்கள், ஆடியோ மற்றும் நிலைப்படங்கள்
 	MPEG-4 audio (.m4a), stereo 48 kHz AAC-LC at 320 kbps	MPEG-4 ஆடியோ (.m4a), இருவழித் தடம் 48 kHz AAC-LC 320 kbps இல்
 	Multi-Camera	பல-கேமரா
-	Multi-Camera Audio Follows Video	பல-கேமரா ஆடியோ வீடியோவைப் பின்தொடரும்
+	Multi-Camera Audio Follows Video	பல-கேமரா ஆடியோ காணொளியைப் பின்தொடரும்
 	Multi-Camera Layout	பல-கேமரா அமைவு
 	Multi-Camera Record	பல-கேமரா பதிவு
 	Multi-Camera Record off	பல-கேமரா பதிவு அணைவு
@@ -2106,7 +2106,7 @@
 	Render at Maximum Depth	அதிகபட்ச ஆழத்தில் ரெண்டர் செய்
 	Render Audio	ஆடியோவை ரெண்டர் செய்
 	Render audio clip effects	ஆடியோ துண்டு விளைவுகளை ரெண்டர் செய்
-	Render audio when rendering video	வீடியோவை ரெண்டர் செய்யும்போது ஆடியோவையும் ரெண்டர் செய்
+	Render audio when rendering video	காணொளியை ரெண்டர் செய்யும்போது ஆடியோவையும் ரெண்டர் செய்
 	Render Edit in Audition files to:	Audition இல் திருத்திய கோப்புகளை இங்கே ரெண்டர் செய்:
 	Render Effects In to Out	உள் முதல் வெளி வரை விளைவுகளை ரெண்டர் செய்
 	Render In to Out	உள் முதல் வெளி வரை ரெண்டர் செய்
@@ -2143,12 +2143,11 @@
 	Restrict Trims To Subclip Boundaries	ஒதுக்கல்களைத் துணைத்துண்டு எல்லைகளுக்குள் கட்டுப்படுத்து
 	Resulting Project	விளைவுத் திட்டம்
 	Retro	ரெட்ரோ
-	Reveal in Finder	கோப்பு மேலாளரில் காண்பி
 	Reveal in Project	திட்டத்தில் காண்பி
 	Reveal Log Files…	பதிவுக் கோப்புகளைக் காண்பி…
 	Reveal Nested Sequence	உள்ளமைந்த வரிசைத் தொகுப்பைக் காண்பி
 	Reveal Original Image	அசல் படத்தைக் காண்பி
-	Reveal Project in Finder…	கோப்பு மேலாளரில் திட்டத்தைக் காண்பி…
+	Reveal Project in Finder…	Finder-இல் திட்டத்தைக் காட்டு…
 	Reveal Sequence in Project	திட்டத்தில் வரிசைத் தொகுப்பைக் காண்பி
 	Reverb	எதிரொலிப்பு
 	Reverb Amount	எதிரொலிப்பின் அளவு
@@ -2169,7 +2168,7 @@
 	Right channel to device output	வலது சேனலைச் சாதன வெளியீட்டிற்கு
 	Right to left	வலமிருந்து இடம்
 	Ripple Delete	அலைவு நீக்கு
-	Ripple Delete Head Frame	தொடக்கப் சட்டகங்களை அலைவு நீக்கு
+	Ripple Delete Head Frame	தொடக்கச் சட்டகங்களை அலைவு நீக்கு
 	Ripple Edit Tool	அலைவு தொகுப்புக் கருவி
 	Ripple Edit, Shifting Trailing Clips	அலைவு தொகுப்பு, பின்வரும் துண்டுகளை நகர்த்தி
 	Ripple Sequence Markers	வரிசைத் தொகுப்புக் குறிப்பான்களை அலைவு செய்
@@ -2391,7 +2390,7 @@
 	Show Through Edits	தொடர்ச்சியான வெட்டுகளைக் காண்பி
 	Show Tool Tips	கருவிக்குறிப்புகளைக் காண்பி
 	Show Transport Controls	இயக்கக் கட்டுப்பாடுகளைக் காண்பி
-	Show Video Thumbnails	வீடியோ சிறுபடங்களைக் காண்பி
+	Show Video Thumbnails	காணொளிச் சிறுபடங்களைக் காண்பி
 	Show Workspace Reset Warning dialog on double click	இரட்டைச் சொடுக்கில் பணியிட மீட்டமைப்பு எச்சரிக்கை உரையாடலைக் காண்பி
 	Show {n}	{n} ஐக் காண்பி
 	Show/Hide Effects and Sends	விளைவுகள் மற்றும் அனுப்புதல்களைக் காண்பி/மறை
@@ -2439,8 +2438,8 @@
 	Slower Motion	மெதுவான இயக்கம்
 	Small Room	சிறிய அறை
 	Smaller	சிறியது
-	Smart Limit	ஸ்மார்ட் வரம்பு
-	Smart Tools	ஸ்மார்ட் கருவிகள்
+	Smart Limit	திறன்மிகு வரம்பு
+	Smart Tools	திறன்மிகு கருவிகள்
 	Smooth	மென்மையான
 	Smooth Motion	மென்மையான இயக்கம்
 	Smooth Scroll	மென்மையான உருட்டல்
@@ -2564,19 +2563,19 @@
 	Strobe Duration (secs)	ஸ்ட்ரோப் கால அளவு (வி)
 	Strobe Light	ஸ்ட்ரோப் ஒளி
 	Strobe Period (secs)	ஸ்ட்ரோப் கால இடைவெளி (வி)
-	Stroke 2	கோடு 2
-	Stroke 2 Color	கோடு 2 நிறம்
-	Stroke 2 Type	கோடு 2 வகை
-	Stroke 2 Width	கோடு 2 அகலம்
-	Stroke Angle	கோட்டுக் கோணம்
-	Stroke Density	கோட்டு அடர்த்தி
-	Stroke Length (secs)	கோட்டு நீளம் (வி)
+	Stroke 2	விளிம்புக் கோடு 2
+	Stroke 2 Color	விளிம்புக் கோடு 2 நிறம்
+	Stroke 2 Type	விளிம்புக் கோடு 2 வகை
+	Stroke 2 Width	விளிம்புக் கோடு 2 அகலம்
+	Stroke Angle	தீற்றுக் கோணம்
+	Stroke Density	தீற்று அடர்த்தி
+	Stroke Length (secs)	தீற்று நீளம் (வி)
 	Stroke line cap	கோட்டின் முனை
 	Stroke line join	கோட்டின் இணைப்பு
-	Stroke Only	கோடு மட்டும்
-	Stroke Randomness	கோட்டுச் சீரற்ற தன்மை
-	Stroke Type	கோடு வகை
-	Stroke Width	கோட்டு அகலம்
+	Stroke Only	விளிம்புக் கோடு மட்டும்
+	Stroke Randomness	தீற்றுச் சீரற்ற தன்மை
+	Stroke Type	விளிம்புக் கோட்டு வகை
+	Stroke Width	விளிம்புக் கோட்டு அகலம்
 	Studio Reverb	ஸ்டுடியோ எதிரொலிப்பு
 	Subclip End	துணைத்துண்டு முடிவு
 	Subclip Start	துணைத்துண்டு தொடக்கம்
@@ -2676,8 +2675,8 @@
 	To {name}	{name} க்கு
 	Toggle All Audio Targets	அனைத்து ஆடியோ இலக்குகளையும் மாற்று
 	Toggle All Source Audio	அனைத்து மூல ஆடியோவையும் மாற்று
-	Toggle All Source Video	அனைத்து மூல வீடியோவையும் மாற்று
-	Toggle All Video Targets	அனைத்து வீடியோ இலக்குகளையும் மாற்று
+	Toggle All Source Video	அனைத்து மூல காணொளியையும் மாற்று
+	Toggle All Video Targets	அனைத்து காணொளி இலக்குகளையும் மாற்று
 	Toggle animation	அனிமேஷனை இயக்கு/அணை
 	Toggle Audio During Scrubbing	ஸ்க்ரப் செய்யும்போது ஆடியோவை மாற்று
 	Toggle Full Screen	முழுத்திரையை மாற்று
@@ -2693,15 +2692,15 @@
 	Toggle Target Audio 6	இலக்கு ஆடியோ 6 ஐ மாற்று
 	Toggle Target Audio 7	இலக்கு ஆடியோ 7 ஐ மாற்று
 	Toggle Target Audio 8	இலக்கு ஆடியோ 8 ஐ மாற்று
-	Toggle Target Video 1	இலக்கு வீடியோ 1 ஐ மாற்று
-	Toggle Target Video 2	இலக்கு வீடியோ 2 ஐ மாற்று
-	Toggle Target Video 3	இலக்கு வீடியோ 3 ஐ மாற்று
-	Toggle Target Video 4	இலக்கு வீடியோ 4 ஐ மாற்று
-	Toggle Target Video 5	இலக்கு வீடியோ 5 ஐ மாற்று
-	Toggle Target Video 6	இலக்கு வீடியோ 6 ஐ மாற்று
-	Toggle Target Video 7	இலக்கு வீடியோ 7 ஐ மாற்று
-	Toggle Target Video 8	இலக்கு வீடியோ 8 ஐ மாற்று
-	Toggle Track Output for All Targeted Video Tracks	இலக்கிடப்பட்ட அனைத்து வீடியோ தடங்களின் தட வெளியீட்டை மாற்று
+	Toggle Target Video 1	இலக்கு காணொளி 1 ஐ மாற்று
+	Toggle Target Video 2	இலக்கு காணொளி 2 ஐ மாற்று
+	Toggle Target Video 3	இலக்கு காணொளி 3 ஐ மாற்று
+	Toggle Target Video 4	இலக்கு காணொளி 4 ஐ மாற்று
+	Toggle Target Video 5	இலக்கு காணொளி 5 ஐ மாற்று
+	Toggle Target Video 6	இலக்கு காணொளி 6 ஐ மாற்று
+	Toggle Target Video 7	இலக்கு காணொளி 7 ஐ மாற்று
+	Toggle Target Video 8	இலக்கு காணொளி 8 ஐ மாற்று
+	Toggle Track Output for All Targeted Video Tracks	இலக்கிடப்பட்ட அனைத்து காணொளித் தடங்களின் தட வெளியீட்டை மாற்று
 	Toggle Trim Type	ஒதுக்கு வகையை மாற்று
 	Toggle View	காட்சியை மாற்று
 	Tone	தொனி
@@ -2738,12 +2737,12 @@
 	Transition Softness	மாற்ற மென்மை
 	Transitions	மாற்றங்கள்
 	Transmit Multi-Camera View	பல-கேமரா காட்சியை அனுப்பு
-	Transparent Video…	ஒளிபுகும் வீடியோ…
+	Transparent Video…	ஒளிபுகும் காணொளி…
 	Trash	குப்பைத்தொட்டி
 	Travel Motion	பயண இயக்கம்
 	Treble	கீச்சு ஒலி
 	Trim	ஒதுக்கு
-	Trim audio files	ஒலி வடிவாங்களைக் ஒதுக்கு
+	Trim audio files	ஒலிக் கோப்புகளை ஒதுக்கு
 	Trim Backward	பின்னோக்கி ஒதுக்கு
 	Trim Backward Many	பல பிரேம்கள் பின்னோக்கி ஒதுக்கு
 	Trim Edit	ஒதுக்கிச் சீரமைத்தல்
@@ -2835,42 +2834,42 @@
 	Very Narrow	மிகக் குறுகிய
 	VHS Damage	VHS சேதம்
 	Vibrance	வைப்ரன்ஸ்
-	Video 1	வீடியோ 1
-	Video 2	வீடியோ 2
-	Video 3	வீடியோ 3
-	Video 4	வீடியோ 4
-	Video 5	வீடியோ 5
-	Video 6	வீடியோ 6
-	Video 7	வீடியோ 7
-	Video 8	வீடியோ 8
-	Video and Audio	வீடியோ மற்றும் ஆடியோ
-	Video and Audio Waveform Split	வீடியோ மற்றும் ஆடியோ அலைவடிவப் பிளவு
-	Video and Waveform	வீடியோ மற்றும் அலைவடிவம்
-	Video Attributes	வீடியோ பண்புக்கூறுகள்
-	Video Codec	வீடியோ கோடெக்
-	Video Duration	வீடியோ கால அளவு
-	Video Effects	வீடியோ விளைவுகள்
-	Video effects	வீடியோ விளைவுகள்
-	Video Frame	வீடியோ சட்டகம்
-	Video In	வீடியோ உள்ளீடு
-	Video In Point	வீடியோ உள் புள்ளி
-	Video Info	வீடியோ தகவல்
-	Video Limiter	வீடியோ வரம்புக் கருவி
-	Video Only	வீடியோ மட்டும்
-	Video Options	வீடியோ விருப்பங்கள்
-	Video Out	வீடியோ வெளியீடு
-	Video Out Point	வீடியோ வெளிப் புள்ளி
-	Video Previews	வீடியோ முன்னோட்டங்கள்
-	Video Previews:	வீடியோ முன்னோட்டங்கள்:
-	Video Rendering and Playback	வீடியோ ரெண்டரிங் மற்றும் இயக்கம்
-	Video Thumbnails	வீடியோ சிறுபடங்கள்
-	Video Tracks	வீடியோ தடங்கள்
-	Video Transition Default Duration	வீடியோ மாற்றத்தின் இயல்புநிலை கால அளவு
-	Video Transitions	வீடியோ மாற்றங்கள்
-	Video Usage	வீடியோ பயன்பாடு
-	Video Usage: {vu}  Audio Usage: {au}	வீடியோ பயன்பாடு: {vu}  ஆடியோ பயன்பாடு: {au}
-	Video {n}:	வீடியோ {n}:
-	Video:	வீடியோ:
+	Video 1	காணொளி 1
+	Video 2	காணொளி 2
+	Video 3	காணொளி 3
+	Video 4	காணொளி 4
+	Video 5	காணொளி 5
+	Video 6	காணொளி 6
+	Video 7	காணொளி 7
+	Video 8	காணொளி 8
+	Video and Audio	காணொளி மற்றும் ஆடியோ
+	Video and Audio Waveform Split	காணொளி மற்றும் ஆடியோ அலைவடிவப் பிளவு
+	Video and Waveform	காணொளி மற்றும் அலைவடிவம்
+	Video Attributes	காணொளிப் பண்புக்கூறுகள்
+	Video Codec	காணொளிக் கோடெக்
+	Video Duration	காணொளிக் கால அளவு
+	Video Effects	காணொளி விளைவுகள்
+	Video effects	காணொளி விளைவுகள்
+	Video Frame	காணொளிச் சட்டகம்
+	Video In	காணொளி உள்ளீடு
+	Video In Point	காணொளி உள் புள்ளி
+	Video Info	காணொளித் தகவல்
+	Video Limiter	காணொளி வரம்புக் கருவி
+	Video Only	காணொளி மட்டும்
+	Video Options	காணொளி விருப்பங்கள்
+	Video Out	காணொளி வெளியீடு
+	Video Out Point	காணொளி வெளிப் புள்ளி
+	Video Previews	காணொளி முன்னோட்டங்கள்
+	Video Previews:	காணொளி முன்னோட்டங்கள்:
+	Video Rendering and Playback	காணொளி ரெண்டரிங் மற்றும் இயக்கம்
+	Video Thumbnails	காணொளிச் சிறுபடங்கள்
+	Video Tracks	காணொளித் தடங்கள்
+	Video Transition Default Duration	காணொளி மாற்றத்தின் இயல்புநிலை கால அளவு
+	Video Transitions	காணொளி மாற்றங்கள்
+	Video Usage	காணொளிப் பயன்பாடு
+	Video Usage: {vu}  Audio Usage: {au}	காணொளிப் பயன்பாடு: {vu}  ஆடியோ பயன்பாடு: {au}
+	Video {n}:	காணொளி {n}:
+	Video:	காணொளி:
 	View	காண்
 	Vignette	வினெட்
 	Vimeo 1080p Full HD	Vimeo 1080p Full HD

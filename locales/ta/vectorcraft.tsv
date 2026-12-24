@@ -319,7 +319,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Anchor/Path Labels	நங்கூரம்/பாதை லேபிள்கள்
 	Anchors	நங்கூரங்கள்
 	Anchors:	நங்கூரங்கள்:
-	Angled Strokes	கோணக் தீற்றுகள்
+	Angled Strokes	கோணத் தீற்றுகள்
 	Angled Strokes…	கோண தீற்றுகள்…
 	Angles	கோணங்கள்
 @msg	Angles require two straight segments	கோணங்களுக்கு இரண்டு நேர் பகுதிகள் தேவை
@@ -505,7 +505,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Bring All to Front	அனைத்தையும் முன்னுக்குக் கொண்டுவா
 	Bristle	முட்கள்
 	Bristle Brush Options	முட்கள் தூரிகை விருப்பங்கள்
-	Bristle Brush Strokes	முட்கள் தூரிகைக் தீற்றுகள்
+	Bristle Brush Strokes	முட்கள் தூரிகைத் தீற்றுகள்
 	Bristle Density:	முட்களின் அடர்த்தி:
 	Bristle Length:	முட்களின் நீளம்:
 	Bristle Thickness:	முட்களின் தடிமன்:
@@ -748,7 +748,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Control	கட்டுப்பாடு
 @msg	control must be fillStroke, coloring, drawMode or screenMode	control fillStroke, coloring, drawMode அல்லது screenMode ஆக இருக்க வேண்டும்
 	Convert All Spot Colors to Process	அனைத்துப் புள்ளி நிறங்களையும் செயல்முறை நிறங்களாக மாற்று
-	Convert All Strokes to Outlines	அனைத்துக் தீற்றுகளையும் வெளிரேகைகளாக மாற்று
+	Convert All Strokes to Outlines	அனைத்துத் தீற்றுகளையும் வெளிரேகைகளாக மாற்று
 	Convert All Text to Outlines	அனைத்து உரையையும் வெளிரேகைகளாக மாற்று
 	Convert Anchor Point	நங்கூரப் புள்ளியை மாற்று
 	Convert Anchor Points	நங்கூரப் புள்ளிகளை மாற்று
@@ -1168,7 +1168,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 @msg	Embedded {n} image(s)	{n} படம்(கள்) உட்பொதிக்கப்பட்டன
 	Embedded {n} image(s); {missing} missing: relink them first	{n} படம்(கள்) உட்பொதிக்கப்பட்டன; {missing} காணவில்லை: முதலில் அவற்றை மீண்டும் இணைக்கவும்
 @msg	Embedded {n} image(s); {missing} missing: relink them first	{n} படம்(கள்) உட்பொதிக்கப்பட்டன; {missing} காணவில்லை: முதலில் அவற்றை மீண்டும் இணைக்கவும்
-@msg	empty brush stroke	வெற்றுத் தூரிகைக் தீற்று
+@msg	empty brush stroke	வெற்றுத் தூரிகைத் தீற்று
 @msg	empty cutter	வெற்று வெட்டி
 @msg	empty path	வெற்றுப் பாதை
 	Emulsion:	பால்மம்:
@@ -1176,7 +1176,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Enable Background Save	பின்னணி சேமிப்பை இயக்கு
 	Enable Contextual Task Bar	சூழல் பணிப் பட்டியை இயக்கு
 	Enable copying of text, images and other content	உரை, படங்கள் மற்றும் பிற உள்ளடக்கத்தை நகலெடுக்க அனுமதி
-	Enable Guides for 9-Slice Scaling	9-துண்டு அளவாக்கத்திற்கான வழிகாட்டிகளை இயக்கு
+	Enable Guides for 9-Slice Scaling	9-துண்டு அளவு மாற்றுதலுக்கான வழிகாட்டிகளை இயக்கு
 	Enable in-menu font previews	மெனுவில் எழுத்துரு முன்காட்சிகளை இயக்கு
 	Enable Missing Glyph Protection	காணாமல் போன குறியெழுத்துப் பாதுகாப்பை இயக்கு
 	Enable Opacity Mask	ஒளிபுகாநிலை முகமூடியை இயக்கு
@@ -1226,7 +1226,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 @msg	Expand Appearance: the selection has a basic appearance	தோற்றத்தை விரிவாக்கு: தேர்வுக்கு அடிப்படைத் தோற்றம் உள்ளது
 	Expand applies to compound shapes (Alt-click a shape mode) — on the roadmap	விரிவாக்கம் கூட்டு வடிவங்களுக்குப் பொருந்தும் (வடிவ பயன்முறையில் Alt+சொடுக்கு) — வழித்திட்டத்தில் உள்ளது
 	Expand Blend	கலப்பை விரிவாக்கு
-	Expand Brush Strokes	தூரிகைக் தீற்றுகளை விரிவாக்கு
+	Expand Brush Strokes	தூரிகைத் தீற்றுகளை விரிவாக்கு
 	Expand Compound Shape	கூட்டு வடிவத்தை விரிவாக்கு
 	Expand Envelope	உறையை விரிவாக்கு
 	Expand Gradient Mesh	சாய்வு வலையை விரிவாக்கு
@@ -1240,7 +1240,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Expand Shape	வடிவத்தை விரிவாக்கு
 	Expand Shaper Group	Shaper குழுவை விரிவாக்கு
 	Expand:	விரிவாக்கு:
-@msg	Expand: no brush strokes selected	விரிவாக்கு: தூரிகைக் தீற்றுகள் எதுவும் தேர்ந்தெடுக்கப்படவில்லை
+@msg	Expand: no brush strokes selected	விரிவாக்கு: தூரிகைத் தீற்றுகள் எதுவும் தேர்ந்தெடுக்கப்படவில்லை
 @msg	Expand: no gradient fills	விரிவாக்கு: சாய்வு நிரப்புகள் இல்லை
 @msg	Expand: nothing to expand	விரிவாக்கு: விரிவாக்க எதுவும் இல்லை
 	Expanded Patterns	விரிவாக்கப்பட்ட வடிவமாதிரிகள்
@@ -1329,7 +1329,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Fill: click for swatches, Shift-click for the color mixer	நிரப்பு: வண்ண மாதிரிகளுக்குச் சொடுக்கு, வண்ணக் கலவைக்கு Shift+சொடுக்கு
 	Filling in form fields and signing	படிவப் புலங்களை நிரப்புதல் மற்றும் கையொப்பமிடுதல்
 	Fills	நிரப்புகள்
-	Film & Video	திரைப்படம் & வீடியோ
+	Film & Video	திரைப்படம் & காணொளி
 	Film Grain…	திரைப்பட  தானியம்…
 	Filter Layers Panel Rows	அடுக்குகள் பலக வரிசைகளை வடிகட்டு
 	Find	கண்டுபிடி
@@ -1394,7 +1394,7 @@ file-filter	Flattener presets	தட்டையாக்கி முன்ன�
 	Float Panel	பலகத்தை மிதக்கவிடு
 	Float Tool Group	கருவிக் குழுவை மிதக்கவிடு
 	Focal Fill	மைய நிரப்பு
-	Focal Stroke	மையக் தீற்று
+	Focal Stroke	மையத் தீற்று
 	Folder Name:	கோப்புறைப் பெயர்:
 	Folders:	கோப்புறைகள்:
 	Font Family	எழுத்துரு குடும்பம்
@@ -1461,7 +1461,7 @@ file-filter	Flattener presets	தட்டையாக்கி முன்ன�
 	Glow Amount	ஒளிர்வு அளவு
 	Glowing Edges	ஒளிரும் விளிம்புகள்
 	Glowing Edges…	ஒளிரும் ஓரங்கள்…
-	Glyph Scaling:	குறியெழுத்து அளவாக்கம்:
+	Glyph Scaling:	குறியெழுத்து அளவு மாற்றுதல்:
 	glyph {id}	குறியெழுத்து {id}
 	Go to Artboard	கலைப்பலகைக்குச் செல்
 	Go to Conflict	முரண்பாட்டுக்குச் செல்
@@ -1988,7 +1988,7 @@ lighting	Light	ஒளி
 	Medium Gaps	நடுத்தர இடைவெளிகள்
 	Medium Light	நடுத்தர ஒளி
 	Medium Resolution	நடுத்தர தெளிவுத்திறன்
-	Medium Strokes	நடுத்தரத் தூரிகைக் தீற்றுகள்
+	Medium Strokes	நடுத்தரத் தூரிகைத் தீற்றுகள்
 	Medium Thumbnail View	நடுத்தர சிறுபடக் காட்சி
 	Medium Thumbnails	நடுத்தர சிறுபடங்கள்
 	Menu Commands	மெனு கட்டளைகள்
@@ -2655,7 +2655,7 @@ file-filter	PDF-compatible .ai	PDF-இணக்கமான .ai
 	Precise Cursors	துல்லியமான சுட்டிகள்
 	Precision:	துல்லியம்:
 	Prefix:	முன்னொட்டு:
-	Presentation Attributes	விளக்கக் பண்புகள்
+	Presentation Attributes	விளக்கப் பண்புகள்
 	Presentation Mode	விளக்கப் பயன்முறை
 	Preserve Alpha Transparency	ஆல்ஃபா வெளிப்படைத்தன்மையைப் பாதுகாக்கவும்
 	Preserve Appearance	தோற்றத்தைப் பாதுகாக்கவும்
@@ -2871,7 +2871,7 @@ gradient-kind	Radial	ஆரச்சார்ந்த
 	Remove Anchor Points	நங்கூரப் புள்ளிகளை அகற்று
 	Remove Asset	சொத்தை அகற்று
 	Remove blank lines between paragraphs	பத்திகளுக்கு இடையேயுள்ள வெற்று வரிகளை அகற்று
-	Remove Brush Stroke	தூரிகைக் தீற்றை அகற்று
+	Remove Brush Stroke	தூரிகைத் தீற்றை அகற்று
 	Remove Color Profile…	நிற சுயவிவரத்தை அகற்று…
 	Remove Effect	விளைவை அகற்று
 	Remove Guide	வழிகாட்டியை அகற்று
@@ -3157,7 +3157,7 @@ diagnostics	render	காட்சியாக்கு
 	Scaling:	அளவு மாற்றுதல்:
 	Scallop	அலை விளிம்பு
 	Scallop Tool	அலை விளிம்புக் கருவி
-	Scans:	ஸ்கேன்கள்:
+	Scans:	வருடுகள்:
 	Scatter	சிதறல்
 	Scatter Brush Options	சிதறல் தூரிகை விருப்பங்கள்
 	Scatter Graph Tool	சிதறல் வரைபடக் கருவி
@@ -3374,7 +3374,7 @@ diagnostics	render	காட்சியாக்கு
 	Show Tints/Shades	வெளிர்/அடர் சாயல்களைக் காட்டு
 	Show Tool Group Labels	கருவிக் குழு லேபிள்களைக் காட்டு
 	Show Transparency Grid	வெளிப்படைத்தன்மைக் கட்டத்தைக் காட்டு
-	Show Video Rulers	வீடியோ அளவுகோல்களைக் காட்டு
+	Show Video Rulers	காணொளி அளவுகோல்களைக் காட்டு
 	Show Vivid/Muted	தெளிவான/மங்கிய நிறங்களைக் காட்டு
 	Show Warm/Cool	வெப்ப/குளிர் நிறங்களைக் காட்டு
 	Show {kind} Brushes	{kind} தூரிகைகளைக் காட்டு
@@ -3421,9 +3421,9 @@ diagnostics	render	காட்சியாக்கு
 	Small Thumbnail View	சிறிய சிறுபடக் காட்சி
 	Small Thumbnails	சிறிய சிறுபடங்கள்
 	Smaller ↔ Larger	சிறியது ↔ பெரியது
-	Smart Guides (View → Smart Guides)	ஸ்மார்ட் வழிகாட்டிகள் (காட்சி → ஸ்மார்ட் வழிகாட்டிகள்)
-	Smart Guides (⌘U)	ஸ்மார்ட் வழிகாட்டிகள் (⌘U)
-	Smart Punctuation…	ஸ்மார்ட் நிறுத்தற்குறி…
+	Smart Guides (View → Smart Guides)	திறன்மிகு வழிகாட்டிகள் (காட்சி → திறன்மிகு வழிகாட்டிகள்)
+	Smart Guides (⌘U)	திறன்மிகு வழிகாட்டிகள் (⌘U)
+	Smart Punctuation…	திறன்மிகு நிறுத்தற்குறி…
 	Smooth	மென்மையாக்கு
 	Smooth Color	மென்மையான நிறம்
 	Smooth Tool	மென்மையாக்கும் கருவி
@@ -3467,6 +3467,7 @@ diagnostics	render	காட்சியாக்கு
 	Specify:	குறிப்பிடு:
 	Spectrum	நிறமாலை
 	Spectrum Gradients	நிறமாலை சாய்வுகள்
+	Spelling	எழுத்தாக்கம்
 	Spin	சுழற்சி
 	Spiral	சுருள்
 	Spiral Tool	சுருள் கருவி
@@ -3620,7 +3621,7 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 	Text Fill Color	உரை நிரப்பு நிறம்
 	Text Import Options	உரை இறக்குமதி விருப்பங்கள்
 	Text Orientation	உரை நோக்குநிலை
-	Text Stroke Color	உரைக் தீற்று நிறம்
+	Text Stroke Color	உரைத் தீற்று நிறம்
 	Text Wrap	உரை சுற்றல்
 	Text Wrap Options	உரை சுற்றல் விருப்பங்கள்
 	Text Wrap Options…	உரை சுற்றல் விருப்பங்கள்…
@@ -3694,7 +3695,7 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 @msg	the object already has an opacity mask	பொருளுக்கு ஏற்கனவே ஒளிபுகாநிலை முகமூடி உள்ளது
 @msg	the object has no geometry	பொருளுக்கு வடிவியல் இல்லை
 @msg	the object has no opacity mask	பொருளுக்கு ஒளிபுகாநிலை முகமூடி இல்லை
-@msg	the object has no stroke	பொருளுக்குக் தீற்று இல்லை
+@msg	the object has no stroke	பொருளுக்குத் தீற்று இல்லை
 @msg	the object is beyond the plane's horizon	பொருள் தளத்தின் அடிவானத்திற்கு அப்பால் உள்ளது
 @msg	the object isn't in perspective	பொருள் முன்னோக்கில் இல்லை
 @msg	the object isn't on a perspective plane	பொருள் முன்னோக்குத் தளத்தில் இல்லை
@@ -3884,7 +3885,7 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 	Type stays text, and every stroke is a line with its lineweight and dashes.	உரை உரையாகவே இருக்கும், ஒவ்வொரு தீற்றும் அதன் கோட்டுத் தடிமன் மற்றும் துண்டுகளுடன் ஒரு வரியாக இருக்கும்.
 diagnostics	ui	இடைமுகம்
 	UI Brightness	இடைமுகப் பிரகாசம்
-	UI Scaling	இடைமுக அளவாக்கம்
+	UI Scaling	இடைமுக அளவு மாற்றுதல்
 	Unbind Variable	மாறியின் இணைப்பை நீக்கு
 	Undo {name}	{name} ஐ செயல்தவிர்
 	Undo {}	{} ஐ செயல்தவிர்
@@ -4060,8 +4061,8 @@ file-filter	VectorCraft Template	VectorCraft வார்ப்புரு
 	Vertical Type on a Path Tool	பாதையில் செங்குத்து உரைக் கருவி
 	Vertical:	செங்குத்து:
 	Vertically Scaled	செங்குத்தாக அளவு மாற்றப்பட்டது
-	Video Banner 2560×1440	வீடியோ பேனர் 2560×1440
-	Video Thumbnail 1280×720	வீடியோ சிறுபடம் 1280×720
+	Video Banner 2560×1440	காணொளிப் பேனர் 2560×1440
+	Video Thumbnail 1280×720	காணொளிச் சிறுபடம் 1280×720
 	View Artboard Only	கலைப்பலகையை மட்டும் காட்டு
 	View Opacity Mask	ஒளிபுகாநிலை முகமூடியைக் காட்டு
 	View PDF after saving	சேமித்த பிறகு PDF ஐக் காட்டு
@@ -4473,7 +4474,7 @@ swatch	Rust	துரு
 swatch	Sand	மணல்
 	Save and Close	சேமித்து மூடு
 	Scale Text Attributes	உரைப் பண்புகளின் அளவை மாற்று
-@msg	Scale Text Attributes: selected type has no scale to bake	உரைப் பண்புகளின் அளவை மாற்று: தேர்ந்தெடுத்த உரையில் எழுத்து அளவுகளில் சேர்க்க அளவாக்கம் எதுவும் இல்லை
+@msg	Scale Text Attributes: selected type has no scale to bake	உரைப் பண்புகளின் அளவை மாற்று: தேர்ந்தெடுத்த உரையில் எழுத்து அளவுகளில் சேர்க்க அளவு மாற்றுதல் எதுவும் இல்லை
 	Scale X	X அளவு விகிதம்
 	Scale X:	X அளவு விகிதம்:
 	Scale Y	Y அளவு விகிதம்
@@ -4517,7 +4518,7 @@ swatch	Sunset	அந்தி வானம்
 swatch	Tan	வெளிர் பழுப்பு
 swatch	Teal	நீலப்பச்சை
 file-filter	Templates	வார்ப்புருக்கள்
-	Texture Coverage	பரப்பமைப்பு மூடல்
+	Texture Coverage	இழையமைப்பு மூடல்
 	The art keeps its own colors.	ஓவியம் அதன் சொந்த நிறங்களையே வைத்திருக்கும்.
 @msg	the artboard is locked	கலைப்பலகை பூட்டப்பட்டுள்ளது
 @msg	the file's variables and data sets weren't read (variables: {variables}, data sets: {data_sets}): the Variables panel doesn't list them	கோப்பின் மாறிகளும் தரவுத் தொகுப்புகளும் படிக்கப்படவில்லை (மாறிகள்: {variables}, தரவுத் தொகுப்புகள்: {data_sets}): மாறிகள் பலகம் அவற்றைப் பட்டியலிடாது

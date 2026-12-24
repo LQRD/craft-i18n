@@ -46,7 +46,7 @@
 	a drawing canvas can't be ungrouped	வரைதல் தளத்தின் குழுவைப் பிரிக்க முடியாது
 	a drawing canvas can't go inside a text box	வரைதல் தளத்தை உரைப் பெட்டிக்குள் வைக்க முடியாது
 	A file dialog is already open.	ஒரு கோப்பு உரையாடல் பெட்டி ஏற்கனவே திறந்துள்ளது.
-	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	Rust மொழியில் அடியிலிருந்து எழுதப்பட்ட, இலவச, திறந்த மூலச் சொல் செயலி.\nArtCraft குழுவின் Crafting Apps தொகுப்பின் ஒரு பகுதி.
+	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	Rust மொழியில் அடியிலிருந்து எழுதப்பட்ட, இலவச, திறந்த மூலச் சொல் செயலாக்கி.\nArtCraft குழுவின் Crafting Apps தொகுப்பின் ஒரு பகுதி.
 	a group holding Word ink can't be ungrouped yet	Word மையைக் கொண்ட குழுவை இப்போதைக்குப் பிரிக்க முடியாது
 	A mail merge field	அஞ்சல் ஒன்றிணைப்புப் புலம்
 	A numbered sequence (figures, tables…)	எண்ணிட்ட வரிசைத் தொகுப்பு (படங்கள், அட்டவணைகள்…)
@@ -418,8 +418,8 @@ numerals	Arabic	அரபு
 	Check Compatibility	இணக்கத்தன்மையைச் சரிபார்
 	Check for Errors	பிழைகளைச் சரிபார்
 	Check for\nUpdates…	புதுப்பிப்புகளைச்\nசரிபார்…
-	Check Spelling as You Type	தட்டச்சிடும்போதே எழுத்துக்கூட்டலைச் சரிபார்
-	Check spelling as you type	தட்டச்சு செய்யும்போதே எழுத்துக்கூட்டலைச் சரிபார்
+	Check Spelling as You Type	தட்டச்சிடும்போதே எழுத்தாக்கத்தைச் சரிபார்
+	Check spelling as you type	தட்டச்சு செய்யும்போதே எழுத்தாக்கத்தைச் சரிபார்
 	Check\nAccessibility	அணுகல்தன்மையைச்\nசரிபார்
 	Checked styles are allowed:	குறியிடப்பட்ட பாணிகள் அனுமதிக்கப்படும்:
 	Checked symbol	குறியிட்ட நிலைக் குறியீடு
@@ -448,7 +448,7 @@ numerals	Arabic	அரபு
 	Clear Formatting Level	வடிவமைப்பு மட்டத்தை அழி
 	Clear Paragraph Formatting	பத்தி வடிவமைப்பை அழி
 	Click a border between two cells to merge them. Esc stops.	இரண்டு கலங்களுக்கு இடையிலான எல்லையைச் சொடுக்கி அவற்றை ஒன்றிணைக்கவும். நிறுத்த Esc அழுத்தவும்.
-	Click an item to paste it.	ஒட்ட, ஓர் உருப்படியைக் கிளிக் செய்யவும்.
+	Click an item to paste it.	ஒட்ட, ஓர் உருப்படியைச் சொடுக்கவும்.
 	Click level to modify:	மாற்ற வேண்டிய மட்டத்தைச் சொடுக்கவும்:
 	Click the empty text box the text should continue in (Esc cancels)	உரை தொடர வேண்டிய வெற்று உரைப் பெட்டியைச் சொடுக்கவும் (Esc ரத்துசெய்யும்)
 	Click to switch back to inserting	மீண்டும் செருகும் பயன்முறைக்கு மாற சொடுக்கவும்
@@ -688,8 +688,8 @@ numerals	Context	சூழல்
 	Distribute Rows	வரிசைகளைச் சமமாகப் பகிர்
 	Distribute spacing	இடைவெளியைப் பரப்பு
 	Distributed	பரவலாகச் சீரமை
-	Do Not Check Spelling or Grammar	எழுத்துக்கூட்டல் அல்லது இலக்கணத்தைச் சரிபார்க்க வேண்டாம்
-	Do not check spelling or grammar	எழுத்துக்கூட்டலையோ இலக்கணத்தையோ சரிபார்க்க வேண்டாம்
+	Do Not Check Spelling or Grammar	எழுத்தாக்கம் அல்லது இலக்கணத்தைச் சரிபார்க்க வேண்டாம்
+	Do not check spelling or grammar	எழுத்தாக்கத்தையோ இலக்கணத்தையோ சரிபார்க்க வேண்டாம்
 	DO NOT COPY	நகலெடுக்க வேண்டாம்
 	Do Not Show in TOC	உள்ளடக்க அட்டவணையில் காட்டாதே
 	Do you want to save changes to {name}?	{name} ஆவணத்தில் செய்த மாற்றங்களைச் சேமிக்க விரும்புகிறீர்களா?
@@ -742,7 +742,7 @@ numerals	Context	சூழல்
 	Double Vertical Bars	இரட்டைச் செங்குத்துப் பட்டைகள்
 	Doughnut	வளையம்
 	Download fetches the dictionary from LibreOffice's dictionary collection into the dictionaries folder. Each keeps its own licence (GPL, LGPL or MPL) and stays a separate file that WordCraft only reads.	பதிவிறக்கு பொத்தான், LibreOffice அகராதித் தொகுப்பிலிருந்து அகராதியைப் பெற்று அகராதிகள் கோப்புறையில் சேர்க்கும். ஒவ்வொன்றும் அதன் சொந்த உரிமத்தை (GPL, LGPL அல்லது MPL) வைத்திருக்கும்; WordCraft படிக்க மட்டுமே செய்யும் தனிக் கோப்பாகவே இருக்கும்.
-	Downloading is off. Clicking Add a language… or Install turns it on: WordCraft then downloads language packs and fonts from GitHub.	பதிவிறக்கம் முடக்கத்தில் உள்ளது. ஒரு மொழியைச் சேர்… அல்லது நிறுவு என்பதைக் கிளிக் செய்தால் அது இயக்கப்படும்: பின்னர் WordCraft மொழித் தொகுப்புகளையும் எழுத்துருக்களையும் GitHub-இலிருந்து பதிவிறக்கும்.
+	Downloading is off. Clicking Add a language… or Install turns it on: WordCraft then downloads language packs and fonts from GitHub.	பதிவிறக்கம் முடக்கத்தில் உள்ளது. ஒரு மொழியைச் சேர்… அல்லது நிறுவு என்பதைச் சொடுக்கினால் அது இயக்கப்படும்: பின்னர் WordCraft மொழித் தொகுப்புகளையும் எழுத்துருக்களையும் GitHub-இலிருந்து பதிவிறக்கும்.
 	Downloading the {language} dictionary…	{language} அகராதியைப் பதிவிறக்குகிறது…
 	Downloading…	பதிவிறக்குகிறது…
 	DRAFT	வரைவு
@@ -812,7 +812,7 @@ numerals	Context	சூழல்
 	English (South Africa)	ஆங்கிலம் (தென்னாப்பிரிக்கா)
 	English (United Kingdom)	ஆங்கிலம் (ஐக்கிய இராச்சியம்)
 	English (United States)	ஆங்கிலம் (அமெரிக்க ஐக்கிய நாடுகள்)
-	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	ஆங்கிலம், இந்த ஆவணத்தின் மொழிகள், நிறுவப்பட்ட ஒவ்வொரு மொழித் தொகுப்பும். மொழித் தொகுப்புகள் எழுத்துக்கூட்டல் அகராதிகளையும் சொற்பிரிப்பையும் சேர்க்கின்றன.
+	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	ஆங்கிலம், இந்த ஆவணத்தின் மொழிகள், நிறுவப்பட்ட ஒவ்வொரு மொழித் தொகுப்பும். மொழித் தொகுப்புகள் எழுத்தாக்க அகராதிகளையும் சொற்பிரிப்பையும் சேர்க்கின்றன.
 	Engrave	செதுக்கல்
 	Enlarge symbol	குறியீட்டைப் பெரிதாக்கு
 	Enter a number.	ஓர் எண்ணை உள்ளிடவும்.
@@ -866,8 +866,8 @@ numerals	Context	சூழல்
 	Extend Selection	தேர்வை நீட்டு
 	Extend Selection by Units	தேர்வை அலகுகளாக நீட்டு
 	Extra space	கூடுதல் இடைவெளி
-	F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps.	F4 உங்கள் கடைசிச் செயலை மீண்டும் செய்யும். பத்துத் தலைப்புகளை வடிவமைப்பது திடீரென்று ஒரு கிளிக்கும் ஒன்பது தட்டல்களுமாகிவிடுகிறது.
-	F7 checks the spelling and grammar of the whole document.	F7 முழு ஆவணத்தின் எழுத்துக்கூட்டலையும் இலக்கணத்தையும் சரிபார்க்கும்.
+	F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps.	F4 உங்கள் கடைசிச் செயலை மீண்டும் செய்யும். பத்துத் தலைப்புகளை வடிவமைப்பது திடீரென்று ஒரு சொடுக்கும் ஒன்பது தட்டல்களுமாகிவிடுகிறது.
+	F7 checks the spelling and grammar of the whole document.	F7 முழு ஆவணத்தின் எழுத்தாக்கத்தையும் இலக்கணத்தையும் சரிபார்க்கும்.
 	Faster: {command} is {key} on the keyboard.	விரைவு வழி: {command} என்பது விசைப்பலகையில் {key}.
 	Field code:	புலக் குறியீடு:
 	Field Codes	புலக் குறியீடுகள்
@@ -1174,7 +1174,7 @@ numerals	Hindi	இந்தி
 	Install	நிறுவு
 	Install ({size})	நிறுவு ({size})
 	Install Language Pack	மொழித் தொகுப்பை நிறுவு
-	Install spelling ({size})	எழுத்துக்கூட்டலை நிறுவு ({size})
+	Install spelling ({size})	எழுத்தாக்கத்தை நிறுவு ({size})
 	Installed	நிறுவப்பட்டது
 	Installing turns on downloading of fonts and Language packs from GitHub.	நிறுவினால், GitHub-இலிருந்து எழுத்துருக்களையும் மொழித் தொகுப்புகளையும் பதிவிறக்குவது இயக்கப்படும்.
 	Installing… {percent}%	நிறுவுகிறது… {percent}%
@@ -1517,7 +1517,7 @@ template	Letter	கடிதம்
 	Next Sentence	அடுத்த வாக்கியம்
 	Next sentence	அடுத்த வாக்கியம்
 	Nib floats over the window with tips and the occasional remark.	Nib உதவிக்குறிப்புகளுடனும் அவ்வப்போது சில கருத்துகளுடனும் சாளரத்தின் மேல் மிதக்கும்.
-	Nib, your assistant. Drag to move; right-click for options.	Nib, உங்கள் உதவியாளர். நகர்த்த இழுக்கவும்; விருப்பங்களுக்கு வலது கிளிக் செய்யவும்.
+	Nib, your assistant. Drag to move; right-click for options.	Nib, உங்கள் உதவியாளர். நகர்த்த இழுக்கவும்; விருப்பங்களுக்கு வலது சொடுக்கவும்.
 	Nicaragua	நிகரகுவா
 	No accessibility issues found.	அணுகல்தன்மைச் சிக்கல்கள் எதுவும் கண்டறியப்படவில்லை.
 	No Border	எல்லை இல்லை
@@ -1549,7 +1549,7 @@ template	Letter	கடிதம்
 	No Soft Edges	மென் விளிம்புகள் இல்லை
 	No sources yet.	இன்னும் மூலங்கள் எதுவும் இல்லை.
 	No Spacing	இடைவெளி இல்லை
-	No spelling dictionary for {language} is installed, so it isn't checked. WordCraft looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	{language} மொழிக்கான எழுத்துக்கூட்டல் அகராதி நிறுவப்படவில்லை, எனவே அம்மொழி உரை சரிபார்க்கப்படவில்லை. WordCraft, Hunspell அகராதி {name} ஐ WORDCRAFT_DICTIONARIES கோப்புறையிலும் வழக்கமான கணினி இடங்களிலும் தேடுகிறது.
+	No spelling dictionary for {language} is installed, so it isn't checked. WordCraft looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	{language} மொழிக்கான எழுத்தாக்க அகராதி நிறுவப்படவில்லை, எனவே அம்மொழி உரை சரிபார்க்கப்படவில்லை. WordCraft, Hunspell அகராதி {name} ஐ WORDCRAFT_DICTIONARIES கோப்புறையிலும் வழக்கமான கணினி இடங்களிலும் தேடுகிறது.
 	No templates match your search.	உங்கள் தேடலுக்குப் பொருந்தும் வார்ப்புருக்கள் எதுவும் இல்லை.
 	No Transform	உருமாற்றம் இல்லை
 	No watermark	நீர்க்குறி இல்லை
@@ -1574,7 +1574,7 @@ template	Letter	கடிதம்
 	not editing an equation	நீங்கள் சமன்பாட்டைத் திருத்திக்கொண்டிருக்கவில்லை
 	Not equal to	இதற்குச் சமமில்லை
 	Not in Dictionary	அகராதியில் இல்லை
-	Not linked: click a text box	இணைக்கப்படவில்லை: ஒரு உரைப் பெட்டியைக் கிளிக் செய்யவும்
+	Not linked: click a text box	இணைக்கப்படவில்லை: ஒரு உரைப் பெட்டியைச் சொடுக்கவும்
 	Not now	இப்போது வேண்டாம்
 	Not saved	சேமிக்கப்படவில்லை
 	Not saved yet	இன்னும் சேமிக்கப்படவில்லை
@@ -1639,7 +1639,7 @@ template	Letter	கடிதம்
 	Only text properties can be changed.	உரைப் பண்புகளை மட்டுமே மாற்ற முடியும்.
 	Only the allowed styles can be applied.	அனுமதிக்கப்பட்ட பாணிகளை மட்டுமே பயன்படுத்த முடியும்.
 	Only web (http, https) and email (mailto) links can be followed	இணைய (http, https), மின்னஞ்சல் (mailto) இணைப்புகளை மட்டுமே பின்தொடர முடியும்
-	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	பதிவிறக்கத்தை நீங்கள் மட்டுமே இயக்க முடியும்: பொத்தானை நீங்களே கிளிக் செய்யவும். அது இயக்கப்பட்டதும் முகவர்கள் நிறுவலாம்.
+	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	பதிவிறக்கத்தை நீங்கள் மட்டுமே இயக்க முடியும்: பொத்தானை நீங்களே சொடுக்கவும். அது இயக்கப்பட்டதும் முகவர்கள் நிறுவலாம்.
 spacing	Open	விசாலமான
 	Open a document first	முதலில் ஒரு ஆவணத்தைத் திறக்கவும்
 	Open a file with WordCraft's own browser when the system file dialog doesn't appear.	கணினியின் கோப்பு உரையாடல் பெட்டி தோன்றாதபோது, WordCraft இன் சொந்த உலாவி மூலம் கோப்பைத் திறக்கவும்.
@@ -2067,7 +2067,7 @@ spacing	Open	விசாலமான
 	Select Text with Similar Formatting	ஒத்த வடிவமைப்புள்ள உரையைத் தேர்ந்தெடு
 	Select text, then tick who can still edit it.	உரையைத் தேர்ந்தெடுத்து, அதை இன்னும் யார் திருத்தலாம் என்பதைக் குறியிடவும்.
 	select two or more cells to merge	ஒன்றிணைக்க இரண்டு அல்லது அதற்கு மேற்பட்ட கலங்களைத் தேர்ந்தெடுக்கவும்
-	select two or more pictures or shapes first (Shift+click)	முதலில் இரண்டு அல்லது அதற்கு மேற்பட்ட படங்கள் அல்லது வடிவங்களைத் தேர்ந்தெடுக்கவும் (Shift+கிளிக்)
+	select two or more pictures or shapes first (Shift+click)	முதலில் இரண்டு அல்லது அதற்கு மேற்பட்ட படங்கள் அல்லது வடிவங்களைத் தேர்ந்தெடுக்கவும் (Shift+சொடுக்கு)
 	Select Word	சொல்லைத் தேர்ந்தெடு
 	Select\nRecipients	பெறுநர்களைத்\nதேர்ந்தெடு
 	Selected Fields	தேர்ந்தெடுத்த புலங்கள்
@@ -2242,11 +2242,12 @@ spacing	Open	விசாலமான
 	Special Characters	சிறப்பு எழுத்துகள்
 	Specify height:	உயரத்தைக் குறிப்பிடு:
 	Speech	பேச்சு
-	Spelling & Grammar	எழுத்துக்கூட்டல் & இலக்கணம்
-	Spelling &\nGrammar	எழுத்துக்கூட்டல் &\nஇலக்கணம்
-	Spelling and grammar are checked in English (United States).	எழுத்துக்கூட்டலும் இலக்கணமும் ஆங்கிலம் (ஐக்கிய அமெரிக்கா) மொழியில் சரிபார்க்கப்படுகின்றன.
-	Spelling and grammar are checked in {language}.	எழுத்துக்கூட்டலும் இலக்கணமும் {language} மொழியில் சரிபார்க்கப்படுகின்றன.
-	Spelling Suggestions	எழுத்துக்கூட்டல் பரிந்துரைகள்
+	Spelling	எழுத்தாக்கம்
+	Spelling & Grammar	எழுத்தாக்கம் & இலக்கணம்
+	Spelling &\nGrammar	எழுத்தாக்கம் &\nஇலக்கணம்
+	Spelling and grammar are checked in English (United States).	எழுத்தாக்கமும் இலக்கணமும் ஆங்கிலம் (ஐக்கிய அமெரிக்கா) மொழியில் சரிபார்க்கப்படுகின்றன.
+	Spelling and grammar are checked in {language}.	எழுத்தாக்கமும் இலக்கணமும் {language} மொழியில் சரிபார்க்கப்படுகின்றன.
+	Spelling Suggestions	எழுத்தாக்கப் பரிந்துரைகள்
 	Spike	காகிதக் குத்தி
 	Split Cells	கலங்களைப் பிரி
 	Split Table	அட்டவணையைப் பிரி
@@ -2274,7 +2275,7 @@ spacing	Open	விசாலமான
 	Stopped	நிறுத்தப்பட்டது
 	Straight Arrow Connector	நேர் அம்புக்குறி இணைப்பான்
 	Straight Connector	நேர் இணைப்பான்
-	Stroke {n} of {total}	கோடு {n} / {total}
+	Stroke {n} of {total}	தீற்று {n} / {total}
 	Strong	வலுவானது
 	Structure Actions	கட்டமைப்புச் செயல்கள்
 	Structures	கட்டமைப்புகள்
@@ -2413,12 +2414,12 @@ numerals	System	கணினி
 	The password is removed. Save the document to keep the change.	கடவுச்சொல் அகற்றப்பட்டது. மாற்றத்தைத் தக்கவைக்க, ஆவணத்தைச் சேமிக்கவும்.
 	The printer, two-sided printing and pages per sheet are chosen in that dialog.	அச்சுப்பொறி, இருபக்க அச்சிடல், ஒரு தாளுக்குப் பக்கங்கள் ஆகியவை அந்த உரையாடல் பெட்டியில் தேர்ந்தெடுக்கப்படுகின்றன.
 	The recipient-list field that fills each part of an address block and greeting line.	முகவரித் தொகுதி, வாழ்த்து வரி ஆகியவற்றின் ஒவ்வொரு பகுதியையும் நிரப்பும் பெறுநர் பட்டியல் புலம்.
-	The spelling and grammar check is complete.	எழுத்துக்கூட்டல் மற்றும் இலக்கணச் சரிபார்ப்பு முடிந்தது.
-	The spelling and hyphenation data WordCraft uses, and their licences.	WordCraft பயன்படுத்தும் எழுத்துக்கூட்டல் மற்றும் சொற்பிரிப்புத் தரவும், அவற்றின் உரிமங்களும்.
-	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	{language} மொழிக்கான எழுத்துக்கூட்டல் அகராதியைப் படிக்க முடியவில்லை, எனவே அம்மொழி உரை சரிபார்க்கப்படவில்லை. கோப்பு: {file}. காரணம்: {reason}
+	The spelling and grammar check is complete.	எழுத்தாக்கம் மற்றும் இலக்கணச் சரிபார்ப்பு முடிந்தது.
+	The spelling and hyphenation data WordCraft uses, and their licences.	WordCraft பயன்படுத்தும் எழுத்தாக்கம் மற்றும் சொற்பிரிப்புத் தரவும், அவற்றின் உரிமங்களும்.
+	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	{language} மொழிக்கான எழுத்தாக்க அகராதியைப் படிக்க முடியவில்லை, எனவே அம்மொழி உரை சரிபார்க்கப்படவில்லை. கோப்பு: {file}. காரணம்: {reason}
 	the Spike is empty	காகிதக் குத்தி காலியாக உள்ளது
 	The system file dialog isn't available, so WordCraft shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	கணினியின் கோப்பு உரையாடல் பெட்டி கிடைக்கவில்லை, எனவே WordCraft தனது சொந்த உரையாடல் பெட்டியைக் காண்பிக்கிறது. கணினி உரையாடல் பெட்டியைப் பெற, ஒரு கோப்புத் தேர்வு போர்ட்டலையோ (xdg-desktop-portal-gtk போன்றவை) zenity-ஐயோ நிறுவவும்.
-	The text at the insertion point is marked Do not check spelling or grammar.	செருகும் புள்ளியில் உள்ள உரை "எழுத்துக்கூட்டல் அல்லது இலக்கணத்தைச் சரிபார்க்க வேண்டாம்" எனக் குறிக்கப்பட்டுள்ளது.
+	The text at the insertion point is marked Do not check spelling or grammar.	செருகும் புள்ளியில் உள்ள உரை "எழுத்தாக்கம் அல்லது இலக்கணத்தைச் சரிபார்க்க வேண்டாம்" எனக் குறிக்கப்பட்டுள்ளது.
 	The time right now	தற்போதைய நேரம்
 	The {language} dictionary couldn't be downloaded: {error}	{language} அகராதியைப் பதிவிறக்க முடியவில்லை: {error}
 	The {language} dictionary is installed.	{language} அகராதி நிறுவப்பட்டது.
@@ -2466,7 +2467,7 @@ preview	Title	தலைப்பு
 	Title Bar	தலைப்புப்பட்டி
 	Title from the document properties	ஆவணப் பண்புகளில் உள்ள தலைப்பு
 	Title:	தலைப்பு:
-	To open Word documents with WordCraft by default: select one in Finder, choose File › Get Info, pick WordCraft under Open with, then click Change All.	Word ஆவணங்களை இயல்பாக WordCraft-இல் திறக்க: Finder-இல் ஒன்றைத் தேர்ந்தெடுத்து, File › Get Info என்பதைத் தேர்வுசெய்து, Open with என்பதன் கீழ் WordCraft-ஐத் தேர்ந்தெடுத்து, பின்னர் Change All என்பதைக் கிளிக் செய்யவும்.
+	To open Word documents with WordCraft by default: select one in Finder, choose File › Get Info, pick WordCraft under Open with, then click Change All.	Word ஆவணங்களை இயல்பாக WordCraft-இல் திறக்க: Finder-இல் ஒன்றைத் தேர்ந்தெடுத்து, File › Get Info என்பதைத் தேர்வுசெய்து, Open with என்பதன் கீழ் WordCraft-ஐத் தேர்ந்தெடுத்து, பின்னர் Change All என்பதைச் சொடுக்கவும்.
 	To:	வரை:
 	TOA Heading	சட்ட மேற்கோள் அட்டவணைத் தலைப்பு
 	TOC Heading	உள்ளடக்க அட்டவணைத் தலைப்பு
@@ -2680,10 +2681,10 @@ preview	Title	தலைப்பு
 	{count} of {total} recipients will be merged.	{total} பெறுநர்களில் {count} ஒன்றிணைக்கப்படும்.
 	{field}, record {n}	{field}, பதிவு {n}
 	{group} settings	{group} அமைப்புகள்
-	{key} checks the spelling and grammar of the whole document.	{key} முழு ஆவணத்தின் எழுத்துக்கூட்டலையும் இலக்கணத்தையும் சரிபார்க்கும்.
+	{key} checks the spelling and grammar of the whole document.	{key} முழு ஆவணத்தின் எழுத்தாக்கத்தையும் இலக்கணத்தையும் சரிபார்க்கும்.
 	{key} counts your words, characters and paragraphs.	{key} உங்கள் சொற்கள், எழுத்துகள், பத்திகளை எண்ணும்.
 	{key} finds and replaces text, formatting and special characters.	{key} உரை, வடிவமைப்பு, சிறப்பு எழுத்துகள் ஆகியவற்றைக் கண்டறிந்து மாற்றும்.
-	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} உங்கள் கடைசிச் செயலை மீண்டும் செய்யும். பத்துத் தலைப்புகளை வடிவமைப்பது திடீரென்று ஒரு கிளிக்கும் ஒன்பது தட்டல்களுமாகிவிடுகிறது.
+	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} உங்கள் கடைசிச் செயலை மீண்டும் செய்யும். பத்துத் தலைப்புகளை வடிவமைப்பது திடீரென்று ஒரு சொடுக்கும் ஒன்பது தட்டல்களுமாகிவிடுகிறது.
 	{key} starts a new line without starting a new paragraph.	{key} புதிய பத்தியைத் தொடங்காமல் புதிய வரியைத் தொடங்கும்.
 	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} புதிய பக்கத்தைத் தொடங்கும். பக்கம் தானாக மாறும் வரை Enter விசையை அழுத்திக்கொண்டே இருப்பதைவிட இது மிகவும் நேர்த்தியானது.
 	{key} turns the selected text into a link.	{key} தேர்ந்தெடுத்த உரையை இணைப்பாக மாற்றும்.
@@ -2696,7 +2697,7 @@ preview	Title	தலைப்பு
 	{language} is now the document's default language.	{language} இப்போது ஆவணத்தின் இயல்புநிலை மொழியாக உள்ளது.
 	{language} proofing isn't installed.	{language} சரிபார்ப்பு நிறுவப்படவில்லை.
 	{language}: no dictionary found	{language}: அகராதி எதுவும் கிடைக்கவில்லை
-	{language}: WordCraft doesn't check spelling or grammar in this language yet.	{language}: WordCraft இந்த மொழியில் இன்னும் எழுத்துக்கூட்டலையோ இலக்கணத்தையோ சரிபார்ப்பதில்லை.
+	{language}: WordCraft doesn't check spelling or grammar in this language yet.	{language}: WordCraft இந்த மொழியில் இன்னும் எழுத்தாக்கத்தையோ இலக்கணத்தையோ சரிபார்ப்பதில்லை.
 #	{language}: {file}	
 	{language}: {file} (unreadable: {reason})	{language}: {file} (படிக்க முடியவில்லை: {reason})
 	{names} and {n} more	{names} மற்றும் மேலும் {n}

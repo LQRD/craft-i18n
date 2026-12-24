@@ -51,9 +51,9 @@ month	Aug	ஆக.
 	Checking for updates…	புதுப்பிப்புகளைத் தேடுகிறது…
 	Checking…	சரிபார்க்கிறது…
 	Classic apps	கிளாசிக் செயலிகள்
-	Click to enlarge	பெரிதாக்க கிளிக் செய்யவும்
-	Click to reverse the order	வரிசையைத் தலைகீழாக்க கிளிக் செய்யவும்
-	Click to sort by this column	இந்த நெடுவரிசையின்படி வரிசைப்படுத்த கிளிக் செய்யவும்
+	Click to enlarge	பெரிதாக்கச் சொடுக்கவும்
+	Click to reverse the order	வரிசையைத் தலைகீழாக்கச் சொடுக்கவும்
+	Click to sort by this column	இந்த நெடுவரிசையின்படி வரிசைப்படுத்தச் சொடுக்கவும்
 	Coming soon	விரைவில் வரும்
 cadcraft	Computer-aided design and drafting	கணினிவழி வடிவமைப்பு மற்றும் வரைவு
 	Couldn't change the login item: {e}	உள்நுழைவு உருப்படியை மாற்ற முடியவில்லை: {e}
@@ -248,7 +248,7 @@ vectorcraft	Vector illustration	திசையன் விளக்கப்�
 	Verifying…	உறுதிசெய்கிறது…
 	Version {latest}	பதிப்பு {latest}
 	Version {version} installed	பதிப்பு {version} நிறுவப்பட்டது
-filmcraft	Video editing, color and sound	வீடியோ திருத்தம், வண்ணம் மற்றும் ஒலி
+filmcraft	Video editing, color and sound	காணொளித் திருத்தம், வண்ணம் மற்றும் ஒலி
 @id	view.grid	கட்டம்
 @id	view.table	அட்டவணை
 	Visit getartcraft.com	getartcraft.com-ஐப் பார்வையிடு

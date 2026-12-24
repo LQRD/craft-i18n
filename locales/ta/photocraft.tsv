@@ -65,7 +65,7 @@
 	Color Lookup Tables…	நிறத் தேடல் அட்டவணைகள்…
 	Data Sets as Files…	தரவுத் தொகுப்புகளைக் கோப்புகளாக…
 	Paths to Illustrator…	பாதைகளை Illustrator-க்கு…
-	Render Video…	வீடியோவை ரெண்டர் செய்…
+	Render Video…	காணொளியை ரெண்டர் செய்…
 	Image Assets	பட சொத்துகள்
 	Place Embedded…	உட்பொதிந்து வை…
 	Place Linked…	இணைத்து வை…
@@ -287,8 +287,8 @@ fontWeight	Bold	தடித்த
 	Brush Reconstruct Options	தூரிகை மறுகட்டமைப்பு விருப்பங்கள்
 	Brush Settings	தூரிகை அமைப்புகள்
 	Brush Settings…  (F5): every option of this brush	தூரிகை அமைப்புகள்… (F5): இந்தத் தூரிகையின் அனைத்து விருப்பங்களும்
-	Brush Stroke	தூரிகைக் கோடு
-	Brush Strokes	தூரிகைக் கோடுகள்
+	Brush Stroke	தூரிகைத் தீற்று
+	Brush Strokes	தூரிகைத் தீற்றுகள்
 	Brush Tip	தூரிகை முனை
 	Brush Tip Shape	தூரிகை முனை வடிவம்
 	Brush Tool	தூரிகைக் கருவி
@@ -341,7 +341,7 @@ fontWeight	Bold	தடித்த
 	Capture Comp	அமைப்பைப் பதிவுசெய்
 	Capture the visibility, position and style of every layer with + below, then switch between versions.	கீழே உள்ள + மூலம் ஒவ்வொரு அடுக்கின் தெரிவுநிலை, நிலை, பாணியைப் பதிவுசெய்து, பின்னர் பதிப்புகளுக்கு இடையே மாறவும்.
 	Cascade	அடுக்கு அடுக்காக
-	Catch-up on Stroke End	கோடு முடிவில் ஈடுசெய்
+	Catch-up on Stroke End	தீற்று முடிவில் ஈடுசெய்
 	Category	வகைப்பாடு
 	Cell Size	செல் அளவு
 	Center Crop Marks	மைய வெட்டிச் சுருக்குக் குறிகள்
@@ -390,7 +390,7 @@ fontWeight	Bold	தடித்த
 	Clear Amount	தெளிவு அளவு
 	Clear aspect ratio values	விகித மதிப்புகளை அழிக்கவும்
 	Clear Brush Controls	தூரிகைக் கட்டுப்பாடுகளை அழி
-	Clear Brush Strokes	தூரிகைக் கோடுகளை அழி
+	Clear Brush Strokes	தூரிகைத் தீற்றுகளை அழி
 	Clear Canvas Guides	படச்சட்ட வழிகாட்டி கோடுகளை அழி
 	Clear Guides	அளவுகோட்டு வரிகளை அழி
 	Clear Layer Style	அடுக்கு பாணியை அழி
@@ -400,36 +400,36 @@ fontWeight	Bold	தடித்த
 	Smart Filter	திறன்மிகு வடிகட்டி
 	Convert for Smart Filters	திறன்மிகு வடிகட்டிகளுக்கு மாற்று
 	Clear Smart Filters	திறன்மிகு வடிகட்டிகளை அழி
-	Click a red pupil to neutralize it	சிவப்புப் பாவையைச் சரிசெய்ய அதைக் கிளிக் செய்யவும்
+	Click a red pupil to neutralize it	சிவப்புப் பாவையைச் சரிசெய்ய அதைச் சொடுக்கவும்
 	Click a segment to add an anchor point · {alt}-click an anchor to delete it	தொகுதியைச் சொடுக்கி ஒரு நங்கூரப் புள்ளியைச் சேர்க்கவும் · நங்கூரப் புள்ளியை நீக்க {alt}-சொடுக்கவும்
 	Click an anchor point to delete it · {alt}-click a segment to add one	நங்கூரப் புள்ளியை நீக்க அதைச் சொடுக்கவும் · புதிய புள்ளியைச் சேர்க்க தொகுதியை {alt}-சொடுக்கவும்
-	Click sets foreground · right-click sets background	கிளிக் முன்புறத்தை அமைக்கும் · வலது கிளிக் பின்னணியை அமைக்கும்
-	Click the first point or press {key} to close · Esc cancels	மூட முதல் புள்ளியைக் கிளிக் செய்யவும் அல்லது {key} அழுத்தவும் · Esc ரத்துசெய்யும்
-	Click the first point or press {key} to close · {del} removes a point · Esc cancels	மூட முதல் புள்ளியைக் கிளிக் செய்யவும் அல்லது {key} அழுத்தவும் · {del} ஒரு புள்ளியை நீக்கும் · Esc ரத்துசெய்யும்
-	Click the first point or press ↵ to close · Esc cancels	மூட முதல் புள்ளியைக் கிளிக் செய்யவும் அல்லது ↵ அழுத்தவும் · Esc ரத்துசெய்யும்
-	Click the image to add a pin; drag a pin to move it, or its ring to change its blur. Delete removes the selected pin.	பின்னைச் சேர்க்க படத்தில் கிளிக் செய்யவும்; நகர்த்த பின்னை இழுக்கவும், மங்கலை மாற்ற அதன் வளையத்தை இழுக்கவும். Delete தேர்ந்தெடுத்த பின்னை நீக்கும்.
-	Click to add a point · drag off or {key}-click or Delete to remove	புள்ளியைச் சேர்க்க கிளிக் செய்யவும் · நீக்க வெளியே இழுக்கவும் அல்லது {key}-கிளிக் அல்லது Delete
-	Click to add a point · drag off or ⌘/Ctrl-click or Delete to remove	புள்ளியைச் சேர்க்க கிளிக் செய்யவும் · நீக்க வெளியே இழுக்கவும் அல்லது ⌘/Ctrl-கிளிக் அல்லது Delete
-	Click to add a point, right-click to remove	புள்ளியைச் சேர்க்க கிளிக், நீக்க வலது கிளிக்
-	Click to add text	உரையைச் சேர்க்க கிளிக் செய்யவும்
-	Click to apply, {key}-click to clear overrides, double-click for Style Options	பயன்படுத்த கிளிக், மேலெழுதல்களை அழிக்க {key}-கிளிக், பாணி விருப்பங்களுக்கு இருமுறை கிளிக்
-	Click to apply, ⌥-click to clear overrides, double-click for Style Options	பயன்படுத்த கிளிக், மேலெழுதல்களை அழிக்க ⌥-கிளிக், பாணி விருப்பங்களுக்கு இருமுறை கிளிக்
-	Click to edit the gradient	நிறப் படித்திறனைத் திருத்த கிளிக் செய்யவும்
+	Click sets foreground · right-click sets background	சொடுக்கு முன்புறத்தை அமைக்கும் · வலது சொடுக்கு பின்னணியை அமைக்கும்
+	Click the first point or press {key} to close · Esc cancels	மூட முதல் புள்ளியைச் சொடுக்கவும் அல்லது {key} அழுத்தவும் · Esc ரத்துசெய்யும்
+	Click the first point or press {key} to close · {del} removes a point · Esc cancels	மூட முதல் புள்ளியைச் சொடுக்கவும் அல்லது {key} அழுத்தவும் · {del} ஒரு புள்ளியை நீக்கும் · Esc ரத்துசெய்யும்
+	Click the first point or press ↵ to close · Esc cancels	மூட முதல் புள்ளியைச் சொடுக்கவும் அல்லது ↵ அழுத்தவும் · Esc ரத்துசெய்யும்
+	Click the image to add a pin; drag a pin to move it, or its ring to change its blur. Delete removes the selected pin.	பின்னைச் சேர்க்க படத்தில் சொடுக்கவும்; நகர்த்த பின்னை இழுக்கவும், மங்கலை மாற்ற அதன் வளையத்தை இழுக்கவும். Delete தேர்ந்தெடுத்த பின்னை நீக்கும்.
+	Click to add a point · drag off or {key}-click or Delete to remove	புள்ளியைச் சேர்க்கச் சொடுக்கவும் · நீக்க வெளியே இழுக்கவும் அல்லது {key}-சொடுக்கு அல்லது Delete
+	Click to add a point · drag off or ⌘/Ctrl-click or Delete to remove	புள்ளியைச் சேர்க்கச் சொடுக்கவும் · நீக்க வெளியே இழுக்கவும் அல்லது ⌘/Ctrl-சொடுக்கு அல்லது Delete
+	Click to add a point, right-click to remove	புள்ளியைச் சேர்க்கச் சொடுக்கு, நீக்க வலது சொடுக்கு
+	Click to add text	உரையைச் சேர்க்கச் சொடுக்கவும்
+	Click to apply, {key}-click to clear overrides, double-click for Style Options	பயன்படுத்தச் சொடுக்கு, மேலெழுதல்களை அழிக்க {key}-சொடுக்கு, பாணி விருப்பங்களுக்கு இருமுறை சொடுக்கு
+	Click to apply, ⌥-click to clear overrides, double-click for Style Options	பயன்படுத்தச் சொடுக்கு, மேலெழுதல்களை அழிக்க ⌥-சொடுக்கு, பாணி விருப்பங்களுக்கு இருமுறை சொடுக்கு
+	Click to edit the gradient	நிறப் படித்திறனைத் திருத்தச் சொடுக்கவும்
 	Click to fill similar colors	ஒத்த நிறங்களை நிரப்ப சொடுக்கவும்
-	Click to fill similar colours	ஒத்த நிறங்களை நிரப்ப கிளிக் செய்யவும்
-	Click to pick · Esc to cancel	தேர்ந்தெடுக்க கிளிக் · ரத்துசெய்ய Esc
-	Click to place · Alt-click or drag off-canvas to remove	வைக்க கிளிக் · நீக்க Alt-கிளிக் அல்லது படச்சட்டத்துக்கு வெளியே இழுக்கவும்
-	Click to restore the current colour	தற்போதைய நிறத்தை மீட்டமைக்க கிளிக் செய்யவும்
-	Click to sample the foreground colour  ·  {key}-click for background	முன்புற நிறத்தை மாதிரியெடுக்க கிளிக் செய்யவும் · பின்னணிக்கு {key}-கிளிக்
-	Click to zoom in  ·  {key}-click to zoom out  ·  drag right/left to zoom in/out	பெரிதாக்க கிளிக் · சிறிதாக்க {key}-கிளிக் · பெரிதாக்க/சிறிதாக்க வலது/இடதுபுறம் இழுக்கவும்
-	Click to zoom in  ·  ⌥-click to zoom out	பெரிதாக்க கிளிக் · சிறிதாக்க ⌥-கிளிக்
-	Click with the Note tool to add a note.	குறிப்பைச் சேர்க்க குறிப்புக் கருவியால் கிளிக் செய்யவும்.
-	Click, then move along an edge · click to fasten a point · {alt}-click for a straight segment · double-click to close	கிளிக் செய்து, விளிம்பில் நகர்த்தவும் · புள்ளியை இணைக்க கிளிக் · நேரான பகுதிக்கு {alt}-கிளிக் · மூட இருமுறை கிளிக்
-	Click: corner · Drag: smooth · Click first point: close · {key} finish · Esc cancel	கிளிக்: மூலை · இழு: மென்மை · முதல் புள்ளி கிளிக்: மூடு · {key} முடி · Esc ரத்து
-	Click: corner · Drag: smooth · Click first point: close · ↩ finish · Esc cancel	கிளிக்: மூலை · இழு: மென்மை · முதல் புள்ளி கிளிக்: மூடு · ↩ முடி · Esc ரத்துசெய்
-	Click: corner · Drag: smooth · {alt}-drag: break handle · Click or drag first point: close · {key} finish · Esc cancel	கிளிக்: மூலை · இழு: மென்மை · {alt}-இழு: கைப்பிடியை உடை · முதல் புள்ளியைக் கிளிக்/இழு: மூடு · {key} முடி · Esc ரத்து
-	Click: select anchor · Drag: move anchor, handle or segment · {shift}-click: add · {alt}-click: whole subpath	கிளிக்: நங்கூரத்தைத் தேர்ந்தெடு · இழு: நங்கூரம், கைப்பிடி அல்லது பகுதியை நகர்த்து · {shift}-கிளிக்: சேர் · {alt}-கிளிக்: முழு துணைப்பாதை
-	Click: smooth point · Double-click: corner · Drag a point: move · Click first point: close · {key} finish	கிளிக்: மென்மையான புள்ளி · இருமுறை கிளிக்: மூலை · புள்ளியை இழு: நகர்த்து · முதல் புள்ளி கிளிக்: மூடு · {key} முடி
+	Click to fill similar colours	ஒத்த நிறங்களை நிரப்பச் சொடுக்கவும்
+	Click to pick · Esc to cancel	தேர்ந்தெடுக்கச் சொடுக்கு · ரத்துசெய்ய Esc
+	Click to place · Alt-click or drag off-canvas to remove	வைக்கச் சொடுக்கு · நீக்க Alt-சொடுக்கு அல்லது படச்சட்டத்துக்கு வெளியே இழுக்கவும்
+	Click to restore the current colour	தற்போதைய நிறத்தை மீட்டமைக்கச் சொடுக்கவும்
+	Click to sample the foreground colour  ·  {key}-click for background	முன்புற நிறத்தை மாதிரியெடுக்கச் சொடுக்கவும் · பின்னணிக்கு {key}-சொடுக்கு
+	Click to zoom in  ·  {key}-click to zoom out  ·  drag right/left to zoom in/out	பெரிதாக்கச் சொடுக்கு · சிறிதாக்க {key}-சொடுக்கு · பெரிதாக்க/சிறிதாக்க வலது/இடதுபுறம் இழுக்கவும்
+	Click to zoom in  ·  ⌥-click to zoom out	பெரிதாக்கச் சொடுக்கு · சிறிதாக்க ⌥-சொடுக்கு
+	Click with the Note tool to add a note.	குறிப்பைச் சேர்க்க குறிப்புக் கருவியால் சொடுக்கவும்.
+	Click, then move along an edge · click to fasten a point · {alt}-click for a straight segment · double-click to close	சொடுக்கி, விளிம்பில் நகர்த்தவும் · புள்ளியை இணைக்கச் சொடுக்கு · நேரான பகுதிக்கு {alt}-சொடுக்கு · மூட இருமுறை சொடுக்கு
+	Click: corner · Drag: smooth · Click first point: close · {key} finish · Esc cancel	சொடுக்கு: மூலை · இழு: மென்மை · முதல் புள்ளி சொடுக்கு: மூடு · {key} முடி · Esc ரத்து
+	Click: corner · Drag: smooth · Click first point: close · ↩ finish · Esc cancel	சொடுக்கு: மூலை · இழு: மென்மை · முதல் புள்ளி சொடுக்கு: மூடு · ↩ முடி · Esc ரத்துசெய்
+	Click: corner · Drag: smooth · {alt}-drag: break handle · Click or drag first point: close · {key} finish · Esc cancel	சொடுக்கு: மூலை · இழு: மென்மை · {alt}-இழு: கைப்பிடியை உடை · முதல் புள்ளியைச் சொடுக்கு/இழு: மூடு · {key} முடி · Esc ரத்து
+	Click: select anchor · Drag: move anchor, handle or segment · {shift}-click: add · {alt}-click: whole subpath	சொடுக்கு: நங்கூரத்தைத் தேர்ந்தெடு · இழு: நங்கூரம், கைப்பிடி அல்லது பகுதியை நகர்த்து · {shift}-சொடுக்கு: சேர் · {alt}-சொடுக்கு: முழு துணைப்பாதை
+	Click: smooth point · Double-click: corner · Drag a point: move · Click first point: close · {key} finish	சொடுக்கு: மென்மையான புள்ளி · இருமுறை சொடுக்கு: மூலை · புள்ளியை இழு: நகர்த்து · முதல் புள்ளி சொடுக்கு: மூடு · {key} முடி
 	Clip Thumbnails to Layer Bounds	சிறுபடங்களை அடுக்கு எல்லைக்கு வெட்டு
 	Clip thumbnails to layer bounds	சிறுபடங்களை அடுக்கு எல்லைக்கு வெட்டு
 	Clip to layer below	கீழ் அடுக்குக்கு வெட்டு
@@ -439,7 +439,7 @@ fontWeight	Bold	தடித்த
 	Clone	நகலெடு
 	Clone Source	நகலெடுப்பு மூலம்
 	Clone source set at {x}, {y}	நகலெடுப்பு மூலம் {x}, {y} இல் அமைக்கப்பட்டது
-	Clone source {n} ({key}-click with Clone Stamp to set)	நகலெடுப்பு மூலம் {n} (அமைக்க நகலெடுப்பு முத்திரையுடன் {key}-கிளிக்)
+	Clone source {n} ({key}-click with Clone Stamp to set)	நகலெடுப்பு மூலம் {n} (அமைக்க நகலெடுப்பு முத்திரையுடன் {key}-சொடுக்கு)
 	Clone Stamp	நகலெடுப்பு முத்திரை
 	Clone Stamp Tool	நகலெடுப்பு முத்திரைக் கருவி
 	Close Style Options	பாணி விருப்பங்களை மூடு
@@ -451,8 +451,8 @@ fontWeight	Bold	தடித்த
 	Coated CMYK	பூசிய CMYK
 	Coerce to sRGB	sRGB ஆக வலியுறுத்து
 	Collapse All Groups	அனைத்துக் குழுக்களையும் சுருக்கு
-	Collapse group  ({key}-click: all groups)	குழுவைச் சுருக்கு ({key}-கிளிக்: அனைத்துக் குழுக்கள்)
-	Collapse group  (⌥-click: all groups)	குழுவைச் சுருக்கு (⌥-கிளிக்: அனைத்துக் குழுக்கள்)
+	Collapse group  ({key}-click: all groups)	குழுவைச் சுருக்கு ({key}-சொடுக்கு: அனைத்துக் குழுக்கள்)
+	Collapse group  (⌥-click: all groups)	குழுவைச் சுருக்கு (⌥-சொடுக்கு: அனைத்துக் குழுக்கள்)
 	Collapse Panel Group	பலகக் குழுவைச் சுருக்கு
 cameraRaw	Color	நிறம்
 	Color & Swatches	நிறம் & நிற மாதிரிகள்
@@ -492,7 +492,7 @@ cameraRaw	Color Grading	நிற தரப்படுத்தல்
 	Color Picker (Foreground Color)	நிறத் தேர்வி (முன்புற நிறம்)
 	Color Picker (Layer Style Color)	நிறத் தேர்வி (அடுக்கு பாணி நிறம்)
 	Color Picker (Solid Color)	நிறத் தேர்வி (திட நிறம்)
-	Color Picker (Stroke Color)	நிறத் தேர்வி (கோடு நிறம்)
+	Color Picker (Stroke Color)	நிறத் தேர்வி (விளிம்புக் கோட்டு நிறம்)
 	Color Picker (Text Color)	நிறத் தேர்வி (உரை நிறம்)
 	Color Picker ({name})	நிறத் தேர்வி ({name})
 	Color Priority	நிற முன்னுரிமை
@@ -562,7 +562,7 @@ cameraRaw	Color Grading	நிற தரப்படுத்தல்
 	Control port	கட்டுப்பாட்டு முனையம்
 	Control:	கட்டுப்பாடு:
 	Conté Crayon	கோன்டே க்ரேயான்
-	Convert Frames > Video Layers	சட்டகங்களை > வீடியோ அடுக்குகளாக மாற்று
+	Convert Frames > Video Layers	சட்டகங்களை > காணொளி அடுக்குகளாக மாற்று
 	Convert Point Tool	புள்ளி மாற்றும் கருவி
 	Convert to Alpha Channel	ஆல்பா சேனலாக மாற்று
 	Convert to Embedded	உட்பொதிந்ததாக மாற்று
@@ -581,18 +581,18 @@ cameraRaw	Color Grading	நிற தரப்படுத்தல்
 	Standard Deviation	திட்ட விலகல்
 	Summation	கூட்டுத்தொகை
 	Variance	மாறுபடுதிறன்
-	Video Layers	வீடியோ அடுக்குகள்
+	Video Layers	காணொளி அடுக்குகள்
 	Interpret Footage…	காட்சிப்பதிவை விளக்கு…
 	Replace Footage…	காட்சிப்பதிவை மாற்று…
 	Reload Frame	சட்டகத்தை மீண்டும் ஏற்று
-	Show Altered Video	மாற்றப்பட்ட வீடியோவைக் காண்பி
+	Show Altered Video	மாற்றப்பட்ட காணொளியைக் காண்பி
 	Restore Frame	சட்டகத்தை மீட்டமை
 	Restore All Frames	அனைத்து சட்டகங்களையும் மீட்டமை
 	Insert Blank Frame	வெற்று சட்டகத்தைச் செருகு
 	Delete Frame	சட்டகத்தை நீக்கு
 	Duplicate Frame	சட்டகத்தை நகலெடு
 	Frame from Layers	அடுக்குகளிலிருந்து சட்டகம்
-	Video Frames to Layers…	வீடியோ சட்டகங்களை அடுக்குகளாக…
+	Video Frames to Layers…	காணொளிச் சட்டகங்களை அடுக்குகளாக…
 	Rasterize Type	உரையை ராஸ்டராக்கு
 	Rasterize Type Layer	உரை அடுக்கை ராஸ்டராக்கு
 	Rasterize Shape	வடிவத்தை ராஸ்டராக்கு
@@ -729,8 +729,7 @@ cameraRaw	Color Grading	நிற தரப்படுத்தல்
 	Crisp	துல்லியம்
 	Strong	வலிமை
 	Smooth	மென்மை
-	Windows LCD	விண்டோஸ் எல்.சி.டி
-	OpenType	ஓபன் டைப்
+	Windows LCD	Windows LCD
 	Swash	அலங்கார எழுத்து
 	Oldstyle	பழைய பாணி
 	Stylistic Alternates	பாணி மாற்றுகள்
@@ -831,7 +830,6 @@ cameraRaw	Color Grading	நிற தரப்படுத்தல்
 	Tiles…	ஓடுகள்…
 	Trace Contour…	வெளிக்கோட்டைத் தடமிடு…
 	Wind…	காற்று…
-	Video	வீடியோ
 	De-Interlace…	இடைப்பின்னலை நீக்கு…
 	Maximum…	அதிகபட்சம்…
 	Minimum…	குறைந்தபட்சம்…
@@ -949,7 +947,7 @@ cameraRaw	Color Grading	நிற தரப்படுத்தல்
 	Tool Presets	கருவி முன்னமைவுகள்
 	About PhotoCraft	PhotoCraft பற்றி
 	PhotoCraft Website	PhotoCraft இணையதளம்
-	PhotoCraft on GitHub	PhotoCraft on GitHub
+	PhotoCraft on GitHub	GitHub-இல் PhotoCraft
 	Join the ArtCraft Discord…	ArtCraft Discordல் சேர்…
 	WIA Support…	WIA ஆதரவு…
 	HSB/HSL	HSB/HSL
@@ -962,7 +960,7 @@ cameraRaw	Color Grading	நிற தரப்படுத்தல்
 	Split Warp Horizontally	வளைப்பைக் கிடைமட்டமாகப் பிரி
 	Split Warp Vertically	வளைப்பைச் செங்குத்தாகப் பிரி
 	Statistics…	புள்ளிவிவரங்கள்…
-	Refine Strokes	செம்மைப்படுத்தும் கோடுகள்
+	Refine Strokes	செம்மைப்படுத்தும் தீற்றுகள்
 	Edits	திருத்தங்கள்
 	(print to the printer)	(அச்சுப்பொறியில் அச்சிடு)
 	+ Add variable	+ மாறியைச் சேர்
@@ -1027,7 +1025,7 @@ cameraRaw	Color Grading	நிற தரப்படுத்தல்
 	Count Jitter	எண்ணிக்கை அதிர்வு
 	Create Droplet	ட்ராப்லெட் உருவாக்கு
 	Create Texture	பரப்பமைப்பை உருவாக்கு
-	Create Video Timeline	வீடியோ காலவரிசையை உருவாக்கு
+	Create Video Timeline	காணொளிக் காலவரிசையை உருவாக்கு
 	Create a new count group	புதிய எண்ணிக்கைக் குழுவை உருவாக்கு
 	Create a new document or open an existing file.	புதிய ஆவணத்தை உருவாக்கவும் அல்லது இருக்கும் கோப்பைத் திறக்கவும்.
 	Create a new group	புதிய குழுவை உருவாக்கு
@@ -1066,14 +1064,14 @@ cameraRaw	Color Grading	நிற தரப்படுத்தல்
 	Dither	நிறக் கலப்பு
 	Divide…	வகு…
 	Drag a rectangle around the object	பொருளைச் சுற்றி ஒரு செவ்வகத்தை இழுக்கவும்
-	Drag on the image to add a constraint; Shift for horizontal/vertical; right-click a constraint to change or delete it.	கட்டுப்பாட்டைச் சேர்க்க படத்தின் மீது இழுக்கவும்; கிடைமட்டம்/செங்குத்துக்கு Shift; மாற்ற அல்லது நீக்க கட்டுப்பாட்டை வலது கிளிக் செய்யவும்.
+	Drag on the image to add a constraint; Shift for horizontal/vertical; right-click a constraint to change or delete it.	கட்டுப்பாட்டைச் சேர்க்க படத்தின் மீது இழுக்கவும்; கிடைமட்டம்/செங்குத்துக்கு Shift; மாற்ற அல்லது நீக்க கட்டுப்பாட்டை வலது சொடுக்கவும்.
 	Drag to move the active shape's path or the Work Path	செயலில் உள்ள வடிவத்தின் பாதையை அல்லது பணிப் பாதையை நகர்த்த இழுக்கவும்
 	Draw with the Pen tool (P) or make a work path from a selection.	பேனா கருவியால் (P) வரையவும் அல்லது தேர்விலிருந்து பணிப் பாதையை உருவாக்கவும்.
 	Drop an image or PSD anywhere to open it.	படத்தையோ PSD-யையோ எங்கு வேண்டுமானாலும் இட்டு திறக்கவும்.
 	Native file drag-and-drop is unavailable	சொந்த கோப்பு இழுத்துவிடுதல் கிடைக்கவில்லை
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Wayland-இல் சொந்த கோப்பு இழுத்துவிடுதல் இன்னும் ஆதரிக்கப்படவில்லை. கோப்பு › திற என்பதைப் பயன்படுத்தவும், அல்லது கோப்பு மேலாளரில் படத்தை நகலெடுத்து {paste} மூலம் ஒட்டவும்.
-	To drop files, start PhotoCraft under XWayland: `{command}`	கோப்புகளை இட, போட்டோகிராப்டை XWayland-இல் தொடங்கவும்: `{command}`
-	Or set Preferences › Performance › Linux display server to X11: PhotoCraft then always starts under XWayland.	அல்லது விருப்பத்தேர்வுகள் › செயல்திறன் › லினக்ஸ் காட்சி சேவையகத்தை X11 ஆக அமைக்கவும்: அப்போது PhotoCraft எப்போதும் XWayland-இல் தொடங்கும்.
+	To drop files, start PhotoCraft under XWayland: `{command}`	கோப்புகளை இட, PhotoCraft-ஐ XWayland-இல் தொடங்கவும்: `{command}`
+	Or set Preferences › Performance › Linux display server to X11: PhotoCraft then always starts under XWayland.	அல்லது விருப்பத்தேர்வுகள் › செயல்திறன் › Linux காட்சி சேவையகத்தை X11 ஆக அமைக்கவும்: அப்போது PhotoCraft எப்போதும் XWayland-இல் தொடங்கும்.
 	Edit › Paste	திருத்து › ஒட்டு
 	Duplicate Layers…	அடுக்குகளை நகலெடு…
 	Duplicate style	பாணியை நகலெடு
@@ -1140,7 +1138,7 @@ cameraRaw	Color Grading	நிற தரப்படுத்தல்
 	Highlights	ஒளிர்வுகள்
 	Hue Jitter	சாயல் அதிர்வு
 	Hue/Saturation	சாயல்/செறிவு
-	Hyphenate	இணைப்புக்கோடிடு
+	Hyphenate	சொற்பிரிப்பு செய்
 	Import Brushes…	தூரிகைகளை இறக்குமதி செய்…
 	Gradient Preset Options	நிறப் படித்திறன் முன்னமைவு விருப்பங்கள்
 	Import .GRD	.GRD ஐ இறக்குமதி செய்
@@ -1251,7 +1249,7 @@ cameraRaw	Color Grading	நிற தரப்படுத்தல்
 	Open a document to select a colour range.	நிற வரம்பைத் தேர்ந்தெடுக்க ஆவணத்தைத் திறக்கவும்.
 	Open a document to use the timeline.	காலவரிசையைப் பயன்படுத்த ஆவணத்தைத் திறக்கவும்.
 	Optical	ஒளியியல்
-	Option-click to define a source point to clone from	நகலெடுக்கும் மூலப் புள்ளியை வரையறுக்க Option-கிளிக் செய்யவும்
+	Option-click to define a source point to clone from	நகலெடுக்கும் மூலப் புள்ளியை வரையறுக்க Option-சொடுக்கவும்
 	Original	அசல்
 	Output Channel:	வெளியீட்டுச் சேனல்:
 	Output Levels:	வெளியீட்டு நிலைகள்:
@@ -1274,7 +1272,7 @@ cameraRaw	Color Grading	நிற தரப்படுத்தல்
 	Photo Filter	புகைப்பட வடிகட்டி
 	PhotoCraft	PhotoCraft
 	PhotoCraft Manages Colors	PhotoCraft நிறங்களை நிர்வகிக்கிறது
-	PhotoCraft — an open-source, native image editor written in Rust.	PhotoCraft — ரஸ்டில் எழுதப்பட்ட திறந்த மூல, சொந்த பட எடிட்டர்.
+	PhotoCraft — an open-source, native image editor written in Rust.	PhotoCraft — Rust-இல் எழுதப்பட்ட திறந்த மூல, சொந்த பட எடிட்டர்.
 	Pin Depth:	பின் ஆழம்:
 	Pixel Length:	பிக்சல் நீளம்:
 	Pixels/Centimeter	பிக்சல்/சென்டிமீட்டர்
@@ -1330,13 +1328,13 @@ cameraRaw	Color Grading	நிற தரப்படுத்தல்
 	Reset All to Defaults	அனைத்தையும் இயல்புநிலைக்கு மீட்டமை
 	Import Shortcuts…	குறுக்குவழிகளை இறக்குமதி செய்…
 	Load a keyboard shortcut set saved as .kys	.kys ஆகச் சேமித்த விசைப்பலகை குறுக்குவழித் தொகுப்பை ஏற்று
-	Imported {n} shortcuts from {file}. Click OK to keep them.	{file} இலிருந்து {n} குறுக்குவழிகள் இறக்குமதி செய்யப்பட்டன. அவற்றை வைத்திருக்க சரி என்பதைக் கிளிக் செய்யவும்.
+	Imported {n} shortcuts from {file}. Click OK to keep them.	{file} இலிருந்து {n} குறுக்குவழிகள் இறக்குமதி செய்யப்பட்டன. அவற்றை வைத்திருக்க சரி என்பதைச் சொடுக்கவும்.
 @plural	Imported {n} style from {file}|Imported {n} styles from {file}	{file} இலிருந்து {n} பாணி இறக்குமதி செய்யப்பட்டது|{file} இலிருந்து {n} பாணிகள் இறக்குமதி செய்யப்பட்டன
-	{n} commands are not in PhotoCraft.	{n} கட்டளைகள் போட்டோகிராப்டில் இல்லை.
+	{n} commands are not in PhotoCraft.	{n} கட்டளைகள் PhotoCraft-இல் இல்லை.
 	Keyboard shortcuts imported	விசைப்பலகை குறுக்குவழிகள் இறக்குமதி செய்யப்பட்டன
 	Your keyboard shortcut set {set} is in use here: {n} shortcuts differ from the defaults. Edit › Keyboard Shortcuts shows them; Reset All to Defaults undoes this.	உங்கள் விசைப்பலகை குறுக்குவழித் தொகுப்பு {set} இங்கு பயன்பாட்டில் உள்ளது: {n} குறுக்குவழிகள் இயல்புநிலையிலிருந்து வேறுபடுகின்றன. திருத்து › விசைப்பலகை குறுக்குவழிகள் அவற்றைக் காட்டும்; அனைத்தையும் இயல்புநிலைக்கு மீட்டமை இதைச் செயல்தவிர்க்கும்.
 	Import keyboard shortcuts?	விசைப்பலகை குறுக்குவழிகளை இறக்குமதி செய்யவா?
-	PhotoCraft found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from PhotoCraft's. Import it?	இந்தக் கணினியில் மற்றொரு பட எடிட்டரிலிருந்து உங்கள் விசைப்பலகை குறுக்குவழித் தொகுப்பு {set} ஐ PhotoCraft கண்டறிந்தது: அதன் {n} குறுக்குவழிகள் போட்டோகிராப்டின் குறுக்குவழிகளிலிருந்து வேறுபடுகின்றன. இறக்குமதி செய்யவா?
+	PhotoCraft found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from PhotoCraft's. Import it?	இந்தக் கணினியில் மற்றொரு பட எடிட்டரிலிருந்து உங்கள் விசைப்பலகை குறுக்குவழித் தொகுப்பு {set} ஐ PhotoCraft கண்டறிந்தது: அதன் {n} குறுக்குவழிகள் PhotoCraft-இன் குறுக்குவழிகளிலிருந்து வேறுபடுகின்றன. இறக்குமதி செய்யவா?
 	Edit › Keyboard Shortcuts › Reset All to Defaults undoes an import.	திருத்து › விசைப்பலகை குறுக்குவழிகள் › அனைத்தையும் இயல்புநிலைக்கு மீட்டமை என்பது இறக்குமதியைச் செயல்தவிர்க்கும்.
 	Don't Import	இறக்குமதி செய்யாதே
 	The keyboard shortcut set was not imported: {error}	விசைப்பலகை குறுக்குவழித் தொகுப்பு இறக்குமதி செய்யப்படவில்லை: {error}
@@ -1367,7 +1365,7 @@ cameraRaw	Color Grading	நிற தரப்படுத்தல்
 	Search commands, tools and panels…	கட்டளைகள், கருவிகள், பலகங்களைத் தேடு…
 	Search fonts	எழுத்துருக்களைத் தேடு
 	Select Subject	பொருளைத் தேர்ந்தெடு
-	Select a type layer or click into text to insert glyphs	குறியுருக்களைச் செருக உரை அடுக்கைத் தேர்ந்தெடுக்கவும் அல்லது உரையில் கிளிக் செய்யவும்
+	Select a type layer or click into text to insert glyphs	குறியுருக்களைச் செருக உரை அடுக்கைத் தேர்ந்தெடுக்கவும் அல்லது உரையில் சொடுக்கவும்
 	Select text to apply a character style	எழுத்துப் பாணியைப் பயன்படுத்த உரையைத் தேர்ந்தெடுக்கவும்
 	Select:	தேர்வு:
 	Selections	தேர்வுகள்
@@ -1380,7 +1378,7 @@ cameraRaw	Color Grading	நிற தரப்படுத்தல்
 	Set painting symmetry options	ஓவிய சமச்சீர் விருப்பங்களை அமை
 	Symmetry Off	சமச்சீர் அணைப்பு
 	Set shape fill type	வடிவ நிரப்பு வகையை அமை
-	Set shape stroke type	வடிவக் கோடு வகையை அமை
+	Set shape stroke type	வடிவத்தின் விளிம்புக் கோட்டு வகையை அமை
 	Set the text color	உரை நிறத்தை அமை
 	Create warped text	வளைப்பு செய்த உரையை உருவாக்கு
 	Sharpening	கூர்மையாக்கல்
@@ -1411,9 +1409,9 @@ cameraRaw	Color Grading	நிற தரப்படுத்தல்
 	Straighten	நேராக்கு
 	Straighten Layer	அடுக்கை நேராக்கு
 	Strength:	வலிமை:
-	Stroke	கோடு
-	Stroke Catch-up	கோடு ஈடுசெய்தல்
-	Stroke:	கோடு:
+	Stroke	விளிம்புக் கோடு
+	Stroke Catch-up	தீற்று ஈடுசெய்தல்
+	Stroke:	விளிம்புக் கோடு:
 	Style Options	பாணி விருப்பங்கள்
 	Style Options…	பாணி விருப்பங்கள்…
 	Style: Normal	பாணி: இயல்பு
@@ -1561,7 +1559,7 @@ cameraData	F-Stop	F-நிறுத்தம்
 	Fill with {mode}-neutral color (black)	{mode}-நடுநிலை நிறத்தால் நிரப்பு (கருப்பு)
 	Fill with {mode}-neutral color (white)	{mode}-நடுநிலை நிறத்தால் நிரப்பு (வெள்ளை)
 	Fill…	நிரப்பு…
-	Film & Video	திரைப்படம் & வீடியோ
+	Film & Video	திரைப்படம் & காணொளி
 	Film Grain	படச்சுருள் தானியம்
 	Filter Gallery	வடிகட்டி காட்சியகம்
 	Filter Options	வடிகட்டி விருப்பங்கள்
@@ -1716,7 +1714,7 @@ cameraRaw	Hue	சாயல்
 	Lock: keep these settings when picking another preset	பூட்டு: மற்றொரு முன்னமைவைத் தேர்ந்தெடுக்கும்போது இந்த அமைப்புகளைத் தக்கவை
 	Locked	பூட்டப்பட்டது
 	Log Errors To File	பிழைகளைக் கோப்பில் பதிவுசெய்
-	Long Strokes	நீண்ட தூரிகைக் கோடுகள்
+	Long Strokes	நீண்ட தூரிகைத் தீற்றுகள்
 	Loop	மீளியக்கம்
 	Lorem Ipsum	தமிழ் வாழ்க
 	Lossless	இழப்பற்றது
@@ -1781,7 +1779,7 @@ cameraRaw	Magenta	கருஞ்சிவப்பு
 	Open File	கோப்பைத் திற
 	Open Folder	கோப்புறையைத் திற
 	Open Image	படத்தைத் திற
-	Open paths use centered strokes	திறந்த பாதைகள் மையக் கோடுகளைப் பயன்படுத்தும்
+	Open paths use centered strokes	திறந்த பாதைகள் மையப்படுத்திய விளிம்புக் கோடுகளைப் பயன்படுத்தும்
 	Open Recent is unavailable on the web	வலையில் சமீபத்தியவற்றைத் திற கிடைக்காது
 	open source	திறந்த மூலம்
 	Open the release page to choose an installer for your system.	உங்கள் கணினிக்கான நிறுவியைத் தேர்ந்தெடுக்க வெளியீட்டுப் பக்கத்தைத் திறக்கவும்.
@@ -1895,7 +1893,7 @@ cameraRaw	Orange	ஆரஞ்சு
 	Vary round brush hardness on hud	HUD இல் வட்டத் தூரிகை கடினத்தன்மையை மாற்று
 	Webp	WebP
 	World ready	உலகளாவிய ஆதரவு
-	Zoom clicked point to center	கிளிக் செய்த புள்ளியை மையத்துக்குப் பெரிதாக்கு
+	Zoom clicked point to center	சொடுக்குத புள்ளியை மையத்துக்குப் பெரிதாக்கு
 	Zoom resizes windows	பெரிதாக்கல் சாளர அளவை மாற்றும்
 	Zoom with scroll wheel	உருள் சக்கரத்தால் பெரிதாக்கு
 	Zoom with trackpad pinch	டிராக்பேட் கிள்ளலால் பெரிதாக்கு
@@ -1913,8 +1911,8 @@ cameraRaw	Orange	ஆரஞ்சு
 	Update the current brush with these settings	தற்போதைய தூரிகையை இந்த அமைப்புகளால் புதுப்பி
 	Drag the arrow to set the angle, the dots to set the roundness	கோணத்தை அமைக்க அம்புக்குறியையும், வட்டத்தன்மையை அமைக்க புள்ளிகளையும் இழுக்கவும்
 	Expand Panel Group	பலகக் குழுவை விரிவாக்கு
-	Expand group  ({key}-click: all groups)	குழுவை விரிவாக்கு ({key}-கிளிக்: அனைத்துக் குழுக்கள்)
-	Hide the layer's effects  ({key}-click: all layers)	அடுக்கின் விளைவுகளை மறை ({key}-கிளிக்: அனைத்து அடுக்குகள்)
+	Expand group  ({key}-click: all groups)	குழுவை விரிவாக்கு ({key}-சொடுக்கு: அனைத்துக் குழுக்கள்)
+	Hide the layer's effects  ({key}-click: all layers)	அடுக்கின் விளைவுகளை மறை ({key}-சொடுக்கு: அனைத்து அடுக்குகள்)
 	Import Brushes… (.abr or image)	தூரிகைகளை இறக்குமதி செய்… (.abr அல்லது படம்)
 	Import Brush from Image…	படத்திலிருந்து தூரிகையை இறக்குமதி செய்…
 	Move Group Down	குழுவைக் கீழே நகர்த்து
@@ -1922,20 +1920,20 @@ cameraRaw	Orange	ஆரஞ்சு
 	Reset the brush to the defaults	தூரிகையை இயல்புநிலைக்கு மீட்டமை
 	Restore original size	அசல் அளவை மீட்டமை
 	Search Brushes	தூரிகைகளைத் தேடு
-	Show the layer's effects  ({key}-click: all layers)	அடுக்கின் விளைவுகளைக் காண்பி ({key}-கிளிக்: அனைத்து அடுக்குகள்)
+	Show the layer's effects  ({key}-click: all layers)	அடுக்கின் விளைவுகளைக் காண்பி ({key}-சொடுக்கு: அனைத்து அடுக்குகள்)
 	Erase with Brush or Pencil (hold)	தூரிகை அல்லது பென்சிலைக் கொண்டு அழி (அழுத்திப் பிடி)
-	Right click with painting tools	ஓவியக் கருவிகளுடன் வலது கிளிக்
+	Right click with painting tools	ஓவியக் கருவிகளுடன் வலது சொடுக்கு
 	System Info…	கணினித் தகவல்…
 	System Info	கணினித் தகவல்
 	More panels	மேலும் பலகங்கள்
 	More documents	மேலும் ஆவணங்கள்
-	These settings aren't available in PhotoCraft yet.	இந்த அமைப்புகள் போட்டோகிராப்டில் இன்னும் கிடைக்கவில்லை.
+	These settings aren't available in PhotoCraft yet.	இந்த அமைப்புகள் PhotoCraft-இல் இன்னும் கிடைக்கவில்லை.
 	Graphics	வரைகலை
 	Reset GPU Backend	வரைகலைச் செயலாக்கியின் பின்புலத்தை மீட்டமை
 	Applies at next launch.	அடுத்த தொடக்கத்தில் பொருந்தும்.
-	{key}-click to set the source	மூலத்தை அமைக்க {key}-கிளிக் செய்யவும்
+	{key}-click to set the source	மூலத்தை அமைக்க {key}-சொடுக்கவும்
 	{key} to subtract	கழிக்க {key}
-	Source: not set ({key}-click with Clone Stamp)	மூலம்: அமைக்கப்படவில்லை (நகலெடுப்பு முத்திரையுடன் {key}-கிளிக்)
+	Source: not set ({key}-click with Clone Stamp)	மூலம்: அமைக்கப்படவில்லை (நகலெடுப்பு முத்திரையுடன் {key}-சொடுக்கு)
 	Pixel Layer	பிக்சல் அடுக்கு
 	Type Layer	உரை அடுக்கு
 	Shape Layer	வடிவ அடுக்கு
@@ -1992,7 +1990,7 @@ cameraRaw	Orange	ஆரஞ்சு
 	Metal	Metal
 	Use tablet pressure	டேப்லெட் அழுத்தத்தைப் பயன்படுத்து
 	Vulkan	Vulkan
-	Alt-click to define a source point to clone from	நகலெடுக்கும் மூலப் புள்ளியை வரையறுக்க Alt-கிளிக் செய்யவும்
+	Alt-click to define a source point to clone from	நகலெடுக்கும் மூலப் புள்ளியை வரையறுக்க Alt-சொடுக்கவும்
 	No path to make a selection from: draw one with the Pen tool or select one in the Paths panel.	தேர்வை உருவாக்க பாதை இல்லை: பேனா கருவியால் ஒன்றை வரையவும் அல்லது பாதைகள் பலகத்தில் ஒன்றைத் தேர்ந்தெடுக்கவும்.
 	The document “{name}” does not have an embedded {mode} profile.	ஆவணம் “{name}” இல் உட்பொதிந்த {mode} சுயவிவரம் இல்லை.
 	The document “{name}” has an embedded color profile that does not match the current {mode} working space.	ஆவணம் “{name}” இல் உள்ள உட்பொதிந்த நிறச் சுயவிவரம் தற்போதைய {mode} பணி வெளியுடன் பொருந்தவில்லை.
@@ -2039,7 +2037,7 @@ cameraRaw	Orange	ஆரஞ்சு
 	Apply Layer Comp	அடுக்கு அமைப்பைப் பயன்படுத்து
 	Update Layer Comp	அடுக்கு அமைப்பைப் புதுப்பி
 	Software	மென்பொருள்
-	Drag (lasso) or click points (polygonal) · {add} add · {sub} subtract	இழு (லாசோ) அல்லது புள்ளிகளைக் கிளிக் செய் (பலகோணம்) · {add} சேர் · {sub} கழி
+	Drag (lasso) or click points (polygonal) · {add} add · {sub} subtract	இழு (லாசோ) அல்லது புள்ளிகளைச் சொடுக்கு (பலகோணம்) · {add} சேர் · {sub} கழி
 	Drag a crop box · drag inside to move · edges resize ({ratio} ratio, {centre} centre) · Space moves while drawing · arrows nudge · X swaps orientation · {commit} commits · Esc cancels	வெட்டிச் சுருக்குப் பெட்டியை இழுக்கவும் · நகர்த்த உள்ளே இழுக்கவும் · விளிம்புகள் அளவை மாற்றும் ({ratio} விகிதம், {centre} மையம்) · வரையும்போது Space நகர்த்தும் · அம்புகள் சிறிதாக நகர்த்தும் · X திசையமைவை மாற்றும் · {commit} உறுதிசெய்யும் · Esc ரத்துசெய்யும்
 	{mode} Color · {bits} bit	{mode} நிறம் · {bits} பிட்
 	Scrubby Zoom	ஸ்க்ரப்பி பெரிதாக்கல்
@@ -2086,7 +2084,7 @@ cameraRaw	Orange	ஆரஞ்சு
 	No patterns	வடிவமாதிரிகள் இல்லை
 	Enable {name}	{name} ஐ இயக்கு
 	Hold Alt while drawing for straight segments	நேரான பகுதிகளுக்கு வரையும்போது Alt ஐ அழுத்திப் பிடிக்கவும்
-	Drag or click polygon points · hold Alt during lasso for straight segments · {add} add · {sub} before drawing subtracts	பலகோணப் புள்ளிகளை இழுக்கவும் அல்லது கிளிக் செய்யவும் · நேரான பகுதிகளுக்கு லாசோவின்போது Alt ஐ அழுத்திப் பிடிக்கவும் · {add} சேர் · வரையும் முன் {sub} கழிக்கும்
+	Drag or click polygon points · hold Alt during lasso for straight segments · {add} add · {sub} before drawing subtracts	பலகோணப் புள்ளிகளை இழுக்கவும் அல்லது சொடுக்கவும் · நேரான பகுதிகளுக்கு லாசோவின்போது Alt ஐ அழுத்திப் பிடிக்கவும் · {add} சேர் · வரையும் முன் {sub} கழிக்கும்
 	Extend	நீட்டி
 	Structure:	கட்டமைப்பு:
 	TIFF Options	TIFF விருப்பங்கள்
@@ -2114,16 +2112,16 @@ cameraRaw	Orange	ஆரஞ்சு
 	Export Swatches for Exchange…	பரிமாற்றத்துக்கு நிற மாதிரிகளை ஏற்றுமதி செய்…
 	Knockout	நாக்அவுட்
 	Apply At Canvas Bounds	படச்சட்ட எல்லைகளில் பயன்படுத்து
-	Stroke color	கோடு நிறம்
+	Stroke color	விளிம்புக் கோட்டு நிறம்
 	Pick screen color	திரை நிறத்தைத் தேர்ந்தெடு
 	Sample a pixel anywhere on the screen	திரையில் எங்கும் ஒரு பிக்சலை மாதிரியெடு
 	Pick a screen pixel or press Esc to cancel	திரை பிக்சலைத் தேர்ந்தெடுக்கவும் அல்லது ரத்துசெய்ய Esc அழுத்தவும்
 	Scroll to zoom	பெரிதாக்க உருட்டவும்
-	Drag to pan · Scroll to zoom · Double-click to fit	நகர்த்த இழுக்கவும் · பெரிதாக்க உருட்டவும் · பொருத்த இருமுறை கிளிக் செய்யவும்
+	Drag to pan · Scroll to zoom · Double-click to fit	நகர்த்த இழுக்கவும் · பெரிதாக்க உருட்டவும் · பொருத்த இருமுறை சொடுக்கவும்
 	Show/Hide All Panels	அனைத்துப் பலகங்களையும் காண்பி/மறை
 	Show/Hide Panels	பலகங்களைக் காண்பி/மறை
 	Could not open	திறக்க முடியவில்லை
-	{path}: the path is not valid Unicode; rename the file and open it again.	{path}: பாதை சரியான யூனிகோட் அல்ல; கோப்பின் பெயரை மாற்றி மீண்டும் திறக்கவும்.
+	{path}: the path is not valid Unicode; rename the file and open it again.	{path}: பாதை சரியான Unicode அல்ல; கோப்பின் பெயரை மாற்றி மீண்டும் திறக்கவும்.
 	Custom Pattern:	தனிப்பயன் வடிவமாதிரி:
 	50% Gray	50% சாம்பல்
 	{size} (was {old})	{size} (முன்பு {old})
@@ -2206,7 +2204,7 @@ cameraRaw	Roughness	கரடுமுரடு
 	Save the changes to this set	இந்தத் தொகுப்பின் மாற்றங்களைச் சேமி
 	Save these shortcuts as a .kys file	இந்தக் குறுக்குவழிகளை .kys கோப்பாகச் சேமி
 	Save these shortcuts as a new set	இந்தக் குறுக்குவழிகளை புதிய தொகுப்பாகச் சேமி
-	Save your work and restart PhotoCraft to retry GPU acceleration. CPU rendering remains active for this session.	வரைகலைச் செயலாக்கியின் முடுக்கத்தை மீண்டும் முயல உங்கள் பணியைச் சேமித்து போட்டோகிராப்டை மறுதொடக்கம் செய்யவும். இந்த அமர்வில் கணினிச் செயலாக்கியின் ரெண்டரிங் தொடர்ந்து செயலில் இருக்கும்.
+	Save your work and restart PhotoCraft to retry GPU acceleration. CPU rendering remains active for this session.	வரைகலைச் செயலாக்கியின் முடுக்கத்தை மீண்டும் முயல உங்கள் பணியைச் சேமித்து PhotoCraft-ஐ மறுதொடக்கம் செய்யவும். இந்த அமர்வில் கணினிச் செயலாக்கியின் ரெண்டரிங் தொடர்ந்து செயலில் இருக்கும்.
 	Saved a copy as {path}	நகல் {path} ஆகச் சேமிக்கப்பட்டது
 	Saved contours to {file}	{file} க்கு வெளிக்கோடுகள் சேமிக்கப்பட்டன
 @plural	Saved for Web: {n} file|Saved for Web: {n} files	வலைக்காகச் சேமித்தது: {n} கோப்பு|வலைக்காகச் சேமித்தது: {n} கோப்புகள்
@@ -2220,7 +2218,7 @@ cameraRaw	Roughness	கரடுமுரடு
 	Glow	பிரகாசம்
 	Negation	மறுப்பு
 	XOR	XOR
-	Stroke Options	கோடு விருப்பங்கள்
+	Stroke Options	விளிம்புக் கோட்டு விருப்பங்கள்
 	Solid	திடம்
 	Dashed	கீற்றுக்கோடு
 	Dotted	புள்ளிக்கோடு
@@ -2229,7 +2227,7 @@ cameraRaw	Roughness	கரடுமுரடு
 	Dashed line	கீற்றுக் கோடு
 	Dash	கீற்று
 	Gap	இடைவெளி
-	Dash / gap lengths × stroke width	கீற்று / இடைவெளி நீளங்கள் × கோடு அகலம்
+	Dash / gap lengths × stroke width	கீற்று / இடைவெளி நீளங்கள் × விளிம்புக் கோட்டு அகலம்
 	Remove pair	இணையை நீக்கு
 	Dash offset	கீற்று நகர்வு
 	Use finite lengths and a positive pattern total	வரையறுத்த நீளங்களையும் நேர்மறை வடிவமாதிரி மொத்தத்தையும் பயன்படுத்தவும்
@@ -2321,7 +2319,7 @@ cameraData	Lens	லென்ஸ்
 	Include in playback	இயக்கத்தில் சேர்
 	Perspective Crop Tool	பார்வைக்கோண வெட்டிச் சுருக்குக் கருவி
 	Show Grid	கட்டத்தைக் காண்பி
-	Drag a box or click four corners · drag the corners onto the edges of a skewed shape · {commit} commits · Esc cancels	பெட்டியை இழுக்கவும் அல்லது நான்கு மூலைகளைக் கிளிக் செய்யவும் · மூலைகளை சாய்ந்த வடிவத்தின் விளிம்புகளுக்கு இழுக்கவும் · {commit} உறுதிசெய்யும் · Esc ரத்துசெய்யும்
+	Drag a box or click four corners · drag the corners onto the edges of a skewed shape · {commit} commits · Esc cancels	பெட்டியை இழுக்கவும் அல்லது நான்கு மூலைகளைச் சொடுக்கவும் · மூலைகளை சாய்ந்த வடிவத்தின் விளிம்புகளுக்கு இழுக்கவும் · {commit} உறுதிசெய்யும் · Esc ரத்துசெய்யும்
 	Drag a crop box · drag inside to move · edges resize ({ratio} ratio, {centre} center) · Space moves while drawing · arrows nudge · X swaps orientation · {commit} commits · Esc cancels	வெட்டிச் சுருக்குப் பெட்டியை இழுக்கவும் · நகர்த்த உள்ளே இழுக்கவும் · விளிம்புகளின் அளவை ({ratio} விகிதம், {centre} மையம்) மாற்றும் · வரையும்போது இடைவெளி நகர்த்தும் · அம்புக்குறிகள் மெதுவாகத் தள்ளும் · X திசையை மாற்றும் · {commit} உறுதிசெய்யும் · Esc ரத்துசெய்யும்
 	Artboard Tool	ஆர்ட்போர்டு கருவி
 	Make Portrait	செங்குத்தாக்கு
@@ -2329,7 +2327,7 @@ cameraData	Lens	லென்ஸ்
 	Add New Artboard	புதிய ஆர்ட்போர்டைச் சேர்
 	Curvature Pen Tool	வளைவுத்தன்மைப் பேனா கருவி
 	Curve Fit:	வளைவுக்கோட்டுப் பொருத்தம்:
-	Drag: draw freehand · {alt}-click: straight segment · Release on the start point: close	இழு: கையால் வரை · {alt}-கிளிக்: நேரான பகுதி · தொடக்கப் புள்ளியில் விடு: மூடு
+	Drag: draw freehand · {alt}-click: straight segment · Release on the start point: close	இழு: கையால் வரை · {alt}-சொடுக்கு: நேரான பகுதி · தொடக்கப் புள்ளியில் விடு: மூடு
 	New Crop Preset…	புதிய வெட்டிச் சுருக்கு முன்னமைவு…
 	Enter a name for the crop preset	வெட்டிச் சுருக்கு முன்னமைவுக்குப் பெயரை உள்ளிடவும்
 	There is no crop size or ratio to save	சேமிக்க வெட்டிச் சுருக்கு அளவோ விகிதமோ இல்லை
@@ -2358,8 +2356,8 @@ cameraData	Lens	லென்ஸ்
 	Expand New Effects	புதிய விளைவுகளை விரிவாக்கு
 	Preview on canvas when reordering layers	அடுக்குகளை மறுவரிசைப்படுத்தும்போது படச்சட்டத்தில் முன்னோட்டம் காண்பி
 	Show layer mask badges	அடுக்கு மறைப்பு அடையாளங்களைக் காண்பி
-	Hide the layer's effects and Smart Filters  ({key}-click: all layers)	அடுக்கின் விளைவுகளையும் திறன்மிகு வடிகட்டிகளையும் மறை ({key}-கிளிக்: அனைத்து அடுக்குகள்)
-	Show the layer's effects and Smart Filters  ({key}-click: all layers)	அடுக்கின் விளைவுகளையும் திறன்மிகு வடிகட்டிகளையும் காண்பி ({key}-கிளிக்: அனைத்து அடுக்குகள்)
+	Hide the layer's effects and Smart Filters  ({key}-click: all layers)	அடுக்கின் விளைவுகளையும் திறன்மிகு வடிகட்டிகளையும் மறை ({key}-சொடுக்கு: அனைத்து அடுக்குகள்)
+	Show the layer's effects and Smart Filters  ({key}-click: all layers)	அடுக்கின் விளைவுகளையும் திறன்மிகு வடிகட்டிகளையும் காண்பி ({key}-சொடுக்கு: அனைத்து அடுக்குகள்)
 	Wait for the current job to finish.	தற்போதைய வேலை முடியும் வரை காத்திருக்கவும்.
 	The document or Smart Filter changed. Reopen its dialog.	ஆவணம் அல்லது திறன்மிகு வடிகட்டி மாறிவிட்டது. அதன் உரையாடலை மீண்டும் திறக்கவும்.
 	Response curve	பதில் வளைவுக்கோடு
@@ -2376,10 +2374,10 @@ cameraData	Lens	லென்ஸ்
 	Draw to modify the curve	வளைவுக்கோட்டை மாற்ற வரையவும்
 curves	Smooth	மென்மையாக்கு
 	Smooth the curve values	வளைவுக்கோட்டு மதிப்புகளை மென்மையாக்கு
-	Drag to draw the curve · {key}-click draws a straight line	வளைவுக்கோட்டை வரைய இழுக்கவும் · {key}-கிளிக் நேர்கோடு வரையும்
+	Drag to draw the curve · {key}-click draws a straight line	வளைவுக்கோட்டை வரைய இழுக்கவும் · {key}-சொடுக்கு நேர்கோடு வரையும்
 	Edit Plane	தளத்தைத் திருத்து
 	Create Plane	தளத்தை உருவாக்கு
-	Vanishing Point: click four corners to create a plane	மறையும் புள்ளி: தளத்தை உருவாக்க நான்கு மூலைகளைக் கிளிக் செய்யவும்
+	Vanishing Point: click four corners to create a plane	மறையும் புள்ளி: தளத்தை உருவாக்க நான்கு மூலைகளைச் சொடுக்கவும்
 	Vanishing Point is not active	மறையும் புள்ளி செயலில் இல்லை
 	Apply Vanishing Point ({key})	மறையும் புள்ளியைப் பயன்படுத்து ({key})
 	Marching Ants	அணிவகுக்கும் எறும்புகள்
@@ -2420,7 +2418,7 @@ curves	Smooth	மென்மையாக்கு
 	The active layer has no pixels here — turn on Sample All Layers or select a layer with pixels	செயலில் உள்ள அடுக்கில் இங்கு பிக்சல்கள் இல்லை — அனைத்து அடுக்குகளையும் மாதிரியெடு என்பதை இயக்கவும் அல்லது பிக்சல்கள் உள்ள அடுக்கைத் தேர்ந்தெடுக்கவும்
 	Remove after each stroke	ஒவ்வொரு கோட்டிற்கும் பிறகு நீக்கு
 	Apply the removal ({key})	நீக்கத்தைப் பயன்படுத்து ({key})
-	Strokes to remove: {n} (Enter applies, Esc cancels)	நீக்க வேண்டிய கோடுகள்: {n} (Enter பயன்படுத்தும், Esc ரத்துசெய்யும்)
+	Strokes to remove: {n} (Enter applies, Esc cancels)	நீக்க வேண்டிய தீற்றுகள்: {n} (Enter பயன்படுத்தும், Esc ரத்துசெய்யும்)
 	Enable Smart Filters	திறன்மிகு வடிகட்டிகளை இயக்கு
 	Extensions	நீட்டிப்புகள்
 	Libraries	நூலகங்கள்
@@ -2503,8 +2501,8 @@ curves	Smooth	மென்மையாக்கு
 	Rename Path…	பாதையின் பெயரை மாற்று…
 	Quick Sync	விரைவு ஒத்திசைவு
 	Split at Playhead	இயக்கத்தலையில் பிரி
-	New Video Layer	புதிய வீடியோ அடுக்கு
-	New Video Group	புதிய வீடியோ குழு
+	New Video Layer	புதிய காணொளி அடுக்கு
+	New Video Group	புதிய காணொளிக் குழு
 	Limit Playback	இயக்கத்தை வரம்பிடு
 	Enable Timeline Quick Config	காலவரிசை விரைவு உள்ளமைவை இயக்கு
 	30 fps	30 fps
@@ -2627,9 +2625,9 @@ curves	Smooth	மென்மையாக்கு
 	↑↓ navigate   ↵ run   esc close	↑↓ வழிசெல்   ↵ இயக்கு   esc மூடு
 	Keeps the current texture when switching presets.	முன்னமைவுகளை மாற்றும்போது தற்போதைய பரப்பமைப்பைத் தக்கவைக்கிறது.
 	Watercolour look: lighter interior, darker rims.	நீர்வண்ணத் தோற்றம்: வெளிர்ந்த உட்பகுதி, கருமையான விளிம்புகள்.
-	Expand group  (⌥-click: all groups)	குழுவை விரிவாக்கு (⌥-கிளிக்: அனைத்துக் குழுக்கள்)
-	Hide the layer's effects  (⌥-click: all layers)	அடுக்கின் விளைவுகளை மறை (⌥-கிளிக்: அனைத்து அடுக்குகள்)
-	Show the layer's effects  (⌥-click: all layers)	அடுக்கின் விளைவுகளைக் காண்பி (⌥-கிளிக்: அனைத்து அடுக்குகள்)
+	Expand group  (⌥-click: all groups)	குழுவை விரிவாக்கு (⌥-சொடுக்கு: அனைத்துக் குழுக்கள்)
+	Hide the layer's effects  (⌥-click: all layers)	அடுக்கின் விளைவுகளை மறை (⌥-சொடுக்கு: அனைத்து அடுக்குகள்)
+	Show the layer's effects  (⌥-click: all layers)	அடுக்கின் விளைவுகளைக் காண்பி (⌥-சொடுக்கு: அனைத்து அடுக்குகள்)
 cameraRaw	Masking	மறைப்புருவாக்கம்
 @id	edit.stroke	கோடிடு
 @id	edit.transform.scale	அளவு மாற்று
@@ -2649,7 +2647,7 @@ layerLabel	No Color	நிறம் இல்லை
 	Input Levels	உள்ளீட்டு நிலைகள்
 	Output Levels	வெளியீட்டு நிலைகள்
 	Layer Styles	அடுக்கு பாணிகள்
-	Stroke Width	கோடு அகலம்
+	Stroke Width	விளிம்புக் கோட்டு அகலம்
 	Text Layer	உரை அடுக்கு
 	Artboards	ஆர்ட்போர்டுகள்
 	Snap to Grid	கட்டத்துடன் ஒட்டு
@@ -2695,7 +2693,7 @@ layerLabel	No Color	நிறம் இல்லை
 	Restart Required	மறுதொடக்கம் தேவை
 	Restart	மறுதொடக்கம்
 	Quit	வெளியேறு
-	Quit PhotoCraft	போட்டோகிராப்டிலிருந்து வெளியேறு
+	Quit PhotoCraft	PhotoCraft-இலிருந்து வெளியேறு
 	Export Image	படத்தை ஏற்றுமதி செய்
 	Import Image	படத்தை இறக்குமதி செய்
 	Import Options	இறக்குமதி விருப்பங்கள்
@@ -2808,20 +2806,19 @@ layerLabel	No Color	நிறம் இல்லை
 	Eliminate	அகற்று
 	Create By	இதன்படி உருவாக்கு
 	Pencil Width	பென்சில் அகலம்
-	Stroke Pressure	கோட்டு அழுத்தம்
+	Stroke Pressure	தீற்று அழுத்தம்
 	Paper Brightness	காகித ஒளிர்வு
 	Number Of Levels	நிலைகளின் எண்ணிக்கை
 	Edge Fidelity	விளிம்பு துல்லியம்
 	Highlight Area	ஒளிர்வுப் பகுதி
 	Glow Size	பிரகாச அளவு
 	Glow Brightness	பிரகாச ஒளிர்வு
-	Stroke Size	கோட்டு அளவு
-	Stroke Detail	கோட்டு விவரம்
+	Stroke Size	தீற்று அளவு
+	Stroke Detail	தீற்று விவரம்
 	Highlight Strength	ஒளிர்வு வலிமை
 	Edge Thickness	விளிம்பு தடிமன்
 	Edge Intensity	விளிம்பு தீவிரம்
 	Posterization	போஸ்டரைசேஷன்
-	Stroke Length	கோட்டு நீளம்
 	Relief	புடைப்பு
 	Definition	தெளிவுநிலை
 	Texture Coverage	பரப்பமைப்பு மூடல்
@@ -2839,7 +2836,7 @@ layerLabel	No Color	நிறம் இல்லை
 	Search commands, tools and panels	கட்டளைகள், கருவிகள், பலகங்களைத் தேடு
 	Rename Brush	தூரிகையின் பெயரை மாற்று
 	Working	செயல்படுகிறது
-	Angled Strokes	கோணக் கோடுகள்
+	Angled Strokes	கோணத் தீற்றுகள்
 	Anisotropic	அனிசோட்ரோபிக்
 	Around Center	மையத்தைச் சுற்றி
 	Cool	குளிர்
@@ -2850,7 +2847,7 @@ layerLabel	No Color	நிறம் இல்லை
 	Cutout	வெட்டுருவம்
 	Daisies	டெய்சிகள்
 	Dark Rough	கருமை கரடுமுரடு
-	Dark Strokes	கருமைக் கோடுகள்
+	Dark Strokes	கருமைத் தீற்றுகள்
 	Darken Only	கருமையாக்கு மட்டும்
 	Day For Night	பகலை இரவாக்கு
 	DDS Import	DDS இறக்குமதி
@@ -2875,7 +2872,7 @@ layerLabel	No Color	நிறம் இல்லை
 	Level Based	நிலை அடிப்படையிலான
 	Light Rough	வெளிர் கரடுமுரடு
 	Lighten Only	ஒளிரச்செய் மட்டும்
-	Medium Strokes	நடுத்தரத் தூரிகைக் கோடுகள்
+	Medium Strokes	நடுத்தரத் தூரிகைத் தீற்றுகள்
 	Mono Contrast	ஒற்றை மாறுபாடு
 	Numerals	எண்கள்
 	Proportional	விகிதாசார எண்கள்
@@ -2906,7 +2903,7 @@ cameraRaw	Temperature	வெப்பநிலை
 	The document has an embedded colour profile that does not match the working space.\nEmbedded: {embedded}\nWorking: {working}	ஆவணத்தில் உள்ள உட்பொதிந்த நிறச் சுயவிவரம் பணி வெளியுடன் பொருந்தவில்லை.\nஉட்பொதிந்தது: {embedded}\nபணி: {working}
 	The fastest and the softest, with color fringing on fine detail.	மிக வேகமானது, மிக மென்மையானது, நுண் விவரங்களில் நிற ஓரங்களுடன்.
 	The fill for this layer must be rasterized before proceeding. It will no longer be editable as a fill. Rasterize the fill?	தொடர்வதற்கு முன் இந்த நிரப்பு அடுக்கு ராஸ்டராக்கப்பட வேண்டும். அதன் நிரப்பு உள்ளடக்கத்தை இனி திருத்த முடியாது. அடுக்கை ராஸ்டராக்கவா?
-	The layers need {needed} of GPU memory and may hold {budget}, so edits that redraw the whole document do it on the CPU. Click to set GPU Memory.	அடுக்குகளுக்கு {needed} வரைகலைச் செயலாக்கியின் நினைவகம் தேவை, ஆனால் {budget} மட்டுமே உள்ளது; எனவே முழு ஆவணத்தையும் மறுவரையும் திருத்தங்கள் கணினிச் செயலாக்கியின் மூலம் செய்யப்படும். வரைகலைச் செயலாக்கி நினைவகத்தை அமைக்கக் கிளிக் செய்யவும்.
+	The layers need {needed} of GPU memory and may hold {budget}, so edits that redraw the whole document do it on the CPU. Click to set GPU Memory.	அடுக்குகளுக்கு {needed} வரைகலைச் செயலாக்கியின் நினைவகம் தேவை, ஆனால் {budget} மட்டுமே உள்ளது; எனவே முழு ஆவணத்தையும் மறுவரையும் திருத்தங்கள் கணினிச் செயலாக்கியின் மூலம் செய்யப்படும். வரைகலைச் செயலாக்கி நினைவகத்தை அமைக்கச் சொடுக்கவும்.
 	The name in the save dialog was “{name}”.	சேமிப்பு உரையாடலில் உள்ள பெயர் “{name}”.
 	The path was discarded	பாதை நிராகரிக்கப்பட்டது
 	The path was kept as the Work Path	பாதை பணிப் பாதையாக வைக்கப்பட்டது
@@ -3028,10 +3025,10 @@ cameraRaw	Temperature	வெப்பநிலை
 	Match Color	நிறத்தைப் பொருத்து
 	Merge to HDR Pro	HDR Pro ஆக இணை
 	Motion Blur	இயக்க மங்கல்
-	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run PhotoCraft under XWayland with `WAYLAND_DISPLAY= photocraft`.	Wayland-இல் சொந்த கோப்பு இழுத்துவிடுதல் இன்னும் ஆதரிக்கப்படவில்லை. கோப்பு › திற என்பதைப் பயன்படுத்தவும், அல்லது `WAYLAND_DISPLAY= photocraft` உடன் போட்டோகிராப்டை XWayland-இல் இயக்கவும்.
+	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run PhotoCraft under XWayland with `WAYLAND_DISPLAY= photocraft`.	Wayland-இல் சொந்த கோப்பு இழுத்துவிடுதல் இன்னும் ஆதரிக்கப்படவில்லை. கோப்பு › திற என்பதைப் பயன்படுத்தவும், அல்லது `WAYLAND_DISPLAY= photocraft` உடன் PhotoCraft-ஐ XWayland-இல் இயக்கவும்.
 	Neon Glow	நியான் பிரகாசம்
 	New Guide Layout	புதிய வழிகாட்டி கோடு அமைப்பு
-	New Video Layer from File	கோப்பிலிருந்து புதிய வீடியோ அடுக்கு
+	New Video Layer from File	கோப்பிலிருந்து புதிய காணொளி அடுக்கு
 	Ocean Ripple	கடல் அலை
 	Package	தொகுப்பாக்கு
 	Paint Daubs	வண்ணத் தீற்றல்கள்
@@ -3050,7 +3047,7 @@ cameraRaw	Temperature	வெப்பநிலை
 	Radial Blur	ஆரை மங்கல்
 	Rectangular To Polar	செவ்வகத்திலிருந்து துருவத்துக்கு
 	Relink to File	கோப்புடன் மீண்டும் இணை
-	Render Video	வீடியோவை ரெண்டர் செய்
+	Render Video	காணொளியை ரெண்டர் செய்
 	Resolve Missing Fonts	காணாமல்போன எழுத்துருக்களைத் தீர்
 	Ripple	அலைவளையம்
 	Scale Effects	விளைவுகளை அளவு மாற்று
@@ -3062,8 +3059,8 @@ cameraRaw	Temperature	வெப்பநிலை
 	Solid Color	திட நிறம்
 	Spin Blur	சுழல் மங்கல்
 	Spot	புள்ளி
-	Sprayed Strokes	தெளித்த கோடுகள்
-	Strokes	கோடுகள்
+	Sprayed Strokes	தெளித்த தீற்றுகள்
+	Strokes	தீற்றுகள்
 	Surface Blur	மேற்பரப்பு மங்கல்
 	Tiles	ஓடுகள்
 	Tilt-Shift	சாய்வு-இடமாற்றம்
@@ -3076,7 +3073,7 @@ cameraRaw	Temperature	வெப்பநிலை
 	Use File › Open to open an image.	படத்தைத் திறக்க கோப்பு › திற என்பதைப் பயன்படுத்தவும்.
 	Vanishing Point	மறையும் புள்ளி
 	Variable Data Sets	மாறி தரவுத் தொகுப்புகள்
-	Video Frames to Layers	வீடியோ சட்டகங்களை அடுக்குகளாக
+	Video Frames to Layers	காணொளிச் சட்டகங்களை அடுக்குகளாக
 	WIA Support	WIA ஆதரவு
 	Warp Text	உரை வளைப்பு
 	Wind	காற்று
@@ -3104,9 +3101,9 @@ cameraRaw	Temperature	வெப்பநிலை
 	Unite Shapes at Overlap	மேலேறுமிடத்தில் வடிவங்களை ஒன்றிணை
 	Subtract Shapes at Overlap	மேலேறுமிடத்தில் வடிவங்களைக் கழி
 	Copy Fill	நிரப்பை நகலெடு
-	Copy Complete Stroke	முழுக் கோட்டை நகலெடு
+	Copy Complete Stroke	முழு விளிம்புக் கோட்டையும் நகலெடு
 	Paste Fill	நிரப்பை ஒட்டு
-	Paste Complete Stroke	முழுக் கோட்டை ஒட்டு
+	Paste Complete Stroke	முழு விளிம்புக் கோட்டையும் ஒட்டு
 	Make Symmetry Path	சமச்சீர்ப் பாதையை உருவாக்கு
 	Duplicate Channel	சேனலை நகலெடு
 	Rename Channel…	சேனலின் பெயரை மாற்று…
@@ -3158,7 +3155,7 @@ cameraRaw	Temperature	வெப்பநிலை
 	This fill layer must be rasterized before proceeding. Its fill content will no longer be editable. Rasterize the layer?	தொடர்வதற்கு முன் இந்த நிரப்பு அடுக்கு ராஸ்டராக்கப்பட வேண்டும். அதன் நிரப்பு உள்ளடக்கத்தை இனி திருத்த முடியாது. அடுக்கை ராஸ்டராக்கவா?
 	Graphics adapter: {adapter}	வரைகலை இணைப்பி: {adapter}
 	Driver: {driver}	இயக்கி: {driver}
-	GPU backend preference: {backend}	வரைகலை செயலின் பின்புல விருப்பம்: {backend}
+	GPU backend preference: {backend}	வரைகலைச் செயலாக்கியின் பின்புல விருப்பம்: {backend}
 	Window renderer: {renderer}	சாளர ரெண்டரர்: {renderer}
 	Software adapter	மென்பொருள் இணைப்பி
 	Graphics adapter	வரைகலை இணைப்பி
@@ -3180,7 +3177,7 @@ navigator	Zoom	பெரிதாக்கல்
 	Join the ArtCraft Discord ({url})	ArtCraft Discord-இல் சேர் ({url})
 	{index} of {total}	{total} இல் {index}
 	{shortcut} assigned.	{shortcut} ஒதுக்கப்பட்டது.
-	{shortcut} is already in use by {commands} and will be removed from it when you click OK.	{shortcut} ஏற்கனவே {commands} ஆல் பயன்படுத்தப்படுகிறது; சரி என்பதைக் கிளிக் செய்தால் அதிலிருந்து நீக்கப்படும்.
+	{shortcut} is already in use by {commands} and will be removed from it when you click OK.	{shortcut} ஏற்கனவே {commands} ஆல் பயன்படுத்தப்படுகிறது; சரி என்பதைச் சொடுக்கினால் அதிலிருந்து நீக்கப்படும்.
 	auto	தானியங்கி
 	Current	தற்போதையது
 	Dark Gray	கருஞ்சாம்பல்
@@ -3196,7 +3193,7 @@ navigator	Zoom	பெரிதாக்கல்
 	Show Rulers	அளவுகோல்களைக் காண்பி
 	Solarized Dark	சோலரைஸ்டு கருமை
 	sRGB	sRGB
-	Stroke Color	கோடு நிறம்
+	Stroke Color	விளிம்புக் கோட்டு நிறம்
 	unknown	தெரியாதது
 	Unsaved Changes	சேமிக்கப்படாத மாற்றங்கள்
 	vector mask	திசையன் மறைப்பு
@@ -3237,9 +3234,9 @@ navigator	Zoom	பெரிதாக்கல்
 	Edit Selected Guides	தேர்ந்தெடுத்த வழிகாட்டி கோடுகளைத் திருத்து
 	Clear Selected Guides	தேர்ந்தெடுத்த வழிகாட்டி கோடுகளை அழி
 	Pasting from other apps is unavailable	மற்ற செயலிகளிலிருந்து ஒட்டுவது கிடைக்கவில்லை
-	PhotoCraft can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	இந்த அமர்வில் போட்டோகிராப்டால் கணினி கிளிப்போர்டை அணுக முடியவில்லை. Wayland-இல், Flatpak சாண்ட்பாக்ஸ் மற்ற செயலிகளிலிருந்து படங்களைப் படிக்கும் நெறிமுறையை மறைக்கிறது.
-	To paste from other apps, start PhotoCraft under XWayland: `{command}`	மற்ற செயலிகளிலிருந்து ஒட்ட, போட்டோகிராப்டை XWayland-இல் தொடங்கவும்: `{command}`
-	Nothing to paste: PhotoCraft can't read the system clipboard here	ஒட்ட எதுவும் இல்லை: இங்கு போட்டோகிராப்டால் கணினி கிளிப்போர்டைப் படிக்க முடியவில்லை
+	PhotoCraft can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	இந்த அமர்வில் PhotoCraft-ஆல் கணினி கிளிப்போர்டை அணுக முடியவில்லை. Wayland-இல், Flatpak சாண்ட்பாக்ஸ் மற்ற செயலிகளிலிருந்து படங்களைப் படிக்கும் நெறிமுறையை மறைக்கிறது.
+	To paste from other apps, start PhotoCraft under XWayland: `{command}`	மற்ற செயலிகளிலிருந்து ஒட்ட, PhotoCraft-ஐ XWayland-இல் தொடங்கவும்: `{command}`
+	Nothing to paste: PhotoCraft can't read the system clipboard here	ஒட்ட எதுவும் இல்லை: இங்கு PhotoCraft-ஆல் கணினி கிளிப்போர்டைப் படிக்க முடியவில்லை
 	New Set…	புதிய தொகுப்பு…
 	PhotoCraft Defaults	PhotoCraft இயல்புநிலைகள்
 	Summarize…	சுருக்கமாகக் காண்பி…
@@ -3258,7 +3255,7 @@ navigator	Zoom	பெரிதாக்கல்
 	GPU memory budget: {budget}	வரைகலைச் செயலாக்கி நினைவக ஒதுக்கீடு: {budget}
 	Graphics memory: {size}	வரைகலை நினைவகம்: {size}
 	GPU Memory (MB, 0 = Automatic)	வரைகலைச் செயலாக்கியின் நினைவகம் (MB, 0 = தானியங்கி)
-	{path}: the path is not valid Unicode; save under another name.	{path}: பாதை சரியான யூனிகோட் அல்ல; வேறு பெயரில் சேமிக்கவும்.
+	{path}: the path is not valid Unicode; save under another name.	{path}: பாதை சரியான Unicode அல்ல; வேறு பெயரில் சேமிக்கவும்.
 	{name} was changed by another app after it was opened or saved here.	இங்கு திறந்த அல்லது சேமித்த பிறகு {name} மற்றொரு செயலியால் மாற்றப்பட்டுள்ளது.
 	Decrease Brush Size	தூரிகை அளவைக் குறை
 	Increase Brush Size	தூரிகை அளவை அதிகரி
@@ -3315,7 +3312,7 @@ navigator	Zoom	பெரிதாக்கல்
 	Define Custom Shape…	தனிப்பயன் வடிவத்தை வரையறு…
 	Purge	தூய்மையாக்கு
 	Histories	வரலாறுகள்
-	Video Cache	வீடியோ தற்காலிக சேமிப்பு
+	Video Cache	காணொளித் தற்காலிக சேமிப்பு
 	Preset Manager…	முன்னமைவு மேலாளர்…
 	Migrate Presets	முன்னமைவுகளை இடம்பெயர்
 	Export/Import Presets…	முன்னமைவுகளை ஏற்றுமதி/இறக்குமதி செய்…
@@ -3380,8 +3377,8 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	New Adjustment Layer	புதிய சரிசெய்தல் அடுக்கு
 	New Layer Based Slice	புதிய அடுக்கு அடிப்படையிலான துண்டு
 	New Smart Object via Copy	நகல் வழியாகப் புதிய திறன்மிகு பொருள்
-	New Blank Video Layer	புதிய வெற்று வீடியோ அடுக்கு
-	New Video Layer from File…	கோப்பிலிருந்து புதிய வீடியோ அடுக்கு…
+	New Blank Video Layer	புதிய வெற்று காணொளி அடுக்கு
+	New Video Layer from File…	கோப்பிலிருந்து புதிய காணொளி அடுக்கு…
 	Duplicate Layer…	அடுக்கை நகலெடு…
 	Rename Layer	அடுக்கின் பெயரை மாற்று
 	Create Layer	அடுக்கை உருவாக்கு
@@ -3589,10 +3586,10 @@ cameraRaw	Amount	அளவு
 	All Layers No Adjustments	அனைத்து அடுக்குகள், சரிசெய்தல்கள் இல்லாமல்
 	Current & Below No Adjustments	தற்போதையது & கீழுள்ளவை, சரிசெய்தல்கள் இல்லாமல்
 	Show Sampling Ring	மாதிரியெடுப்பு வளையத்தைக் காண்பி
-	Out of gamut for printing: click for the nearest printable colour	அச்சிடுவதற்கான நிற வரம்புக்கு வெளியே: அருகிலுள்ள அச்சிடக்கூடிய நிறத்துக்கு கிளிக் செய்யவும்
-	Not a web colour: click for the nearest web colour	வலை நிறம் அல்ல: அருகிலுள்ள வலை நிறத்துக்கு கிளிக் செய்யவும்
+	Out of gamut for printing: click for the nearest printable colour	அச்சிடுவதற்கான நிற வரம்புக்கு வெளியே: அருகிலுள்ள அச்சிடக்கூடிய நிறத்துக்குச் சொடுக்கவும்
+	Not a web colour: click for the nearest web colour	வலை நிறம் அல்ல: அருகிலுள்ள வலை நிறத்துக்குச் சொடுக்கவும்
 	Transparency Threshold	ஒளிஊடுருவல் வாசல்
-	PhotoCraft — Screen Color Picker	போட்டோகிராப்ட் — திரை நிறத் தேர்வி
+	PhotoCraft — Screen Color Picker	PhotoCraft — திரை நிறத் தேர்வி
 	0 turns this threshold off; SVG groups nested deeper than 100 levels are always rasterized.	0 இந்த வாசலை அணைக்கும்; 100 நிலைகளுக்கு மேல் ஆழமாக உள்ள SVG குழுக்கள் எப்போதும் ராஸ்டராக்கப்படும்.
 	Golden Ratio	தங்க விகிதம்
 	Golden Spiral	தங்கச் சுருள்
@@ -3601,7 +3598,7 @@ cameraRaw	Amount	அளவு
 	Never Show Overlay	மேலடுக்கை ஒருபோதும் காட்டாதே
 	Cycle Overlay	மேலடுக்கை மாற்றி மாற்று
 	Cycle Orientation	திசையமைவை மாற்றி மாற்று
-	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	Alt-கிளிக் டெஸ்க்டாப்புக்குச் சென்றது; அது Alt-இழுப்பால் சாளரங்களை நகர்த்துகிறது. அதன் சாளர நகர்த்தும் விசையை Super ஆக அமைக்கவும், அல்லது சாளரம் › மாற்றி விசைகளில் Alt ஐப் பூட்டவும்.
+	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	Alt-சொடுக்கு டெஸ்க்டாப்புக்குச் சென்றது; அது Alt-இழுப்பால் சாளரங்களை நகர்த்துகிறது. அதன் சாளர நகர்த்தும் விசையை Super ஆக அமைக்கவும், அல்லது சாளரம் › மாற்றி விசைகளில் Alt ஐப் பூட்டவும்.
 	Auto Hide Notifications	அறிவிப்புகளைத் தானாக மறை
 	Notification Duration (seconds)	அறிவிப்பு கால அளவு (விநாடிகள்)
 	Nudge Bundle Pause (ms)	நகர்வுத் தொகுப்பு இடைநிறுத்தம் (ms)
@@ -3637,7 +3634,7 @@ cameraRaw	Amount	அளவு
 	Roses	ரோஜாக்கள்
 	Scallops	சிப்பி விளிம்புகள்
 	Simple	எளிய
-	Stroke Direction	கோட்டுத் திசை
+	Stroke Direction	தீற்றுத் திசை
 	Glow Amount	பிரகாச அளவு
 	Ripple Size	அலை அளவு
 	Ripple Magnitude	அலை பருமை
@@ -3740,9 +3737,9 @@ cameraRaw	Amount	அளவு
 	Settings from {name}; {count} not supported: {names}	{name} இலிருந்து அமைப்புகள்; {count} ஆதரிக்கப்படவில்லை: {names}
 	Could not write {name}: {error}	{name} ஐ எழுத முடியவில்லை: {error}
 	Kept {name}: written by another application	{name} மாற்றப்படாமல் விடப்பட்டது: வேறொரு செயலியால் எழுதப்பட்டது
-	Click to restore the current color	தற்போதைய நிறத்தை மீட்டமைக்கக் கிளிக் செய்யவும்
-	Not a web color: click for the nearest web color	வலை நிறம் அல்ல: அருகிலுள்ள வலை நிறத்துக்குக் கிளிக் செய்யவும்
-	Out of gamut for printing: click for the nearest printable color	அச்சிடுவதற்கான நிற வரம்புக்கு வெளியே: அச்சிடக்கூடிய அருகிலுள்ள நிறத்துக்குக் கிளிக் செய்யவும்
+	Click to restore the current color	தற்போதைய நிறத்தை மீட்டமைக்கச் சொடுக்கவும்
+	Not a web color: click for the nearest web color	வலை நிறம் அல்ல: அருகிலுள்ள வலை நிறத்துக்குச் சொடுக்கவும்
+	Out of gamut for printing: click for the nearest printable color	அச்சிடுவதற்கான நிற வரம்புக்கு வெளியே: அச்சிடக்கூடிய அருகிலுள்ள நிறத்துக்குச் சொடுக்கவும்
 	Open a document to select a color range.	நிற வரம்பைத் தேர்ந்தெடுக்க ஓர் ஆவணத்தைத் திறக்கவும்.
 	Sample: foreground color	மாதிரி: முன்புற நிறம்
 	Save canceled	சேமிப்பு ரத்துசெய்யப்பட்டது
@@ -3751,7 +3748,7 @@ cameraRaw	Amount	அளவு
 	Equalize Entire Image Based On Selected Area	தேர்ந்தெடுத்த பகுதியின் அடிப்படையில் முழுப் படத்தையும் சமப்படுத்து
 	Equalize Selected Area Only	தேர்ந்தெடுத்த பகுதியை மட்டும் சமப்படுத்து
 	Remember to turn off the printer's own color management in Print Settings…	அச்சுப்பொறியின் சொந்த நிற மேலாண்மையை முடக்க மறக்காதீர்கள்: அச்சு அமைப்புகள்…
-	No slices are selected. Click a slice in the preview to select it.	துண்டுகள் எதுவும் தேர்ந்தெடுக்கப்படவில்லை. ஒரு துண்டைத் தேர்ந்தெடுக்க, முன்னோட்டத்தில் அதைக் கிளிக் செய்யவும்.
+	No slices are selected. Click a slice in the preview to select it.	துண்டுகள் எதுவும் தேர்ந்தெடுக்கப்படவில்லை. ஒரு துண்டைத் தேர்ந்தெடுக்க, முன்னோட்டத்தில் அதைச் சொடுக்கவும்.
 	The document or active layer changed. Open Fill again.	ஆவணம் அல்லது செயலில் உள்ள அடுக்கு மாறிவிட்டது. “நிரப்பு” உரையாடல் பெட்டியை மீண்டும் திறக்கவும்.
 	Closed document	மூடப்பட்ட ஆவணம்
 	Merged	இணைக்கப்பட்டது
@@ -3796,10 +3793,10 @@ cameraRaw	Amount	அளவு
 	Select and Mask was closed: another layer was selected	“தேர்ந்தெடுத்து மறையச் செய்” மூடப்பட்டது: வேறொரு அடுக்கு தேர்ந்தெடுக்கப்பட்டது
 	Select and Mask was closed: its document is no longer the active one	“தேர்ந்தெடுத்து மறையச் செய்” மூடப்பட்டது: அதன் ஆவணம் இனி செயலில் உள்ள ஆவணம் அல்ல
 	View Mode	காட்சி முறை
-	The document or active layer changed. Open Stroke again.	ஆவணம் அல்லது செயலில் உள்ள அடுக்கு மாறிவிட்டது. “கோடு” உரையாடல் பெட்டியை மீண்டும் திறக்கவும்.
+	The document or active layer changed. Open Stroke again.	ஆவணம் அல்லது செயலில் உள்ள அடுக்கு மாறிவிட்டது. “விளிம்புக் கோடு” உரையாடல் பெட்டியை மீண்டும் திறக்கவும்.
 	Image Compression	படச் சுருக்கம்
-	Alt-click a plane to set the clone source	நகலெடுப்பு மூலத்தை அமைக்க, Alt அழுத்தியபடி ஒரு தளத்தைக் கிளிக் செய்யவும்
-	Too many clone strokes: apply Vanishing Point first	நகலெடுப்புக் கோடுகள் மிக அதிகம்: முதலில் மறையும் புள்ளியைப் பயன்படுத்தவும்
+	Alt-click a plane to set the clone source	நகலெடுப்பு மூலத்தை அமைக்க, Alt அழுத்தியபடி ஒரு தளத்தைச் சொடுக்கவும்
+	Too many clone strokes: apply Vanishing Point first	நகலெடுப்புத் தீற்றுகள் மிக அதிகம்: முதலில் மறையும் புள்ளியைப் பயன்படுத்தவும்
 	Dropped files weren't placed: their document was closed.	இழுத்து இட்ட கோப்புகள் வைக்கப்படவில்லை: அவற்றின் ஆவணம் மூடப்பட்டது.
 	Dropped files weren't placed: too many are waiting for their document.	இழுத்து இட்ட கோப்புகள் வைக்கப்படவில்லை: அவற்றின் ஆவணத்துக்காக மிக அதிகமான கோப்புகள் காத்திருக்கின்றன.
 	Invalid nested file drop	தவறான உள்ளமைந்த கோப்பு இடல்
@@ -3858,15 +3855,15 @@ cameraRaw	Amount	அளவு
 	The document changed. Request Record Again again.	ஆவணம் மாறிவிட்டது. “மீண்டும் பதிவு செய்” என்பதை மறுபடியும் கோரவும்.
 	The Record Again command changed.	“மீண்டும் பதிவு செய்” கட்டளை மாறிவிட்டது.
 	The step editor could not be opened.	படித் திருத்தியைத் திறக்க முடியவில்லை.
-	Click to open the Brush Preset picker	தூரிகை முன்னமைவு தேர்வியைத் திறக்கக் கிளிக் செய்யவும்
+	Click to open the Brush Preset picker	தூரிகை முன்னமைவு தேர்வியைத் திறக்கச் சொடுக்கவும்
 	Load Solid Colors Only	திட நிறங்களை மட்டும் ஏற்று
 	Smoothing Options	மென்மையாக்கல் விருப்பங்கள்
 	Useful mixer brush combinations	பயனுள்ள கலப்புத் தூரிகைச் சேர்க்கைகள்
 	CPU Rendering	கணினிச் செயலாக்கி ரெண்டரிங்
-	Drawn on the CPU: {reason}. Click for System Info.	கணினிச் செயலாக்கியில் வரையப்பட்டது: {reason}. கணினித் தகவலுக்குக் கிளிக் செய்யவும்.
+	Drawn on the CPU: {reason}. Click for System Info.	கணினிச் செயலாக்கியில் வரையப்பட்டது: {reason}. கணினித் தகவலுக்குச் சொடுக்கவும்.
 	Switch Foreground and Background Colors (X)	முன்புற மற்றும் பின்னணி நிறங்களை மாற்றிக்கொள் (X)
 	Calculating…	கணக்கிடுகிறது…
-	Click to refresh histogram with uncached data	தற்காலிக சேமிப்பைப் பயன்படுத்தாமல், புதிய தரவுடன் ஹிஸ்டோகிராமை மீள்புதுப்பிக்கக் கிளிக் செய்யவும்
+	Click to refresh histogram with uncached data	தற்காலிக சேமிப்பைப் பயன்படுத்தாமல், புதிய தரவுடன் ஹிஸ்டோகிராமை மீள்புதுப்பிக்கச் சொடுக்கவும்
 	Count:	எண்ணிக்கை:
 	Level:	நிலை:
 	Percentile:	நூற்றுமானம்:
@@ -3889,15 +3886,15 @@ cameraRaw	Amount	அளவு
 	Select Pixels	பிக்சல்களைத் தேர்ந்தெடு
 	Always use Pressure for Opacity. When off, Brush Preset controls pressure	ஒளிபுகாமைக்கு எப்போதும் அழுத்தத்தைப் பயன்படுத்து. அணைக்கப்பட்டிருக்கும்போது, தூரிகை முன்னமைவு அழுத்தத்தைக் கட்டுப்படுத்தும்
 	Always use Pressure for Size. When off, Brush Preset controls pressure	அளவுக்கு எப்போதும் அழுத்தத்தைப் பயன்படுத்து. அணைக்கப்பட்டிருக்கும்போது, தூரிகை முன்னமைவு அழுத்தத்தைக் கட்டுப்படுத்தும்
-	Click and move left or right to scale using the Zoom Tool (OpenGL only)	பெரிதாக்கும் கருவியால் அளவை மாற்ற, கிளிக் செய்து இடது அல்லது வலதுபுறம் நகர்த்தவும் (OpenGL மட்டும்)
+	Click and move left or right to scale using the Zoom Tool (OpenGL only)	பெரிதாக்கும் கருவியால் அளவை மாற்ற, சொடுக்கி இடது அல்லது வலதுபுறம் நகர்த்தவும் (OpenGL மட்டும்)
 	Drag around the center to rotate the view  ·  Shift constrains to 15°	காட்சியைச் சுழற்ற மையத்தைச் சுற்றி இழுக்கவும்  ·  Shift அழுத்தினால் 15° படிகளாகக் கட்டுப்படுத்தும்
 	Draws background color over foreground colors	முன்புற நிறங்களின் மேல் பின்னணி நிறத்தை வரைகிறது
 	Erase to History	வரலாற்று நிலைக்கு அழி
 	Painting Mode	ஓவிய முறை
 	Resize windows when zooming using the Zoom Tool	பெரிதாக்கும் கருவியால் பெரிதாக்கும்போது சாளரங்களின் அளவை மாற்று
-	Set flow rate for stroke	கோட்டுக்கான ஓட்ட வீதத்தை அமை
-	Set opacity for stroke	கோட்டுக்கான ஒளிபுகாமையை அமை
-	Set smoothing for stroke\nUse higher values to reduce the shakiness of brush strokes	கோட்டுக்கான மென்மையாக்கலை அமை\nதூரிகைக் கோடுகளின் நடுக்கத்தைக் குறைக்க அதிக மதிப்புகளைப் பயன்படுத்தவும்
+	Set flow rate for stroke	தீற்றுக்கான ஓட்ட வீதத்தை அமை
+	Set opacity for stroke	தீற்றுக்கான ஒளிபுகாமையை அமை
+	Set smoothing for stroke\nUse higher values to reduce the shakiness of brush strokes	தீற்றுக்கான மென்மையாக்கலை அமை\nதூரிகைத் தீற்றுகளின் நடுக்கத்தைக் குறைக்க அதிக மதிப்புகளைப் பயன்படுத்தவும்
 	Zoom current window to 1:1	தற்போதைய சாளரத்தை 1:1 அளவுக்குப் பெரிதாக்கு
 	Zoom current window to fill the screen	தற்போதைய சாளரம் திரையை நிரப்பும்படி பெரிதாக்கு
 	Zoom current window to screen size	தற்போதைய சாளரத்தைத் திரை அளவுக்குப் பெரிதாக்கு
@@ -3925,7 +3922,7 @@ cameraRaw	Amount	அளவு
 	Distribute horizontally	கிடைமட்டமாகப் பகிர்
 	Distribute vertically	செங்குத்தாகப் பகிர்
 	Distribute Widths	அகலங்களைச் சமமாகப் பகிர்
-	Expand layer group on click	கிளிக் செய்யும்போது அடுக்குக் குழுவை விரிவாக்கு
+	Expand layer group on click	சொடுக்கும்போது அடுக்குக் குழுவை விரிவாக்கு
 	Show hover bounds from Layers	அடுக்குகள் பலகத்தில் சுட்டியை வைக்கும்போது எல்லைகளைக் காண்பி
 	Show layer bounds on hover	சுட்டியை மேலே வைக்கும்போது அடுக்கு எல்லைகளைக் காண்பி
 	Are you sure you want to delete all notes?	அனைத்துக் குறிப்புகளையும் நிச்சயமாக நீக்க விரும்புகிறீர்களா?
@@ -3947,7 +3944,7 @@ cameraRaw	Amount	அளவு
 	Erase range of similar colors	ஒத்த நிறங்களின் வரம்பை அழி
 	How far to let the erasing spread	அழித்தல் எவ்வளவு தூரம் பரவலாம் என்பது
 	Set the brush angle	தூரிகைக் கோணத்தை அமை
-	Click to sample the foreground color  ·  {key}-click for background	முன்புற நிறத்தை மாதிரியெடுக்கக் கிளிக் செய்யவும்  ·  பின்னணிக்கு {key}-கிளிக்
+	Click to sample the foreground color  ·  {key}-click for background	முன்புற நிறத்தை மாதிரியெடுக்கச் சொடுக்கவும்  ·  பின்னணிக்கு {key}-சொடுக்கு
 	A frame supports affine transforms; select its image for perspective transforms	சட்டகம் அஃபைன் உருமாற்றங்களை மட்டுமே ஆதரிக்கும்; பார்வைக்கோண உருமாற்றங்களுக்கு அதன் படத்தைத் தேர்ந்தெடுக்கவும்
 	A frame supports affine transforms; select its image to warp it	சட்டகம் அஃபைன் உருமாற்றங்களை மட்டுமே ஆதரிக்கும்; வளைக்க, அதன் படத்தைத் தேர்ந்தெடுக்கவும்
 	Create a new custom frame	புதிய தனிப்பயன் சட்டகத்தை உருவாக்கு
@@ -3962,11 +3959,11 @@ cameraRaw	Amount	அளவு
 	Center the gradient (offset 0, 0)	நிறப் படித்திறனை மையப்படுத்து (நகர்வு 0, 0)
 	Recently Used Colors	சமீபத்தில் பயன்படுத்திய நிறங்கள்
 	Shapes can't use patterns yet	வடிவங்களில் இன்னும் வடிவமாதிரிகளைப் பயன்படுத்த முடியாது
-	Allows rotation and scaling of selection	தேர்வைச் சுழற்றவும் அளவுமாற்றவும் அனுமதிக்கிறது
+	Allows rotation and scaling of selection	தேர்வைச் சுழற்றவும் அதன் அளவை மாற்றவும் அனுமதிக்கிறது
 	Anti-alias brush application	தூரிகைப் பூச்சின் விளிம்புகளை மென்மையாக்கு
 	Choose a remix mode	மறு கலவை முறையைத் தேர்ந்தெடுக்கவும்
-	Could not use the clone stamp tool because the area to clone has not been defined (Alt-click to define a source point).	நகலெடுக்க வேண்டிய பகுதி வரையறுக்கப்படாததால் நகலெடுப்பு முத்திரைக் கருவியைப் பயன்படுத்த முடியவில்லை (மூலப் புள்ளியை வரையறுக்க Alt-கிளிக் செய்யவும்).
-	Could not use the clone stamp tool because the area to clone has not been defined (Option-click to define a source point).	நகலெடுக்க வேண்டிய பகுதி வரையறுக்கப்படாததால் நகலெடுப்பு முத்திரைக் கருவியைப் பயன்படுத்த முடியவில்லை (மூலப் புள்ளியை வரையறுக்க Option-கிளிக் செய்யவும்).
+	Could not use the clone stamp tool because the area to clone has not been defined (Alt-click to define a source point).	நகலெடுக்க வேண்டிய பகுதி வரையறுக்கப்படாததால் நகலெடுப்பு முத்திரைக் கருவியைப் பயன்படுத்த முடியவில்லை (மூலப் புள்ளியை வரையறுக்க Alt-சொடுக்கவும்).
+	Could not use the clone stamp tool because the area to clone has not been defined (Option-click to define a source point).	நகலெடுக்க வேண்டிய பகுதி வரையறுக்கப்படாததால் நகலெடுப்பு முத்திரைக் கருவியைப் பயன்படுத்த முடியவில்லை (மூலப் புள்ளியை வரையறுக்க Option-சொடுக்கவும்).
 	Dab	தீற்றல்
 	Determines the spread of replaced color	மாற்றப்படும் நிறத்தின் பரவலைத் தீர்மானிக்கிறது
 	Enable to remix all layers	அனைத்து அடுக்குகளையும் மறு கலவை செய்ய இயக்கவும்
@@ -3975,7 +3972,7 @@ cameraRaw	Amount	அளவு
 	Loose Long	தளர்வான நீண்ட
 	Loose Medium	தளர்வான நடுத்தர
 	Minimizes clipping in shadows and highlights, and keeps colors from shifting hue	நிழல்கள் மற்றும் ஒளிர்வுகளில் வெட்டுதலைக் குறைத்து, நிறங்களின் சாயல் மாறாமல் காக்கிறது
-	Set exposure for stroke	கோட்டுக்கான வெளிப்பாட்டை அமை
+	Set exposure for stroke	தீற்றுக்கான வெளிப்பாட்டை அமை
 	Source: {name}	மூலம்: {name}
 	Stylized dabs from a history state	வரலாற்று நிலையிலிருந்து பாணியாக்கப்பட்ட தீற்றல்கள்
 	The History Brush source was deleted: set a new source in the History panel	வரலாற்றுத் தூரிகையின் மூலம் நீக்கப்பட்டது: வரலாறு பலகத்தில் புதிய மூலத்தை அமைக்கவும்
@@ -3989,7 +3986,7 @@ cameraRaw	Amount	அளவு
 	Reset the warp	வளைப்பை மீட்டமை
 	Use relative positioning for reference point	குறிப்புப் புள்ளிக்குச் சார்புடைய நிலையமைப்பைப் பயன்படுத்து
 	Hide Styles	பாணிகளை மறை
-	No favorite fonts yet: click the star beside a font to add it.	இன்னும் பிடித்த எழுத்துருக்கள் இல்லை: சேர்க்க, எழுத்துருவின் அருகிலுள்ள நட்சத்திரத்தைக் கிளிக் செய்யவும்.
+	No favorite fonts yet: click the star beside a font to add it.	இன்னும் பிடித்த எழுத்துருக்கள் இல்லை: சேர்க்க, எழுத்துருவின் அருகிலுள்ள நட்சத்திரத்தைச் சொடுக்கவும்.
 	No fonts match these filters.	இந்த வடிகட்டிகளுக்குப் பொருந்தும் எழுத்துருக்கள் இல்லை.
 	No similar fonts: the current font doesn't say what it looks like.	ஒத்த எழுத்துருக்கள் இல்லை: தற்போதைய எழுத்துரு அது எப்படித் தோன்றும் என்ற தகவலைக் கொண்டிருக்கவில்லை.
 	Show Styles	பாணிகளைக் காண்பி

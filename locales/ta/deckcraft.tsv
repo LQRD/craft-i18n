@@ -455,7 +455,7 @@ dash style	Dash	கீற்று
 	Divot	குழிவு
 	Dk edge	அடர் விளிம்பு
 	Do not Autofit	தானாகப் பொருத்த வேண்டாம்
-	Do not check spelling or grammar	எழுத்துக்கூட்டலையோ இலக்கணத்தையோ சரிபார்க்க வேண்டாம்
+	Do not check spelling or grammar	எழுத்தாக்கத்தையோ இலக்கணத்தையோ சரிபார்க்க வேண்டாம்
 	Do you want to save the changes you made to {what}?	{what} இல் நீங்கள் செய்த மாற்றங்களைச் சேமிக்க விரும்புகிறீர்களா?
 	Do you want to save the changes you made to “{name}”?	“{name}” இல் நீங்கள் செய்த மாற்றங்களைச் சேமிக்க விரும்புகிறீர்களா?
 	Don't show on title slide	தலைப்புப் படவில்லையில் காட்ட வேண்டாம்
@@ -1147,7 +1147,7 @@ dash style	Dash	கீற்று
 	Replaced “{from}” with “{}”.	“{from}” என்பது “{}” ஆக மாற்றியமைக்கப்பட்டது.
 	Replace…	மாற்றியமை…
 	Reply…	பதிலளி…
-	Rescan Installed Fonts	நிறுவப்பட்ட எழுத்துருக்களை மீண்டும் ஸ்கேன் செய்
+	Rescan Installed Fonts	நிறுவப்பட்ட எழுத்துருக்களை மீண்டும் வருடு
 	Reset 3-D	முப்பரிமாணத்தை மீட்டமை
 	Reset Background	பின்னணியை மீட்டமை
 	Reset Crop	வெட்டிச் சுருக்கலை மீட்டமை

@@ -4114,7 +4114,7 @@ effect	Regular	Regular
 @msg	regular expression flag '{_1}' given twice	sinalizador de expressão regular '{_1}' informado duas vezes
 	Regular expression not closed	Expressão regular não fechada
 @msg	regular expression too large	expressão regular grande demais
-	Regular-Width Tab Titles	Títulos de aba com largura normal
+	Regular-Width Tab Titles	Títulos de guia com largura normal
 	Rejoin Path Pieces	Reunir partes de caminho
 @msg	Rejoin Path Pieces: too many paths to rejoin at once	Reunir partes de caminho: caminhos demais para reunir de uma vez
 	Rejoin Path Pieces…	Reunir partes de caminho…

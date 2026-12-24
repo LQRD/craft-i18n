@@ -1,0 +1,104 @@
+# Drafts of locales/pt-br/photocraft.tsv: rows not yet accepted by a Reviewer.
+	Filter for linked smart objects that are missing
+	Filter for smart objects linked locally
+	Flow:
+	Frame Rate
+	Geometric Distortion
+	Geometric Distortion Correction
+	Gradient mode
+	Gradient style
+cameraRaw	Grain
+	Grid Size
+	Group Images by Folder
+	Hard Edge
+	High Memory Photoshop Document
+cameraRaw	Highlight Clipping Warning (O)
+cameraRaw	Highlight Priority
+	History Options
+	HSL Color
+	Image Statistics
+	Images in subfolders will start on a new Contact Sheet
+	Import Gradients
+	Include Overlapping Areas
+	Include Subfolders
+	Insert Menu Item
+	Insert Stop
+	Invalid panel layout
+	Invalid Zoom
+	Layer Effects
+	Layer marquee
+	Layer Mask Display Options
+	Layer rollover
+	Lens Correction Profile
+	Limits
+	Line preview
+	Lining
+	Linked
+	Load Luminosity
+cameraRaw	Load Settings…
+cameraRaw	Loaded RAW Develop settings from {file}
+	Local Adaptation
+	LZW Compression
+	Manual Refresh
+	Matte Color
+	Maximize Compatibility
+	Memory Usage Percent
+	Merge Channels
+	Minimize Panel
+	New Crop Preset
+	New Group from Layers
+	New Set
+	New Spot Channel
+	Next Data Set
+	No Adv. Blending
+	no destination document
+	No document is open.
+	No Layer Effects
+	No Layer Mask
+	No Vector Mask
+cameraRaw	Noise Reduction
+	Not available yet
+	Not Clipped
+	Not Empty
+	Not Linked
+	Not Locked
+	Not Visible
+	Numerals
+	Object Subtract
+cameraRaw	Open
+	Open as Smart Object…
+	Open Panel in Own Window
+	Opened Files
+cameraRaw	Opened {name}
+	Opening this document uses more memory and may slow down your computer or other running applications.
+	Opening “{name}” requires an estimated {est} GiB of memory ({avail} GiB available).
+	Opening “{name}” requires an estimated {est} GiB of memory. The available memory could not be measured.
+	Output Folder
+cameraRaw	Paint Overlay
+	Painting area diameter
+	Painting tolerance
+	Path alignment
+	Path arrangement
+	Pause For takes a whole number of seconds
+	pen tool
+	Playhead
+	Pressure Curve
+	Previous Data Set
+	Print preview image
+	Proof Color
+	Proportional
+	Proportional Lining
+	Proportional Oldstyle
+	Quick Mask Options
+	Rasterize Vector Mask
+liquify	Rate
+	RAW Develop is already open
+cameraRaw	RAW Develop isn't open
+	Release Notes
+	Remove area after a single stroke
+	Remove Ghosts
+	Remove Variable
+	Reposition
+	Reset Essentials
+	Resize to Fit
+	Rounded Rectangle Tool

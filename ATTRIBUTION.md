@@ -428,6 +428,16 @@ catalogs, with the same AI-assisted origin and no native-speaker review.
 
 The two panel layout recovery messages were migrated from PhotoCraft commit `786d033ec` for `ar`, `cs`, `da`, `de`, `el`, `es`, `fi`, `fr`, `hi`, `hu`, `id`, `it`, `ja`, `ko`, `nb`, `nl`, `pl`, `pt-br`, `ru`, `sv`, `tr`, `uk`, `vi`, `zh-hans`, `zh-hant`. The sentence break and the Russian wording were edited with Codex assistance. No native-speaker review is recorded.
 
+## PhotoCraft: Brazilian Portuguese rows, part 2 of 3 (2026-12-24)
+
+102 rows of `locales/pt-br/photocraft.tsv`, from `Filter for linked smart objects that are…` to `Rounded
+Rectangle Tool`; the English was checked against `photocraft@f1707fe6`. 11 carry over the wording of
+[photocraft#10573](https://github.com/storytold/photocraft/pull/10573) (`photocraft@8ba85cde`) by
+RicSchonfelder, AI-assisted. The other 91 were translated with Claude Code for Lucas Batista (@batistalucasv)
+from the plain meaning of the English (clean-room), AI-assisted. 1 older rows that still held the English text
+are translated the same way. No native-speaker review of these rows is recorded. 103 are listed in
+`drafts/pt-br/photocraft.tsv`.
+
 ## Italian Craft Anything wording and additional strings
 
 - Locale: `it`, app: `craft-anything`; @arloo prepared the translations with OpenAI Codex assistance. As a native Italian speaker, @arloo personally reviewed and approved all 368 entries. An independent Italian lawyer also reviewed the translations to provide a second linguistic opinion.

@@ -860,6 +860,15 @@ Eight source-backed draft rows from [DesignCraft #3006](https://github.com/story
 
 Two AI-assisted refinements of existing Hebrew draft rows. Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/separations.rs (Separations::ink_limit) and crates/ui-egui/src/panels/separations.rs, define the limit as a percentage threshold for total ink coverage, not a limit on the amount of ink in a printer. All Inks selects the composite of every process and spot ink, consistent with the existing Hebrew ink terminology. No new keys or draft status changes. Independent native-speaker and live RTL review pending. No other product localization consulted or copied.
 
+## VectorCraft: Brazilian Portuguese rows, part 46 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `{_1} can't go beside the source object` to `{key}: unknown
+setting '{k}' (a paint ta…`; the English was checked against `vectorcraft@a12ab85c`. 79 carry over the wording
+of the `pt-br` catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7`) by VectorCraft contributors. The other 60 were translated with Claude Code for Lucas
+Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
+review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## DesignCraft: clarify Unicode glyph search syntax
 
 One AI-assisted refinement of an existing Hebrew draft row. Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/panels/glyphs.rs (grid_model and glyph query fixture), explicitly accepts a character or a hexadecimal code prefixed with U+ or u+. The Hebrew label now gives the actual accepted example U+0041 instead of leaving the incomplete prefix at the end of the phrase. The same key is used in the paragraph bullet glyph picker in crates/ui-egui/src/dialogs/paragraph_forms.rs. No new keys, directional controls or draft status changes. Independent native-speaker and live RTL review remain pending.

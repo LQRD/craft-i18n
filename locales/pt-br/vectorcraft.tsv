@@ -5899,20 +5899,96 @@ swatch	Yellow Green	Verde-amarelado
 @msg	zone must be tab, center, left, right, top or bottom	zone deve ser tab, center, left, right, top ou bottom
 	Zoom to Selection	Ampliar para a seleção
 	Zoom with Mouse Wheel	Zoom com a roda do mouse
+@msg	{_1} can't go beside the source object	{_1} não pode ficar ao lado do objeto de origem
+@msg	{_1} can't go into {into}	{_1} não pode entrar em {into}
+@msg	{_1} can't limit printing to low resolution: choose PDF 1.4 or later, or allow high-resolution printing	{_1} não pode limitar a impressão a baixa resolução: escolha PDF 1.4 ou posterior, ou permita a impressão em alta resolução
+@msg	{_1} cannot be removed	não é possível remover {_1}
+@msg	{_1} cannot be renamed	não é possível renomear {_1}
+@msg	{_1} cannot be used on Windows	{_1} não pode ser usado no Windows
+@msg	{_1} cannot hold objects	{_1} não pode conter objetos
+@msg	{_1} clashes with a built-in profile name	{_1} coincide com o nome de um perfil integrado
+@msg	{_1} different from {_2} is not available yet	{_1} diferente de {_2} ainda não está disponível
 @msg	{_1} failed: {e}	{_1} falhou: {e}
 @msg	{_1} files	{_1} arquivos
 @msg	{_1} files are written by file.saveAsTemplate	arquivos {_1} são gravados por file.saveAsTemplate
 @msg	{_1} files can be opened but not written (see document.formats)	arquivos {_1} podem ser abertos, mas não gravados (veja document.formats)
+@msg	{_1} files can't be opened yet	os arquivos {_1} ainda não podem ser abertos
+@msg	{_1} files can't be password-protected: remove the passwords or choose no standard	os arquivos {_1} não podem ser protegidos por senha: remova as senhas ou não escolha nenhum padrão
+@msg	{_1} files can't be {_2}	os arquivos {_1} não podem ser {_2}
+@msg	{_1} files can't carry editing data: turn off preserveEditing	os arquivos {_1} não podem conter dados de edição: desative preserveEditing
+@msg	{_1} files can't have PDF layers: turn off createLayers	os arquivos {_1} não podem ter camadas de PDF: desative createLayers
+@msg	{_1} files need a creation date, and this platform has no clock to give one	os arquivos {_1} precisam de uma data de criação, e esta plataforma não tem relógio para fornecê-la
+@msg	{_1} finished, but the document or the plug-in changed meanwhile: run it again	{_1} terminou, mas o documento ou o plug-in mudou nesse meio-tempo: execute-o novamente
 @msg	{_1} font families available	{_1} famílias de fontes disponíveis
 @msg	{_1} has no {_2} style	{_1} não tem o estilo {_2}
 @msg	{_1} is a live effect (Effect › Plug-ins)	{_1} é um efeito dinâmico (Efeito › Plug-ins)
+@msg	{_1} is a Shaper group, whose contents are made from its source art	{_1} é um grupo do Shaper, cujo conteúdo é gerado a partir da arte de origem
+@msg	{_1} is a tint of another swatch; change that swatch's color	{_1} é um tom de outra amostra; altere a cor dessa amostra
 @msg	{_1} is already used by {_2}	{_1} já é usado por {_2}
 @msg	{_1} is an exporter (File › Export › Export As…)	{_1} é um plug-in de exportação (Arquivo › Exportar › Exportar como…)
 @msg	{_1} is an importer (File › Open With)	{_1} é um plug-in de importação (Arquivo › Abrir com)
+@msg	{_1} is listed twice	{_1} aparece duas vezes
+@msg	{_1} is not a file	{_1} não é um arquivo
+@msg	{_1} is not a folder: {e}	{_1} não é uma pasta: {e}
+@msg	{_1} is not a language tag like nl or pt-br	{_1} não é uma tag de idioma como nl ou pt-br
+@msg	{_1} is not a layer or group	{_1} não é uma camada nem um grupo
+@msg	{_1} is not a raster effect; a fill or stroke takes raster effects only	{_1} não é um efeito de raster; um preenchimento ou traçado aceita somente efeitos de raster
+@msg	{_1} is not a solid color	{_1} não é uma cor sólida
+@msg	{_1} is not a type object	{_1} não é um objeto de texto
+@msg	{_1} is not the id of an input object	{_1} não é o id de um objeto de entrada
+@msg	{_1} is not type, an image or a symbol instance	{_1} não é texto, nem uma imagem, nem uma instância de símbolo
+@msg	{_1} is read-only	{_1} é somente leitura
+@msg	{_1} is reserved by the system	{_1} é reservado pelo sistema
+@msg	{_1} is {_2} bytes (limit {_3})	{_1} tem {_2} bytes (limite {_3})
+@msg	{_1} isn't a path	{_1} não é um caminho
 @msg	{_1} linked file(s) can't be read here: their previews show	{_1} arquivo(s) vinculado(s) não podem ser lidos aqui: suas visualizações são exibidas
 @msg	{_1} linked image(s) changed on disk: Update Links shows the new versions	{_1} imagem(ns) vinculada(s) mudou(aram) no disco: Atualizar links mostra as novas versões
+@msg	{_1} MB of document, at most {_2} MB	{_1} MB de documento, no máximo {_2} MB
+@msg	{_1} MB of images, at most {_2} MB	{_1} MB de imagens, no máximo {_2} MB
+@msg	{_1} must be called with new	{_1} deve ser chamado com new
+@msg	{_1} objects (limit {MAX_OBJECTS})	{_1} objetos (limite {MAX_OBJECTS})
+@msg	{_1} options: {e}	opções de {_1}: {e}
+@msg	{_1} paints nothing to rasterize	{_1} não pinta nada para rasterizar
+@msg	{_1} passwords can have up to {MAX_LEGACY_PASSWORD} ASCII characters (PDF 1.7 and later take any)	as senhas de {_1} podem ter até {MAX_LEGACY_PASSWORD} caracteres ASCII (o PDF 1.7 e posteriores aceitam qualquer caractere)
+@msg	{_1} stopped: the document or the plug-in changed meanwhile: run it again	{_1} parou: o documento ou o plug-in mudou nesse meio-tempo: execute novamente
+@msg	{_1} takes at most {MAX_MEMBERS} objects	{_1} aceita no máximo {MAX_MEMBERS} objetos
+@msg	{_1} with linked images or an image map writes several files: use document.export	{_1} com imagens vinculadas ou um mapa de imagem grava vários arquivos: use document.export
+@msg	{_1} writes one file per artboard here: use document.export, or name one artboard	{_1} grava aqui um arquivo por prancheta: use document.export, ou indique uma prancheta
+@msg	{_1} × {_2} pixels is too large for GIF (at most 65535 pixels a side): lower the resolution	{_1} × {_2} pixels é grande demais para GIF (no máximo 65535 pixels por lado): reduza a resolução
+@msg	{_1} × {_2} pixels is too large for {_3} (at most {max} pixels a side): lower the scale	{_1} × {_2} pixels é grande demais para {_3} (no máximo {max} pixels de lado): reduza a escala
+@msg	{_1}: no usable transform to/from sRGB	{_1}: nenhuma transformação utilizável de/para sRGB
+@msg	{_1}: not a JSON object	{_1}: não é um objeto JSON
+@msg	{_1}: not a plain file	{_1}: não é um arquivo comum
 @msg	{_1}: not saved, so not closed	{_1}: não salvo, portanto não fechado
+@msg	{_1}: the clipping path is too complex to cut the art with	{_1}: o caminho de recorte é complexo demais para recortar a arte
+@msg	{_1}: the folder's path is not valid Unicode	{_1}: o caminho da pasta não é Unicode válido
+@msg	{_1}: the {_2} data does not give a press model	{_1}: os dados de {_2} não fornecem um modelo de impressora
+@msg	{_1}: they came in as the page's art	{_1}: foram importados como arte da página
+@msg	{_1}: {_2} and {_3} are in the way	{_1}: {_2} e {_3} estão no caminho
+@msg	{at} gives two options the same label	{at} dá o mesmo rótulo a duas opções
+@msg	{at} has the unknown key `{_1}`	{at} tem a chave desconhecida `{_1}`
+@msg	{at} is a command.batch inside a command.batch	{at} é um command.batch dentro de um command.batch
+@msg	{at} is not a language code such as `de` or `pt-BR`, or repeats one given before it	{at} não é um código de idioma como `de` ou `pt-BR`, ou repete um dado antes
+@msg	{at} must be 1-{max} printable characters, without direction or line-separator characters	{at} deve ter 1-{max} caracteres imprimíveis, sem caracteres de direção ou separadores de linha
+@msg	{at} must be an object	{at} deve ser um objeto
+@msg	{at} names or translates something the manifest doesn't declare	{at} nomeia ou traduz algo que o manifesto não declara
+@msg	{at}.command must be a command id	{at}.command deve ser um id de comando
+@msg	{at}.params must be an object	{at}.params deve ser um objeto
+@msg	{at}.params.commands must be a list	{at}.params.commands deve ser uma lista
+@msg	{at}.step must be a whole number from 1 to 1000000	{at}.step deve ser um número inteiro de 1 a 1000000
+@msg	{at}.steps must be a list	{at}.steps deve ser uma lista
+@msg	{at}.{key} is longer than {MAX_NAME_BYTES} bytes	{at}.{key} tem mais de {MAX_NAME_BYTES} bytes
+@msg	{at}.{key} must be a string	{at}.{key} deve ser uma string
+@msg	{at}: the action has more than {MAX_ACTION_STEPS} steps	{at}: a ação tem mais de {MAX_ACTION_STEPS} etapas
+@msg	{a}..{b} is not a word of {_1}'s text	{a}..{b} não é uma palavra do texto de {_1}
+@msg	{BEVEL_NAME} must be a string	{BEVEL_NAME} deve ser uma string
+@msg	{BEVEL_PROFILE} must be 2 to {most} [x, y] points, each share between 0 and 1, from [0, 0] (the cap's edge) to [1, 1] (the side wall)	{BEVEL_PROFILE} deve ter de 2 a {most} pontos [x, y], cada proporção entre 0 e 1, de [0, 0] (a borda da tampa) a [1, 1] (a parede lateral)
 @msg	{bpp}-bit bitmaps can't be read	bitmaps de {bpp} bits não podem ser lidos
+@msg	{bytes} bytes of text (limit {MAX_INPUT_TEXT})	{bytes} bytes de texto (limite {MAX_INPUT_TEXT})
+@msg	{class} has no option {name}	{class} não tem a opção {name}
+@msg	{class}.{key} must be a number	{class}.{key} deve ser um número
+@msg	{class}.{key} must be from {min} to {max}	{class}.{key} deve ser de {min} a {max}
+@msg	{class}.{name} is not available yet	{class}.{name} ainda não está disponível
 @msg	{command} didn't create an object	{command} não criou um objeto
 	{count} file(s) in {folder} {note}. Show the package folder?	{count} arquivo(s) em {folder} {note}. Mostrar a pasta do pacote?
 	{count} file(s) in {folder}. Show the package folder?	{count} arquivo(s) em {folder}. Mostrar a pasta do pacote?
@@ -5922,22 +5998,85 @@ swatch	Yellow Green	Verde-amarelado
 	{count} linked file(s) not found	{count} arquivo(s) vinculado(s) não encontrado(s)
 	{count} linked image(s) changed on disk. Show the new versions?	{count} imagem(ns) vinculada(s) alterada(s) no disco. Mostrar as novas versões?
 	{count} linked image(s) changed since this document was saved. Show the new versions?	{count} imagem(ns) vinculada(s) alterada(s) desde que este documento foi salvo. Mostrar as novas versões?
+	{count} more	mais {count}
 	{count} more rules: Export writes every one.	{count} regras a mais: a Exportação escreve cada uma.
 	{count} of {total} artboards	{count} de {total} pranchetas
+@msg	{count} presets are more than one file holds ({TRACE_PRESET_MAX_COUNT}): export fewer with `names`	{count} predefinições são mais do que um arquivo comporta ({TRACE_PRESET_MAX_COUNT}): exporte menos com `names`
 	{count} unnamed objects left out: name them, or turn on Unnamed Objects in the panel menu.	{count} objetos sem nome deixados de fora: nomeie-os, ou ative Objetos sem nome no menu do painel.
 @msg	{C}: no effect at index {from}	{C}: nenhum efeito no índice {from}
+@msg	{C}: no effect at index {list}	{C}: nenhum efeito no índice {list}
+@msg	{C}: {_1}: {e}: nothing was installed	{C}: {_1}: {e}: nada foi instalado
+@msg	{DEFAULT_PRESET} is protected and stays	{DEFAULT_PRESET} é protegida e permanece
+@msg	{DEFAULT_PRESET} is protected: save the settings under another name	{DEFAULT_PRESET} é protegida: salve as configurações com outro nome
 @msg	{depth}-bit PSD files in this colour mode can't be read	arquivos PSD de {depth} bits neste modo de cor não podem ser lidos
+@msg	{doc} has no folder	{doc} não tem pasta
 	{effect} is already applied	{effect} já está aplicado
+@msg	{EXPORT_SELECTION} must be true or false, not {v}	{EXPORT_SELECTION} deve ser true ou false, não {v}
+@msg	{EXTERNAL_SCRIPT_WARNING} is set with setBooleanPreference	{EXTERNAL_SCRIPT_WARNING} é definido com setBooleanPreference
+@msg	{e} (these files stay written: {paths})	{e} (estes arquivos continuam gravados: {paths})
+@msg	{e}.{m} is not available yet	{e}.{m} ainda não está disponível
+@msg	{e}; its editing data couldn't be read either ({why})	{e}; também não foi possível ler os dados de edição ({why})
+@msg	{field} takes text	{field} aceita texto
+@msg	{file} is not a plug-in that failed to load (see plugin.list's failed)	{file} não é um plug-in que falhou ao carregar (consulte failed em plugin.list)
+@msg	{file} isn't linked	{file} não está vinculado
+@msg	{file} names more than one linked JavaScript file	{file} indica mais de um arquivo JavaScript vinculado
 	{file}, line {line}	{file}, linha {line}
+@msg	{file}: larger than {MAX_FILE} bytes	{file}: maior que {MAX_FILE} bytes
+	{folders} and {files} searched	{folders} e {files} pesquisados
 	{folders} folder(s) and {files} file(s) searched	{folders} pasta(s) e {files} arquivo(s) pesquisados
+@msg	{folder} is not a package folder	{folder} não é uma pasta de pacote
+@msg	{folder}: more than {max} files and folders	{folder}: mais de {max} arquivos e pastas
+@msg	{folder}: the folder's path is not valid Unicode	{folder}: o caminho da pasta não é Unicode válido
 	{format} Options	Opções de {format}
+	{glyph} belongs to {base} (U+{base_code}) {place}; your selection is {sel} (U+{code}).	{glyph} pertence a {base} (U+{base_code}) {place}; sua seleção é {sel} (U+{code}).
+	{glyph} is a glyph of {font}, not of the font the selected text is set in ({text_font}).	{glyph} é um glifo de {font}, não da fonte do texto selecionado ({text_font}).
+	{glyph} is not an alternate of {sel} (U+{code}) as it stands in its word.	{glyph} não é uma alternativa de {sel} (U+{code}) como ele está em sua palavra.
+@msg	{GRANT_NOT_REMOVED}, and its settings and cache can't be moved back from {_1} to {_2}: {e}	{GRANT_NOT_REMOVED}, e as configurações e o cache dele não podem ser movidos de volta de {_1} para {_2}: {e}
 @msg	{g} is not a Live Paint group	{g} não é um grupo de Pintura dinâmica
+@msg	{ident} is not defined	{ident} não está definido
+@msg	{ident} is used before it is initialized	{ident} foi usado antes de ser inicializado
+@msg	{id} gave no object	{id} não retornou nenhum objeto
+@msg	{id} is no top-level layer	{id} não é uma camada de nível superior
+@msg	{id} is not a slice	{id} não é uma fatia
+@msg	{id} is not available	{id} não está disponível
+@msg	{id} is not available now	{id} não está disponível agora
 @msg	{id} opens another app: only the person at the keyboard can run it	{id} abre outro aplicativo: apenas a pessoa ao teclado pode executá-lo
+@msg	{key} cannot be set on a blend	{key} não pode ser definido em uma mesclagem
+@msg	{key} cannot be set on a gradient mesh	{key} não pode ser definido em uma malha de gradiente
+@msg	{key} cannot be set on a guide	{key} não pode ser definido em uma guia
+@msg	{key} cannot be set on a placed document	{key} não pode ser definido em um documento colocado
+@msg	{key} cannot be set on a Repeat	{key} não pode ser definido em uma repetição
+@msg	{key} cannot be set on an envelope	{key} não pode ser definido em um envelope
 @msg	{key} cannot be set on an image without a Convert to Shape or Outline Object effect on it	{key} não pode ser definido em uma imagem sem o efeito Converter em forma ou Contornar objeto
+@msg	{key} cannot be set on an Intertwine group	{key} não pode ser definido em um grupo entrelaçado
+@msg	{key} must be 0–{MAX_ADD_AROUND} pt	{key} deve ser 0–{MAX_ADD_AROUND} pt
 @msg	{key} must be [x, y] with finite coordinates	{key} deve ser [x, y] com coordenadas finitas
+@msg	{key} must be [x,y]	{key} deve ser [x,y]
 @msg	{key} must be a finite coordinate	{key} deve ser uma coordenada finita
+@msg	{key} must be a name	{key} deve ser um nome
+@msg	{key} must be a number from {min} to {max}	{key} deve ser um número de {min} a {max}
+@msg	{key} must be a number from {min} to {max}, got {v}	{key} deve ser um número de {min} a {max}; recebido {v}
+@msg	{key} must be a paint object (color, none, swatch or gradient), got {v}	{key} deve ser um objeto de pintura (color, none, swatch ou gradient); recebido {v}
+@msg	{key} must be a percentage {min}..100	{key} deve ser uma porcentagem {min}..100
+@msg	{key} must be a positive number, not {n}	{key} deve ser um número positivo, não {n}
+@msg	{key} must be a positive number, not {v}	{key} deve ser um número positivo, não {v}
+@msg	{key} must be a string	{key} deve ser uma string
 @msg	{key} must be an array of non-negative integer object ids	{key} deve ser uma matriz de IDs de objeto inteiros não negativos
+@msg	{key} must be more than 0 and at most 3999856 points	{key} deve ser maior que 0 e no máximo 3999856 pontos
+@msg	{key} must be one of {_1}	{key} deve ser um de {_1}
+@msg	{key} must be true or false, got {v}	{key} deve ser true ou false; recebido {v}
 @msg	{key} must be Unix seconds (an integer) or null	{key} deve ser segundos Unix (um número inteiro) ou nulo
+@msg	{key} must be {_1}, got {s}	{key} deve ser {_1}, recebido {s}
+@msg	{key} must name a floating panel	{key} deve indicar um painel flutuante
+@msg	{key} must name a panel in another group	{key} deve indicar um painel de outro grupo
+@msg	{key} must name a panel that shows	{key} deve indicar um painel visível
+@msg	{key} must name a registered panel	{key} deve indicar um painel registrado
+@msg	{key}: `swatch` must be a swatch name	{key}: `swatch` deve ser o nome de uma amostra
+@msg	{key}: `tint` goes with a global or spot `swatch`	{key}: `tint` acompanha um `swatch` global ou spot
+@msg	{key}: at most {KINSOKU_CATEGORY_MAX} characters	{key}: no máximo {KINSOKU_CATEGORY_MAX} caracteres
+@msg	{key}: give color, none, swatch or gradient	{key}: informe color, none, swatch ou gradient
+@msg	{key}: U+{_1} is a control or space character	{key}: U+{_1} é um caractere de controle ou de espaço
+@msg	{key}: unknown setting `{k}` (a paint takes {_1})	{key}: configuração desconhecida `{k}` (uma pintura aceita {_1})
 	{kind} Gradient	Gradiente de {kind}
 	{kind} Style Options…	Opções de estilo de {kind}…
 	{kind}, {model}	{kind}, {model}

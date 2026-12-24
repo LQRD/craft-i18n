@@ -1,0 +1,104 @@
+# Drafts of locales/pt-br/photocraft.tsv: rows not yet accepted by a Reviewer.
+	Same as Source
+	Sample
+	Sample all layers
+	Sample content from all visible layers
+	Sampling
+	Save as JPEG
+	Save as PSD
+	Save as TIFF
+cameraRaw	Save Settings…
+	Saving
+	Scale (%)
+	Scale Layer Effects
+	Select a data set to apply.
+	Selected Adjustments
+	Selected Layer
+	Set 
+	Set 1
+	Set 10
+	Set 11
+	Set 12
+	Set 13
+	Set 14
+	Set 15
+	Set 16
+	Set 17
+	Set 18
+	Set 19
+	Set 2
+	Set 20
+	Set 3
+	Set 4
+	Set 5
+	Set 6
+	Set 7
+	Set 8
+	Set 9
+	Set additional options
+cameraRaw	Shadow Clipping Warning (U)
+	Shape properties
+cameraRaw	Sharpening
+cameraRaw	Show Lab Color Readouts
+cameraRaw	Show Red at 3 o'clock
+cameraRaw	Show Selected Region
+cameraRaw	Show Skin Tone Indicator
+cameraRaw	Show Vectorscope
+	smudge tool
+	Snapped to 45°
+	Some notes are placed outside the canvas.
+	Source Folder
+	Source Mode
+	Source: document closed
+	Spherical
+	Starting Serial Number
+	Stop recording or playback before changing the Actions library.
+	Stroke footprint
+	Stroke preview
+	Stroke Subpaths…
+	Stroke Subpath…
+	Structure
+	Style Library
+	Stylistic Sets
+	Subtract Path from Selection
+	Tabular Lining
+	Tabular Oldstyle
+	Target Layer Mask
+	Target Mode
+	Text frame
+	Text on path
+	Text outline
+	The actions changed. Request Replace Actions again.
+	The Actions file is too large.
+	The Actions library changed. Choose the command again.
+@plural	The brush group “{group}” already has {n} brush of yours.|The brush group “{group}” already has {n} brushes of yours.
+	The command permissions changed. Choose the command again.
+	The destination document is no longer open. Choose another one.
+	The dialog names no action
+	The document changed. Open Count Group Name again.
+	The document or selected layers changed. Choose Duplicate Layer again.
+	The GPU compositor is still being prepared
+@plural	The gradient group “{group}” already exists ({n} gradient).|The gradient group “{group}” already exists ({n} gradients).
+	The keyboard shortcuts were not saved: {error}
+	This custom shape can't be added to a shape layer with a path operation: choose New Layer
+	This shape can't be created
+	Tip
+	Transport
+	Trim Layers
+	Type editor
+	Type mask
+	Type transform
+	Update and Restart
+	Updates have not been checked yet.
+	Use Open Documents
+	Vignette Removal
+cameraRaw	Vignetting
+	Visible Layers Only
+	Wait for the Actions library to load.
+	Waiting removals
+	You must save to at least one file type.
+	{count} stored slices past the first {max} were ignored
+@plural	{n} document|{n} documents
+	{ok} written to {dir}
+@plural	{what}: {n} file failed|{what}: {n} files failed
+@plural	{what}: {n} Image Assets output failed|{what}: {n} Image Assets outputs failed

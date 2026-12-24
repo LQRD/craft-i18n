@@ -386,6 +386,13 @@ the translations were machine-drafted and invited native-speaker review. LZW and
 ZIP stay identity rows, as in the PSD catalogs. Locales that already had these
 keys (including he, ro and ur) were left unchanged.
 
+## LightCraft: Brazilian Portuguese rows (2026-12-24)
+
+2 rows of `locales/pt-br/lightcraft.tsv`, from `(default)` to `Matching`; the English was checked against
+`lightcraft@45988314`. They were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
+meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 2 are
+listed in `drafts/pt-br/lightcraft.tsv`.
+
 ## WordCraft descriptive feature names (2026-11-08)
 
 The Diagram and Decorative Text labels and related messages were added in `ar`, `bg`,

@@ -854,8 +854,8 @@ Nine source-backed draft rows migrated from [DesignCraft #3006](https://github.c
 
 ## VectorCraft: Brazilian Portuguese rows, part 44 of 48 (2026-12-24)
 
-139 rows of `locales/pt-br/vectorcraft.tsv`, from `unknown blend mode {b}` to `variable '{_1}' starts or ends
-with whit…`; the English was checked against `vectorcraft@a12ab85c`. 96 carry over the wording of the `pt-br`
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `unknown blend mode {b}` to ``variable `{_1}` starts or ends
+with whit…``; the English was checked against `vectorcraft@a12ab85c`. 96 carry over the wording of the `pt-br`
 catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by
 VectorCraft contributors. The other 43 were translated with Claude Code for Lucas Batista (@batistalucasv) from
 the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.

@@ -185,7 +185,7 @@ swatch	[Registration]	[Registro]
 @msg	`pivot` must be a whole number from 0 to 8	`pivot` deve ser um número inteiro de 0 a 8
 @msg	`pixelsBase64` must hold 4 × width × height = {want} bytes as base64	`pixelsBase64` deve conter 4 × largura × altura = {want} bytes em base64
 @msg	`pixelSize` must be [width, height]: two whole numbers from 1 to {MAX_IMAGE_SIDE}	`pixelSize` deve ser [width, height]: dois números inteiros de 1 a {MAX_IMAGE_SIDE}
-@msg	`place` is only for an importer (`kind` "importer")	`place` é só para um importador (`kind` "importer")
+@msg	`place` is only for an importer (`kind` "importer")	`place` é só para um plug-in de importação (`kind` "importer")
 @msg	`plates` requires a stop linked to a spot swatch	`plates` requer uma parada vinculada a uma amostra de cor spot
 @msg	`points` can't be set with `radius` or `kind`: set the corners in a call of their own	`points` não pode ser definido junto com `radius` ou `kind`: defina os cantos em uma chamada separada
 @msg	`points` must be "x,y x,y …" or [[x, y], …] pairs of numbers from 0 to 255	`points` deve ser "x,y x,y …" ou [[x, y], …], pares de números de 0 a 255
@@ -294,7 +294,7 @@ swatch	[Registration]	[Registro]
 @msg	`svg` must be an object of SVG options (see document.formats)	`svg` deve ser um objeto com opções de SVG (veja document.formats)
 @msg	`swatch` goes with scheme tint	`swatch` acompanha o scheme tint
 @msg	`swatch` in `colors` must be a swatch name, not {name}	`swatch` em `colors` deve ser o nome de uma amostra, não {name}
-@msg	`symbol: null` removes the map: leave out `x`, `y`, `scaleX`, `scaleY`, `rotation` and `fit`	`symbol: null` remove o mapa: omita `x`, `y`, `scaleX`, `scaleY`, `rotation` e `fit`
+@msg	`symbol: null` removes the map: leave out `x`, `y`, `scaleX`, `scaleY`, `rotation` and `fit`	`symbol: null` remove o mapeamento: omita `x`, `y`, `scaleX`, `scaleY`, `rotation` e `fit`
 @msg	`symbol` must be a symbol name	`symbol` deve ser um nome de símbolo
 @msg	`symbol`, `x`, `y`, `scaleX`, `scaleY`, `rotation` and `fit` need `surface`	`symbol`, `x`, `y`, `scaleX`, `scaleY`, `rotation` e `fit` precisam de `surface`
 @msg	`symmetric` places a handle: give `handle`	`symmetric` posiciona uma alça: informe `handle`
@@ -303,7 +303,7 @@ swatch	[Registration]	[Registro]
 @msg	`tag` must be an OpenType feature tag	`tag` deve ser uma tag de recurso OpenType
 @msg	`target` must be "object" or "contents", not {v}	`target` deve ser "object" ou "contents", não {v}
 @msg	`target` must be an object of the same Objects on Path group as `member`	`target` deve ser um objeto do mesmo grupo Objetos no caminho que `member`
-@msg	`text` holds the character of an inline graphic	`text` contém o caractere de um gráfico em linha
+@msg	`text` holds the character of an inline graphic	`text` contém o caractere de um gráfico inserido no texto
 @msg	`text` is {len} bytes (limit {MAX_TYPE_TEXT})	`text` tem {len} bytes (limite {MAX_TYPE_TEXT})
 @msg	`text` must be a hex color (#rgb, #rgba, #rrggbb or #rrggbbaa) or a CSS rgb(), hsl() or oklch() color of at most 48 characters	`text` deve ser uma cor hex (#rgb, #rgba, #rrggbb ou #rrggbbaa) ou uma cor CSS rgb(), hsl() ou oklch() de no máximo 48 caracteres
 @msg	`text` must be a string	`text` deve ser uma string

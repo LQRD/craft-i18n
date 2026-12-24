@@ -5436,7 +5436,7 @@ file-filter	Templates	Modelos
 	Toolbar: Add Tool	Barra de ferramentas: Adicionar ferramenta
 	Toolbar: Advanced / Basic	Barra de ferramentas: Avançada / básica
 	Toolbar: Remove Tool	Barra de ferramentas: Remover ferramenta
-	Toolbar: Rename Button	Barra de ferramentas: renomear botão
+	Toolbar: Rename Button	Barra de ferramentas: Renomear botão
 	Toolbar: Reset	Barra de ferramentas: Redefinir
 	Toolbar: Show Controls	Barra de ferramentas: Mostrar controles
 	Toolbar: Single/Double Column	Barra de ferramentas: Coluna única/dupla
@@ -5557,7 +5557,7 @@ file-filter	Tracing presets	Predefinições de traçado
 	Trim at Crossings	Aparar nos cruzamentos
 	Trim at Crossings Tool	Ferramenta Aparar nos cruzamentos
 	Trim covered geometry on Expand Appearance. Live preview keeps the full surface. Transparent paints and surfaces exceeding visibility limits retain all faces.	Recortar a geometria coberta ao expandir a aparência. A visualização ao vivo mantém toda a superfície. Pinturas transparentes e superfícies que excedem os limites de visibilidade mantêm todas as faces.
-	Trim Inner Stroke Lobes on Tight Curves	Aparar lóbulos internos do traçado em curvas fechadas
+	Trim Inner Stroke Lobes on Tight Curves	Aparar lóbulos internos do traçado em curvas acentuadas
 @msg	trim keeps the image's pixels as they are: leave out ppi	trim mantém os pixels da imagem como estão: omita ppi
 	Trim mark weight:	Peso da marca de corte:
 	Trim Mark Weight:	Peso da marca de corte:
@@ -5577,7 +5577,7 @@ file-filter	Tracing presets	Predefinições de traçado
 	Turn On	Ativar
 @msg	turn on at least one side	ative pelo menos um lado
 @msg	turn on Use Monitor Profile for Canvas first	ative primeiro "Usar perfil do monitor para a tela"
-	Turn the Contour into plain paths	Transforma o contorno em caminhos simples
+	Turn the Contour into plain paths	Transformar o contorno em caminhos simples
 	Turns objects around a reference point.	Gira objetos em torno de um ponto de referência.
 @msg	tutorial `{id}` has no practice sample	o tutorial `{id}` não tem amostra de prática
 	Tweak…	Torcer…
@@ -5647,23 +5647,23 @@ liquify-kind	type	texto
 diagnostics	ui	interface
 	UI Badges	Selos da interface
 	UI Brightness	Brilho da interface
-	UI Frames	Molduras de IU
+	UI Frames	Molduras da interface
 	UI Scaling	Escala da interface
 @msg	ui.character.set needs value	ui.character.set precisa de value
 @msg	ui.character.{action} needs {name}	ui.character.{action} precisa de {name}
 @msg	ui.dock `{operation}` is not available in VectorCraft	ui.dock `{operation}` não está disponível no VectorCraft
 @msg	ui.glyphs.glyphForm needs a form	ui.glyphs.glyphForm precisa de um form
 @msg	ui.glyphs.show needs a category	ui.glyphs.show precisa de um category
-	Umber	Sombra
+	Umber	Terra de sombra
 	Unbind Variable	Desassociar variável
 	Underpainting	Pintura de base
 	Underpainting…	Pintura de base…
 	Undo Changes	Desfazer alterações
 	Undo {name}	Desfazer {name}
 	Undo {}	Desfazer {}
-	Undock Panel	Desacoplar painel
-	Undock Panel Group	Desacoplar grupo de painéis
-	Undos	Desfazer
+	Undock Panel	Desencaixar painel
+	Undock Panel Group	Desencaixar grupo de painéis
+	Undos	Ações de desfazer
 	Unembed	Desincorporar
 @msg	Unembedded to {_1}	Desincorporado para {_1}
 	Unembedded to {}	Desincorporado para {}

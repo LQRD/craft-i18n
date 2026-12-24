@@ -846,7 +846,7 @@ Eight source-backed draft rows for paragraph pagination controls, from official 
 
 ## VectorCraft: Brazilian Portuguese rows, part 43 of 48 (2026-12-24)
 
-139 rows of `locales/pt-br/vectorcraft.tsv`, from `Toolbar: Rename Button` to `unknown blend mode '{b}'`; the
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `Toolbar: Rename Button` to ``unknown blend mode `{b}` ``; the
 English was checked against `vectorcraft@a12ab85c`. 62 carry over the wording of the `pt-br` catalog in
 [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by VectorCraft
 contributors. The other 77 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain

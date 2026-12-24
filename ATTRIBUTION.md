@@ -367,10 +367,10 @@ were newly authored during migration. PhotoCraft's former `sr` catalog maps to
 
 99 rows of `locales/pt-br/filmcraft.tsv`, from `1 frame ({seconds} s)` to `Left margin`. The English was checked
 against `filmcraft@5a1dcee9`, and for 13 shared-widget rows against
-`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 48 keep the wording of
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 42 keep the wording of
 `crates/ui-egui/src/i18n/pt-br.tsv` at `filmcraft@5a1dcee991cd920338c7fa9eb81d4581a9d2da61`, under MIT OR
 Apache-2.0, by FilmCraft contributors. AI assistance for these rows is not stated there, and their credits stay
-in that file's history. 5 more started from that wording and were reworded in review, AI-assisted. The other 46
+in that file's history. 11 more started from that wording and were reworded in review, AI-assisted. The other 46
 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
 (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 99 are listed in
 `drafts/pt-br/filmcraft.tsv`.

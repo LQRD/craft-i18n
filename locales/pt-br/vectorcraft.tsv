@@ -4766,8 +4766,8 @@ antiAlias	Sharp	Nítido
 	Show Gradient Swatches	Mostrar amostras de gradiente
 	Show Grid	Mostrar grade
 	Show Grid (⌘')	Mostrar grade (⌘')
-	Show handles when multiple anchors are selected	Mostrar alças quando vários pontos de ancoragem estão selecionados
 	Show Handles When Multiple Anchors Are Selected	Mostrar alças quando vários pontos de ancoragem estão selecionados
+	Show handles when multiple anchors are selected	Mostrar alças quando vários pontos de ancoragem estão selecionados
 	Show Harmony	Mostrar harmonia
 	Show Hex Field	Mostrar campo Hex
 	Show Hidden Characters	Mostrar caracteres ocultos
@@ -4886,7 +4886,7 @@ antiAlias	Sharp	Nítido
 	Shows the bounding box while you move the selection or draw a shape.	Mostra a caixa delimitadora enquanto você move a seleção ou desenha uma forma.
 	Shows the Home screen when no document is open; off, the window stays empty until you click Home.	Mostra a tela Início quando nenhum documento está aberto; desativada, a janela fica vazia até você clicar em Início.
 	Shows the options for Arabic, Hebrew and Indic type in the Character and Paragraph panels, such as paragraph direction, kashidas and digits.	Mostra as opções de texto árabe, hebraico e índico nos painéis Caractere e Parágrafo, como a direção do parágrafo, as kashidas e os dígitos.
-	Shows the options for Japanese and other East Asian type in the Character, Paragraph, OpenType and Glyphs panels, and Type › Composite Fonts.	Mostra as opções de texto japonês e de outros idiomas do Leste Asiático nos painéis Caractere, Parágrafo, OpenType e Glifos, e o comando Fontes compostas.
+	Shows the options for Japanese and other East Asian type in the Character, Paragraph, OpenType and Glyphs panels, and Type › Composite Fonts.	Mostra as opções de texto japonês e de outros idiomas do Leste Asiático nos painéis Caractere, Parágrafo, OpenType e Glifos, e em Texto › Fontes compostas.
 	Shows the shadows around artboards in normal Preview.	Mostra as sombras ao redor das pranchetas na Visualização normal.
 	Shows the size or angle next to the pointer while you scale, rotate, shear or reflect art.	Mostra o tamanho ou o ângulo ao lado do ponteiro enquanto você dimensiona, gira, inclina ou espelha a arte.
 	Shrink Text to Fit	Reduzir texto para caber
@@ -5000,7 +5000,7 @@ antiAlias	Sharp	Nítido
 	Smooth Color	Cor suave
 	Smooth Tool	Ferramenta Suavizar
 	Smoothness	Suavização
-	Smoothness:	Suavidade:
+	Smoothness:	Suavização:
 	Smooths images unless Pixel Preview draws its own pixel raster and uses the setting below. When off, image pixels have hard edges.	Suaviza as imagens, a menos que a Visualização de pixels desenhe sua própria rasterização de pixels e use a configuração abaixo. Quando desativada, os pixels das imagens têm bordas duras.
 	Smooths images while Pixel Preview draws its own pixel raster; otherwise the setting above applies. When off, image pixels have hard edges.	Suaviza as imagens enquanto a Visualização de pixels desenha sua própria rasterização de pixels; caso contrário, vale a configuração acima. Quando desativada, os pixels das imagens têm bordas duras.
 	Smooths the edges of artwork on the canvas.	Suaviza as bordas da arte na tela.

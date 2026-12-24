@@ -538,6 +538,15 @@ because draft lists cannot contain `@id` rows. The RTF start message has no row,
 Five original clean-room Hebrew translations prepared by @nocturney with ChatGPT assistance, from the English prompts and keyword in `cadcraft@1dab966fad8ca5b47dc90700a04b37eebc254b5a`, `crates/engine/src/cmd/text_justify.rs` (lines 337, 518–528). Independent native-speaker and live RTL validation pending.
 
 
+## VectorCraft: Brazilian Portuguese rows, part 12 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `can't edit the written PDF: {why}` to `Choose a .js, .mjs or
+.jsx script`; the English was checked against `vectorcraft@a12ab85c`. 68 carry over the wording of the `pt-br`
+catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by
+VectorCraft contributors. The other 71 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## ArtCraft Launcher: Hebrew catalog reconciliation (2026-12-08)
 
 Reconciled 382 existing Hebrew rows from Hagai Baram (@hrb9)'s

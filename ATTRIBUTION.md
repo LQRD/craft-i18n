@@ -728,6 +728,7 @@ One corrected and three new `ja` rows: the shared `Down` ("下へ", the pair of 
 Up and Down keys (`kbd.up`, `kbd.down`) and WordCraft's own `Down`, which keeps its present wording. Written by
 @mOqOm with Claude Code, AI-assisted, from the plain meaning of the English; no other product's localisation
 was consulted. Not yet reviewed by a native speaker.
+
 ## VectorCraft: Brazilian Portuguese rows, part 24 of 48 (2026-12-24)
 
 139 rows of `locales/pt-br/vectorcraft.tsv`, from `Mixed` to `No cut lines are among the given objects.`; the

@@ -3059,7 +3059,7 @@ swatch	Magenta	Magenta
 @msg	names must be strings	names deve conter strings
 	Names no file	Não indica nenhum arquivo
 	Names the script builds as it runs: {count}	Nomes que o script monta durante a execução: {count}
-	Names what a point snaps to, such as an anchor, a path or an alignment; off, points snap the same way without the names.	Nomeia aquilo a que um ponto se ajusta, como uma âncora, um caminho ou um alinhamento; desativado, os pontos se ajustam da mesma forma, sem os nomes.
+	Names what a point snaps to, such as an anchor, a path or an alignment; off, points snap the same way without the names.	Nomeia aquilo a que um ponto se ajusta, como um ponto de ancoragem, um caminho ou um alinhamento; desativado, os pontos se ajustam da mesma forma, sem os nomes.
 @msg	Namespace.prototype.toString needs a Namespace	Namespace.prototype.toString precisa de um Namespace
 	Nature Icons	Ícones da natureza
 	Navigate	Navegar

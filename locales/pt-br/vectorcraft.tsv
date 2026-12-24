@@ -6096,7 +6096,7 @@ swatch	Yellow Green	Verde-amarelado
 @msg	{w} × {h} pixels (limit {MAX_IMAGE_SIDE} pixels a side)	{w} × {h} pixels (limite de {MAX_IMAGE_SIDE} pixels por lado)
 @msg	{w} × {h} pixels is too large for PSD (at most {MAX_SIDE} pixels a side): lower the resolution	{w} × {h} pixels é grande demais para PSD (no máximo {MAX_SIDE} pixels por lado): reduza a resolução
 @msg	{w} × {h} pixels take {rgba} bytes as RGBA	{w} × {h} pixels ocupam {rgba} bytes como RGBA
-	{x} × {y} ppi	{x} × {y} ppp
+	{x} × {y} ppi	{x} × {y} ppi
 @msg	“{_1}” asks for a heavy budget (each run up to {minutes} minutes and {times} times the usual instructions): a person has to approve it in the desktop app, or pass `allowHeavy: true` in a session started with --allow-plugin-grants	“{_1}” pede um orçamento de processamento grande (cada execução até {minutes} minutos e {times} vezes as instruções habituais): uma pessoa precisa aprová-lo no aplicativo de desktop, ou passe `allowHeavy: true` em uma sessão iniciada com --allow-plugin-grants
 	“{file}” is protected by a password.	“{file}” é protegido por uma senha.
 	“{name}” already exists. Replace it?	“{name}” já existe. Substituir?

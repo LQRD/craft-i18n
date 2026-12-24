@@ -3857,7 +3857,7 @@ file-filter	Print presets	Predefinidos de impressão
 @msg	procedures nest too deeply	os procedimentos estão aninhados em níveis demais
 @msg	procedures nested too deeply	procedimentos aninhados em níveis demais
 	Process Color	Cor de processo
-	Production Preflight	Comprovação de produção
+	Production Preflight	Preflight de produção
 @msg	profile colour space {other} is not RGB, CMYK or Gray	o espaço de cores do perfil, {other}, não é RGB, CMYK ou Cinza
 	Profile Cover 1500×500	Capa de perfil 1500×500
 	Profile inclusion:	Inclusão de perfil:
@@ -3947,8 +3947,8 @@ swatch	Radial White, Black	Radial branco, preto
 	Randomize Colors	Randomizar cores
 	Randomize Fill Colors	Randomizar cores de preenchimento
 	Randomize Fill Colors…	Randomizar cores de preenchimento…
-	Randomize Opacity	Opacidade aleatória
-	Randomize Opacity…	Opacidade aleatória…
+	Randomize Opacity	Randomizar opacidade
+	Randomize Opacity…	Randomizar opacidade…
 	Randomly change color order	Alterar aleatoriamente a ordem das cores
 	Randomly change saturation and brightness	Alterar aleatoriamente a saturação e o brilho
 @msg	range `{s}` is empty	o intervalo `{s}` está vazio
@@ -3957,11 +3957,11 @@ swatch	Radial White, Black	Radial branco, preto
 @msg	range `{s}`: `{t}` is not a number from 1 to {count}	intervalo `{s}`: `{t}` não é um número de 1 a {count}
 @msg	range out of order in character class	intervalo fora de ordem na classe de caracteres
 	Raster Effects	Efeitos de raster
-@msg	raster effects on object {object}: requested {requested} ppi, achieved {achieved} ppi due to the 64 million pixel cap	efeitos de rasterização no objeto {object}: solicitados {requested} ppi, obtidos {achieved} ppi devido ao limite de 64 milhões de pixels
+@msg	raster effects on object {object}: requested {requested} ppi, achieved {achieved} ppi due to the 64 million pixel cap	efeitos de raster no objeto {object}: solicitados {requested} ppi, obtidos {achieved} ppi devido ao limite de 64 milhões de pixels
 	Raster File Format:	Formato de arquivo raster:
 	Raster Sample Size:	Tamanho da amostra raster:
-	Raster Settings	Configurações de rasterização
-	Raster Settings…	Configurações de rasterização…
+	Raster Settings	Configurações de raster
+	Raster Settings…	Configurações de raster…
 	Raster/Vector Balance:	Equilíbrio raster/vetor:
 @msg	rasterEffectsPpi must be 1–2400 (72 screen, 150 medium, 300 high)	rasterEffectsPpi deve ser 1–2400 (72 tela, 150 médio, 300 alto)
 @msg	rasterize needs at least one page item	rasterize precisa de pelo menos um item de página
@@ -4188,7 +4188,7 @@ effect	Regular	Regular
 	Remove from Selection	Remover da seleção
 	Remove from Shaper Group	Remover do grupo formador
 	Remove from Toolbar	Remover da barra de ferramentas
-	Remove Gaps	Remover distâncias
+	Remove Gaps	Remover lacunas
 	Remove Graphic	Remover gráfico
 	Remove Guide	Remover guia
 	Remove Item	Remover item

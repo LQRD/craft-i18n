@@ -1,0 +1,126 @@
+# Drafts of locales/pt-br/encodercraft.tsv: rows not yet accepted by a Reviewer.
+	Exported {count} preset(s)
+	External out-of-process codec engines. Providers run in isolated processes with explicit user enablement (ADR 0002).
+	Failed
+	Failed to create folder: {error}
+	Failure detail: {error}
+	Favorite Folder failed: {error}
+	Favorite Folder returned invalid data: {error}
+	Fill (crop)
+	Filter:
+	Fit (letterbox)
+	FLAC Compression Level:
+	Flip:
+	Focus Next Panel
+	Focus Previous Panel
+	Folder Name:
+	Format Guard: {warning}
+	Forward
+	Found & queued {count} settled media files.
+	Frame Rate
+	Frame Rate (fps):
+	Frame Size
+	Frame Width:
+	Frame-rate conversion:
+	frames
+	From F{frame}
+	Full source
+	General Options
+	Generate Sidecar File
+	Genre (xmpDM:genre):
+	GitHub's request limit was reached. Try again later.
+	GPU Memory / VRAM Budget:
+	Hardware Acceleration (VideoToolbox / NVENC / VA-API)
+	Hardware codecs
+	Hardware encoder
+	High Contrast
+	Horizontal (mirror)
+	ICC Profile
+	ICC Profile (.icc, .icm):
+	Image File (.png, .jpg, .webp):
+	Image Layers
+	Image Quality (1-100):
+	Image Watermark Overlay
+	Immediately scan watch folders for settled media files
+	Import an encoderCraft preset bundle (.json)
+	Import Presets
+	Imported {count} preset(s)
+	In {number}
+	In {time}
+	In/Out Range
+	In/Out Range: {range}\nTrimmed Duration: {duration}
+	Include Source File Name
+	Includes standard SMPTE timecode & originator metadata
+	Increment output file names if file exists
+	Inspect Export Settings
+	Inspect Settings…
+	Installing…
+	Integrated Target (LUFS):
+	Interface Theme:
+	Invalid range
+	IRE 100 (Broadcast Legal)
+	IRE 103 (Permissive Studio)
+	ISO 21496-1 HDR Gain Map Tone Mapping
+	ISRC Code (xmpDM:ISRC):
+	Job & Dublin Core / Adobe XMP Metadata
+	Joint Stereo (Standard)
+	Keyboard shortcuts restored to defaults.
+	Keyframe Distance (GOP):
+	L:
+	Largest frame
+	Leave in place
+	Lip-Sync / Audio Delay:
+	Local Storage
+	Lock Aspect Ratio (16:9)
+	Log folder
+	Lossy conversion approved and queued.
+	Lossy conversion approved; job settings updated.
+	Lower Field First
+	Margins:
+	Mark in-point for transcode range (I)
+	Mark out-point for transcode range (O)
+	Match Source
+	Match System
+	Match System ({language})
+	Matrix Cross-Routing (Output Channels x Input Channels):
+	Media & Storage
+	Media Browser
+	Media Browser Columns
+	Memory & Performance
+	minutes
+	Mono (1 Channel)
+	Move earlier in sequence
+	Move failed: {error}
+	Move later in sequence
+	Move Selected Down
+	Move Selected Up
+	Move to /Source/
+	Move to _errors
+	Move to _processed
+	Move to Parent Folder
+	Movies
+	Multichannel Audio Stems:
+	Multichannel Matrix Routing Grid
+	Music
+	Name Overlay (Dailies Burn-In)
+	Nearest frame
+	New Folder…
+	New Name:
+	nits (SDR standard: 100)
+	No control channel: {error}
+	No default layout is available for workspace '{name}'.
+	No external codec providers currently enabled.
+	No job selected for inspection.
+	No layers were found in this source.
+	No matching log entries found for current filter.
+	No matching presets found.
+	No media item is available to add.
+	No pages were found in this source.
+	No sequences were found in this source.
+	No transcode events logged yet.
+	No Watch Folders Configured
+	No workspace is available.
+	None (Master Mix Only)
+	None yet
+	Not assigned
+	Not currently encoding.

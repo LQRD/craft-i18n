@@ -2687,8 +2687,8 @@ digits	Kannada	Canarês
 	Kite	Pipa
 	Knife	Faca
 	Knockout Group	Grupo de isolamento
-@msg	knockout groups with brushed strokes over other translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully	grupos vazados com traçados de pincel sobre outros elementos translúcidos são gravados como grupos vazados do PDF: seus elementos translúcidos vazam por completo o que cobrem totalmente
-@msg	knockout groups with too many overlapping translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully	grupos vazados com elementos translúcidos sobrepostos demais são gravados como grupos vazados do PDF: seus elementos translúcidos vazam por completo o que cobrem totalmente
+@msg	knockout groups with brushed strokes over other translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully	grupos de isolamento com traçados de pincel sobre outros elementos translúcidos são gravados como grupos de isolamento do PDF: seus elementos translúcidos ocultam por completo o que cobrem
+@msg	knockout groups with too many overlapping translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully	grupos de isolamento com elementos translúcidos sobrepostos demais são gravados como grupos de isolamento do PDF: seus elementos translúcidos ocultam por completo o que cobrem
 @msg	knockout must be "on", "off", "neutral" or a bool, not {v}	knockout deve ser "on", "off", "neutral" ou um booleano, não {v}
 	Konkani	Concani
 	Korean Composition Settings	Configurações de composição coreana

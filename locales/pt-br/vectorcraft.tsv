@@ -5306,7 +5306,7 @@ file-filter	Templates	Modelos
 	The mouse wheel with Cmd/Ctrl held scrolls the canvas sideways.	A roda do mouse com Cmd/Ctrl pressionado rola a tela para os lados.
 	The mouse wheel zooms the canvas instead of scrolling it.	A roda do mouse aplica zoom na tela em vez de rolá-la.
 @msg	the name `{name}` isn't UTF-8 and was read as {label}: if it looks wrong, open the file with another legacyNameEncoding	o nome `{name}` não está em UTF-8 e foi lido como {label}: se parecer errado, abra o arquivo com outro legacyNameEncoding
-@msg	the name `{name}` isn't UTF-8, and parts of it aren't valid {label} either: open the file with another legacyNameEncoding	o nome `{name}` não está em UTF-8, e partes dele também não são {label} válido: abra o arquivo com outro legacyNameEncoding
+@msg	the name `{name}` isn't UTF-8, and parts of it aren't valid {label} either: open the file with another legacyNameEncoding	o nome `{name}` não está em UTF-8, e partes dele também não são válidas em {label}: abra o arquivo com outro legacyNameEncoding
 	The name in the save panel was “{typed}”; VectorCraft added the file type's extension. Replacing the file overwrites its contents.	O nome no painel de salvamento era “{typed}”, e o VectorCraft adicionou a extensão do tipo de arquivo. Substituir o arquivo sobrescreve o conteúdo.
 @msg	the name is empty	o nome está vazio
 @msg	the name is too long	o nome é longo demais
@@ -5356,9 +5356,9 @@ file-filter	Templates	Modelos
 @msg	the package came back damaged	o pacote voltou danificado
 	The page as it prints	A página como ela imprime
 @msg	the page has no area	a página não tem área
-@msg	the page of artboard {n} is {size}, longer than PDF's page limit of 14,400 pt (200 in): it is written with a UserUnit of {unit}, so apps that ignore UserUnit show it that many times smaller	a página da prancheta {n} tem {size}, mais que o limite de página do PDF de 14.400 pt (200 in): ela é gravada com um UserUnit de {unit}, então apps que ignoram UserUnit a mostram essa quantidade de vezes menor
-@msg	the page of artboard {n} is {size}, longer than PDF's page limit of 14,400 pt (200 in): {label} pages are written without a UserUnit, in points, and apps that keep to the limit cut the page to 200 in	a página da prancheta {n} tem {size}, mais que o limite de página do PDF de 14.400 pt (200 in): páginas {label} são gravadas sem UserUnit, em pontos, e apps que respeitam o limite cortam a página em 200 in
-@msg	the page of artboard {n} is {size}, too long and narrow for PDF's page sides of 3 to 14,400 units: it is written with a UserUnit of {unit}, which keeps the short side at 3 units or more, and apps that keep to the limit cut the long side to 14,400 units	a página da prancheta {n} tem {size}, longa e estreita demais para os lados de página do PDF, de 3 a 14.400 unidades: ela é gravada com uma UserUnit de {unit}, que mantém o lado menor em 3 unidades ou mais, e os apps que seguem o limite cortam o lado maior em 14.400 unidades
+@msg	the page of artboard {n} is {size}, longer than PDF's page limit of 14,400 pt (200 in): it is written with a UserUnit of {unit}, so apps that ignore UserUnit show it that many times smaller	a página da prancheta {n} tem {size}, mais que o limite de página do PDF de 14.400 pt (200 pol): ela é gravada com um UserUnit de {unit}, então apps que ignoram UserUnit a mostram essa quantidade de vezes menor
+@msg	the page of artboard {n} is {size}, longer than PDF's page limit of 14,400 pt (200 in): {label} pages are written without a UserUnit, in points, and apps that keep to the limit cut the page to 200 in	a página da prancheta {n} tem {size}, mais que o limite de página do PDF de 14.400 pt (200 pol): páginas {label} são gravadas sem UserUnit, em pontos, e apps que respeitam o limite cortam a página em 200 pol
+@msg	the page of artboard {n} is {size}, too long and narrow for PDF's page sides of 3 to 14,400 units: it is written with a UserUnit of {unit}, which keeps the short side at 3 units or more, and apps that keep to the limit cut the long side to 14,400 units	a página da prancheta {n} tem {size}, longa e estreita demais para os lados de página do PDF, de 3 a 14.400 unidades: ela é gravada com um UserUnit de {unit}, que mantém o lado menor em 3 unidades ou mais, e os apps que seguem o limite cortam o lado maior em 14.400 unidades
 @msg	the page's type in an unread object's box isn't in its page art	o texto da página na caixa de um objeto não lido não está na arte da página
 @msg	the palette has no control named {_1}	a paleta não tem nenhum controle chamado {_1}
 @msg	the panels are not hidden	os painéis não estão ocultos
@@ -5389,7 +5389,7 @@ file-filter	Templates	Modelos
 @msg	the path was not made	o caminho não foi criado
 @msg	the paths are too many or too tangled to find where they cross	os caminhos são muitos ou emaranhados demais para encontrar onde se cruzam
 @msg	the paths are too many or too tangled to find where they cross (at most 10000 segments)	caminhos demais, ou emaranhados demais, para encontrar seus cruzamentos (no máximo 10000 segmentos)
-@msg	the paths have nothing to merge there	os caminhos não têm nada a mesclar aqui
+@msg	the paths have nothing to merge there	os caminhos não têm nada a mesclar nesse ponto
 @msg	the paths have too many anchors to edit at once	os caminhos têm pontos de ancoragem demais para editar de uma vez
 @msg	The paths overlap, so they have no internal tangents	Os caminhos se sobrepõem, então eles não têm tangentes internas
 @msg	the PCX file is cut short	o arquivo PCX está incompleto
@@ -5413,13 +5413,13 @@ file-filter	Templates	Modelos
 @msg	the Pixar file's header is damaged	o cabeçalho do arquivo Pixar está danificado
 @msg	the Pixar file's image data is damaged	os dados de imagem do arquivo Pixar estão danificados
 @msg	the pixel buffer doesn't match the image size	o buffer de pixels não corresponde ao tamanho da imagem
-@msg	the place cursor that asked for these import options is no longer loaded	o cursor de inserção que pediu estas opções de importação não está mais carregado
+@msg	the place cursor that asked for these import options is no longer loaded	o cursor de colocação que pediu estas opções de importação não está mais carregado
 @msg	the Placement Options target is missing	o destino das Opções de posicionamento está ausente
 @msg	the plates can't be kept	as placas não podem ser mantidas
 	The plug-in is computing…	O plug-in está processando…
 @msg	the plug-in store can't be locked	não é possível bloquear o repositório de plug-ins
 	The plug-in writes the whole document.	O plug-in grava todo o documento.
-@msg	the plug-in's grant can't be removed from the plug-in store	a permissão do plug-in não pode ser removida do armazenamento de plug-ins
+@msg	the plug-in's grant can't be removed from the plug-in store	a permissão do plug-in não pode ser removida do repositório de plug-ins
 @msg	the point in `points` is on `center`	o ponto em `points` está sobre `center`
 @msg	The point lies inside the path, so it has no tangents	O ponto está dentro do caminho, então ele não tem tangentes
 @msg	the point to transform about must be a Transformation value	o ponto em torno do qual transformar deve ser um valor Transformation

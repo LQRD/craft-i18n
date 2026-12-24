@@ -125,6 +125,15 @@ storytold/wordcraft#4237) in `ar`, `bg`, `cs`, `da`, `de`, `es`, `et`, `fr`,
 English meaning, using each locale's existing WordCraft terms (its name for the Normal style,
 template, default and Reset). No native-speaker review is recorded.
 
+## Craft Anything: Brazilian Portuguese rows, part 2 of 3 (2026-12-24)
+
+115 rows of `locales/pt-br/craft-anything.tsv`, from `Disconnect agent apps` to `Runs its tools without asking`;
+the English was checked against `craft-anything@a19c1194`. 76 carry over the wording of
+`crates/ui-egui/src/i18n/pt-br/core.tsv` by Craft Anything contributors at `craft-anything@a19c1194`. The other
+39 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
+(clean-room), AI-assisted. No native-speaker review of these rows is recorded. 115 are listed in
+`drafts/pt-br/craft-anything.tsv`.
+
 ## WordCraft: Swedish rows kept up to date
 
 Patrik Lermon (@kler) adds and updates WordCraft's `sv` rows as WordCraft gains strings, AI-assisted

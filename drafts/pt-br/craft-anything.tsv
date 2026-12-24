@@ -1,0 +1,116 @@
+# Drafts of locales/pt-br/craft-anything.tsv: rows not yet accepted by a Reviewer.
+	Disconnect agent apps
+	Drag to change the height
+	Each answer says how sure we are: Seen it, Worked it out or Best guess.
+	Each request is billed to the key's account.
+	Engines and settings
+	Enter a whole number, or 0 for no limit.
+	Every build of this project.
+	Every tool as well: a workbench with functions, bytes, references and evidence.
+	failed
+	Find in-page MCP tools
+	Finish signing in to the site first.
+	Forgot the saved sign-in. Studies of this site start signed out again.
+	Found {} AI option(s) on this computer
+	free
+	Free models have their own daily request limits and can be busy.
+	from the builder's own memory of the build
+	Game engines
+	Get Ghidra for Deep mode
+	Get Ghidra {version}
+	Ghidra is ready. Deep mode uses it from now on.
+	Ghidra isn't installed, so the built-in decompiler stands in. Get it in Settings → Engines.
+	Ghidra isn't on this computer yet, so the built-in decompiler stands in.
+	Ghidra stays off for this project until your next request, which starts it again from the beginning. Until then, decompiling uses the built-in engine.
+	Ghidra {version}: {path}, from {source}.
+	Ghidra's install is incomplete.
+	Ghidra, a free reverse-engineering tool from the NSA, gives Deep mode richer decompiled code and types.
+	Hide pinned builds
+	Hold to the floor
+	How should the builder use them?
+	In Deep mode this one takes a game's own files out after the study. Click to stop.
+	Install a coding agent such as Claude Code, Codex or Gemini CLI and sign in to it once, then press Look again. Many sign in with your own subscription, so no API key is needed. Or add any engine that speaks the OpenAI API, such as llama.cpp, or a hosted service with its key.
+	Install an engine
+	Install incomplete
+	It answered with {n} tools: {names}.
+	It answered, with no tools.
+	Its context window is only {tokens} tokens, so long builds may not fit.
+	Keep it in the sidebar to open any time, whatever later builds change.
+	Keep the build as it is and stop offering to carry on.
+	Keeps this version exactly as it is now. Later builds can't change or break it, and anything it saves stays with the copy.
+	Keyed archive
+	Lets the builder make realistic 3D models and textures for games, {model} a model, with a {budget} budget per project.
+	List an agent's models
+	List an AI's models
+	List engines
+	List JS runtime targets
+	List open targets
+	List pinned builds
+	List questions about a build
+	Live: the project's latest build
+	Log
+	Longer than shown here: Copy takes all of it.
+	Look again
+	Look for AI on this computer
+	Look for game engines
+	Looking for AI on this computer…
+	Looking for game engines on this computer…
+	Looking inside needs Deep mode
+	Many sign in with your own subscription, so no key is needed.
+	Moves usage.json aside as usage.unreadable.json in the project folder and starts a new record. Builds from now on are counted; earlier ones aren't included.
+	Needs a ComfyUI address and checkpoint in Settings → Builds. Until then the game is built without them.
+	Needs a newer Java
+	No AI (built-in engines only)
+	No AI brain is set up, so answers come straight from the built-in engines. Add one any time for plain-words explanations.
+	No AI for now
+	No AI is set up yet. The built-in engines still work; an AI adds plain-words answers.
+	No builder available for a new run.
+	No coding agent was found on this computer yet.
+	No saved findings yet
+	No sign-in was saved, so there was nothing to forget.
+	No targets
+	No tool named {tool}
+	no tools
+	Nothing can build yet: install a coding agent such as Claude Code, Codex or Gemini CLI and sign in to it once (many sign in with your own subscription, so no API key is needed), or add an API key below.
+	Nothing found yet. We look for coding agents (Claude Code, Codex, Gemini CLI: many need no API key once you sign in), API keys and local model servers (llama.cpp, LM Studio). One on another port or computer can be added on the Custom endpoint tab.
+	Nothing here with these filters.
+	Nothing recorded yet
+	Open a pinned build
+	Open an engine's app
+	Open another target
+	Open in its own window
+	Open in the workbench
+	Open log
+	Other tools
+	Pause the build first, then delete the project.
+	Pause the build first.
+	Pictures and videos
+	Pin a build
+	Pin a project's build
+	Pin this build
+	Pinned builds
+	pinned builds couldn't be read: {}
+	Plan connecting agent apps
+	Plugin added. Read its tools to start using them.
+	Plugins add tools Craft Anything offers as its own: MCP servers (a command or an address; read their tools after adding) or WebAssembly components (a .wasm file, which can't touch your files or the network).
+	Plugins read. Their new tools are offered from the next start.
+	Projects and builds
+	Providers
+	Raw agent stream
+	Read AI settings
+	Read its tools
+	Read pinned builds
+	Read the conversation
+	Read the plugin's tools
+	Reading the conversation
+	Recreated games are built with the original's own engine when it's here (Unity, Unreal or Godot), else Unity, and Rust as the last resort.
+	Remove a pinned build
+	Remove an AI
+	Remove the attachment
+	Rename a pinned build
+	Requests per minute
+	Reset UI scale
+	Retry these words while the question is still waiting. If it has ended, keep them for your next message.
+	Run a tool from the command palette (Ctrl/⌘ K), or pick a finding in the Evidence panel.
+	Run Engine/Build/BatchFiles/Linux/SetupToolchain.sh in the engine folder to install its bundled Clang toolchain. If you built Unreal from source, Setup.sh downloads the native toolchain instead. A system Clang may not match the engine's version.
+	Runs its tools without asking

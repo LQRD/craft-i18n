@@ -675,7 +675,7 @@
 	Step {} of {}: {}	Etapa {} de {}: {}
 	Stereo 3D Controls	Controles 3D estéreo
 	Stereo Mixer	Mixer estéreo
-	Still Duration	Duração da imagem fixa
+	Still Duration	Duração da imagem estática
 	Still Duration (seconds)	Duração da imagem estática (segundos)
 	Still Footage	Mídia estática
 	Still...	Imagem estática...
@@ -708,7 +708,7 @@
 	Switch View Layout	Alternar layout de vistas
 	Switch to Last 3D View	Alternar para a última vista 3D
 	Switches	Chaves
-	Switches Affect Nested Comps	Interruptores afetam composições aninhadas
+	Switches Affect Nested Comps	Chaves afetam composições aninhadas
 	Sync with System	Sincronizar com o sistema
 	Synchronize Time of All Related Items	Sincronizar o tempo de todos os itens relacionados
 	Syntax Highlighting	Realce de sintaxe
@@ -734,7 +734,7 @@
 	The Media Browser is not available here (use File ▸ Import)	O Navegador de mídia não está disponível aqui (use Arquivo ▸ Importar)
 	The OpenEXR layer shown in red, green, blue and alpha	A camada OpenEXR exibida em vermelho, verde, azul e alfa
 	The render queue is empty.	A fila de renderização está vazia.
-	These adjacent keyframes cannot interpolate because their stop counts differ.	Estes keyframes adjacentes não podem ser interpolados porque os seus números de paradas diferem.
+	These adjacent keyframes cannot interpolate because their stop counts differ.	Estes quadros-chave adjacentes não podem ser interpolados porque seus números de paradas são diferentes.
 	Third	Um terço
 	This ScriptUI panel has closed	Este painel ScriptUI foi fechado
 	This change will create a new solid for this layer.	Esta alteração criará um novo sólido para esta camada.
@@ -772,13 +772,13 @@
 	Track Mask	Rastrear máscara
 	Track Mask:	Rastrear máscara:
 	Track Matte	Máscara de faixa
-	Track Matte pick whip: drag onto a layer	Pick whip de track matte: arraste até uma camada
+	Track Matte pick whip: drag onto a layer	Seletor de máscara de faixa: arraste para uma camada
 	Track Motion	Rastrear movimento
 	Track Name	Nome da faixa
 	Track Name:	Nome da faixa:
 	Track Type:	Tipo de rastreamento:
 	Track this Property	Rastrear esta propriedade
-	Tracked Shape Matte	Matte de forma rastreada
+	Tracked Shape Matte	Máscara de forma rastreada
 	Tracker	Rastreador
 	Tracking In	Tracking de entrada
 	Trained models are available in the desktop app; the browser uses the classic engine.	Os modelos treinados estão disponíveis no aplicativo para desktop; o navegador usa o mecanismo clássico.
@@ -849,7 +849,7 @@
 	Video Limiter	Limitador de vídeo
 	Video Output During Playback	Saída de vídeo durante a reprodução
 	Video Scopes	Escopos de vídeo
-	Video preview is off (Preview panel): audio only	A pré-visualização de vídeo está desativada (painel Visualizar): somente áudio
+	Video preview is off (Preview panel): audio only	A pré-visualização de vídeo está desativada (painel Pré-visualizar): somente áudio
 	Video preview off: audio only	Pré-visualização de vídeo desativada: somente áudio
 	Video rendering and effects	Renderização de vídeo e efeitos
 	Video start (ISO date-time, hh:mm:ss, timecode; empty: file date)	Início do vídeo (data e hora ISO, hh:mm:ss, timecode; vazio: data do arquivo)
@@ -876,7 +876,7 @@
 	Wiggler	Oscilador
 	Wiggly	Oscilante
 	Window Graphics	Gráficos da janela
-	Window Graphics applies from the next launch. When the graphics driver stops EffectCraft as its window opens, the next launch switches to OpenGL.	Gráficos da janela vale a partir do próximo início. Quando o driver gráfico interrompe o EffectCraft na abertura da janela, o próximo início muda para OpenGL.
+	Window Graphics applies from the next launch. When the graphics driver stops EffectCraft as its window opens, the next launch switches to OpenGL.	A opção Gráficos da janela vale a partir do próximo início. Quando o driver gráfico interrompe o EffectCraft na abertura da janela, o próximo início muda para OpenGL.
 	Wireframe	Wireframe
 	With Layered Comp	Com composição em camadas
 	Word Wrap	Quebra automática de linha

@@ -65,7 +65,7 @@
 	Queue item '{job}' is no longer available.	O item da fila '{job}' não está mais disponível.
 	Queue: {jobs} jobs ({finished} finished) · Watch Folders: {watching} active	Fila: {jobs} tarefas ({finished} concluídas) · Pastas monitoradas: {watching} ativas
 	Queued	Na fila
-	Queued {queued} of {count} settled files; {failed} could not be queued. First error: {error}	{queued} de {count} arquivos estabilizados enfileirados; não foi possível enfileirar {failed}. Primeiro erro: {error}
+	Queued {queued} of {count} settled files; {failed} could not be queued. First error: {error}	{queued} de {count} arquivos prontos enfileirados; não foi possível enfileirar {failed}. Primeiro erro: {error}
 	Quit encoderCraft	Sair do encoderCraft
 	R:	D:
 	Range: 0 – frame {last}	Intervalo: 0 – quadro {last}
@@ -135,4 +135,4 @@
 	Select Target Output Subdirectory	Selecionar subdiretório de saída de destino
 	Select Watch Folder to Monitor	Selecionar pasta para monitorar
 	Sequence / Composition	Sequência / Composição
-	Set In (I)	Definir entrada (I)
+	Set In (I)	Definir ponto de entrada (I)

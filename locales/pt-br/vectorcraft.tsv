@@ -1867,7 +1867,7 @@ swatch	Emerald	Esmeralda
 	EPS has no alpha transparency, and Overprints sets whether overprints are kept.	O EPS não tem transparência alfa, e Sobreimpressões define se as sobreimpressões são mantidas.
 	EPS Options	Opções de EPS
 	EPS Options Dialog	Diálogo de opções de EPS
-@msg	EPS Options is no longer open	Opções de EPS não está mais aberto
+@msg	EPS Options is no longer open	A caixa de diálogo Opções de EPS não está mais aberta
 @msg	EPS options: {e}	Opções de EPS: {e}
 @msg	EPS Save writes all artwork: use document.export for selected-only EPS	Salvar em EPS grava toda a arte: use document.export para um EPS só com a seleção
 @msg	EPS {field} `{s}`: {allowed}	{field} do EPS `{s}`: {allowed}

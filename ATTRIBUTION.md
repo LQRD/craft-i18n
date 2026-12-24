@@ -525,6 +525,15 @@ because draft lists cannot contain `@id` rows. The RTF start message has no row,
 
 120 clean-room Hebrew CADCraft rows (52 consolidated by @nocturney in `hrb9/craft-i18n#9` against `cadcraft@12eef227` plus 68 source-backed rows from `cadcraft@0d4b100`, `cadcraft@29baf193`, `cadcraft@414e5442`, and `cadcraft#3210` at `33e4068f`, covering alias import, right-click/update/options settings, find/hatch, PDF import, Dimension Style Manager, Block Attribute Manager, Named Viewports, autosave/fault recovery notices, WCS migration, and drawing-dialog labels) contributed by @nocturney (AI-assisted; `Type something to find` carried from `cadcraft#3210` by @hrb9). Verified against `cadcraft` `origin/main`; independent native-speaker and live RTL validation pending.
 
+## VectorCraft: Brazilian Portuguese rows, part 10 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `an importer declares 1 to {MAX_EXTENSION…` to `Attack`; the
+English was checked against `vectorcraft@a12ab85c`. 87 carry over the wording of the `pt-br` catalog in
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by VectorCraft
+contributors. The other 52 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
+meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 139 are
+listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## FilmCraft: Hebrew Script window incremental sync (2026-11-27)
 
 20 existing clean-room Hebrew rows by @nocturney (AI-assisted, ChatGPT; saved in `nocturney/filmcraft@5016dc02`), synced from `filmcraft@71e9bbf8` (base `a3b8b29c`; two incremental syncs), source strings checked at official `filmcraft@7b8e522d` after `filmcraft#2726` merged. Existing translations and contributor provenance preserved. Independent native-speaker and running RTL review pending; no new translation count. This is a scoped incremental contribution, not the final app cutover sync.

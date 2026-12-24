@@ -274,6 +274,15 @@ Sonnet 5.5), AI-assisted: written by the model from the plain meaning of the Eng
 catalog's own words for watermark, picture and transparency, with no other product's localisation
 consulted. **No native speaker has reviewed these rows.**
 
+## EffectCraft: Brazilian Portuguese rows, part 5 of 5 (2026-12-24)
+
+119 rows of `locales/pt-br/effectcraft.tsv`, from `Spill Suppressor` to `used {} times`; the English was checked
+against `effectcraft@dfa38e92`. 35 carry over the wording of the app's Portuguese tables
+(`crates/ui-egui/src/i18n.rs` and `i18n/ui.rs`) by EffectCraft contributors at `effectcraft@dfa38e92`. The other
+84 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
+(clean-room), AI-assisted. No native-speaker review of these rows is recorded. 119 are listed in
+`drafts/pt-br/effectcraft.tsv`.
+
 ## PhotoCraft native import/report additions
 
 Migrated 1,010 previously missing rows for `ar`, `az`, `bs`, `cs`, `da`, `de`, `el`, `es`, `fi`, `fr`, `he`, `hi`, `hu`, `id`, `it`, `ja`, `ka`, `ko`, `nb`, `nl`, `pl`, `pt-br`, `ro`, `ru`, `sr-latn`, `sv`, `ta`, `th`, `tr`, `uk`, `ur`, `vi`, `zh-hans`, `zh-hant` from PhotoCraft's clean-room catalog additions between `photocraft@988044fe73dce2c97b680f5f707baf174b68ebb9` and `photocraft@0ec85da20bddb896f8832226c001cf30872882a7`. Existing shared/app translations were preserved. The migration was AI-assisted; individual translators and native-speaker review of these additions were not recorded in the source, and native-speaker review remains pending. The migration mapped `sr` to `sr-latn`. Of the 29 added Serbian values, 23 were transliterated from Cyrillic to Latin using standard Serbian letter mappings (including Lj, Nj and Dž). The other six were unchanged. Placeholders and punctuation were preserved.

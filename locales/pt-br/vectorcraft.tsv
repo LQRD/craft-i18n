@@ -3511,7 +3511,7 @@ digits	Odia	Oriá
 @msg	only solid colours can be added (not gradients or patterns)	somente cores sólidas podem ser adicionadas (não gradientes nem padrões)
 @msg	only solid-colour swatches can be spot colours	somente amostras de cor sólida podem ser cores spot
 @msg	Only the fill, stroke, opacity and blend of a path, compound path or type selected in a symbol instance can change	De um caminho, caminho composto ou texto selecionado em uma instância de símbolo só é possível alterar o preenchimento, o traçado, a opacidade e a mesclagem
-@msg	Only the person at the keyboard can allow a script's file access	Somente a pessoa ao teclado pode permitir o acesso a arquivos de um script
+@msg	Only the person at the keyboard can allow a script's file access	Somente a pessoa ao teclado pode permitir que um script acesse arquivos
 @msg	Only the person at the keyboard can approve installing a plug-in	Somente a pessoa ao teclado pode aprovar a instalação de um plug-in
 @msg	Only the person at the keyboard can print a script's print jobs	Somente a pessoa ao teclado pode imprimir os trabalhos de impressão de um script
 @msg	Only the person at the keyboard can turn off the external script warning	Somente a pessoa ao teclado pode desativar o aviso de script externo

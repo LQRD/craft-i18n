@@ -4934,7 +4934,9 @@ effect	Soft	Suave
 3d	Solid	Sólido
 	Solid Arrow	Seta sólida
 	Some lists were cut short at their limit.	Algumas listas foram cortadas no limite.
+@msg	some text is hidden or locked, so its font wasn't replaced	parte do texto está oculta ou bloqueada, então sua fonte não foi substituída
 	Sort	Ordenar
+@msg	sort `{x}`: name, kind, status or size	sort `{x}`: name, kind, status ou size
 	Sort by Hue	Ordenar por matiz
 	Sort by Kind	Ordenar por tipo
 	Sort by Luminance	Ordenar por luminância
@@ -4942,21 +4944,30 @@ effect	Soft	Suave
 	Sort by Popularity	Ordenar por popularidade
 	Sort by Size	Ordenar por tamanho
 	Sort by Status	Ordenar por status
+	Sort By:	Classificar por:
+	Sort Objects	Classificar objetos
+	Sort Objects…	Classificar objetos…
 	Sort Swatches	Ordenar amostras
+	Sort Variables	Ordenar variáveis
 	Source Folder:	Pasta de origem:
 	Source Image	Imagem de origem
 @msg	source must be the id of a Shaper Group's original shape	source deve ser o ID de uma forma original de um grupo do Formador
+@msg	source paths are too large for Shaper	os caminhos de origem são grandes demais para o Formador
 	Source Sans 3	Source Sans 3
+@msg	source text transform is collapsed or unrepresentable	a transformação do texto de origem é degenerada ou não pode ser representada
 3d	Space	Espaço
 	Space After Paragraph	Espaço após o parágrafo
 	Space Before Paragraph	Espaço antes do parágrafo
+	Spacing (mm):	Espaçamento (mm):
 	Spacing Guides	Guias de espaçamento
 @msg	span must be "object" or "selection", got {v}	span deve ser "object" ou "selection", não {v}
 @msg	span: "selection" places a `gradient`, not a swatch	span: "selection" posiciona um `gradient`, não uma amostra
 @msg	span: "selection" places a gradient: give `gradient`	span: "selection" posiciona um degradê: informe `gradient`
 @msg	span: "selection" places a linear or radial gradient, not a freeform one	span: "selection" posiciona um degradê linear ou radial, não um de forma livre
 @msg	span: "selection" places the gradient itself: leave out `start` and `end` (they already place it in document coordinates)	span: "selection" posiciona o próprio degradê: omita `start` e `end` (eles já o posicionam em coordenadas do documento)
+	Spark Trail	Rastro de faíscas
 	Sparkle	Cintilação
+	Sparkles	Brilhos
 	Sparse Flecks	Pintas esparsas
 	Spatter…	Respingo…
 	Specified Distance	Distância especificada
@@ -4965,7 +4976,17 @@ effect	Soft	Suave
 	Spectrum	Espectro
 	Spectrum Gradients	Gradientes de espectro
 	Speech Bubble	Balão de fala
+	Speed (bits per second):	Velocidade (bits por segundo):
+	Speed (cm/s):	Velocidade (cm/s):
+	Speed Line	Linha de velocidade
+@msg	speed must be accelerated, step or pause	speed deve ser accelerated, step ou pause
+	Speed:	Velocidade:
+	Spelling and hyphenation	Ortografia e hifenização
+	spelling dictionary hyphenation language download install remove	ortografia dicionário hifenização idioma baixar instalar remover
+	Spelling Suggestions	Sugestões de ortografia
+	Spike	Pico
 	Spin	Giro
+	Spin:	Girar:
 	Spiral	Espiral
 	Spiral Copies	Cópias em espiral
 	Spiral Tool	Ferramenta Espiral
@@ -4978,20 +4999,30 @@ effect	Soft	Suave
 	Split Complementary Teal	Verde-azulado complementar dividida
 	Split Freeform Line	Dividir linha livre
 	Split Into Grid	Dividir em grade
+	Split Into Grid can only change the document where it was opened.	Dividir em grade só pode alterar o documento em que foi aberto.
 @msg	Split Into Grid: select paths large enough for the grid	Dividir em grade: selecione caminhos grandes o bastante para a grade
 	Split Into Grid…	Dividir em grade…
+@msg	split must be a number from 0 to 1	split deve ser um número de 0 a 1
 	Split Path	Dividir caminho
 	Split Text at Cursor	Dividir texto no cursor
+	Split View	Visualização dividida
 	Sponge	Esponja
 	Sponge…	Esponja…
 	spot	spot
 	Spot Color	Cor spot
+	Spot Color Objects	Objetos com cores spot
 	Spot Colors	Cores spot
 	Spot Colors (0)	Cores spot (0)
 	Spot Colors…	Cores spot…
+	Spot Ink Names	Nomes de tintas spot
+@msg	spot, mode and group apply to solid colours only	spot, mode e group se aplicam somente a cores sólidas
+@msg	SpotColor.spot must be a Spot	SpotColor.spot deve ser um Spot
+@msg	SpotColor.spot must be a Spot; a color read from a global process swatch cannot be assigned yet	SpotColor.spot deve ser um Spot; uma cor lida de uma amostra global de processo ainda não pode ser atribuída
+	Spotlight	Holofote
 	Spray Radius	Raio do borrifo
 	Sprayed Strokes	Traçados borrifados
 	Sprayed Strokes…	Traçados borrifados…
+	Spread	Espalhamento
 	Spread:	Propagação:
 	Sprinkles	Granulado
 	Square (open)	Quadrado (aberto)
@@ -5002,8 +5033,24 @@ effect	Soft	Suave
 	Stacked Bar Graph Tool	Ferramenta Gráfico de barras empilhadas
 	Stacked Column Graph	Gráfico de colunas empilhadas
 	Stacked Column Graph Tool	Ferramenta Gráfico de colunas empilhadas
+	Stacking Order	Ordem de empilhamento
+	Stain:	Mancha:
 	Stained Glass…	Vitral…
 	Stair Step	Degrau
+@msg	Stale artboard	Prancheta desatualizada
+@msg	Stale document	Documento desatualizado
+@msg	Stale layer	Camada desatualizada
+@msg	Stale page item	Item de página desatualizado
+@msg	Stale path point	Ponto de caminho desatualizado
+@msg	Stale print options	Opções de impressão desatualizadas
+@msg	Stale printer	Impressora desatualizada
+@msg	Stale story	Texto encadeado desatualizado
+@msg	Stale style	Estilo desatualizado
+@msg	Stale tag	Tag desatualizada
+@msg	Stale text font	Fonte de texto desatualizada
+@msg	Stale text range	Intervalo de texto desatualizado
+@msg	Stale view	Visualização desatualizada
+@msg	Stale {_1}	Referência desatualizada: {_1}
 	Stamp…	Carimbo…
 	Standard Every-line Composer	Compositor padrão de todas as linhas
 	Standard Legend	Legenda padrão
@@ -5011,8 +5058,13 @@ effect	Soft	Suave
 	Standard Single-line Composer	Compositor padrão de linha única
 	Standard Vertical Roman Alignment	Alinhamento romano vertical padrão
 	Standard:	Padrão:
+	standing alone	quando está sozinho
+	Star Properties:	Propriedades da estrela:
 	Star Tool	Ferramenta Estrela
 	Starburst	Explosão estelar
+	Stars	Estrelas
+	Start	Início
+@msg	start	início
 	Start arrowhead	Pontas de seta iniciais
 	Start from VectorCraft Defaults	Começar com os padrões do VectorCraft
 	Start Global Edit	Iniciar edição global
@@ -5024,28 +5076,56 @@ effect	Soft	Suave
 	Start Shape	Forma inicial
 	Start Tile	Ladrilho inicial
 	Start:	Início:
+	Static Symbol	Símbolo estático
+@msg	status `{s}`: linked, embedded, missing or modified	status `{s}`: linked, embedded, missing ou modified
+	Status Bar Show	Mostrar na barra de status
+	Status Effects	Efeitos de status
+	Status Pips	Indicadores de status
+	Stealth Fade	Furtividade
 	Stencil Bridges	Pontes de estêncil
 @msg	Stencil Bridges: the selected art is too large or too detailed to bridge	Pontes de estêncil: a arte selecionada é grande ou detalhada demais para receber pontes
 	Stencil Bridges…	Pontes de estêncil…
 	Step	Degrau
+@msg	step	passo
+	Step and Repeat	Repetir em intervalos
+	Step and Repeat…	Repetir em intervalos…
 	Step Backward	Voltar um passo
 	Step by Step	Passo a passo
 	Step Forward	Avançar um passo
+	Step to This State	Avançar para este estado
 	Step Type	Ajustar texto em incrementos
 	Step up or down	Aumentar ou diminuir um passo
+@msg	step {step} of “{action}” runs the unknown command `{command}`	a etapa {step} de “{action}” executa o comando desconhecido `{command}`
+	Step:	Passo:
+	Steps	Etapas
+@msg	steps must be 1..1000	steps deve ser 1..1000
+@msg	steps must be 1..{MAX_STEPS}	steps deve ser 1..{MAX_STEPS}
 	Steps:	Etapas:
 	Stiffness:	Rigidez:
+	Stipple	Pontilhado
+	Stone	Pedra
 	Stop Editing Opacity Mask	Parar de editar máscara de opacidade
 	Stop editing the opacity mask	Parar de editar a máscara de opacidade
+@msg	stop editing the opacity mask first	pare de editar a máscara de opacidade primeiro
 	Stop Global Edit	Parar edição global
 	Stop on Errors	Parar em erros
 	Stop Playing/Recording	Parar reprodução/gravação
+	Stop Script	Parar script
+	Stop the script and undo what it did? Then quit again.	Parar o script e desfazer o que ele fez? Depois, saia novamente.
 @msg	stop {i} needs `offset`	a parada {i} precisa de `offset`
 @msg	stop {i} needs a valid `color`	a parada {i} precisa de uma `color` válida
+@msg	stop {i}: `plates` must be four numbers from 0 to 1 (C, M, Y, K)	parada {i}: `plates` deve conter quatro números de 0 a 1 (C, M, Y, K)
 @msg	stop {i}: `{k}` must be a number	parada {i}: `{k}` deve ser um número
+@msg	stop {i}: {e}	parada {i}: {e}
+	Stop: {message}	Parada: {message}
+	Stopped	Interrompido
+@msg	stopped before the archive was finished	interrompido antes de o arquivo compactado ficar pronto
+@msg	stops must be in order of `offset`	as paradas devem estar em ordem de `offset`
 	Stops the Pen tool from deleting the anchor you click on a selected path, or adding one where you click its segment.	Impede que a ferramenta Caneta exclua o ponto de ancoragem clicado em um caminho selecionado ou adicione um onde você clica no segmento dele.
+	Straight	Reto
 	Straight Line	Linha reta
 	Straight or Curved Segment	Segmento reto ou curvo
+	Straight segment	Segmento reto
 	Stray Points	Pontos soltos
 	Strength	Força
 	Stretch Between Guides	Esticar entre guias
@@ -5053,8 +5133,11 @@ effect	Soft	Suave
 	Stretch to fit	Esticar para ajustar
 	Stretch to Fit Stroke Length	Esticar para ajustar ao comprimento do traçado
 	String not closed	String não fechada
+@msg	String.prototype.toString was called on a value that is not a string	String.prototype.toString foi chamado em um valor que não é uma string
+@msg	String.prototype[Symbol.iterator] was called on null or undefined	String.prototype[Symbol.iterator] foi chamado em null ou undefined
 	Striped Ribbon	Fita listrada
 	Stroke (X), double-click for the Color Picker	Traçado (X), clique duas vezes para o seletor de cores
+@msg	stroke cannot be set on a symbol instance	stroke não pode ser definido em uma instância de símbolo
 	Stroke Direction	Direção do traçado
 	Stroke Gradient	Gradiente do traçado
 	Stroke Options	Opções de traçado
@@ -5063,37 +5146,78 @@ effect	Soft	Suave
 	Stroke Pressure	Pressão do traçado
 	Stroke Tint	Tom do traçado
 	Stroke Weight	Peso do traçado
+	Stroke Weight Down	Diminuir peso do traçado
+	Stroke Weight Up	Aumentar peso do traçado
+	Stroke weights, dashes and effect distances scale with the art, unless the scale chooses otherwise.	Espessuras de traçado, traços e distâncias de efeitos mudam de escala com a arte, a menos que a escala escolha outra coisa.
+	Stroke weights, dashes and gaps show in this unit, and numbers typed for them are read in it.	As espessuras de traçado, os traços e as lacunas aparecem nesta unidade, e os números digitados para eles são lidos nela.
 	Stroke When Editable	Traçado quando editável
 	Stroke Width	Largura do traçado
 	Stroke: click for swatches, Shift-click for the color mixer	Traçado: clique para ver as amostras, clique com Shift para o misturador de cores
+	Stroke: click to edit the gradient, Shift-click for the color mixer	Traçado: clique para editar o gradiente; clique com Shift para o misturador de cores
+@msg	strokeCap must be a StrokeCap value	strokeCap deve ser um valor StrokeCap
+@msg	strokeDashOffset must be from -1000000 to 1000000 points	strokeDashOffset deve ser de -1000000 a 1000000 pontos
+@msg	strokeDashOffset needs strokeDashes first	strokeDashOffset precisa primeiro de strokeDashes
+@msg	strokeJoin must be a StrokeJoin value	strokeJoin deve ser um valor StrokeJoin
+@msg	strokeMiterLimit must be from 1 to 500	strokeMiterLimit deve ser de 1 a 500
+@msg	strokeMode must be within|along|across, got {m}	strokeMode deve ser within|along|across, recebido {m}
+@msg	strokeOptions must be an object of stroke.set options	strokeOptions deve ser um objeto com opções de stroke.set
 	Strokes	Traçados
+	Strokes use one or more of these brushes. Take the brushes off those strokes and delete the brushes?	Traçados usam um ou mais destes pincéis. Remover os pincéis desses traçados e excluir os pincéis?
+	Strokes use this brush. Apply the new art to those strokes, or leave them as they are and add a copy of the brush with the new art?	Traçados usam este pincel. Aplicar a nova arte a esses traçados, ou deixá-los como estão e adicionar uma cópia do pincel com a nova arte?
+@msg	strokeWeight must be from 0 to 1000 points	strokeWeight deve ser de 0 a 1000 pontos
+@msg	strokeWidth must be a positive number of pixels	strokeWidth deve ser um número positivo de pixels
+@msg	strokeWidth must be from 0 to 1000 points	strokeWidth deve ser de 0 a 1000 pontos
+	Strong	Forte
 	Stubby Round	Redondo curto
+	Stun Pulse	Atordoamento
+@msg	style `{style}` of `{family}` is not available	o estilo `{style}` de `{family}` não está disponível
 	Style Attributes	Atributos de estilo
 	Style Attributes (Entity References)	Atributos de estilo (referências de entidade)
+@msg	style must be "pencil" or "brush"	style deve ser "pencil" ou "brush"
+@msg	style must be a string	style deve ser uma string
 	Style Name:	Nome do estilo:
 	Styling:	Estilização:
 	Stylistic	Estilístico
 	Stylistic Alternates	Variantes estilísticas
 	Stylistic Sets	Conjuntos estilísticos
+	Stylus Wheel	Roda da caneta
+@msg	subpath {si} is not an open subpath	o subcaminho {si} não é um subcaminho aberto
+@msg	subpaths required when joining the same path	subpaths é obrigatório ao unir o mesmo caminho
 	Subsample	Subamostra
 	Subscript (on the roadmap)	Subscrito (no roadmap)
+	Subscript Position:	Posição do subscrito:
+	Subscript Size:	Tamanho do subscrito:
 	Subscript:	Subscrito:
 	Subset fonts below:	Subconjunto de fontes abaixo de:
+	substituted: shown in {family} {style} ({detail})	substituída: exibida em {family} {style} ({detail})
 	Suffix	Sufixo
+	Suggested settings	Configurações sugeridas
+	Suggestions:	Sugestões:
 	Sumi-e…	Sumi-e…
+	Sun	Sol
+	Sunflower Sheet	Folha de girassol
 	Sunset	Pôr do sol
 swatch	Sunset	Pôr do sol
 	Sunset Band	Faixa de pôr do sol
 	Sunshine	Luz do sol
+@msg	super() needs new.target	super() precisa de new.target
+@msg	super() was already called	super() já foi chamado
 	Superscript (on the roadmap)	Sobrescrito (no roadmap)
+	Superscript Position:	Posição do sobrescrito:
+	Superscript Size:	Tamanho do sobrescrito:
 	Superscript:	Sobrescrito:
+	Surface	Superfície
 	SVG 1.1	SVG 1.1
 file-filter	SVG Compressed	SVG compactado
+	SVG Filter	Filtro SVG
 	SVG Filters	Filtros SVG
 	SVG Interactivity	Interatividade SVG
+@msg	SVG is not UTF-8, UTF-16 or ISO 8859-1	O SVG não está em UTF-8, UTF-16 nem ISO 8859-1
 	SVG Options	Opções SVG
+@msg	SVG options: {e}	Opções SVG: {e}
 @msg	SVG parse error: {0}	Erro de análise do SVG: {0}
 	SVG Profile:	Perfil SVG:
+	SVG Source	Código-fonte SVG
 	Swallowtail	Cauda de andorinha
 	Swap Fill and Stroke	Trocar preenchimento e traçado
 	Swap Fill and Stroke (Shift+X)	Trocar preenchimento e traçado (Shift+X)
@@ -5102,23 +5226,38 @@ file-filter	SVG Compressed	SVG compactado
 	Swap start and end arrowheads	Trocar pontas de seta inicial e final
 	Swap the selected object for the file, keeping its place and transform	Troca o objeto selecionado pelo arquivo, mantendo sua posição e transformação
 	Swash	Ornamento
+	Swatch	Amostra
 	Swatch Conflict	Conflito de amostra
 	Swatch Conflicts	Conflitos de amostra
 	Swatch exchange files keep solid colors only.	Arquivos de intercâmbio de amostras mantêm apenas cores sólidas.
+@msg	swatch exchange version {major}.{minor} isn't supported (only 1.x)	a versão {major}.{minor} de intercâmbio de amostras não tem suporte (somente 1.x)
 	Swatch Libraries	Bibliotecas de amostras
+	Swatch libraries	Bibliotecas de amostras
 file-filter	Swatch libraries	Bibliotecas de amostras
 	Swatch Libraries Menu	Menu de bibliotecas de amostras
 	Swatch Library	Biblioteca de amostras
 	Swatch Name:	Nome da amostra:
 	Swatch Options	Opções de amostra
 	Swatch Options…	Opções de amostra…
+	Swatch Strip	Faixa de amostras
 	Swatch Tiles	Blocos de amostra
+	Swatch:	Amostra:
+@msg	swatchConflict must be "merge" or "add", not {v}	swatchConflict deve ser "merge" ou "add", não {v}
+	Swedish	Sueco
+@msg	switch back to the document where this style was opened	volte ao documento em que este estilo foi aberto
+	Switch back to the document where you clicked to draw the shape	Volte ao documento em que você clicou para desenhar a forma
 	Switch Orientation	Trocar orientação
 	Switch Selection and Drawing Modes	Alternar modos de seleção e desenho
+	Switch Selection Tools	Alternar ferramentas de seleção
+	Switch Selection Tools Keeps the Drawing Tool During a Cmd/Ctrl Hold	Alternar ferramentas de seleção mantém a ferramenta de desenho enquanto Cmd/Ctrl está pressionado
+	Switch Selection Tools Keeps the Drawing Tool During a Command Hold	Alternar ferramentas de seleção mantém a ferramenta de desenho enquanto Command está pressionado
+	Switch Selection Tools Keeps the Drawing Tool During a Ctrl Hold	Alternar ferramentas de seleção mantém a ferramenta de desenho enquanto Ctrl está pressionado
 	Switch Units	Trocar unidades
 	Switch workspace	Trocar espaço de trabalho
 	Switch x/y	Alternar x/y
+	Sword	Espada
 	Symbol Instance	Instância de símbolo
+	Symbol Instance Appearance	Aparência da instância de símbolo
 	Symbol Libraries	Bibliotecas de símbolos
 	Symbol Libraries (on the roadmap)	Bibliotecas de símbolos (no roadmap)
 	Symbol Libraries Menu	Menu de bibliotecas de símbolos

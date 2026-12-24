@@ -804,6 +804,15 @@ Migrates 19 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/de
 
 Migrates 28 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2); 21 verbatim, 7 AI-assisted wording refinements. Exact English keys verified in official DesignCraft e02e95cba94c12a172b79f175b1a0e6d655848f3, crates/ui-egui/src/panels/swatches.rs and dialogs/color_forms.rs. Tint: wording corrected with ChatGPT assistance from the source 0–100 percent slider, rather than a hue label. Shared and pending shared rows excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
 
+## VectorCraft: Brazilian Portuguese rows, part 35 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `some text is hidden or locked, so its fo…` to `Symbol
+Instance Appearance`; the English was checked against `vectorcraft@a12ab85c`. 68 carry over the wording of the
+`pt-br` catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7`) by VectorCraft contributors. The other 71 were translated with Claude Code for Lucas
+Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
+review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## DesignCraft: Hebrew separations preview controls
 
 Migrates two unchanged Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2) and adds six AI-assisted Hebrew translations from the English source in official DesignCraft e02e95cba94c12a172b79f175b1a0e6d655848f3, crates/ui-egui/src/panels/separations.rs. Existing app, shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.

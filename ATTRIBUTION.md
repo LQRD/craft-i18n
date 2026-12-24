@@ -186,6 +186,15 @@ has reviewed these rows.** Terminology follows each locale's existing rows ("Dic
 "Dutch", "Download"); "Language pack" is translated as a pack of languages in each locale's own
 words, and the same wording is used in every row of the group.
 
+## EffectCraft: Brazilian Portuguese rows, part 1 of 5 (2026-12-24)
+
+118 rows of `locales/pt-br/effectcraft.tsv`, from `Clear Recently Used` to `Embed footage files`; the English
+was checked against `effectcraft@dfa38e92`. 26 carry over the wording of the app's Portuguese tables
+(`crates/ui-egui/src/i18n.rs` and `i18n/ui.rs`) by EffectCraft contributors at `effectcraft@dfa38e92`. The other
+92 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
+(clean-room), AI-assisted. No native-speaker review of these rows is recorded. 118 are listed in
+`drafts/pt-br/effectcraft.tsv`.
+
 ## File-size unit rows
 
 Martin Ball (@benandez) contributed the `unit` rows for the runtime crate's file sizes

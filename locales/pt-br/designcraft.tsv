@@ -17,4 +17,131 @@
 	Adjust locked content	Ajustar conteúdo bloqueado
 	Auto-adjust margins to page size changes	Ajustar margens automaticamente às alterações de tamanho da página
 	Max:	Máx.:
+	Paragraph Border	Borda do parágrafo
+	Paragraph Borders and Shading	Bordas e sombreamento do parágrafo
+	Paragraph Borders and Shading…	Bordas e sombreamento do parágrafo…
+	Paragraph Formatting	Formatação de parágrafo
+	Paragraph Layout:	Layout do parágrafo:
+	Paragraph Return	Fim de parágrafo
+	Paragraph Rules	Linhas de parágrafo
+	Paragraph Rules…	Linhas de parágrafo…
+	Paragraph Shading	Sombreamento do parágrafo
+	Paragraph Style Options	Opções de estilo de parágrafo
+	Paragraph Style Options…	Opções de estilo de parágrafo…
+	Paragraph Style:	Estilo de parágrafo:
+	Paragraph Styles panel	Painel de estilos de parágrafo
+	Paragraph Symbol	Símbolo de parágrafo
+	Paragraph alignment	Alinhamento de parágrafo
+	Parent Pages	Páginas principais
+	Pass csv, rows, or bytes from the control channel.	Passe csv, linhas ou bytes pelo canal de controle.
+	Place	Inserir
+	Plate	Chapa
+	Position panel above text frame	Posicionar o painel acima do quadro de texto
+	Previous Document	Documento anterior
+	Previous Page Number	Número da página anterior
+	Primary Text Frame	Quadro de texto principal
+	Print each layout separately	Imprimir cada layout separadamente
+	Printer's Marks	Marcas da impressora
+	Printing Instructions	Instruções de impressão
+	Process	Escala
+	Process Black	Preto de escala
+	Process Cyan	Ciano de escala
+	Process Magenta	Magenta de escala
+	Process Yellow	Amarelo de escala
+	Put each version in its own folder	Cada versão em sua própria pasta
+	Recently Used	Usados recentemente
+	Record	Registro
+	Records per page	Registros por página
+	Relink to Folder	Vincular novamente à pasta
+	Relink to Folder…	Vincular novamente à pasta…
+	Relink…	Vincular novamente…
+	Remove Conditions from Selection	Remover condições da seleção
+	Remove Document	Remover documento
+	Remove Hyphenation Exception	Remover exceção de hifenização
+	Remove Styles and Formatting from Text and Tables	Remover estilos e formatação de textos e tabelas
+	Repeat Tab	Repetir tabulação
+	Reset Indents	Redefinir recuos
+	Restart Numbering	Reiniciar numeração
+	Reverse the gradient	Inverter o gradiente
+	Right-aligned tab	Tabulação alinhada à direita
+	Row Height	Altura da linha
+	Row Separator	Separador de linha
+	Row spacing	Espaçamento entre linhas
+	Rows first	Linhas primeiro
+	Sample Document	Documento de exemplo
+	Save Swatches for Exchange…	Salvar amostras para intercâmbio…
+	Search: character or U+code	Pesquisar: caractere ou código U+
+	Section Marker	Marcador de seção
+	Select Cells	Selecionar células
+	Select Column	Selecionar coluna
+	Select Data Source…	Selecionar fonte de dados…
+	Select Row	Selecionar linha
+	Select Table	Selecionar tabela
+	Select text or a text frame.	Selecione texto ou um quadro de texto.
+	Select text to apply a condition	Selecione o texto para aplicar uma condição
+	Select; drag to move the selection to another layer	Selecionar; arraste para mover a seleção para outra camada
+	Separating…	Separando…
+	Separations	Separações
+	Separations Preview	Visualização de separações
+	Set Footnote Text	Definir texto da nota de rodapé
 	Set font size limits	Definir limites de tamanho da fonte
+	Show / hide text with this condition	Mostrar/ocultar texto com esta condição
+	Show All Layers	Mostrar todas as camadas
+	Show Baseline Grid	Mostrar grade de linha de base
+	Show Problems Only	Mostrar apenas problemas
+	Show/Hide Baseline Grid	Mostrar/ocultar grade de linha de base
+	Show/Hide Paragraph Break Marks	Mostrar/ocultar marcas de fim de parágrafo
+	Shows the plates the exported PDF prints.	Mostra as chapas que o PDF exportado imprime.
+	Simplified Chinese Punctuation	Pontuação do chinês simplificado
+paragraphLayout	Single Column	Coluna única
+	Single Word Justification:	Justificação de palavra única:
+	Single record	Registro único
+	Space After Span:	Espaço após a extensão:
+	Space After Split:	Espaço após a divisão:
+	Space Before Span:	Espaço antes da extensão:
+	Space Before Split:	Espaço antes da divisão:
+	Space Between Paragraphs Using Same Style	Espaço entre parágrafos com o mesmo estilo
+paragraphLayout	Span Columns	Abranger colunas
+	Split Cell Horizontally	Dividir célula horizontalmente
+	Split Cell Vertically	Dividir célula verticalmente
+paragraphLayout	Split Column	Dividir coluna
+	Split Note	Dividir nota
+	Spot	Especial
+	Spreads	Páginas duplas
+	Start Paragraph:	Iniciar parágrafo:
+	Stop Color:	Cor de parada:
+	Swatch Name:	Nome da amostra:
+	Swatch Options	Opções de amostra
+	Swatch Options…	Opções de amostra…
+	Tab aligned on a character	Tabulação alinhada a um caractere
+	Table Dimensions	Dimensões da tabela
+	Table Options	Opções de tabela
+	Table Panel	Painel Tabela
+	Table Style	Estilo de tabela
+	Table Style Options…	Opções de estilo de tabela…
+	Table of Contents	Sumário
+	Table of Contents Entries	Entradas do sumário
+	Table of Contents…	Sumário…
+	Tagged PDF	PDF marcado
+	Text Frame	Quadro de texto
+	Text Frame Options	Opções de quadro de texto
+	Text Frame Options…	Opções de quadro de texto…
+	The library is empty. Select objects and Add Selection.	A biblioteca está vazia. Selecione objetos e clique em Adicionar seleção.
+	This swatch can't be edited.	Esta amostra não pode ser editada.
+	Tint:	Matiz:
+	Top of Page	Topo da página
+	Tracking:	Espaçamento entre caracteres:
+	Traditional Chinese Punctuation	Pontuação do chinês tradicional
+	Transparency Flattener	Achatamento de transparência
+	Type & Tables	Texto e tabelas
+	Ungroup Color Group	Desagrupar grupo de cores
+	Unlink	Desvincular
+	Unlock All Layers	Desbloquear todas as camadas
+	Update Table of Contents	Atualizar sumário
+	Versions	Versões
+	[Basic Paragraph]	[Parágrafo básico]
+	[No Paragraph Style]	[Sem estilo de parágrafo]
+	not separated	não separada
+	unused	não utilizado
+	{count} glyphs — click to insert at the text cursor	{count} glifos — clique para inserir no cursor do texto
+	⚠ out of date	⚠ desatualizado

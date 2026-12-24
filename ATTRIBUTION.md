@@ -352,6 +352,13 @@ in 22 catalogs, preserving the existing translations and their credits above.
 Synced from `photocraft@7c64653` to `photocraft@2772ac1` with
 `tools/sync_app.py`; no translations were newly authored in this top-up.
 
+## encoderCraft: Brazilian Portuguese rows, part 5 of 5 (2026-12-24)
+
+125 rows of `locales/pt-br/encodercraft.tsv`, from `Set Out (O)` to `✂ Crop Tool`; the English was checked
+against `encoderCraft@51d14bfe`. They were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+125 are listed in `drafts/pt-br/encodercraft.tsv`.
+
 ## PhotoCraft: DDS import options
 
 @Blenux's eight DDS import rows from `photocraft@ff3028b288adddef600c653c5400e844ecc59a9e`

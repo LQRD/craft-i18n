@@ -1,0 +1,138 @@
+# Português (Brasil) (pt-br) interface catalog for encoderCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	Set Out (O)	Definir saída (O)
+	Set Panel Visibility	Definir visibilidade dos painéis
+	Shortcut recording cancelled.	Gravação de atalho cancelada.
+	Showing the first 20000 items of this folder	Mostrando os primeiros 20000 itens desta pasta
+	Shut down the computer when the queue finishes	Desligar o computador quando a fila terminar
+	Shut the computer down 60 seconds after the queue finishes; you can cancel the countdown	Desligar o computador 60 segundos após o fim da fila; você pode cancelar a contagem regressiva
+	Shutdown failed	Falha no desligamento
+	Social Media	Redes sociais
+	Soft Knee:	Joelho suave:
+	SOURCE	ORIGEM
+	Source Archiving / Post-Action:	Arquivamento da origem / ação posterior:
+	Source Clip	Clipe de origem
+	Source Cropping	Corte da origem
+	Source Name	Nome da origem
+	Source Preview (Loading / Standby)	Pré-visualização da origem (carregando / em espera)
+	Source Timecode (e.g. 01:00:00:00)	Timecode de origem (ex.: 01:00:00:00)
+	Split Compare	Comparação dividida
+	Split Screen Compare (Source vs Output)	Comparação em tela dividida (origem x saída)
+	Split:	Divisão:
+	Start Queue	Iniciar fila
+	Start Queue (Enter)	Iniciar fila (Enter)
+	Start queue automatically when idle for	Iniciar a fila automaticamente após inatividade de
+	Start the queue knowing these outputs will overwrite each other	Iniciar a fila sabendo que estas saídas vão sobrescrever umas às outras
+	Start Timecode:	Timecode inicial:
+	Stereo (2 Channels)	Estéreo (2 canais)
+	Stereo (2.0)	Estéreo (2.0)
+	Stereo Channel Pairs (_Stems_Ch1-2.wav)	Pares de canais estéreo (_Stems_Ch1-2.wav)
+	Stereo Mode:	Modo estéreo:
+	Stereo Pairs	Pares estéreo
+	Still Image & Sequences	Imagem estática e sequências
+	Still Image Settings	Configurações de imagem estática
+	Stitch into Queue	Unir na fila
+	Stitch Selected Clips into Sequence	Unir clipes selecionados em sequência
+	Stitched Sequence	Sequência unida
+	Stop batch queue (Esc)	Parar a fila em lote (Esc)
+	Stop Queue	Parar fila
+	Subfolder…	Subpasta…
+	Submitting Application:	Aplicativo remetente:
+	Suffix:	Sufixo:
+	System Compatibility Report	Relatório de compatibilidade do sistema
+	System Presets	Predefinições do sistema
+	T:	S:
+	Target Bitrate	Taxa de bits desejada
+	Target Bitrate [Mbps]:	Taxa de bits desejada [Mbps]:
+	Target Display Headroom:	Headroom de exibição desejado:
+	Target Peak Luminance:	Luminância de pico desejada:
+	Target Rate	Taxa desejada
+	Text Opacity:	Opacidade do texto:
+	That key cannot be used as a shortcut.	Essa tecla não pode ser usada como atalho.
+	The file dialog couldn't be shown: {error}	Não foi possível mostrar a caixa de diálogo de arquivos: {error}
+	The queue has finished. This computer shuts down in {seconds} s.	A fila terminou. Este computador será desligado em {seconds} s.
+	The transcode queue is empty.	A fila de transcodificação está vazia.
+	The update check failed.	A verificação de atualizações falhou.
+	The update could not be installed: {reason}	Não foi possível instalar a atualização: {reason}
+	The update failed unexpectedly.	A atualização falhou inesperadamente.
+	The update is installed. Close {app} to finish; it restarts by itself.	A atualização está instalada. Feche o {app} para concluir; ele reinicia sozinho.
+	The update stopped unexpectedly.	A atualização parou inesperadamente.
+	Theme: Dark	Tema: escuro
+	Theme: High Contrast	Tema: alto contraste
+	Theme: Light	Tema: claro
+	Theme: Match System	Tema: igual ao sistema
+	There is no log folder at {path} yet.	Ainda não há pasta de registros em {path}.
+	This action requires a media-item context menu.	Esta ação requer o menu de contexto de um item de mídia.
+	This action requires a queue-row context menu.	Esta ação requer o menu de contexto de uma linha da fila.
+	This build includes English only.	Esta compilação inclui somente o inglês.
+	This output requires irreversible video changes:	Esta saída requer alterações irreversíveis no vídeo:
+	This project has several sequences; pick one or all are exported.	Este projeto tem várias sequências; escolha uma, ou todas serão exportadas.
+	Thumbnail View	Exibição em miniatura
+	Time Offset:	Deslocamento de tempo:
+	Timecode Overlay (SMPTE Burn-In)	Sobreposição de timecode (gravação SMPTE)
+	Title (dc:title):	Título (dc:title):
+	to	até
+	Toggle background auto-encode	Ativar/desativar a codificação automática em segundo plano
+	Toggle category	Expandir/recolher categoria
+	Toggle Favorite	Alternar favorito
+	Toggle Focused Panel	Alternar painel em foco
+	Toggle output targets	Mostrar/ocultar destinos de saída
+	Toggle System Presets	Mostrar/ocultar predefinições do sistema
+	Toggle User Presets	Mostrar/ocultar predefinições do usuário
+	Track Layout:	Layout das faixas:
+	Track Number (xmpDM:trackNumber):	Número da faixa (xmpDM:trackNumber):
+	Trimmed Length	Duração aparada
+	True Peak Ceiling:	Teto de pico real:
+	Update and Restart	Atualizar e reiniciar
+	Update available	Atualização disponível
+	Update ready. Close {app} to install it.	Atualização pronta. Feche o {app} para instalá-la.
+	Updates have not been checked yet.	As atualizações ainda não foram verificadas.
+	Upper Field First	Campo superior primeiro
+	Use the system title bar (applies after restart)	Usar a barra de título do sistema (aplicado após reiniciar)
+	User Presets & Groups	Predefinições e grupos do usuário
+	User-Installable Codec Providers	Provedores de codecs instaláveis pelo usuário
+	VBR, 1 Pass	VBR, 1 passagem
+	VBR, 2 Pass	VBR, 2 passagens
+	Vector	Vetorial
+	Vector & Drafting	Vetores e desenho técnico
+	Video Codec	Codec de vídeo
+	Video:	Vídeo:
+	Videos	Vídeos
+	Warning: this output path is shared by another job and will be overwritten!	Aviso: este caminho de saída é compartilhado com outra tarefa e será sobrescrito!
+	Watch folder added. Files dropped here will be automatically encoded.	Pasta monitorada adicionada. Os arquivos soltos aqui serão codificados automaticamente.
+	Watch Folder Details:	Detalhes da pasta monitorada:
+	Watch folder removed.	Pasta monitorada removida.
+	Watch Folders	Pastas monitoradas
+	Watch folders automatically detect, settle, and encode files dropped into monitored directories.	As pastas monitoradas detectam, estabilizam e codificam automaticamente os arquivos colocados nos diretórios monitorados.
+	Watch scan complete: no new settled files.	Verificação concluída: nenhum arquivo estabilizado novo.
+	Watched Folder	Pasta monitorada
+	WAV/BWF Format Options:	Opções do formato WAV/BWF:
+	Web Video & Streaming	Vídeo para web e streaming
+	What's New	Novidades
+	workers	processos de trabalho
+	Workspace name	Nome do espaço de trabalho
+	Year (xmpDM:releaseDate):	Ano (xmpDM:releaseDate):
+	{app} updated to {version}.	{app} atualizado para a versão {version}.
+	{app} {running} follows the version chosen in the launcher, so it does not update itself.	O {app} {running} segue a versão escolhida no launcher, por isso não se atualiza sozinho.
+	{app} {running} is the newest version.	O {app} {running} é a versão mais recente.
+	{done} of {total} items processed	{done} de {total} itens processados
+	{items} ({selected} selected)	{items} ({selected} selecionados)
+	{label} set to {shortcut}.	{label} definido como {shortcut}.
+@plural	{n} frame|{n} frames	{n} quadro|{n} quadros
+@plural	{n} page|{n} pages	{n} página|{n} páginas
+	↳ Clip #{number}: {name}	↳ Clipe nº {number}: {name}
+	↳ Target #{number}	↳ Destino nº {number}
+	⚙ Columns ▾	⚙ Colunas ▾
+	⚠ Duplicate	⚠ Duplicado
+	✂ Crop Tool	✂ Ferramenta de corte

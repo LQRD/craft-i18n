@@ -1,0 +1,140 @@
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+	Remove Unused Texts
+	Remove {count} Assets
+@msg	remove: this is not a ScriptUI window or control
+@msg	removeAll deletes at most {_1} layers at once
+	Removed SVG event {event}
+	Rename Button
+	Rename Button…
+	Rename Library Item
+	Rename Profile
+	Render Settings
+	Render Threads
+	Rendered
+	Reopen Apply SVG Filter after reverting the drawing
+	Reopen Convert to Indexed Color after reverting the drawing
+	Reopen Create Object Mosaic after Undo, Redo or a canceled edit.
+	Reopen Document Setup after reverting the drawing.
+	Reopen File Info after reverting the drawing
+	Reopen Placement Options after Undo, Redo or a canceled edit.
+	Reopen Raster Settings after Undo, Redo or a canceled edit.
+	Reopen Rearrange Artboards after reverting the drawing
+	Reopen Symbolism Tools Options after reverting the drawing
+	Reopen the color adjustment after reverting the drawing
+@msg	Reordering a path inside a compound path is not available yet
+	Repeater
+	Repeats
+liquify-kind	repeats
+	Replace Image
+@msg	replace keeps the replaced object's place and transform: drop template, at and rect
+	Replace the saved presets that have these names?
+	Replace the selected 3D objects with the edges of their faces, as stroked paths.
+@msg	replace: select the one object to replace
+@msg	replace: the object to replace was changed or deleted
+	Reset all preferences to their defaults?
+	Reset All Preferences…
+	Reset All Warning Dialogs
+	Reset Profile
+	Reset progress
+	Reset Section
+	Reset Symbol Instance
+	Reset to default: {value}
+	Reset to Inverse
+	Reset to Linear
+	Reshape Type Path
+	Resize Using Percentages
+	Resizes objects from a reference point.
+	Resizing Affects Density
+	Resolution (ppi):
+	Resolution inside resource art or placed documents is not checked.
+@msg	resolution must be a number or screen|medium|high
+@msg	resolution must be between 1 and 2400 ppi
+	resolution unavailable
+	Resource Nodes
+	Restore Frame
+	Result:
+@plural	Result: {n}|Results: {n}
+	Retry All
+	Retry Plug-in
+	Return to the document where this dialog opened.
+	Return to the opening drawing, or reopen this dialog after File Revert.
+	Return to the original drawing to apply Blend Options.
+	Return to the original drawing to apply the effect
+	Return to the original drawing to apply the envelope
+	Return to the original drawing to apply the transform
+	Return to the original drawing to apply these effects
+	Return to the original drawing to apply Vector Halftone
+	Return to the original drawing to change its raster settings.
+	Return to the original drawing to change its symbol set density
+	Return to the original drawing to continue
+	Return to the original drawing to convert its images
+	Return to the original drawing to create the mosaic.
+	Return to the original drawing to create this swatch
+	Return to the original drawing to edit its brush
+	Return to the original drawing to edit its SVG filters
+	Return to the original drawing to edit this swatch
+	Return to the original drawing to expand the artwork
+	Return to the original drawing to export it
+	Return to the original drawing to flatten its transparency
+	Return to the original drawing to make the blend.
+	Return to the original drawing to make the brush
+	Return to the original drawing to place or edit the flare
+	Return to the original drawing to place the file
+	Return to the original drawing to print it
+	Return to the original drawing to replace its punctuation
+	Return to the original drawing to save its library
+@msg	Return to the original drawing to save the PDF or its summary
+	Retype
+@msg	Retype failed: internal error: its thread stopped (please report this bug)
+@msg	Retype finished, but the document or its selection changed meanwhile: run it again
+	Revoke
+	Revoke removes the access kept for every version of the script. A folder's access covers everything in it.
+	Revoke Script File Permissions
+	Revolve
+@msg	Revolve
+@msg	Revolve cap must be a boolean
+@msg	Revolve edge must be left or right
+@msg	Revolve maps graphics onto its side: map them onto the front
+@msg	Revolve on a group renders opaque members in Normal blending only; showing the shaded faces instead
+@msg	Revolve paint is too complex for this surface; reduce Segments or simplify the gradient
+@msg	Revolve profile contains invalid coordinates
+@msg	Revolve profile is too complex
+@msg	Revolve projection is not finite
+@msg	Revolve requires a group holding a shape with a fill or stroke
+@msg	Revolve requires a group holding a shape with at least two anchors
+@msg	Revolve requires a shape with at least two anchors
+@msg	Revolve requires finite profile coordinates within 100 million points
+@msg	Revolve surface is too complex; reduce Segments or simplify the profile
+@msg	Revolve surface is too complex; simplify the profile
+@msg	Revolve visibility cannot split the projected boundary
+@msg	Revolve visibility creates too many fragments
+@msg	Revolve visibility creates too many vector anchors
+@msg	Revolve visibility exceeds its geometry work limit
+@msg	Revolve visibility exceeds its spatial index limit
+@msg	Revolve visibility has too many boundary crossings
+@msg	Revolve visibility has too many input anchors
+@msg	Revolve visibility requires convex cap sectors
+@msg	Revolve visibility requires finite projected faces
+	RGB Images
+	RGB Policy:
+	Ring
+	Roll
+	Rose Layers
+	Rosy
+@msg	Rotate
+	Rotate 180°
+@msg	rotation must be a number of degrees
+@msg	rotation must be finite
+@msg	rotation must be from -360 to 360 degrees
+	Rotation relative to
+	Rough Edges
+	Roughness
+	Round Flow
+	Rounding
+@msg	rows and cols must be 1..50
+@msg	rows and columns must be 1..500
+@msg	rows of objects whose appearances differ can't be reordered together
+@msg	ruler guides can't be isolated
+@msg	rulerPAR must be from 0.1 to 10
+	Run
+	Run on its own when the selection, a document or a layer changes

@@ -133,11 +133,13 @@ existing Swedish rows. No native-speaker review is recorded.
 
 ## Craft Anything: Brazilian Portuguese rows, part 3 of 3 (2026-12-24)
 
-116 rows of `locales/pt-br/craft-anything.tsv`, from `Runs on a server you control; no account…` to `{}
-report.md`; the English was checked against `craft-anything@a19c1194`. 62 carry over the wording of
-`crates/ui-egui/src/i18n/pt-br/core.tsv` by Craft Anything contributors at `craft-anything@a19c1194`. The other
-54 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
-(clean-room), AI-assisted. No native-speaker review of these rows is recorded. 116 are listed in
+116 rows of `locales/pt-br/craft-anything.tsv`, from `Runs on a server you control; no account is billed.` to
+`{} report.md`. The English was checked against `craft-anything@a19c1194`. 55 keep the wording of
+`crates/ui-egui/src/i18n/pt-br/core.tsv` at `craft-anything@a19c1194fe687abac672786721a37cda01d45ca4`, under MIT
+OR Apache-2.0, by Craft Anything contributors. AI assistance for these rows is not stated there, and their
+credits stay in that file's history. 7 more started from that wording and were reworded in review, AI-assisted.
+The other 54 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the
+English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 116 are listed in
 `drafts/pt-br/craft-anything.tsv`.
 
 ## WordCraft: Arabic rows for newer interface strings

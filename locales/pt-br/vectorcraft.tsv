@@ -357,7 +357,7 @@ file-filter	Action sets	Conjuntos de ações
 	Add art with Add as Single Graphic, or drop art here.	Adicione arte com Adicionar como gráfico único ou solte arte aqui.
 	Add Artboard Guides	Adicionar guias de prancheta
 	Add Artboard Guides…	Adicionar guias de prancheta…
-	Add Artboards When Full	Adicionar pranchetas quando estiver cheio
+	Add Artboards When Full	Adicionar pranchetas quando estiverem cheias
 	Add as Effect	Adicionar como efeito
 	Add as Single Graphic	Adicionar como gráfico único
 	Add Bounding Circle	Adicionar círculo delimitador
@@ -427,7 +427,7 @@ file-filter	Action sets	Conjuntos de ações
 	Address:	Endereço:
 	Adds curved details along the outlines of paths.	Adiciona detalhes curvos ao longo dos contornos dos caminhos.
 	Adds spiky details along the outlines of paths.	Adiciona detalhes pontiagudos ao longo dos contornos dos caminhos.
-	Adds text at a point, or in a frame you drag.	Adiciona texto em um ponto ou em um quadro que você arrasta.
+	Adds text at a point, or in a frame you drag.	Adiciona texto em um ponto ou em um quadro criado ao arrastar.
 	Adds wrinkles along the outlines of paths.	Adiciona rugas ao longo dos contornos dos caminhos.
 	Adjust Adjoining Width Points	Ajustar pontos de largura adjacentes
 	Adjust Color Balance…	Ajustar equilíbrio de cores…
@@ -456,7 +456,7 @@ file-filter	Action sets	Conjuntos de ações
 @msg	aiVersion 7 writes legacy .ai files; a .ait template is always PDF-compatible	aiVersion 7 grava arquivos .ai legados; um modelo .ait é sempre compatível com PDF
 	Align and Distribute	Alinhar e distribuir
 	Align and Distribute measure area type by the ink of its glyphs instead of its frame.	Alinhar e Distribuir medem o texto de área pela tinta dos seus glifos em vez do seu quadro.
-	Align and Distribute measure point type by the ink of its glyphs instead of its em box.	Alinhar e Distribuir medem o texto de ponto pela tinta dos seus glifos em vez da sua caixa em.
+	Align and Distribute measure point type by the ink of its glyphs instead of its em box.	Alinhar e Distribuir medem o texto de ponto pela tinta dos seus glifos em vez da sua caixa eme.
 	Align Bottom	Alinhar em baixo
 	Align by Optical Center	Alinhar pelo centro óptico
 	Align Center	Alinhar ao meio

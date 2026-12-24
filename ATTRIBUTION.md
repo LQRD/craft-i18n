@@ -875,6 +875,13 @@ Two AI-assisted refinements of existing Hebrew drafts, retaining the original co
 ## DesignCraft: distinguish page transitions from page breaks
 
 Two AI-assisted refinements of migrated Hebrew values, retaining their original contributor credit. Official DesignCraft 7c24d9ee3d40d0087d606b9fe04f8401c0561eda, crates/engine/src/cmd/transitions.rs (page.transition and page.transitions) and crates/doc/src/page.rs (PageTransition and TransitionKind), define timed visual effects for interactive PDF, not page breaks. The two existing keys are now marked as drafts pending independent Hebrew review; no new catalog keys or other changes. No third-party product localization consulted or copied. Installed RTL review remains pending.
+## WordCraft: Brazilian Portuguese rows, part 1 of 2 (2026-12-24)
+
+80 rows of `locales/pt-br/wordcraft.tsv`, from `1.5 lines` to `Navigation views`; the English was checked
+against `wordcraft@cc361f18`. They were translated with Claude Code for Lucas Batista (@batistalucasv) from the
+plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 80
+are listed in `drafts/pt-br/wordcraft.tsv`.
+
 ## DesignCraft: built-in mojikumi set names (designcraft#3618)
 
 Adds four rows to `locales/ja/designcraft.tsv`: the names of DesignCraft's built-in mojikumi sets

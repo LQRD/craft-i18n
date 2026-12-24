@@ -3288,7 +3288,7 @@ swatch	Magenta	Magenta
 @msg	nothing to bind	nada para vincular
 @msg	nothing to change	nada para alterar
 @msg	nothing to change: give dx, dy, hScale, vScale or rotation	nada para alterar: informe dx, dy, hScale, vScale ou rotation
-@msg	nothing to crop	nada para cortar
+@msg	nothing to crop	nada para recortar
 @msg	nothing to distort	nada para distorcer
 @msg	nothing to draw: {why}	nada para desenhar: {why}
 @msg	nothing to enclose	nada para envolver
@@ -3370,8 +3370,8 @@ swatch	Magenta	Magenta
 @msg	object {_1} is not an image	o objeto {_1} não é uma imagem
 @msg	object {_1} is not an image or a linked file	o objeto {_1} não é uma imagem nem um arquivo vinculado
 @msg	object {_1} is not an image or a placed document	o objeto {_1} não é uma imagem nem um documento colocado
-@msg	object {_1} is not an Intertwine group	o objeto {_1} não é um grupo de Entrelaçar
-@msg	object {_1} is not in this Intertwine group	o objeto {_1} não está neste grupo de Entrelaçar
+@msg	object {_1} is not an Intertwine group	o objeto {_1} não é um grupo entrelaçado
+@msg	object {_1} is not in this Intertwine group	o objeto {_1} não está neste grupo entrelaçado
 @msg	object {_1} is the source image of an Image Trace object: trace that object	o objeto {_1} é a imagem de origem de um objeto de traçado de imagem: faça o traçado desse objeto
 @msg	object {_1} needs a 3D effect	o objeto {_1} precisa de um efeito 3D
 @msg	object {_1} needs a 3D effect at index {index}	o objeto {_1} precisa de um efeito 3D no índice {index}
@@ -3515,8 +3515,8 @@ digits	Odia	Oriá
 @msg	Only the person at the keyboard can approve installing a plug-in	Somente a pessoa ao teclado pode aprovar a instalação de um plug-in
 @msg	Only the person at the keyboard can print a script's print jobs	Somente a pessoa ao teclado pode imprimir os trabalhos de impressão de um script
 @msg	Only the person at the keyboard can turn off the external script warning	Somente a pessoa ao teclado pode desativar o aviso de script externo
-@msg	only this Affinity file's embedded preview could be read: use File › Open to see it with its warning, or export SVG or PDF from Affinity first	só foi possível ler a prévia incorporada deste arquivo do Affinity: use Arquivo › Abrir para vê-la com o aviso, ou exporte SVG ou PDF pelo Affinity primeiro
-@msg	only this Affinity file's embedded preview could be read; use File › Open to see it with its warning	só foi possível ler a prévia incorporada deste arquivo do Affinity; use Arquivo › Abrir para vê-la com o aviso
+@msg	only this Affinity file's embedded preview could be read: use File › Open to see it with its warning, or export SVG or PDF from Affinity first	só foi possível ler a visualização incorporada deste arquivo do Affinity: use Arquivo › Abrir para vê-la com o aviso, ou exporte SVG ou PDF pelo Affinity primeiro
+@msg	only this Affinity file's embedded preview could be read; use File › Open to see it with its warning	só foi possível ler a visualização incorporada deste arquivo do Affinity; use Arquivo › Abrir para vê-la com o aviso
 	Only Web Colors	Apenas cores da Web
 	Only {%n} Placeholder	Somente o marcador {%n}
 @msg	onto must name a floating panel	onto deve nomear um painel flutuante

@@ -740,6 +740,15 @@ product's localisation consulted. **No native speaker has reviewed these rows.**
 
 5 original Hebrew strings contributed by @nocturney, AI-assisted (ChatGPT).
 Clean-room based on English source text; source keys, placeholders and duplicates checked. No independently verified native-speaker or live RTL GUI review is claimed.
+## VectorCraft: Brazilian Portuguese rows, part 25 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `No cut lines are in the document.` to `no selected object
+fits on the sheet`; the English was checked against `vectorcraft@a12ab85c`. 94 carry over the wording of the
+`pt-br` catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7`) by VectorCraft contributors. The other 45 were translated with Claude Code for Lucas
+Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
+review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## WordCraft Hebrew paragraph spacing preset: Open (2026-11-22)
 
 One original Hebrew `spacing / Open` catalog row distinguishes the Paragraph Spacing

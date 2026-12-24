@@ -2926,7 +2926,7 @@ swatch	Magenta	Magenta
 @msg	mode must be "cmyk" or "rgb"	mode deve ser "cmyk" ou "rgb"
 @msg	mode must be area|onPath, got {o}	mode deve ser area|onPath, recebido {o}
 @msg	mode must be replace or append	mode deve ser replace ou append
-@msg	mode must be replace, keep or append	o modo deve ser replace, keep ou append
+@msg	mode must be replace, keep or append	mode deve ser replace, keep ou append
 	Modified since it was read: {path}	Modificado desde a leitura: {path}
 	Modified:	Modificado:
 @msg	module file limit ({MAX_FILES}) reached	limite de arquivos de módulo ({MAX_FILES}) atingido
@@ -3235,7 +3235,7 @@ swatch	Magenta	Magenta
 @msg	no category `{name}`	nenhuma categoria `{name}`
 @msg	no changes since the last save	nenhuma alteração desde o último salvamento
 @msg	no character at byte {start}	nenhum caractere no byte {start}
-@msg	no character style `{name}`	Estilo de caractere `{name}` não encontrado
+@msg	no character style `{name}`	nenhum estilo de caractere `{name}`
 @msg	no circle passes through these points: two are the same or all three lie on one line	nenhum círculo passa por esses pontos: dois são iguais ou os três estão na mesma reta
 @msg	no circle touches these shapes	nenhum círculo toca estas formas
 @msg	no clock to keep a heartbeat by	sem relógio para manter o sinal de atividade

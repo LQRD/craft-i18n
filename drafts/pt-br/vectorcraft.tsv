@@ -1,0 +1,140 @@
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+	Flips objects across an axis through a reference point.
+	Float
+	Float Tab Group
+	Flood Fill Artboards
+	Flood Fill Artboards…
+	Flower
+	Fold
+	Fold line roles
+	Folder agents can open from
+	Folder agents can save to
+	Folder Name
+	Folders
+@msg	folders `{f}`: none, rows, format, item or itemFormat
+@msg	folders deeper than {MAX_BATCH_DEPTH} levels
+@msg	folders deeper than {MAX_DEPTH} levels
+	Follow Preferences
+	Font Details
+@msg	font family `{family}` is not available
+@msg	font family `{f}` is not available
+@msg	font family `{tf}` is not available
+	Font lists and the Type › Font menu show a sample of each font beside its name.
+	Font menus list each font by its English name; off, a font that also has a name in its own language shows that name.
+	Font Names Containing:
+	Font samples are drawn in dark type on white, whatever the interface's brightness; it applies only while in-menu font previews are on.
+	Font Size and Baseline Shift in the Character controls use this unit when the workspace follows Preferences. Bare numbers use the displayed unit unless Numbers Without Units Are Points is on for picas.
+	Font Style
+	Fonts added in the last 30 days
+	Fonts in this folder show in the font menus and can be used without being installed.
+@msg	fonts must be a list of composite fonts
+@msg	fonts must be a list of family names
+@msg	fonts not copied: {fonts}
+	Fonts used in this document
+	For Fractions
+	For you
+	Force Snap to Grid
+	Force:
+@msg	format `{f}`: pdf or postscript
+@msg	format `{f}`: text or json
+	Format Color
+@msg	format is `{format}`
+@msg	format must be dxf, dwg or hpgl
+@msg	formats must be an array of rows, not {v}
+@msg	frame {_1} already has a next frame: break that link first
+@msg	frame {_1} already has a previous frame: break that link first
+	Freeform gradient
+@msg	freeform line {i}: {e}
+@msg	freeform point {i}: {e}
+	Freeze Edge
+@msg	frequency must be between 1 and 300 lines per inch
+@msg	from and to must be finite
+	From Center
+@msg	from must be [x0, y0, x1, y1]
+	From now on, documents you open or create open as tabs; off, each opens in a floating window. Documents already open stay where they are.
+	From Selection
+	From the next start on a Wayland desktop, X11 (XWayland) opens the window through XWayland; the other choices do so only when a pen is attached.
+	From the next start, the desktop version shows the canvas through this kind of graphics processor; the artwork is drawn on the CPU either way. Automatic prefers the integrated one on Windows and macOS. The web version does not use it.
+	From the next start, the system draws the window's title bar where VectorCraft would otherwise draw its own; on Linux and the BSDs, the VECTORCRAFT_TITLEBAR variable takes precedence.
+	From the next start, the window shows frames without waiting for the display to refresh, at most 240 a second; off, the display paces them. A present mode set at launch overrides it.
+	From the next start, VectorCraft draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.
+	From:
+	Fully Enclosed
+	Fully Inside
+	Fully Outside
+@msg	function declaration index out of range
+@msg	Function.prototype.toString was called on a value that is not a function
+	Game HUD
+	Game Trails
+	Gap
+	Gap 1
+	Gap Length
+@msg	gap must be 0 to {_1} pt, not {gap}
+	Gap Preview Color
+	Gap:
+@msg	gaps and margin must be finite
+	Gear
+	Gem
+	Generate Art
+	Generate Concept to Vector Styles
+	Generated Art Info
+@msg	generators need the ECMAScript 2015 built-ins, and this realm was made without them
+	Geometric Patterns
+	German: Swiss
+	Get started
+@msg	getIsFileOpen cannot check that path
+@msg	getIsFileOpen needs a path, as a string
+@msg	getPresetSettings needs a startup preset's name
+	Getting the list of languages…
+	Ghosted
+@msg	GIF encoding failed: the palette image is malformed
+@msg	GIF encoding failed: {e}
+@msg	give `all` or `artboards`, not both
+@msg	give `all`, or `script` and `path` or one of them
+@msg	give `anchor` or `guide`, not both
+@msg	give `anchor`, the index of the anchor to slide
+@msg	give `angle` or `reset: true`, not both
+@msg	give `artboard` or `allArtboards`, not both
+@msg	give `artboards` or `all`, not both
+@msg	give `at` only with `toward`
+@msg	give `at` or `clear`, not both
+@msg	give `before` or `after`, not both
+@msg	give `colors`, or `color` and `rule`
+@msg	give `count` or `spacing`, not both
+@msg	give `desiredK`, the desired file size in K (1024 bytes): a number above 0 and at most 1048576
+@msg	give `event`, such as onclick
+@msg	give `families` or `filter`, not both
+@msg	give `file`, the JavaScript file's path or URL
+@msg	give `fill` and/or `stroke`
+@msg	give `fill`, `stroke` or both
+@msg	give `folder`
+@msg	give `fonts`, or open a document
+@msg	give `from` or `indices`, not both
+@msg	give `id` (no text is being edited)
+@msg	give `id` and `anchors`, or `items`, not both
+@msg	give `id` or `file` (see plugin.safeMode)
+@msg	give `id` or `guide`, not both
+@msg	give `inkLimit`, `removeWhiteOverprint` or `overprintBlack`
+@msg	give `length` or `to`
+@msg	give `matches`: [{kind, name, target}]
+@msg	give `name` (or edit a pattern)
+@msg	give `name` or `names`
+@msg	give `name` or `path`, not both
+@msg	give `name`, an SVG filter's name
+@msg	give `path` (a .wasm file) or `dataBase64` (the module)
+@msg	give `path` or `data`
+@msg	give `path` or `name`, not both
+@msg	give `path`, `data` or `dataBase64`
+@msg	give `path`, `data`, `dataBase64` or `csv`
+@msg	give `path`, `xml` or `dataBase64`
+@msg	give `path`, an SVG file, `svg`, SVG text, or `dataBase64`, file bytes
+@msg	give `points` or `rect`, not both
+@msg	give `scope` or `ids`, not both
+@msg	give `script`, the JavaScript the event runs ("" removes the event)
+@msg	give `size`, `rotate` or `stacking`
+@msg	give `surface`, `clearAll`, `shade` or `invisible`
+@msg	give `text` (the reading) or `remove`
+@msg	give `width` or `height`
+@msg	give `x` and `y` (and a `tolerance` of 0 or more)
+@msg	give `xml`, one SVG <filter> element
+@msg	give `{a}` and `{b}`

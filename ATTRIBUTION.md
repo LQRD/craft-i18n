@@ -648,6 +648,15 @@ Seventeen more rows were added from the plain meaning of their English source te
 assistance from Copilot App. They are also clean-room drafts, have not been reviewed by a native
 speaker, and are listed in `drafts/hi/common.tsv`.
 
+## VectorCraft: Brazilian Portuguese rows, part 18 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `Flips objects across an axis through a r…` to `give '{a}' and
+'{b}'`; the English was checked against `vectorcraft@a12ab85c`. 90 carry over the wording of the `pt-br` catalog
+in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by
+VectorCraft contributors. The other 49 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## VectorCraft: Bengali core workflow (2026-12-11)
 
 68 new rows covering Type, Character, Paragraph, artboards, and export in

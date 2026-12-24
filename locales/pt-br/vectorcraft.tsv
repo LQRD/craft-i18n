@@ -2008,56 +2008,116 @@ file-filter	Flattener presets	Predefinidos de achatamento
 	Flip Row Order	Inverter ordem das linhas
 	Flip Vertical	Espelhar verticalmente
 	Flip:	Inverter:
+	Flips objects across an axis through a reference point.	Reflete objetos em um eixo que passa por um ponto de referência.
+	Float	Flutuar
 	Float All in Windows	Flutuar tudo em janelas
 	Float in Window	Flutuar na janela
 	Float Panel	Flutuar painel
+	Float Tab Group	Flutuar grupo de guias
 	Float Tool Group	Flutuar grupo de ferramentas
 	Float Toolbar	Flutuar barra de ferramentas
+	Flood Fill Artboards	Preencher pranchetas por inundação
+	Flood Fill Artboards…	Preencher pranchetas por inundação…
+	Flower	Flor
 	Focal Fill	Preenchimento focal
 	Focal Stroke	Traçado focal
+	Fold	Dobra
 	Fold Angle	Ângulo de dobra
+	Fold line roles	Funções das linhas de dobra
 	Fold Lines	Linhas de dobra
 	Fold Preview	Visualização da dobra
+	Folder agents can open from	Pasta da qual os agentes podem abrir
+	Folder agents can save to	Pasta na qual os agentes podem salvar
+	Folder Name	Nome da pasta
 	Folder Name:	Nome da pasta:
+	Folders	Pastas
+@msg	folders `{f}`: none, rows, format, item or itemFormat	folders `{f}`: none, rows, format, item ou itemFormat
+@msg	folders deeper than {MAX_BATCH_DEPTH} levels	pastas com mais de {MAX_BATCH_DEPTH} níveis de profundidade
+@msg	folders deeper than {MAX_DEPTH} levels	pastas com mais de {MAX_DEPTH} níveis de profundidade
 	Folders:	Pastas:
+	Follow Preferences	Seguir Preferências
+	Font Details	Detalhes das fontes
 	Font Family	Família de fonte
 	Font Family & Style	Família e estilo da fonte
+@msg	font family `{family}` is not available	a família de fontes `{family}` não está disponível
+@msg	font family `{f}` is not available	a família de fontes `{f}` não está disponível
+@msg	font family `{tf}` is not available	a família de fontes `{tf}` não está disponível
 	Font Family, Style & Size	Família, estilo e tamanho da fonte
 	Font Family:	Família de fonte:
 	Font List	Lista de fontes
+	Font lists and the Type › Font menu show a sample of each font beside its name.	As listas de fontes e o menu Fonte mostram uma amostra de cada fonte ao lado do nome.
+	Font menus list each font by its English name; off, a font that also has a name in its own language shows that name.	Os menus de fontes listam cada fonte pelo nome em inglês; desativado, uma fonte que também tem um nome no próprio idioma mostra esse nome.
+	Font Names Containing:	Nomes de fonte que contêm:
 	Font Preview Size	Tamanho da visualização da fonte
+	Font samples are drawn in dark type on white, whatever the interface's brightness; it applies only while in-menu font previews are on.	As amostras de fontes são desenhadas em texto escuro sobre branco, seja qual for o brilho da interface; vale só enquanto as visualizações de fontes nos menus estão ativadas.
+	Font Size and Baseline Shift in the Character controls use this unit when the workspace follows Preferences. Bare numbers use the displayed unit unless Numbers Without Units Are Points is on for picas.	Tamanho da fonte e Deslocamento da linha de base nos controles de Caractere usam esta unidade quando o espaço de trabalho segue Preferências. Números sem unidade usam a unidade exibida, a menos que Números sem unidades são pontos esteja ativado para paicas.
+	Font Style	Estilo da fonte
 	Font Style:	Estilo de fonte:
 	Font Technology	Tecnologia da fonte
+	Fonts added in the last 30 days	Fontes adicionadas nos últimos 30 dias
 	Fonts in Document	Fontes no documento
 	Fonts in Document: {count}	Fontes no documento: {count}
+	Fonts in this folder show in the font menus and can be used without being installed.	As fontes desta pasta aparecem nos menus de fontes e podem ser usadas sem ser instaladas.
+@msg	fonts must be a list of composite fonts	fonts deve ser uma lista de fontes compostas
+@msg	fonts must be a list of family names	fonts deve ser uma lista de nomes de família
 	fonts not copied: {fonts}	fontes não copiadas: {fonts}
+@msg	fonts not copied: {fonts}	fontes não copiadas: {fonts}
+	Fonts used in this document	Fontes usadas neste documento
 	Fonts whose licence doesn't allow embedding are not copied.	Fontes cuja licença não permite incorporação não são copiadas.
+	For Fractions	Para frações
 	For Fractions:	Para frações:
+	For you	Para você
 	Force	Forçar
+	Force Snap to Grid	Forçar ajuste à grade
+	Force:	Força:
 	Forced Line Break	Quebra de linha forçada
 	Foreground Level	Nível de primeiro plano
 	Forest and Rose	Floresta e rosa
 	Forget Import Matches	Esquecer correspondências de importação
 	Fork	Garfo
+@msg	format `{f}`: pdf or postscript	formato `{f}`: pdf ou postscript
+@msg	format `{f}`: text or json	formato `{f}`: text ou json
+	Format Color	Formatar cor
+@msg	format is `{format}`	o formato é `{format}`
+@msg	format must be dxf, dwg or hpgl	format deve ser dxf, dwg ou hpgl
 	Format Options	Opções de formato
 	Format Presets	Predefinições de formato
 	Format Settings	Configurações de formato
 	Format Settings…	Configurações de formato…
+@msg	formats must be an array of rows, not {v}	formats deve ser uma matriz de linhas, não {v}
 	Formats:	Formatos:
 	Fractional Widths	Larguras fracionárias
+@msg	frame {_1} already has a next frame: break that link first	o quadro {_1} já tem um próximo quadro: quebre esse vínculo primeiro
+@msg	frame {_1} already has a previous frame: break that link first	o quadro {_1} já tem um quadro anterior: quebre esse vínculo primeiro
 	Free Distort	Distorção livre
 	Free Distort…	Distorção livre…
 	Free Transform	Transformação livre
 	Free Transform Tool	Ferramenta Transformação livre
 	Freeform	Forma livre
 	Freeform Gradient	Gradiente livre
+	Freeform gradient	Gradiente de forma livre
 @msg	freeform line {i} must be an array of point indices	a linha {i} de forma livre deve ser uma matriz de índices de pontos
+@msg	freeform line {i}: {e}	linha {i} de forma livre: {e}
 @msg	freeform point {i} needs `at` [x, y] and a valid `color`	o ponto {i} de forma livre precisa de `at` [x, y] e de uma `color` válida
+@msg	freeform point {i}: {e}	ponto {i} de forma livre: {e}
+	Freeze Edge	Congelamento
 	Frequencies and angles are the output device's to apply.	Frequências e ângulos são do dispositivo de saída para aplicar.
+@msg	frequency must be between 1 and 300 lines per inch	frequency deve estar entre 1 e 300 linhas por polegada
 	Fresco	Afresco
 	Fresco…	Afresco…
+@msg	from and to must be finite	from e to devem ser finitos
+	From Center	A partir do centro
+@msg	from must be [x0, y0, x1, y1]	from deve ser [x0, y0, x1, y1]
+	From now on, documents you open or create open as tabs; off, each opens in a floating window. Documents already open stay where they are.	De agora em diante, os documentos que você abre ou cria abrem como guias; desativado, cada um abre em uma janela flutuante. Documentos já abertos ficam onde estão.
+	From Selection	Da seleção
 	from the format's public description	da descrição pública do formato
+	From the next start on a Wayland desktop, X11 (XWayland) opens the window through XWayland; the other choices do so only when a pen is attached.	A partir da próxima inicialização em uma área de trabalho Wayland, X11 (XWayland) abre a janela pelo XWayland; as outras opções fazem isso só quando há uma caneta conectada.
+	From the next start, the desktop version shows the canvas through this kind of graphics processor; the artwork is drawn on the CPU either way. Automatic prefers the integrated one on Windows and macOS. The web version does not use it.	A partir da próxima inicialização, a versão para desktop mostra a área de desenho por meio deste tipo de processador gráfico; a arte é sempre desenhada na CPU. Automático prefere o integrado no Windows e no macOS. A versão web não o usa.
+	From the next start, the system draws the window's title bar where VectorCraft would otherwise draw its own; on Linux and the BSDs, the VECTORCRAFT_TITLEBAR variable takes precedence.	A partir da próxima inicialização, o sistema desenha a barra de título da janela onde, de outra forma, o VectorCraft desenharia a sua própria; no Linux e nos BSDs, a variável VECTORCRAFT_TITLEBAR tem prioridade.
+	From the next start, the window shows frames without waiting for the display to refresh, at most 240 a second; off, the display paces them. A present mode set at launch overrides it.	A partir da próxima inicialização, a janela mostra os quadros sem esperar a tela atualizar, no máximo 240 por segundo; desativado, a tela dita o ritmo. Um modo de apresentação definido na inicialização tem prioridade.
+	From the next start, VectorCraft draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.	A partir da próxima inicialização, o VectorCraft desenha a barra de título da janela mesmo onde a área de trabalho a desenharia, a menos que Barra de título do sistema esteja ativada ou a variável VECTORCRAFT_TITLEBAR a escolha.
 	from your earlier imports	das suas importações anteriores
+	From:	De:
 	Front	Frente
 	Frost Spectrum	Espectro gelado
 	Full Document	Documento inteiro
@@ -2066,25 +2126,104 @@ file-filter	Flattener presets	Predefinidos de achatamento
 	Full Screen Mode with Menu Bar	Modo tela cheia com barra de menus
 	Full Tone	Tom completo
 	Full Width	Largura total
+	Fully Enclosed	Totalmente contidos
+	Fully Inside	Totalmente dentro
+	Fully Outside	Totalmente fora
+@msg	function declaration index out of range	índice de declaração de função fora do intervalo
 	Function Key:	Tecla de função:
+@msg	Function.prototype.toString was called on a value that is not a function	Function.prototype.toString foi chamado em um valor que não é uma função
 	Fuzziness:	Difusão:
+	Game HUD	HUD de jogo
+	Game Trails	Rastros de jogo
 	Gamut Check	Verificação de gamut
 	Gamut Warning	Aviso de gamut
 	gap	lacuna
+	Gap	Distância
+	Gap 1	Lacuna 1
 	Gap Detection	Detecção de lacunas
+	Gap Length	Comprimento da lacuna
 	Gap Length:	Comprimento da lacuna:
+@msg	gap must be 0 to {_1} pt, not {gap}	a lacuna deve ser de 0 a {_1} pt, não {gap}
 	Gap Options	Opções de lacuna
 	Gap Options…	Opções de lacuna…
+	Gap Preview Color	Cor de visualização das lacunas
 	Gap Preview Color:	Cor de visualização das lacunas:
+	Gap:	Distância:
+@msg	gaps and margin must be finite	as lacunas e a margem devem ser finitas
 	Gaussian Blur…	Desfoque gaussiano…
+	Gear	Engrenagem
+	Gem	Gema
 	General › Placement › X	Geral › Posicionamento › X
 	General › Thumbnails	Geral › Miniaturas
+	Generate Art	Gerar arte
+	Generate Concept to Vector Styles	Gerar estilos de Conceito para vetor
 	Generate CSS	Gerar CSS
 	Generate CSS: the whole document's CSS while nothing is selected	Gerar CSS: o CSS do documento inteiro quando nada está selecionado
+	Generated Art Info	Informações da arte gerada
+@msg	generators need the ECMAScript 2015 built-ins, and this realm was made without them	os geradores precisam dos recursos internos do ECMAScript 2015, e este realm foi criado sem eles
 	Geometric Guides	Guias geométricas
+	Geometric Patterns	Padrões geométricos
+	German: Swiss	Alemão: Suíça
 	Get Preferences	Obter preferências
+	Get started	Primeiros passos
 	Get Text Range	Obter intervalo de texto
+@msg	getIsFileOpen cannot check that path	getIsFileOpen não consegue verificar esse caminho
+@msg	getIsFileOpen needs a path, as a string	getIsFileOpen precisa de um caminho, como uma string
+@msg	getPresetSettings needs a startup preset's name	getPresetSettings precisa do nome de uma predefinição de inicialização
+	Getting the list of languages…	Obtendo a lista de idiomas…
+	Ghosted	Fantasma
+@msg	GIF encoding failed: the palette image is malformed	Falha na codificação GIF: a imagem de paleta está malformada
+@msg	GIF encoding failed: {e}	Falha na codificação GIF: {e}
 	GIF, 128 colours	GIF, 128 cores
+@msg	give `all` or `artboards`, not both	informe `all` ou `artboards`, não ambos
+@msg	give `all`, or `script` and `path` or one of them	informe `all`, ou `script` e `path` ou um deles
+@msg	give `anchor` or `guide`, not both	informe `anchor` ou `guide`, não ambos
+@msg	give `anchor`, the index of the anchor to slide	informe `anchor`, o índice do ponto de ancoragem a deslizar
+@msg	give `angle` or `reset: true`, not both	informe `angle` ou `reset: true`, não ambos
+@msg	give `artboard` or `allArtboards`, not both	informe `artboard` ou `allArtboards`, não ambos
+@msg	give `artboards` or `all`, not both	informe `artboards` ou `all`, não ambos
+@msg	give `at` only with `toward`	informe `at` somente com `toward`
+@msg	give `at` or `clear`, not both	informe `at` ou `clear`, não ambos
+@msg	give `before` or `after`, not both	informe `before` ou `after`, não ambos
+@msg	give `colors`, or `color` and `rule`	informe `colors`, ou `color` e `rule`
+@msg	give `count` or `spacing`, not both	informe `count` ou `spacing`, não ambos
+@msg	give `desiredK`, the desired file size in K (1024 bytes): a number above 0 and at most 1048576	informe `desiredK`, o tamanho de arquivo desejado em K (1024 bytes): um número acima de 0 e no máximo 1048576
+@msg	give `event`, such as onclick	informe `event`, como onclick
+@msg	give `families` or `filter`, not both	informe `families` ou `filter`, não ambos
+@msg	give `file`, the JavaScript file's path or URL	informe `file`, o caminho ou URL do arquivo JavaScript
+@msg	give `fill` and/or `stroke`	informe `fill` e/ou `stroke`
+@msg	give `fill`, `stroke` or both	informe `fill`, `stroke` ou ambos
+@msg	give `folder`	informe `folder`
+@msg	give `fonts`, or open a document	informe `fonts`, ou abra um documento
+@msg	give `from` or `indices`, not both	informe `from` ou `indices`, não ambos
+@msg	give `id` (no text is being edited)	informe `id` (nenhum texto está em edição)
+@msg	give `id` and `anchors`, or `items`, not both	informe `id` e `anchors`, ou `items`, não ambos
+@msg	give `id` or `file` (see plugin.safeMode)	informe `id` ou `file` (veja plugin.safeMode)
+@msg	give `id` or `guide`, not both	informe `id` ou `guide`, não ambos
+@msg	give `inkLimit`, `removeWhiteOverprint` or `overprintBlack`	informe `inkLimit`, `removeWhiteOverprint` ou `overprintBlack`
+@msg	give `length` or `to`	informe `length` ou `to`
+@msg	give `matches`: [{kind, name, target}]	informe `matches`: [{kind, name, target}]
+@msg	give `name` (or edit a pattern)	informe `name` (ou edite um padrão)
+@msg	give `name` or `names`	informe `name` ou `names`
+@msg	give `name` or `path`, not both	informe `name` ou `path`, não ambos
+@msg	give `name`, an SVG filter's name	informe `name`, o nome de um filtro SVG
+@msg	give `path` (a .wasm file) or `dataBase64` (the module)	informe `path` (um arquivo .wasm) ou `dataBase64` (o módulo)
+@msg	give `path` or `data`	informe `path` ou `data`
+@msg	give `path` or `name`, not both	informe `path` ou `name`, não ambos
+@msg	give `path`, `data` or `dataBase64`	informe `path`, `data` ou `dataBase64`
+@msg	give `path`, `data`, `dataBase64` or `csv`	informe `path`, `data`, `dataBase64` ou `csv`
+@msg	give `path`, `xml` or `dataBase64`	informe `path`, `xml` ou `dataBase64`
+@msg	give `path`, an SVG file, `svg`, SVG text, or `dataBase64`, file bytes	informe `path`, um arquivo SVG, `svg`, texto SVG, ou `dataBase64`, bytes de arquivo
+@msg	give `points` or `rect`, not both	informe `points` ou `rect`, não ambos
+@msg	give `scope` or `ids`, not both	informe `scope` ou `ids`, não ambos
+@msg	give `script`, the JavaScript the event runs ("" removes the event)	informe `script`, o JavaScript que o evento executa ("" remove o evento)
+@msg	give `size`, `rotate` or `stacking`	informe `size`, `rotate` ou `stacking`
+@msg	give `surface`, `clearAll`, `shade` or `invisible`	informe `surface`, `clearAll`, `shade` ou `invisible`
+@msg	give `text` (the reading) or `remove`	informe `text` (a leitura) ou `remove`
+@msg	give `width` or `height`	informe `width` ou `height`
+@msg	give `x` and `y` (and a `tolerance` of 0 or more)	informe `x` e `y` (e uma `tolerance` igual ou maior que 0)
+@msg	give `xml`, one SVG <filter> element	informe `xml`, um elemento SVG <filter>
+@msg	give `{a}` and `{b}`	informe `{a}` e `{b}`
 @msg	give a fraction `t` from 0 to 1	informe uma fração `t` de 0 a 1
 @msg	give both `start` and `end` [x, y] (or neither)	informe `start` e `end` [x, y] (ou nenhum dos dois)
 @msg	give corners of the path: anchors between two straight sides	informe cantos do caminho: pontos de ancoragem entre dois lados retos

@@ -580,6 +580,15 @@ existing catalog terminology. No other product's localisation was consulted.
 These 24 translations have not been reviewed by native speakers and are listed
 in the corresponding PhotoCraft Draft lists.
 
+## VectorCraft: Brazilian Portuguese rows, part 15 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `Dash:` to `Draws the ends of direction handles as s…`; the
+English was checked against `vectorcraft@a12ab85c`. 81 carry over the wording of the `pt-br` catalog in
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by VectorCraft
+contributors. The other 58 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
+meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 139 are
+listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## VectorCraft: remaining Hebrew rows (2026-12-10)
 
 2,388 rows of `locales/he/vectorcraft.tsv` (666 interface rows and 1,722 `@msg` rows) are strings the

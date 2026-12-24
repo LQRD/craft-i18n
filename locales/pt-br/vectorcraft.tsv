@@ -181,26 +181,165 @@ swatch	[Registration]	[Registro]
 @msg	`{given}` isn't a library panel (see window.swatchLibrary)	`{given}` não é um painel de biblioteca (consulte window.swatchLibrary)
 @msg	`{id}` has no envelope dialog	`{id}` não tem caixa de diálogo de envelope
 @msg	`{keep}` is not a side of this axis	`{keep}` não é um lado deste eixo
+@msg	`{key}` must be [x, y]	`{key}` deve ser [x, y]
+@msg	`{key}` must be [x, y] numbers	`{key}` deve conter os números [x, y]
 @msg	`{key}` must be `auto` or a language code such as `en` or `zh-hant`	`{key}` deve ser `auto` ou um código de idioma como `en` ou `zh-hant`
 @msg	`{key}` must be a #rrggbb color	`{key}` deve ser uma cor #rrggbb
+@msg	`{key}` must be a #rrggbb color or a layer color name	`{key}` deve ser uma cor #rrggbb ou o nome de uma cor de camada
 @msg	`{key}` must be a #rrggbb colour	`{key}` deve ser uma cor #rrggbb
+@msg	`{key}` must be a color or {_1}	`{key}` deve ser uma cor ou {_1}
+@msg	`{KEY}` must be a list	`{KEY}` deve ser uma lista
+@msg	`{key}` must be a list	`{key}` deve ser uma lista
+@msg	`{key}` must be a list of artboard indices	`{key}` deve ser uma lista de índices de prancheta
+@msg	`{key}` must be a list of words	`{key}` deve ser uma lista de palavras
+@msg	`{key}` must be a non-empty list of artboard indices	`{key}` deve ser uma lista não vazia de índices de prancheta
+@msg	`{key}` must be a non-negative integer	`{key}` deve ser um inteiro não negativo
 @msg	`{key}` must be a number	`{key}` deve ser um número
+@msg	`{key}` must be a number from 0 to 1	`{key}` deve ser um número de 0 a 1
+@msg	`{key}` must be a number from 1 to 10, not {v}	`{key}` deve ser um número de 1 a 10, não {v}
+@msg	`{key}` must be a number from {_1} to {_2}	`{key}` deve ser um número de {_1} a {_2}
+@msg	`{key}` must be a number from {lo} to {hi}	`{key}` deve ser um número de {lo} a {hi}
+@msg	`{key}` must be a number not below 0	`{key}` deve ser um número não inferior a 0
+@msg	`{key}` must be a number or null, not {v}	`{key}` deve ser um número ou null, não {v}
+@msg	`{key}` must be a number {_1}..{_2}	`{key}` deve ser um número {_1}..{_2}
 @msg	`{key}` must be a number, not {v}	`{key}` deve ser um número, não {v}
+@msg	`{key}` must be a path	`{key}` deve ser um caminho
+@msg	`{key}` must be a profile name or null	`{key}` deve ser um nome de perfil ou null
 @msg	`{key}` must be a string	`{key}` deve ser uma string
 @msg	`{key}` must be a whole number	`{key}` deve ser um número inteiro
+@msg	`{key}` must be a whole number between {min} and {max} (got {n})	`{key}` deve ser um número inteiro entre {min} e {max} (recebido {n})
 @msg	`{key}` must be a whole number between {min} and {max} (got {x})	`{key}` deve ser um número inteiro entre {min} e {max} (recebido {x})
+@msg	`{key}` must be a whole number from 1 to {MAX_CELLS}	`{key}` deve ser um número inteiro de 1 a {MAX_CELLS}
+@msg	`{key}` must be a whole number of 0 or more	`{key}` deve ser um número inteiro igual ou maior que 0
+@msg	`{key}` must be a whole number of at least 0, not {n}	`{key}` deve ser um número inteiro de pelo menos 0, não {n}
+@msg	`{key}` must be a whole number of at least 0, not {v}	`{key}` deve ser um número inteiro de pelo menos 0, não {v}
+@msg	`{key}` must be a whole number of pixels from {lo} to {hi}	`{key}` deve ser um número inteiro de pixels de {lo} a {hi}
+@msg	`{key}` must be an appearance item index (paint order) or null	`{key}` deve ser um índice de item de aparência (ordem de pintura) ou null
+@msg	`{key}` must be an array	`{key}` deve ser uma matriz
+@msg	`{key}` must be an array of asset ids (see assets.list)	`{key}` deve ser uma matriz de ids de ativos (veja assets.list)
+@msg	`{key}` must be an array of at most {MAX_ITEMS} entries	`{key}` deve ser uma matriz de no máximo {MAX_ITEMS} entradas
 @msg	`{key}` must be an array of these names: {_1}	`{key}` deve ser uma matriz destes nomes: {_1}
+@msg	`{key}` must be an object	`{key}` deve ser um objeto
 @msg	`{key}` must be between {min} and {max} (got {x})	`{key}` deve estar entre {min} e {max} (recebido {x})
+@msg	`{key}` must be four numbers not below 0: [tl, tr, br, bl]	`{key}` deve ser quatro números não inferiores a 0: [tl, tr, br, bl]
+@msg	`{key}` must be from -{MAX_VALUE} to {MAX_VALUE}	`{key}` deve ser de -{MAX_VALUE} a {MAX_VALUE}
+@msg	`{key}` must be from 0 to 100	`{key}` deve estar entre 0 e 100
+@msg	`{key}` must be from 0 to 180 degrees, not {a}	`{key}` deve estar entre 0 e 180 graus, não {a}
+@msg	`{key}` must be from 0 to {MAX_DISTANCE} pt	`{key}` deve estar entre 0 e {MAX_DISTANCE} pt
+@msg	`{key}` must be from 0 to {max} pt	`{key}` deve ser de 0 a {max} pt
+@msg	`{key}` must be from 0 to {max}, not {n}	`{key}` deve ser de 0 a {max}, não {n}
+@msg	`{key}` must be from 0.01 to 1000 pt	`{key}` deve estar entre 0.01 e 1000 pt
+@msg	`{key}` must be from {_1} to {_2}	`{key}` deve ser de {_1} a {_2}
+@msg	`{key}` must be from {_1} to {shift_max}	`{key}` deve estar entre {_1} e {shift_max}
+@msg	`{key}` must be from {lo} to {hi}	`{key}` deve estar entre {lo} e {hi}
+@msg	`{key}` must be from {lo} to {hi} pt	`{key}` deve ser de {lo} a {hi} pt
+@msg	`{key}` must be from {lo} to {hi}, not {v}	`{key}` deve estar entre {lo} e {hi}, não {v}
+@msg	`{key}` must be of the type its default {d} has	`{key}` deve ser do mesmo tipo que seu padrão {d}
+@msg	`{key}` must be one of "{_1}"	`{key}` deve ser um destes: "{_1}"
+@msg	`{key}` must be one of auto, always, never	`{key}` deve ser um de auto, always, never
+@msg	`{key}` must be one of miter, round, bevel	`{key}` deve ser um de miter, round, bevel
 @msg	`{key}` must be one of {_1}	`{key}` deve ser um de {_1}
+@msg	`{key}` must be one word of at most {_1} characters	`{key}` deve ser uma única palavra de no máximo {_1} caracteres
+@msg	`{key}` must be six finite numbers within ±{MAX_COORD} that don't flatten the object	`{key}` deve ser seis números finitos dentro de ±{MAX_COORD} que não achatem o objeto
 @msg	`{key}` must be true or false	`{key}` deve ser true ou false
+@msg	`{key}` must be {_1} or {_2}	`{key}` deve ser {_1} ou {_2}
+@msg	`{key}` must contain whole numbers	`{key}` deve conter números inteiros
+@msg	`{key}` must hold 1 to {max} entries (it holds {n})	`{key}` deve conter de 1 a {max} entradas (contém {n})
+@msg	`{key}` must hold single words of at most {_1} characters	`{key}` deve conter palavras isoladas de no máximo {_1} caracteres
 @msg	`{key}` must name an object attached to the path of an Objects on Path group	`{key}` deve indicar um objeto anexado ao caminho de um grupo Objetos no caminho
+@msg	`{key}` must not be null: leave it out for the default	`{key}` não pode ser null: omita-o para usar o padrão
+@msg	`{key}` names "{name}" twice	`{key}` indica "{name}" duas vezes
+@msg	`{key}` names a folder, which preferences files leave out	`{key}` indica uma pasta, e os arquivos de preferências não incluem pastas
+@msg	`{key}` names an object that is hidden or locked	`{key}` indica um objeto oculto ou bloqueado
+@msg	`{key}` needs a shortcut before it can have a hold shortcut	`{key}` precisa de um atalho antes de poder ter um atalho de manter pressionado
+@msg	`{key}` takes a value of another kind than {value}	`{key}` aceita um valor de tipo diferente de {value}
+@msg	`{KEY}` takes at most {MAX_PARAGRAPH_INDENTS} entries (got {_1})	`{KEY}` aceita no máximo {MAX_PARAGRAPH_INDENTS} entradas (recebido {_1})
+@msg	`{KEY}` takes no `{other}` beside it	`{KEY}` não aceita `{other}` junto com ele
+@msg	`{key}`: not a colour: {v}	`{key}`: não é uma cor: {v}
+@msg	`{k}.family` is required	`{k}.family` é obrigatório
+@msg	`{k}` can't be null; leave it out instead	`{k}` não pode ser null; em vez disso, omita-o
+@msg	`{k}` is not a parameter of `{_1}`	`{k}` não é um parâmetro de `{_1}`
+@msg	`{k}` is true or false	`{k}` é true ou false
+@msg	`{k}` isn't an export setting: {_1}, openLocation	`{k}` não é uma configuração de exportação: {_1}, openLocation
 @msg	`{k}` must be [x, y]	`{k}` deve ser [x, y]
+@msg	`{k}` must be a byte offset	`{k}` deve ser um deslocamento em bytes
+@msg	`{k}` must be a number	`{k}` deve ser um número
+@msg	`{k}` must be a number of points	`{k}` deve ser um número de pontos
+@msg	`{k}` must be a string	`{k}` deve ser uma string
+@msg	`{k}` must be a whole number	`{k}` deve ser um número inteiro
+@msg	`{k}` must be at most {max_length} characters	`{k}` deve ter no máximo {max_length} caracteres
+@msg	`{k}` must be from {lo} to {hi} for {key}	`{k}` deve estar entre {lo} e {hi} para {key}
+@msg	`{k}` must be from {min} to {max}	`{k}` deve ser de {min} a {max}
+@msg	`{k}` must be one of {_1}	`{k}` deve ser um de {_1}
+@msg	`{k}` must be true or false	`{k}` deve ser true ou false
+@msg	`{k}` must be {what}	`{k}` deve ser {what}
+@msg	`{k}` must be {what}, not {v}	`{k}` deve ser {what}, não {v}
 @msg	`{l}` isn't a global or spot colour	`{l}` não é uma cor global nem spot
+@msg	`{MAP_ART}` entries take surface, symbol, x, y, scaleX, scaleY and rotation, not `{k}`	as entradas de `{MAP_ART}` aceitam surface, symbol, x, y, scaleX, scaleY e rotation, não `{k}`
+@msg	`{MAP_ART}` maps surface {_1} more than once	`{MAP_ART}` mapeia a superfície {_1} mais de uma vez
+@msg	`{MAP_ART}` must be an array	`{MAP_ART}` deve ser uma matriz
+@msg	`{MAP_ART}` takes at most {MAX_MAPS} maps	`{MAP_ART}` aceita no máximo {MAX_MAPS} mapas
+@msg	`{MAP_ART}` {key} must be a number from {lo} to {hi}	`{MAP_ART}` {key} deve ser um número de {lo} a {hi}
+@msg	`{min_key}` is greater than `{max_key}`	`{min_key}` é maior que `{max_key}`
+@msg	`{m}` isn't a bitmap: use clipboard.importSvg, importPdf or importText	`{m}` não é um bitmap: use clipboard.importSvg, importPdf ou importText
+@msg	`{name}` already carries the {_1} role	`{name}` já tem a função {_1}
+@msg	`{name}` can't be deleted	`{name}` não pode ser excluído
+@msg	`{name}` can't be duplicated	`{name}` não pode ser duplicado
+@msg	`{name}` can't be edited	`{name}` não pode ser editado
+@msg	`{name}` can't be renamed	`{name}` não pode ser renomeado
+@msg	`{name}` can't name a character set	`{name}` não pode ser o nome de um conjunto de caracteres
+@msg	`{name}` can't name a folder	`{name}` não pode ser o nome de uma pasta
+@msg	`{name}` has no `params`	`{name}` não tem `params`
+@msg	`{name}` has no art (only scatter, art and pattern brushes do)	`{name}` não tem arte (só os pincéis de dispersão, de arte e de padrão têm)
+@msg	`{name}` has no art to place	`{name}` não tem arte para colocar
 @msg	`{name}` has no options	`{name}` não tem opções
+@msg	`{name}` has no text to place	`{name}` não tem texto para colocar
+@msg	`{name}` in the Word document is not UTF-8 or UTF-16 text	`{name}` no documento do Word não é texto UTF-8 nem UTF-16
+@msg	`{name}` in the Word document is not well-formed XML: {e}	`{name}` no documento do Word não é XML bem formado: {e}
+@msg	`{name}` in the Word document nests elements more than {MAX_NESTING} deep	`{name}` no documento do Word aninha elementos em mais de {MAX_NESTING} níveis
+@msg	`{name}` is a built-in preset and can't change: save it under another name	`{name}` é uma predefinição integrada e não pode ser alterada: salve-a com outro nome
+@msg	`{name}` is a built-in preset and is read-only: save it under another name	`{name}` é uma predefinição integrada e é somente leitura: salve-a com outro nome
+@msg	`{name}` is a built-in preset and stays	`{name}` é uma predefinição integrada e não pode ser excluída
+@msg	`{name}` is a built-in preset: save under another name	`{name}` é uma predefinição integrada: salve com outro nome
+@msg	`{name}` is a built-in profile and stays	`{name}` é um perfil integrado e permanece
 @msg	`{name}` is a built-in workspace; choose another name	`{name}` é um espaço de trabalho integrado; escolha outro nome
+@msg	`{name}` is a file of its own, which can only be found next to the DCS file's path	`{name}` é um arquivo separado, que só pode ser encontrado ao lado do caminho do arquivo DCS
 @msg	`{name}` is a process colour: tints apply to global and spot colours	`{name}` é uma cor de processo: os matizes se aplicam a cores globais e spot
+@msg	`{name}` is a static symbol: set its Symbol Type to Dynamic first	`{name}` é um símbolo estático: defina primeiro o tipo de símbolo como Dinâmico
+@msg	`{name}` is a tint of `{base}`: edit `{base}` (a tint swatch only takes a new name)	`{name}` é um matiz de `{base}`: edite `{base}` (uma amostra de matiz só aceita um novo nome)
+@msg	`{name}` is a working space: choose another with edit.colorSettings first	`{name}` é um espaço de trabalho de cores: escolha outro com edit.colorSettings primeiro
+@msg	`{name}` is built in and stays	`{name}` é integrado e permanece
 @msg	`{name}` is no recovery entry name	`{name}` não é o nome de uma entrada de recuperação
+@msg	`{name}` is not a spot color swatch: give [Registration] or a spot swatch	`{name}` não é uma amostra de cor spot: informe [Registration] ou uma amostra spot
+@msg	`{name}` is the name of a built-in preset: rename it in the file	`{name}` é o nome de uma predefinição integrada: renomeie-a no arquivo
 @msg	`{name}` isn't a colour swatch	`{name}` não é uma amostra de cor
+@msg	`{name}` isn't a global or spot color	`{name}` não é uma cor global nem spot
+@msg	`{name}` takes a paint of its own kind (colour, gradient or pattern)	`{name}` aceita uma pintura do seu próprio tipo (cor, gradiente ou padrão)
+@msg	`{name}`: a character set keeps at most {CUSTOM_CHARS_MAX} characters	`{name}`: um conjunto de caracteres mantém no máximo {CUSTOM_CHARS_MAX} caracteres
+@msg	`{name}`: a composite font keeps at most {CUSTOM_SETS_MAX} character sets	`{name}`: uma fonte composta mantém no máximo {CUSTOM_SETS_MAX} conjuntos de caracteres
+@msg	`{name}`: custom must be a list of character sets	`{name}`: custom deve ser uma lista de conjuntos de caracteres
+@msg	`{name}`: from must be text	`{name}`: from deve ser texto
+@msg	`{name}`: give the kanji part	`{name}`: informe a parte kanji
+@msg	`{name}`: inseparable must be a list of sequences	`{name}`: inseparable deve ser uma lista de sequências
+@msg	`{name}`: inseparable must be a list of {_1} to {_2} characters each	`{name}`: inseparable deve ser uma lista com {_1} a {_2} caracteres cada
+@msg	`{name}`: inseparable: at most {KINSOKU_CATEGORY_MAX} characters in all	`{name}`: inseparable: no máximo {KINSOKU_CATEGORY_MAX} caracteres no total
+@msg	`{name}`: Minimum must not exceed Desired, nor Desired Maximum	`{name}`: o mínimo não pode passar do desejado, nem o desejado do máximo
+@msg	`{name}`: parts must be an object	`{name}`: parts deve ser um objeto
+@msg	`{name}`: U+{code} is a control character or past U+FFFF	`{name}`: U+{code} é um caractere de controle ou está além de U+FFFF
+@msg	`{name}`: U+{code} is listed twice	`{name}`: U+{code} está listado duas vezes
+@msg	`{name}`: unknown class `{k}`; the classes are kanji, kana, punctuation, symbols, roman and numerals	`{name}`: classe desconhecida `{k}`; as classes são kanji, kana, punctuation, symbols, roman e numerals
+@msg	`{name}`: unknown key `{k}` in {_1}	`{name}`: chave desconhecida `{k}` em {_1}
+@msg	`{name}`: {_1} must be an object	`{name}`: {_1} deve ser um objeto
+@msg	`{name}`: {key} must be at most {KINSOKU_CATEGORY_MAX} characters	`{name}`: {key} deve ter no máximo {KINSOKU_CATEGORY_MAX} caracteres
+@msg	`{name}`: {key} must be text, one character after another	`{name}`: {key} deve ser texto, um caractere após o outro
+@msg	`{n}` can't be deleted	`{n}` não pode ser excluído
+@msg	`{n}` can't be merged	`{n}` não pode ser mesclado
+@msg	`{n}` can't be moved	`{n}` não pode ser movido
+@msg	`{n}` is a built-in preset: only saved presets are exported	`{n}` é uma predefinição integrada: somente predefinições salvas são exportadas
+@msg	`{n}` is not a colour swatch	`{n}` não é uma amostra de cor
+@msg	`{n}` isn't a solid colour	`{n}` não é uma cor sólida
+@msg	`{n}`: colour groups hold solid colours only	`{n}`: os grupos de cores contêm apenas cores sólidas
+@msg	`{other}` doesn't search the installed fonts	`{other}` não pesquisa as fontes instaladas
 @msg	`{other}` doesn't trace an image	`{other}` não traça uma imagem
 @msg	`{path}` must be a bool or an object of bools	`{path}` deve ser um booleano ou um objeto de booleanos
 @msg	`{s}` is not a colour (#rrggbb or a preset name)	`{s}` não é uma cor (#rrggbb ou o nome de uma predefinição)

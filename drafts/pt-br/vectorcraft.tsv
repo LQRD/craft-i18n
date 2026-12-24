@@ -1,0 +1,140 @@
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	`{key}` must be [x, y]
+@msg	`{key}` must be [x, y] numbers
+@msg	`{key}` must be a #rrggbb color or a layer color name
+@msg	`{key}` must be a color or {_1}
+@msg	`{KEY}` must be a list
+@msg	`{key}` must be a list
+@msg	`{key}` must be a list of artboard indices
+@msg	`{key}` must be a list of words
+@msg	`{key}` must be a non-empty list of artboard indices
+@msg	`{key}` must be a non-negative integer
+@msg	`{key}` must be a number from 0 to 1
+@msg	`{key}` must be a number from 1 to 10, not {v}
+@msg	`{key}` must be a number from {_1} to {_2}
+@msg	`{key}` must be a number from {lo} to {hi}
+@msg	`{key}` must be a number not below 0
+@msg	`{key}` must be a number or null, not {v}
+@msg	`{key}` must be a number {_1}..{_2}
+@msg	`{key}` must be a path
+@msg	`{key}` must be a profile name or null
+@msg	`{key}` must be a whole number between {min} and {max} (got {n})
+@msg	`{key}` must be a whole number from 1 to {MAX_CELLS}
+@msg	`{key}` must be a whole number of 0 or more
+@msg	`{key}` must be a whole number of at least 0, not {n}
+@msg	`{key}` must be a whole number of at least 0, not {v}
+@msg	`{key}` must be a whole number of pixels from {lo} to {hi}
+@msg	`{key}` must be an appearance item index (paint order) or null
+@msg	`{key}` must be an array
+@msg	`{key}` must be an array of asset ids (see assets.list)
+@msg	`{key}` must be an array of at most {MAX_ITEMS} entries
+@msg	`{key}` must be an object
+@msg	`{key}` must be four numbers not below 0: [tl, tr, br, bl]
+@msg	`{key}` must be from -{MAX_VALUE} to {MAX_VALUE}
+@msg	`{key}` must be from 0 to 100
+@msg	`{key}` must be from 0 to 180 degrees, not {a}
+@msg	`{key}` must be from 0 to {MAX_DISTANCE} pt
+@msg	`{key}` must be from 0 to {max} pt
+@msg	`{key}` must be from 0 to {max}, not {n}
+@msg	`{key}` must be from 0.01 to 1000 pt
+@msg	`{key}` must be from {_1} to {_2}
+@msg	`{key}` must be from {_1} to {shift_max}
+@msg	`{key}` must be from {lo} to {hi}
+@msg	`{key}` must be from {lo} to {hi} pt
+@msg	`{key}` must be from {lo} to {hi}, not {v}
+@msg	`{key}` must be of the type its default {d} has
+@msg	`{key}` must be one of "{_1}"
+@msg	`{key}` must be one of auto, always, never
+@msg	`{key}` must be one of miter, round, bevel
+@msg	`{key}` must be one word of at most {_1} characters
+@msg	`{key}` must be six finite numbers within ±{MAX_COORD} that don't flatten the object
+@msg	`{key}` must be {_1} or {_2}
+@msg	`{key}` must contain whole numbers
+@msg	`{key}` must hold 1 to {max} entries (it holds {n})
+@msg	`{key}` must hold single words of at most {_1} characters
+@msg	`{key}` must not be null: leave it out for the default
+@msg	`{key}` names "{name}" twice
+@msg	`{key}` names a folder, which preferences files leave out
+@msg	`{key}` names an object that is hidden or locked
+@msg	`{key}` needs a shortcut before it can have a hold shortcut
+@msg	`{key}` takes a value of another kind than {value}
+@msg	`{KEY}` takes at most {MAX_PARAGRAPH_INDENTS} entries (got {_1})
+@msg	`{KEY}` takes no `{other}` beside it
+@msg	`{key}`: not a colour: {v}
+@msg	`{k}.family` is required
+@msg	`{k}` can't be null; leave it out instead
+@msg	`{k}` is not a parameter of `{_1}`
+@msg	`{k}` is true or false
+@msg	`{k}` isn't an export setting: {_1}, openLocation
+@msg	`{k}` must be a byte offset
+@msg	`{k}` must be a number
+@msg	`{k}` must be a number of points
+@msg	`{k}` must be a string
+@msg	`{k}` must be a whole number
+@msg	`{k}` must be at most {max_length} characters
+@msg	`{k}` must be from {lo} to {hi} for {key}
+@msg	`{k}` must be from {min} to {max}
+@msg	`{k}` must be one of {_1}
+@msg	`{k}` must be true or false
+@msg	`{k}` must be {what}
+@msg	`{k}` must be {what}, not {v}
+@msg	`{MAP_ART}` entries take surface, symbol, x, y, scaleX, scaleY and rotation, not `{k}`
+@msg	`{MAP_ART}` maps surface {_1} more than once
+@msg	`{MAP_ART}` must be an array
+@msg	`{MAP_ART}` takes at most {MAX_MAPS} maps
+@msg	`{MAP_ART}` {key} must be a number from {lo} to {hi}
+@msg	`{min_key}` is greater than `{max_key}`
+@msg	`{m}` isn't a bitmap: use clipboard.importSvg, importPdf or importText
+@msg	`{name}` already carries the {_1} role
+@msg	`{name}` can't be deleted
+@msg	`{name}` can't be duplicated
+@msg	`{name}` can't be edited
+@msg	`{name}` can't be renamed
+@msg	`{name}` can't name a character set
+@msg	`{name}` can't name a folder
+@msg	`{name}` has no `params`
+@msg	`{name}` has no art (only scatter, art and pattern brushes do)
+@msg	`{name}` has no art to place
+@msg	`{name}` has no text to place
+@msg	`{name}` in the Word document is not UTF-8 or UTF-16 text
+@msg	`{name}` in the Word document is not well-formed XML: {e}
+@msg	`{name}` in the Word document nests elements more than {MAX_NESTING} deep
+@msg	`{name}` is a built-in preset and can't change: save it under another name
+@msg	`{name}` is a built-in preset and is read-only: save it under another name
+@msg	`{name}` is a built-in preset and stays
+@msg	`{name}` is a built-in preset: save under another name
+@msg	`{name}` is a built-in profile and stays
+@msg	`{name}` is a file of its own, which can only be found next to the DCS file's path
+@msg	`{name}` is a static symbol: set its Symbol Type to Dynamic first
+@msg	`{name}` is a tint of `{base}`: edit `{base}` (a tint swatch only takes a new name)
+@msg	`{name}` is a working space: choose another with edit.colorSettings first
+@msg	`{name}` is built in and stays
+@msg	`{name}` is not a spot color swatch: give [Registration] or a spot swatch
+@msg	`{name}` is the name of a built-in preset: rename it in the file
+@msg	`{name}` isn't a global or spot color
+@msg	`{name}` takes a paint of its own kind (colour, gradient or pattern)
+@msg	`{name}`: a character set keeps at most {CUSTOM_CHARS_MAX} characters
+@msg	`{name}`: a composite font keeps at most {CUSTOM_SETS_MAX} character sets
+@msg	`{name}`: custom must be a list of character sets
+@msg	`{name}`: from must be text
+@msg	`{name}`: give the kanji part
+@msg	`{name}`: inseparable must be a list of sequences
+@msg	`{name}`: inseparable must be a list of {_1} to {_2} characters each
+@msg	`{name}`: inseparable: at most {KINSOKU_CATEGORY_MAX} characters in all
+@msg	`{name}`: Minimum must not exceed Desired, nor Desired Maximum
+@msg	`{name}`: parts must be an object
+@msg	`{name}`: U+{code} is a control character or past U+FFFF
+@msg	`{name}`: U+{code} is listed twice
+@msg	`{name}`: unknown class `{k}`; the classes are kanji, kana, punctuation, symbols, roman and numerals
+@msg	`{name}`: unknown key `{k}` in {_1}
+@msg	`{name}`: {_1} must be an object
+@msg	`{name}`: {key} must be at most {KINSOKU_CATEGORY_MAX} characters
+@msg	`{name}`: {key} must be text, one character after another
+@msg	`{n}` can't be deleted
+@msg	`{n}` can't be merged
+@msg	`{n}` can't be moved
+@msg	`{n}` is a built-in preset: only saved presets are exported
+@msg	`{n}` is not a colour swatch
+@msg	`{n}` isn't a solid colour
+@msg	`{n}`: colour groups hold solid colours only
+@msg	`{other}` doesn't search the installed fonts

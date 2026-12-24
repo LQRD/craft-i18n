@@ -505,6 +505,15 @@ because draft lists cannot contain `@id` rows. The RTF start message has no row,
 
 70 original clean-room Hebrew CADCraft translations by @nocturney, AI-assisted (ChatGPT). English source keys from the shared craft-i18n catalogs; placeholders and duplicate keys validated. No independent native-speaker or running RTL GUI QA is claimed.
 
+## VectorCraft: Brazilian Portuguese rows, part 6 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `'{key}' must be [x, y]` to `'{other}' doesn't search the
+installed f…`; the English was checked against `vectorcraft@a12ab85c`. 85 carry over the wording of the `pt-br`
+catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by
+VectorCraft contributors. The other 54 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## CADCraft: Hebrew backup, save warnings and DXF retention (2026-11-21)
 
 14 original clean-room Hebrew CADCraft translations by @nocturney, AI-assisted (ChatGPT). English source keys from the shared craft-i18n catalogs; placeholders and duplicate keys validated. No independent native-speaker or running RTL GUI QA is claimed.

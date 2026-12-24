@@ -163,11 +163,14 @@ localisation was consulted. No native-speaker review is recorded for these rows.
 
 ## DesignCraft: Brazilian Portuguese rows, part 2 of 3 (2026-12-24)
 
-128 rows of `locales/pt-br/designcraft.tsv`, from `Go To Next Page` to `Pages:`; the English was checked against
-`designcraft@ccbf05b3`. 125 carry over the wording of `crates/ui-egui/src/i18n/pt_br.rs` by DesignCraft
-contributors at `designcraft@ccbf05b3`. The other 3 were translated with Claude Code for Lucas Batista
-(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
-these rows is recorded. 128 are listed in `drafts/pt-br/designcraft.tsv`.
+128 rows of `locales/pt-br/designcraft.tsv`, from `Go To Next Page` to `Pages:`. The English was checked against
+`designcraft@ccbf05b3`. 123 keep the wording of `crates/ui-egui/src/i18n/pt_br.rs` at
+`designcraft@ccbf05b31021b9dcc8bb98e069ea01e9041bd825`, under MIT OR Apache-2.0, by DesignCraft contributors. AI
+assistance for these rows is not stated there, and their credits stay in that file's history. 2 more started
+from that wording and were reworded in review, AI-assisted. The other 3 were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted:
+`Half-Width Line-End Punctuation`, `Ink Limit`, `Note`. No native-speaker review of these rows is recorded. 128
+are listed in `drafts/pt-br/designcraft.tsv`.
 
 ## WordCraft manual Viewing mode (Romanian)
 

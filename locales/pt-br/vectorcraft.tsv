@@ -6043,7 +6043,7 @@ swatch	Yellow Green	Verde-amarelado
 @msg	{what} must be an RGBColor	{what} deve ser um RGBColor
 @msg	{what} must be an RGBColor, CMYKColor, GrayColor or LabColor	{what} deve ser um RGBColor, CMYKColor, GrayColor ou LabColor
 @msg	{what} must be at least 0.0001 and at most 1000	{what} deve ser no mínimo 0.0001 e no máximo 1000
-@msg	{what} must be at least 1 and at most 776.19	{what} deve ser no mínimo 1 e no máximo 776,19
+@msg	{what} must be at least 1 and at most 776.19	{what} deve ser no mínimo 1 e no máximo 776.19
 @msg	{what} must be at least 1 point wide and tall	{what} deve ter pelo menos 1 ponto de largura e de altura
 @msg	{what} must be at most 3999856 points wide and tall	{what} deve ter no máximo 3999856 pontos de largura e de altura
 @msg	{what} must be from 0 to 3999856 points	{what} deve ser de 0 a 3999856 pontos
@@ -6059,7 +6059,7 @@ swatch	Yellow Green	Verde-amarelado
 @msg	{what} points outside memory	{what} aponta para fora da memória
 @msg	{what} takes at most {MAX_DASHES} lengths	{what} aceita no máximo {MAX_DASHES} comprimentos
 @msg	{what} would print more than {MAX_COPIES_PER_SHEET} copies on a sheet: scale it up	{what} imprimiria mais de {MAX_COPIES_PER_SHEET} cópias em uma folha: aumente a escala
-@msg	{what} would print on more than {MAX_TILES} tiles: scale it down	{what} seria impresso em mais de {MAX_TILES} ladrilhos: reduza a escala
+@msg	{what} would print on more than {MAX_TILES} tiles: scale it down	{what} seria impresso em mais de {MAX_TILES} blocos: reduza a escala
 @msg	{what} {i} out of range	{what} {i} fora do intervalo
 @msg	{what}.next was called on a value that is not an {what}	{what}.next foi chamado em um valor que não é um {what}
 @msg	{what}: an invalid UnitValue cannot be converted or calculated with	{what}: um UnitValue inválido não pode ser convertido nem usado em cálculos
@@ -6100,7 +6100,7 @@ swatch	Yellow Green	Verde-amarelado
 @msg	“{_1}” asks for a heavy budget (each run up to {minutes} minutes and {times} times the usual instructions): a person has to approve it in the desktop app, or pass `allowHeavy: true` in a session started with --allow-plugin-grants	“{_1}” pede um orçamento de processamento grande (cada execução até {minutes} minutos e {times} vezes as instruções habituais): uma pessoa precisa aprová-lo no aplicativo de desktop, ou passe `allowHeavy: true` em uma sessão iniciada com --allow-plugin-grants
 	“{file}” is protected by a password.	“{file}” é protegido por uma senha.
 	“{name}” already exists. Replace it?	“{name}” já existe. Substituir?
-@msg	“{name}” asks for a heavy budget (each run up to {minutes} minutes and {times} times the usual instructions): a person has to approve it in the desktop app, or pass `allowHeavy: true` in a session started with --allow-plugin-grants	“{name}” pede um orçamento alto (cada execução de até {minutes} minutos e {times} vezes as instruções usuais): uma pessoa precisa aprová-lo no app para desktop, ou passe `allowHeavy: true` em uma sessão iniciada com --allow-plugin-grants
+@msg	“{name}” asks for a heavy budget (each run up to {minutes} minutes and {times} times the usual instructions): a person has to approve it in the desktop app, or pass `allowHeavy: true` in a session started with --allow-plugin-grants	“{name}” pede um orçamento de processamento grande (cada execução até {minutes} minutos e {times} vezes as instruções habituais): uma pessoa precisa aprová-lo no aplicativo de desktop, ou passe `allowHeavy: true` em uma sessão iniciada com --allow-plugin-grants
 @msg	“{name}” asks for the permissions {asked}: a person has to approve them in the desktop app, or pass `grant` in a session started with --allow-plugin-grants	“{name}” pede as permissões {asked}: uma pessoa precisa aprová-las no aplicativo de desktop, ou passe `grant` em uma sessão iniciada com --allow-plugin-grants
 @msg	“{name}” is another module than the plug-in with id {_1} and would get the settings and cache kept for it: install it with `replace: true` once the user agrees	“{name}” é um módulo diferente do plug-in com ID {_1} e receberia as configurações e o cache guardados para ele: instale-o com `replace: true` depois que o usuário concordar
 @msg	“{name}” is not a file	“{name}” não é um arquivo

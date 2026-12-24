@@ -363,7 +363,7 @@
 	Delay (s)	Atraso (s)
 	Delete Preset	Excluir predefinição
 	Detail-preserving Upscale	Ampliação com preservação de detalhes
-	Difference Matte	Matte por diferença
+	Difference Matte	Máscara por diferença
 	Directional Blur	Desfoque direcional
 	Disable Video Output When in Background	Desativar saída de vídeo em segundo plano
 	Disk	Disco
@@ -381,14 +381,14 @@
 	Duration (Seconds)	Duração (segundos)
 	Duration (s)	Duração (s)
 	Duration (seconds)	Duração (segundos)
-	Easy Ease (F9)	Suavização (F9)
+	Easy Ease (F9)	Suavizar entrada e saída (F9)
 	Easy Ease In (Shift+F9)	Suavizar entrada (Shift+F9)
 	Easy Ease Out (Ctrl+Shift+F9)	Suavizar saída (Ctrl+Shift+F9)
 	Edge Blend	Mesclagem de bordas
 	Edge Tile Repeat	Repetir blocos nas bordas
 	Edit Speed Graph	Editar gráfico de velocidade
 	Edit Value Graph	Editar gráfico de valores
-	Edit Workspaces	Editar áreas de trabalho
+	Edit Workspaces	Editar espaços de trabalho
 	EffectCraft always uses its own colour picker (the same on every platform and the web).	O EffectCraft sempre usa o próprio seletor de cores (o mesmo em todas as plataformas e na web).
 	EffectCraft may use: {} (installed RAM unknown)	O EffectCraft pode usar: {} (RAM instalada desconhecida)
 	EffectCraft may use: {} of {}	O EffectCraft pode usar: {} de {}

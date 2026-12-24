@@ -506,14 +506,15 @@ because draft lists cannot contain `@id` rows. The RTF start message has no row,
 139 rows of `locales/pt-br/vectorcraft.tsv`, from
 `` `text` must be one line, without line breaks or other control characters `` to
 `` `{key}` must be [x, y, width, height]: four finite numbers, width and height not ne… ``. The English was
-checked against `vectorcraft@a12ab85c`. 96 keep the wording of VectorCraft's own `pt-br` catalog, as it stands
+checked against `vectorcraft@a12ab85c`. 93 keep the wording of VectorCraft's own `pt-br` catalog, as it stands
 in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
 (`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
 contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
 and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
-stated there, and their credits stay in that file's history. The other 43 were translated with Claude Code for
-Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
-native-speaker review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+stated there, and their credits stay in that file's history. 3 more started from that wording and were reworded
+in review, AI-assisted. The other 43 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## CADCraft: Hebrew drawing units, plot and page settings (2026-11-21)
 

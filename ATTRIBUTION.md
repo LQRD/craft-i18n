@@ -533,6 +533,15 @@ because draft lists cannot contain `@id` rows. The RTF start message has no row,
 
 84 existing Hebrew draft rows from @hrb9’s CADCraft #3284 (900bac86), checked against CADCraft main a3ed0682; shared prior source coverage also includes @nocturney’s CADCraft #3210 (33e4068f, AI-assisted). 19 imperative labels refined to Hebrew action nouns (plus 3 pre-existing `Bring ...` labels in CADCraft and VectorCraft) reviewed by @hrb9; AI-assisted translations with independent native-speaker and live RTL validation still pending.
 
+## VectorCraft: Brazilian Portuguese rows, part 11 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `attribute '{key}' must be average or use…` to `can't add the
+editing data for other app…`; the English was checked against `vectorcraft@a12ab85c`. 101 carry over the wording
+of the `pt-br` catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7`) by VectorCraft contributors. The other 38 were translated with Claude Code for Lucas
+Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
+review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## CADCraft: Hebrew text justification and height matching (2026-12-07)
 
 Five original clean-room Hebrew translations prepared by @nocturney with ChatGPT assistance, from the English prompts and keyword in `cadcraft@1dab966fad8ca5b47dc90700a04b37eebc254b5a`, `crates/engine/src/cmd/text_justify.rs` (lines 337, 518–528). Independent native-speaker and live RTL validation pending.

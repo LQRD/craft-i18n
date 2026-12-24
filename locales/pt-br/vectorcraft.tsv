@@ -2632,8 +2632,8 @@ mark-style	Japanese	Japonesas
 	Justify with last line aligned center	Justificar com última linha centralizada
 	Justify with last line aligned left	Justificar com última linha à esquerda
 	Justify with last line aligned right	Justificar com última linha à direita
-	Kannada	Canarim
-digits	Kannada	Canarim
+	Kannada	Canarês
+digits	Kannada	Canarês
 @msg	kbps must be a positive number, not {kbps}	kbps deve ser um número positivo, não {kbps}
 	Keep a cache of its own, which you can clear	Guardar um cache próprio, que você pode limpar
 	Keep a link to an image file instead of only embedding it	Manter um link para o arquivo de imagem em vez de apenas incorporá-lo

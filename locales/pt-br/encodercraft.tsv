@@ -28,10 +28,10 @@
 	1:1 Square	Quadrado 1:1
 	2.39:1 Cinemascope	Cinemascope 2,39:1
 	23.976 fps (Film)	23,976 fps (filme)
-	24-bit Integer (Broadcast/Studio)	Inteiro de 24 bits (radiodifusão/estúdio)
+	24-bit Integer (Broadcast/Studio)	Inteiro de 24 bits (transmissão/estúdio)
 	24-bit Integer (Studio Master)	Inteiro de 24 bits (master de estúdio)
 	24.0 fps (Cinema)	24,0 fps (cinema)
-	25.0 fps (PAL/Broadcast)	25,0 fps (PAL/radiodifusão)
+	25.0 fps (PAL/Broadcast)	25,0 fps (PAL/transmissão)
 	270° clockwise	270° no sentido horário
 	29.97 fps (NTSC)	29,97 fps (NTSC)
 	32-bit Float	Ponto flutuante de 32 bits
@@ -42,15 +42,15 @@
 	3D Model	Modelo 3D
 	44,100 Hz (CD Standard)	44.100 Hz (padrão de CD)
 	48,000 Hz	48.000 Hz
-	48,000 Hz (Video Broadcast Standard)	48.000 Hz (padrão de vídeo para radiodifusão)
+	48,000 Hz (Video Broadcast Standard)	48.000 Hz (padrão de vídeo para transmissão)
 	4:3 Standard	Padrão 4:3
 	5.1 Surround	Surround 5.1
 	5.1 Surround (6 Channels)	Surround 5.1 (6 canais)
 	60 s est.	60 s (estimado)
-	7.1 / 8-Ch Broadcast	Radiodifusão 7.1 / 8 canais
+	7.1 / 8-Ch Broadcast	Transmissão 7.1 / 8 canais
 	8 (Maximum Compression)	8 (compressão máxima)
-	8 Channels (7.1 / Broadcast)	8 canais (7.1 / radiodifusão)
-	8 Channels (7.1 Surround / Broadcast 8-Track)	8 canais (surround 7.1 / 8 faixas de radiodifusão)
+	8 Channels (7.1 / Broadcast)	8 canais (7.1 / transmissão)
+	8 Channels (7.1 Surround / Broadcast 8-Track)	8 canais (surround 7.1 / 8 faixas de transmissão)
 	8-bit RGB	RGB de 8 bits
 	8-bit RGBA	RGBA de 8 bits
 	88,200 Hz	88.200 Hz
@@ -93,7 +93,7 @@
 	Archive (timestamped)	Arquivar (com data e hora)
 	Artist / Creator (dc:creator):	Artista / Criador (dc:creator):
 	Assigned Preset	Predefinição atribuída
-	Audio (Full Fidelity Broadcast)	Áudio (radiodifusão em fidelidade total)
+	Audio (Full Fidelity Broadcast)	Áudio (transmissão em fidelidade total)
 	Audio Channels	Canais de áudio
 	Audio Codec:	Codec de áudio:
 	Audio Format & Channels	Formato e canais de áudio
@@ -119,8 +119,8 @@
 	Blend frames	Mesclar quadros
 	Bob (duplicate)	Bob (duplicação)
 	Both (H + V)	Ambos (H + V)
-	Broadcast & Production	Radiodifusão e produção
-	Broadcast Video Limiter	Limitador de vídeo para radiodifusão
+	Broadcast & Production	Transmissão e produção
+	Broadcast Video Limiter	Limitador de vídeo para transmissão
 	Broadcast Wave Format (BEXT chunk)	Broadcast Wave Format (bloco BEXT)
 	Burn Captions into Video (Open Captions)	Gravar legendas no vídeo (legendas abertas)
 	by {developer}	por {developer}

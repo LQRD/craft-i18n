@@ -967,8 +967,8 @@
 @id	fontDetails.designer	Designer
 @id	fontDetails.downloading	Baixando
 @id	fontDetails.install	Instalar
-@id	fontDetails.installAllApps	Instalar para todos os aplicativos
-@id	fontDetails.installCraftApps	Instalar somente para aplicativos Craft
+@id	fontDetails.installAllApps	Instalar para todos os apps
+@id	fontDetails.installCraftApps	Instalar apenas para apps Craft
 @id	fontDetails.installed	Instalada
 @id	fontDetails.installing	Instalando
 @id	fontDetails.notCurated	Não revisada

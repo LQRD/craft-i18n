@@ -70,9 +70,9 @@
 	Builder's questions:	Perguntas do agente:
 	Builder's tools	Ferramentas do agente
 	Building	Criando
-	Building needs a coding agent on this computer (Claude Code, Codex or Gemini CLI: install one and sign in to it once in its own window). Many sign in with your own subscription, so no API key is needed. Or add an AI with an API key. Craft Anything never sees your account.	Para criar, é preciso ter um agente de código neste computador (Claude Code, Codex ou Gemini CLI: instale um e entre nele uma vez, na janela do próprio agente). Muitos permitem entrar com a sua própria assinatura, então não é preciso ter uma chave de API. Ou adicione uma IA com uma chave de API. O Craft Anything nunca vê a sua conta.
+	Building needs a coding agent on this computer (Claude Code, Codex or Gemini CLI: install one and sign in to it once in its own window). Many sign in with your own subscription, so no API key is needed. Or add an AI with an API key. Craft Anything never sees your account.	Para criar, é preciso ter um agente de programação neste computador (Claude Code, Codex ou Gemini CLI: instale um e entre nele uma vez, na janela do próprio agente). Muitos permitem entrar com a sua própria assinatura, então não é preciso ter uma chave de API. Ou adicione uma IA com uma chave de API. O Craft Anything nunca vê a sua conta.
 	Building needs a coding agent such as Claude Code, or an AI with an API key.	Para criar projetos, configure um agente de programação, como o Claude Code, ou uma IA com chave de API.
-	Builds	Criação
+	Builds	Criações
 	Builds and answers may use it again.	Esta IA poderá voltar a ser usada para criar projetos e responder a perguntas.
 	Builds aren't counted while this record can't be read.	As criações não são contadas enquanto este registro não puder ser lido.
 	Builds at once	Criações simultâneas
@@ -89,7 +89,7 @@
 	Choose an agent's model and thinking	Escolher o modelo e o nível de raciocínio do agente
 	Choose an AI's job	Definir a função de uma IA
 	Choose another AI	Escolher outra IA
-	Choose what the builder's approvals get	Escolha o comportamento das aprovações do agente
+	Choose what the builder's approvals get	Definir o comportamento das aprovações do agente
 	Choose what the builder's questions get	Definir como responder às perguntas do agente
 	Clean room	Sala limpa
 	clean room	sala limpa
@@ -100,9 +100,9 @@
 	Clean room or Deep	Sala limpa ou Profundo
 	Clean room: nothing inside the original is read. We work from what you can see: pictures, the page as a visitor sees it, and watching it run.	Sala limpa: nada do interior do original é lido. Trabalhamos com o que é visível: imagens, a página como aparece ao visitante e a observação da execução.
 	Close a pinned build	Fechar uma versão fixada
-	Coding agent	Agente de código
+	Coding agent	Agente de programação
 	Coding agent app	Aplicativo de agente de programação
-	Coding agents	Agentes de código
+	Coding agents	Agentes de programação
 	Connect agent apps	Conectar aplicativos de agentes
 	Copy these lines	Copiar estas linhas
 	Copy this entry	Copiar este item
@@ -114,7 +114,7 @@
 	Counted again since an unreadable usage record was set aside (usage.unreadable.json): earlier builds aren't included.	Contagem reiniciada depois que um registro de uso ilegível foi separado (usage.unreadable.json): as criações anteriores não estão incluídas.
 	Craft Anything reads its code and files with every tool it has. For your private use.	O Craft Anything lê o código e os arquivos com todas as ferramentas disponíveis. Para seu uso particular.
 	Craft Anything reads the original's code, files and page source with every tool it has, and with Ghidra when it's installed.	O Craft Anything lê o código, os arquivos e o código-fonte das páginas do original com todas as ferramentas disponíveis, incluindo o Ghidra quando instalado.
-	Craft Anything report.md	Relatório do Craft Anything.md
+	Craft Anything report.md	Craft Anything report.md
 	Custom model	Outro modelo
 	Custom model or alias…	Outro modelo ou alias…
 	cut to fit	cortado para caber

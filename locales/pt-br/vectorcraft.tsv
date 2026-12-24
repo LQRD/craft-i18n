@@ -5276,7 +5276,7 @@ file-filter	Templates	Modelos
 @msg	that makes too many pieces (at most 100000) or dash steps: simplify the dash pattern or make the dashes longer	isso gera peças demais (no máximo 100000) ou etapas de tracejado demais: simplifique o padrão de tracejado ou aumente os traços
 @msg	that object is not in the overlap	esse objeto não está na sobreposição
 @msg	that plug-in isn't disabled (see plugin.safeMode)	esse plug-in não está desativado (veja plugin.safeMode)
-@msg	the .pcraft document has no full-size image or preview, and its layers can't be combined: {reason}	o documento .pcraft não tem imagem nem visualização em tamanho real, e suas camadas não podem ser combinadas: {reason}
+@msg	the .pcraft document has no full-size image or preview, and its layers can't be combined: {reason}	o documento .pcraft não tem imagem em tamanho real nem visualização, e suas camadas não podem ser combinadas: {reason}
 @msg	the .pcraft document's canvas of {w} × {h} pixels is empty	a tela de {w} × {h} pixels do documento .pcraft está vazia
 @msg	the .pcraft document's full-size image is {_1} × {_2} pixels, not {w} × {h} as its canvas	a imagem em tamanho real do documento .pcraft tem {_1} × {_2} pixels, e não {w} × {h} como sua tela
 @msg	the .pcraft document's preview isn't a PNG image	a visualização do documento .pcraft não é uma imagem PNG
@@ -5285,8 +5285,8 @@ file-filter	Templates	Modelos
 @msg	The 3D object is too complex to export	O objeto 3D é complexo demais para ser exportado
 @msg	The 3D object's mesh is incomplete or holds a value that is not a number	A malha do objeto 3D está incompleta ou contém um valor que não é um número
 @msg	The 3D projection is not finite	A projeção 3D não é finita
-@msg	The 3D render is too large; showing the shaded faces instead	A renderização 3D é grande demais; mostrando as faces sombreadas
-@msg	The 3D render shows solid colors only; showing the shaded faces instead	A renderização 3D mostra apenas cores sólidas; mostrando as faces sombreadas
+@msg	The 3D render is too large; showing the shaded faces instead	A renderização 3D é grande demais; mostrando as faces sombreadas em vez disso
+@msg	The 3D render shows solid colors only; showing the shaded faces instead	A renderização 3D mostra apenas cores sólidas; mostrando as faces sombreadas em vez disso
 @msg	The 3D shadow is too complex; turn Shadows off or simplify the art	A sombra 3D é complexa demais; desative Sombras ou simplifique a arte
 @msg	The 3D surface is too complex; simplify the shape	A superfície 3D é complexa demais; simplifique a forma
 @msg	the <filter> element needs an id, the filter's name	o elemento <filter> precisa de um id, o nome do filtro
@@ -5318,14 +5318,14 @@ file-filter	Templates	Modelos
 	The angle of the axes that arrow keys move along and that Shift holds drawing and moving to.	O ângulo dos eixos ao longo dos quais as teclas de seta movem e aos quais o Shift restringe o desenho e o movimento.
 @msg	the argument list is not an object	a lista de argumentos não é um objeto
 @msg	the array buffer is too large	o buffer de matriz é grande demais
-@msg	the array's length is read-only	o comprimento do array é somente leitura
+@msg	the array's length is read-only	o comprimento da matriz é somente leitura
 @msg	the art behind the selection is not one color where it is read, and the color blends with it: give `against`	a arte atrás da seleção não tem uma única cor onde é lida, e a cor se mescla com ela: informe `against`
 @msg	the art could not be sampled	não foi possível amostrar a arte
 @msg	the art has no bounds	a arte não tem limites
 @msg	The art is too large to copy as a picture: other apps get no PNG of it	A arte é grande demais para ser copiada como imagem: outros aplicativos não recebem um PNG dela
 @msg	the art is too light for any dots	a arte é clara demais para gerar pontos
 	The art keeps its own colors.	A arte mantém suas próprias cores.
-@msg	the art of a graph design in a graph series is drawn again from the design: edit the design to change it	a arte de um projeto de gráfico em uma série do gráfico é desenhada de novo a partir do projeto: edite o projeto para alterá-la
+@msg	the art of a graph design in a graph series is drawn again from the design: edit the design to change it	a arte de um projeto do gráfico em uma série do gráfico é desenhada de novo a partir do projeto: edite o projeto para alterá-la
 @msg	the art on them differs from the page's in {_1}% of it	a arte nelas difere da página em {_1}% do conteúdo
 @msg	the art on them differs from the page's in {_1}% of it: they come from its editing data all the same	a arte nelas difere da página em {_1}% do conteúdo: mesmo assim elas vêm dos seus dados de edição
 @msg	the artboard is locked	a prancheta está bloqueada

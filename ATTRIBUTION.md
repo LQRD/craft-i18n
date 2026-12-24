@@ -489,14 +489,15 @@ No native-speaker review of the port or of those corrections is recorded.
 
 139 rows of `locales/pt-br/vectorcraft.tsv`, from `` `handles` is empty `` to
 `` `outputKinds` needs plug-in API level {OUTPUT_KINDS_API}: give `api` {OUTPUT_KINDS_… ``. The English was
-checked against `vectorcraft@a12ab85c`. 89 keep the wording of VectorCraft's own `pt-br` catalog, as it stands
+checked against `vectorcraft@a12ab85c`. 88 keep the wording of VectorCraft's own `pt-br` catalog, as it stands
 in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
 (`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
 contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
 and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
-stated there, and their credits stay in that file's history. The other 50 were translated with Claude Code for
-Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
-native-speaker review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+stated there, and their credits stay in that file's history. 1 more started from that wording and was reworded
+in review, AI-assisted. The other 50 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## VectorCraft Persian catalog
 

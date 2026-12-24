@@ -270,11 +270,47 @@ swatch	[Registration]	[Registro]
 @msg	a stream runs past the end	um fluxo passa do fim
 @msg	a stream's length is wrong	o comprimento de um fluxo está errado
 @msg	a stream's length isn't a number	o comprimento de um fluxo não é um número
+@msg	a style name must be at most {MAX_STYLE_NAME} characters	o nome de um estilo deve ter no máximo {MAX_STYLE_NAME} caracteres
+@msg	a style name must not be empty	o nome de um estilo não pode estar vazio
+@msg	a style name must not hold control characters	o nome de um estilo não pode conter caracteres de controle
+@msg	a style named `{name}` already exists	já existe um estilo chamado `{name}`
+@msg	a style named `{to}` already exists	já existe um estilo chamado `{to}`
+@msg	a style named {name} already exists	já existe um estilo chamado {name}
+@msg	a style named {to} already exists	já existe um estilo chamado {to}
+@msg	a swatch exchange block is too long	um bloco de intercâmbio de amostras é longo demais
+@msg	a swatch exchange name is too long	um nome de intercâmbio de amostras é longo demais
+@msg	a swatch needs a colour, gradient or pattern	uma amostra precisa de uma cor, um gradiente ou um padrão
+@msg	a swatch or color group named `{name}` already exists	já existe uma amostra ou um grupo de cores chamado `{name}`
 @msg	a swatch or color group named `{n}` exists	já existe uma amostra ou um grupo de cores chamado `{n}`
+@msg	a symbol can't hold an instance of itself	um símbolo não pode conter uma instância de si mesmo
+@msg	a symbol named `{n}` already exists	já existe um símbolo chamado `{n}`
+@msg	A tag is added to a page item's tags, not to the document's	Uma tag é adicionada às tags de um item de página, não às do documento
+@msg	a tag's {key} is longer than 65,536 bytes	o {key} de uma tag tem mais de 65.536 bytes
+@msg	a template whose strings do not match	um template cujas strings não correspondem
+@msg	a text in the slices has more than the {MAX_TEXT} characters read	um texto nas fatias tem mais do que os {MAX_TEXT} caracteres lidos
+@msg	a theme has 1 to {THEME_SIZE} colours	um tema tem de 1 a {THEME_SIZE} cores
+@msg	a theme is already called {name} (replace: "{name}" overwrites it)	já existe um tema chamado {name} (replace: "{name}" o sobrescreve)
+@msg	a toolbar holds at most {MAX_COMMANDS} commands	uma barra de ferramentas contém no máximo {MAX_COMMANDS} comandos
+@msg	a toolbar name has at most {MAX_NAME} characters	o nome de uma barra de ferramentas tem no máximo {MAX_NAME} caracteres
+@msg	a tracing's source image cannot leave its tracing	a imagem de origem de um traçado de imagem não pode sair do traçado de imagem
+	A two-finger rotate gesture on a trackpad rotates the canvas view.	Um gesto de rotação com dois dedos no trackpad gira a visualização da tela.
 	A two-finger tap on the canvas undoes, or switches between selection and drawing tools in the Touch workspace, and a three-finger tap redoes; neither works in Presentation Mode.	Um toque com dois dedos na tela de desenho desfaz ou, no espaço de trabalho de toque, alterna entre ferramentas de seleção e de desenho, e um toque com três dedos refaz; nenhum funciona no Modo de apresentação.
+@msg	a type fill must be a color or a gradient	o preenchimento de um texto deve ser uma cor ou um gradiente
 @msg	a value has the wrong type for the operator	um valor tem o tipo incorreto para o operador
 @msg	a value is outside the range the operator takes	um valor está fora do intervalo aceito pelo operador
+@msg	a variable cannot be given the kind VariableKind.Unknown	uma variável não pode receber o tipo VariableKind.Unknown
+@msg	a variable of unknown kind can't be bound to objects	uma variável de tipo desconhecido não pode ser vinculada a objetos
+@msg	a view named `{_1}` exists	já existe uma vista chamada `{_1}`
+@msg	a view named `{name}` exists	já existe uma vista chamada `{name}`
+@msg	a WebAssembly module's manifest leaves `runtime` out: "js" is for a JavaScript plug-in	o manifesto de um módulo WebAssembly omite `runtime`: "js" é para um plug-in JavaScript
+@msg	a word's `id` must be a type object's id	o `id` de uma palavra deve ser o id de um objeto de texto
+@msg	a word's `{k}` must be a whole number	o `{k}` de uma palavra deve ser um número inteiro
+@msg	a workspace keeps at most {MAX} toolbars	um espaço de trabalho mantém no máximo {MAX} barras de ferramentas
 @msg	a wraparound group is inside a compound path	um grupo de quebra de texto está dentro de um caminho composto
+@msg	a {_1} series can't go in a {_2} graph	uma série {_1} não pode ficar em um gráfico {_2}
+@msg	a {sw} × {sh} image can't be resized to {width} × {height} pixels	uma imagem de {sw} × {sh} não pode ser redimensionada para {width} × {height} pixels
+@msg	a {width} × {height} image is too large	uma imagem de {width} × {height} é grande demais
+@msg	a {width} × {height} image: {e}	uma imagem de {width} × {height}: {e}
 	A3	A3
 	A4	A4
 	A5	A5
@@ -283,19 +319,30 @@ swatch	[Registration]	[Registro]
 	above	acima
 	Above Text	Acima do texto
 	Absolute Colorimetric	Colorimétrico absoluto
+@msg	absolute needs objects selected: ruler guides have no bounding box angle	absolute precisa de objetos selecionados: as guias de régua não têm ângulo de caixa delimitadora
 	Absolute Position	Posição absoluta
 	Abutting	Contíguo
+	Accelerated	Acelerada
+	Acceleration:	Aceleração:
 	Accent Color	Cor de destaque
 	Accented Edges	Bordas acentuadas
 	Accented Edges…	Bordas acentuadas…
+	Achromatopsia	Acromatopsia
+	Action	Ação
 @msg	action is required	action é obrigatório
 	Action Options	Opções da ação
 	Action Options…	Opções da ação…
 	Action Set:	Conjunto de ações:
+	Action sets	Conjuntos de ações
+file-filter	Action sets	Conjuntos de ações
+@msg	action step {_1} (`{id}`) failed: {reason}	a etapa {_1} da ação (`{id}`) falhou: {reason}
 	Action {n}	Ação {n}
 	Activate Document	Ativar documento
 	Activate Panel	Ativar painel
+	Active Artboard	Prancheta ativa
+	Active Artboard Only	Somente a prancheta ativa
 	Active Perspective Plane	Plano de perspectiva ativo
+@msg	activeDataset must be a Dataset	activeDataset deve ser um Dataset
 	Actual Size	Tamanho real
 	Adaptive	Adaptativa
 @msg	add a format to export	adicione um formato para exportar
@@ -306,10 +353,19 @@ swatch	[Registration]	[Registro]
 	Add Anchors	Adicionar pontos de ancoragem
 	Add Anchors…	Adicionar pontos de ancoragem…
 	Add Around	Adicionar ao redor do objeto
+	Add Around Object	Adicionar ao redor do objeto
+	Add art with Add as Single Graphic, or drop art here.	Adicione arte com Adicionar como gráfico único ou solte arte aqui.
+	Add Artboard Guides	Adicionar guias de prancheta
+	Add Artboard Guides…	Adicionar guias de prancheta…
+	Add Artboards When Full	Adicionar pranchetas quando estiver cheio
+	Add as Effect	Adicionar como efeito
+	Add as Single Graphic	Adicionar como gráfico único
 	Add Bounding Circle	Adicionar círculo delimitador
 	Add Bounding Circle…	Adicionar círculo delimitador…
 	Add Bounding Rectangle	Adicionar retângulo delimitador
 	Add Bounding Rectangle…	Adicionar retângulo delimitador…
+	Add Color Tool	Ferramenta Adicionar cor
+	Add Command	Adicionar comando
 	Add Content	Adicionar conteúdo
 	Add Drop Shadow	Adicionar sombra projetada
 	Add Effect	Adicionar efeito
@@ -321,12 +377,15 @@ swatch	[Registration]	[Registro]
 	Add Freeform Point	Adicionar ponto livre
 	Add Guide	Adicionar guia
 	Add Guides	Adicionar guias
+	Add Inscribed Circle	Adicionar círculo inscrito
 	Add JavaScript File	Adicionar arquivo JavaScript
 	Add Labels	Adicionar rótulos
 	Add Legend Across Top	Adicionar legenda na parte superior
 	Add Light	Adicionar luz
+	Add Menu Item	Adicionar item de menu
 	Add Mesh Line	Adicionar linha de malha
 	Add New	Adicionar novo
+	Add New Color	Adicionar nova cor
 	Add New Effect	Adicionar novo efeito
 	Add New Fill	Adicionar novo preenchimento
 	Add New Stroke	Adicionar novo traçado
@@ -335,6 +394,7 @@ swatch	[Registration]	[Registro]
 @msg	Add Points at Crossings: a path went missing	Adicionar pontos nos cruzamentos: um caminho deixou de existir
 	Add Points to Segments	Adicionar pontos aos segmentos
 	Add Points to Segments…	Adicionar pontos aos segmentos…
+	Add Registration Marks	Adicionar marcas de registro
 	Add Selected Artwork (Alt: as one asset)	Adicionar arte selecionada (Alt: como um ativo)
 	Add Selected Artwork as Multiple Assets	Adicionar arte selecionada como vários ativos
 	Add Selected Artwork as One Asset	Adicionar arte selecionada como um ativo
@@ -342,8 +402,11 @@ swatch	[Registration]	[Registro]
 	Add space to fit	Adicionar espaço para ajustar
 	Add Spine Point	Adicionar ponto de coluna
 	Add Swatches	Adicionar amostras
+	Add This Color to Swatches	Adicionar esta cor às amostras
+	Add to	Adicionar a
 	Add to Brushes	Adicionar aos pincéis
 	Add to Character Styles	Adicionar aos estilos de caractere
+	Add to Custom Dictionary	Adicionar ao dicionário personalizado
 	Add to Graphic Styles	Adicionar aos estilos gráficos
 	Add to Library	Adicionar à biblioteca
 	Add to Profiles	Adicionar aos perfis
@@ -355,29 +418,58 @@ swatch	[Registration]	[Registro]
 	Add to the Current Shortcuts	Adicionar aos atalhos atuais
 	Add Tool…	Adicionar ferramenta…
 	Add Used Colors	Adicionar cores usadas
+@msg	add: give a list's items as an array	add: informe os itens de uma lista como uma matriz
+@msg	add: give a list's items as the third argument or in properties.items, not both	add: informe os itens de uma lista como o terceiro argumento ou em properties.items, não ambos
+@msg	addDocument needs a startup preset's name	addDocument precisa do nome de uma predefinição de inicialização
+@msg	addEventListener: give the handler as a function	addEventListener: informe o handler como uma função
 	Additional Fonts Folder	Pasta adicional de fontes
 	Additional Plug-ins Folder	Pasta adicional de plug-ins
+	Address:	Endereço:
+	Adds curved details along the outlines of paths.	Adiciona detalhes curvos ao longo dos contornos dos caminhos.
+	Adds spiky details along the outlines of paths.	Adiciona detalhes pontiagudos ao longo dos contornos dos caminhos.
+	Adds text at a point, or in a frame you drag.	Adiciona texto em um ponto ou em um quadro que você arrasta.
+	Adds wrinkles along the outlines of paths.	Adiciona rugas ao longo dos contornos dos caminhos.
 	Adjust Adjoining Width Points	Ajustar pontos de largura adjacentes
 	Adjust Color Balance…	Ajustar equilíbrio de cores…
 	Adjust Colors	Ajustar cores
 	Adjust Horizontal Diacritic Position	Ajustar posição horizontal dos diacríticos
 	Adjust Options:	Opções de ajuste:
 	Adjust Vertical Diacritic Position	Ajustar posição vertical dos diacríticos
+	Adjustment	Ajuste
+	Advanced Character Formats	Formatos avançados de caracteres
 	Advanced Options	Opções avançadas
 	After First:	Após as primeiras:
+	After Latin Text	Depois de texto latino
+	Agents can connect on 127.0.0.1:{port}.	Agentes podem se conectar em 127.0.0.1:{port}.
+@msg	agents can't change the agent settings: the person sets them in Preferences › AI Integrations	agentes não podem alterar as configurações de agentes: a pessoa as define em Preferências › Integrações de IA
+	Agents can't change the agent settings: the person sets them in Preferences › AI Integrations.	Agentes não podem alterar as configurações de agentes: a pessoa as define em Preferências › Integrações de IA.
+	Agents can't connect: Allow Agent Control is off in the preferences file.	Agentes não podem se conectar: Permitir controle por agentes está desativado no arquivo de preferências.
+	Agents can't connect: the control port {port} is outside 0 to 65535.	Agentes não podem se conectar: a porta de controle {port} está fora do intervalo de 0 a 65535.
+	Agents can't connect: the token file could not be written: {error}	Agentes não podem se conectar: não foi possível gravar o arquivo de token: {error}
+	Agents can't connect: {app} has no settings folder (no home folder).	Agentes não podem se conectar: {app} não tem pasta de configurações (não há pasta pessoal).
+@msg	agents can't use this window: it keeps no preferences (VECTORCRAFT_NO_PREFS), or it is a nightly	agentes não podem usar esta janela: ela não mantém preferências (VECTORCRAFT_NO_PREFS) ou é uma versão nightly
+@msg	agents in the open window need the desktop app	agentes na janela aberta precisam do aplicativo para desktop
 @plural	agrees with {n} default shortcut|agrees with {n} default shortcuts	coincide com {n} atalho padrão|coincide com {n} atalhos padrão
+	AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect.	Apps de IA, como o Claude, podem abrir, editar e salvar documentos nesta janela enquanto ArtCraft Launcher › Configurações › Agentes de IA › Permitir que agentes de IA usem apps Craft estiver ativado. Somente programas neste computador podem se conectar.
+	AI Integrations	Integrações de IA
+@msg	aiVersion 7 writes legacy .ai files, not .ait templates	aiVersion 7 grava arquivos .ai legados, não modelos .ait
 @msg	aiVersion 7 writes legacy .ai files; a .ait template is always PDF-compatible	aiVersion 7 grava arquivos .ai legados; um modelo .ait é sempre compatível com PDF
 	Align and Distribute	Alinhar e distribuir
+	Align and Distribute measure area type by the ink of its glyphs instead of its frame.	Alinhar e Distribuir medem o texto de área pela tinta dos seus glifos em vez do seu quadro.
+	Align and Distribute measure point type by the ink of its glyphs instead of its em box.	Alinhar e Distribuir medem o texto de ponto pela tinta dos seus glifos em vez da sua caixa em.
 	Align Bottom	Alinhar em baixo
+	Align by Optical Center	Alinhar pelo centro óptico
 	Align Center	Alinhar ao meio
 	Align center	Alinhar ao centro
 	Align New Objects to Pixel Grid	Alinhar novos objetos à grade de pixels
 	Align Objects:	Alinhar objetos:
 	Align On:	Alinhar em:
+	Align steps use the key object, key anchor or key guide when one is set.	As etapas de alinhamento usam o objeto-chave, o ponto de ancoragem-chave ou a guia-chave quando definidos.
 	Align Stroke to Center	Alinhar traçado ao centro
 	Align Stroke to Inside	Alinhar traçado para dentro
 	Align Stroke to Outside	Alinhar traçado para fora
 	Align Stroke:	Alinhar traçado:
+	Align To	Alinhar a
 	Align to Artboard	Alinhar à prancheta
 	Align to Corners and Ends	Alinhar aos cantos e extremidades
 	Align to Glyph Bounds	Alinhar aos limites do glifo
@@ -391,13 +483,16 @@ swatch	[Registration]	[Registro]
 	Align To:	Alinhar a:
 	Align Top	Alinhar em cima
 	Align:	Alinhar:
+	Alignment buttons and shortcuts leave the longest line of point type where it is; off, the lines move about the point the type was placed at.	Os botões e atalhos de alinhamento deixam a linha mais longa do texto de ponto onde ela está; desativado, as linhas se movem em torno do ponto em que o texto foi posicionado.
 	Alignment Guides	Guias de alinhamento
+@msg	alignToPixelGrid must be true or false	alignToPixelGrid deve ser true ou false
 	All	Tudo
 	All Affected Objects	Todos os objetos afetados
 	All Anchors	Todos os pontos de ancoragem
 	All Artboards	Todas as pranchetas
 	All Artwork Above	Toda a arte acima
 	All Categories	Todas as categorias
+@msg	All colors are within the CMYK gamut	Todas as cores estão dentro do gamut CMYK
 	All colours are within the CMYK gamut	Todas as cores estão dentro do gamut CMYK
 	All in One Folder	Tudo em uma pasta
 	All Instances	Todas as instâncias
@@ -414,13 +509,25 @@ file-filter	All readable files	Todos os arquivos legíveis
 	All Text Objects	Todos os objetos de texto
 	All the art	Toda a arte
 	All Tools	Todas as ferramentas
+	Allow Agent Control	Permitir controle por agentes
 	Allow Continue	Permitir continuar
+	Allow Once	Permitir uma vez
+@msg	allowContinue must be true or false	allowContinue deve ser true ou false
+@msg	allPages takes true or false	allPages aceita true ou false
 @msg	already editing a pattern	já está editando um padrão
+@msg	already editing an opacity mask	uma máscara de opacidade já está em edição
+@msg	already editing another object's opacity mask	a máscara de opacidade de outro objeto já está em edição
+@msg	already in pattern editing mode	o modo de edição de padrão já está ativo
+	Alt Key Selects the Menu Bar	Tecla Alt seleciona a barra de menus
 	Alt key toggles to Smooth Tool	A tecla Alt alterna para a ferramenta Suavizar
+	Alt pressed alone gives the menu bar the keyboard, and Alt with a letter opens a menu; off, F10 and clicks still do, and Alt shortcuts still run.	Alt pressionada sozinha dá o foco do teclado à barra de menus, e Alt com uma letra abre um menu; desativado, F10 e cliques continuam fazendo isso, e os atalhos com Alt continuam funcionando.
 	Alt+Click	Alt+Clique
 	Alt+Drag	Alt+Arrastar
+	Alt-click: reset the horizontal scale too	Alt-clique: redefinir também a escala horizontal
 	Alt:	Alt:
 	Alter Paths for Appearance	Alterar caminhos para aparência
+	Always Allow This Script	Sempre permitir este script
+	Always Export Group as Block Reference	Sempre exportar grupo como referência de bloco
 	Amber	Âmbar
 swatch	Amber	Âmbar
 	Amber Corona	Coroa âmbar
@@ -428,10 +535,42 @@ swatch	Amber	Âmbar
 	Amber to Lime	Âmbar a lima
 	Amber Tube	Tubo âmbar
 	Ambient Light	Luz ambiente
+@msg	an action in the action set file has more than 10,000 steps	uma ação do arquivo de conjunto de ações tem mais de 10.000 etapas
+@msg	an action is already playing	uma ação já está sendo reproduzida
+@msg	an action is already recording	uma ação já está sendo gravada
+@msg	an action with this name already exists	já existe uma ação com este nome
+@msg	an action's or a set's name is at most {MAX_NAME_BYTES} bytes	o nome de uma ação ou de um conjunto tem no máximo {MAX_NAME_BYTES} bytes
+@msg	an array buffer of {len} bytes is larger than the heap limit allows	um array buffer de {len} bytes é maior do que o limite de heap permite
+@msg	an arrow function is not a constructor	uma arrow function não é um construtor
+@msg	an artboard is listed twice	uma prancheta aparece duas vezes na lista
+	An artboard selected when the dialog opened was removed.	Uma prancheta que estava selecionada quando a caixa de diálogo foi aberta foi removida.
+@msg	an async function is not a constructor	uma função async não é um construtor
+@msg	an effect on a fill returns only `fills`	um efeito em um preenchimento retorna apenas `fills`
+@msg	an effect on a stroke returns only `strokes`	um efeito em um traçado retorna apenas `strokes`
+@msg	an element cannot be deleted	um elemento não pode ser excluído
+@msg	an embedded image of {_1} × {_2} pixels was reduced to {_3} × {_4} pixels to keep the layers	uma imagem incorporada de {_1} × {_2} pixels foi reduzida para {_3} × {_4} pixels para manter as camadas
+@msg	an empty artboard has no width or height to scale to	uma prancheta vazia não tem largura nem altura para servir de escala
+@msg	an entry is not an object	uma entrada não é um objeto
+@msg	an exporter always gets an export's budget: leave `budget` out	um plug-in de exportação sempre recebe o orçamento de uma exportação: omita `budget`
+@msg	an exporter declares 1 to {MAX_EXTENSIONS} `extensions`	um plug-in de exportação declara de 1 a {MAX_EXTENSIONS} `extensions`
+@msg	an image could not be written: {e}	não foi possível gravar uma imagem: {e}
+@msg	an image couldn't be decoded and is missing from the picture	uma imagem não pôde ser decodificada e não aparece na figura
 @msg	an image has no pixels and was left out	uma imagem não tem pixels e foi ignorada
+@msg	an image is too large for DXF and was left out	uma imagem é grande demais para o DXF e foi omitida
+@msg	an image is too large to draw	uma imagem é grande demais para desenhar
+@msg	an image of {_1} MB, at most {_2} MB	uma imagem de {_1} MB, no máximo {_2} MB
+@msg	an image of {declared_w} × {declared_h} pixels is too large to draw	uma imagem de {declared_w} × {declared_h} pixels é grande demais para desenhar
+@msg	an image of {sw} × {sh} pixels is too large to resample	uma imagem de {sw} × {sh} pixels é grande demais para redimensionar
+@msg	an image of {width} × {height} pixels is too large to draw	uma imagem de {width} × {height} pixels é grande demais para desenhar
+@msg	an image of {w} × {h} pixels is shown at reduced size	uma imagem de {w} × {h} pixels é exibida em tamanho reduzido
+@msg	an image of {w} × {h} pixels is too large to change	uma imagem de {w} × {h} pixels é grande demais para ser alterada
+@msg	an image of {w} × {h} pixels is too large to convert (at most {_1} pixels)	uma imagem de {w} × {h} pixels é grande demais para converter (no máximo {_1} pixels)
 @msg	an image of {w} × {h} pixels is too large to draw	uma imagem de {w} × {h} pixels é grande demais para ser desenhada
+@msg	an image that couldn't be read was left out	uma imagem que não pôde ser lida foi omitida
 @msg	an image VectorCraft can't read was left out	uma imagem que o VectorCraft não consegue ler foi omitida
 @msg	an image whose data is cut short was left out	uma imagem com dados incompletos foi omitida
+@msg	an imported path must include its geometry in `path`	um caminho importado deve incluir sua geometria em `path`
+@msg	an importer always gets an import's budget: leave `budget` out	um plug-in de importação sempre recebe o orçamento de uma importação: omita `budget`
 @msg	an object can't be read	não foi possível ler um objeto
 @msg	an object in perspective would leave the edited grid	um objeto em perspectiva sairia da grade editada
 @msg	An object takes one 3D effect. Edit the existing effect's options, or remove it first.	Um objeto aceita apenas um efeito 3D. Edite as opções do efeito existente ou remova-o primeiro.

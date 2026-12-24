@@ -1,0 +1,140 @@
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+	Shadow Bounds
+@msg	shadow must be true or false
+@msg	shadowPosition must be behind or below
+	Shape widgets
+@msg	Shaper needs 1–64 source paths
+	Shapes past the first 2,048, or more than 16 groups deep, were not compared.
+	Sharp
+antiAlias	Sharp
+	Shield
+	Shield Buff
+	Shift-click: break into paragraphs
+	Short hands-on tutorials for the essential tools, grouped by skill. Choose a skill to see its tutorials.
+	Shortest Crossing
+@msg	show `{show}`: all, missing, modified or embedded
+	Show a Center Handle on Radial Repeats
+	Show a panel of its own in Window › Plug-ins
+	Show Affected Artwork
+	Show all alternates in the Glyphs panel
+	Show All Menu Items
+	Show Artboard Shadows
+	Show brightness and hue on wheel
+	Show Brush Size and Intensity
+	Show Centerline Command
+	Show CMYK and Gray Percents as Whole Numbers
+	Show color bars
+	Show Contour Gradient Type
+	Show Curvature Comb
+	Show DCS Transparency Interactions
+	Show Effect
+	Show External Script Warning
+	Show Fill
+	Show Handles When Multiple Anchors Are Selected
+	Show Hidden Panels at Edge
+	Show its progress, see Cancel and write log lines
+	Show Message
+	Show Missing Links
+@msg	show must be true or false
+	Show Only This Plate
+	Show Pixel Grid Above 600% Zoom
+	Show Plate
+	Show Presets
+	Show Samples on White
+	Show saturation and hue on wheel
+	Show segmented color wheel
+	Show Single Plates in Black
+	Show smooth color wheel
+	Show Stroke
+	Show the Home Screen When No Documents Are Open
+	Show where this tool is
+	Show/hide plate (Alt-click: only this plate; Alt-click again: all plates)
+@msg	show: `answers` has no answer left for this dialog
+@msg	show: a container's orientation must be row, column or stack
+@msg	show: a control appears twice in the dialog
+@msg	show: a dialog can hold at most {MAX_CONTROLS} controls
+@msg	show: a dialog cannot open inside a callback of a built-in function, a getter, a conversion or a file $.evalFile runs; call it from the script's own code
+@msg	show: a dialog's lists hold at most {MAX_ITEMS} items in all
+@msg	show: a session keeps at most {MAX_PALETTES} script palettes; close one first
+@msg	show: a slider's or progress bar's minvalue is larger than its maxvalue
+@msg	show: controls can be nested at most {MAX_DEPTH} deep
+@msg	show: give {what} as an array or an object
+@msg	show: no dialog is showing
+@msg	show: the dialog holds something that is not a control
+@msg	show: the dialog's description {what}
+@msg	show: the next answer in `answers` is for {_1}, not window
+@msg	show: there is no alignment {_1}
+@msg	show: {what} is longer than 16 KiB
+@msg	ShowExternalJSXWarning can be turned off only after the person at the computer agrees, in a run that can show a dialog
+@msg	showOptionsDialog must be true or false
+	Shows a handle at the center of a radial repeat that is the only selected object; drag it to move the circle the instances sit on.
+	Shows a tip when the pointer rests on a button or field that has one.
+	Shows a warning before a script you choose runs.
+	Shows Centerline in the Path Precision Tools menu; automation can still use the command while it is hidden.
+	Shows direction handles when more than one anchor is selected; off, they show only while a single anchor is selected.
+	Shows distances, angles and how far art has moved next to the pointer while you draw or move it.
+	Shows document tab names in the regular semibold interface face instead of the narrower condensed face. Large Tabs are not affected.
+	Shows each slice's number in a box at its top left on the canvas; off, the slice outlines still show.
+	Shows each tool group's name above its tools in the toolbar; off, the groups follow one another with nothing between them.
+	Shows lines where art lines up with an edge or center, and dotted guides where art meets a gridline. With this off, Snap to Glyph does not apply.
+	Shows the artwork changing while you drag; off, outlines follow the drag and the artwork changes when you release. A ruler guide always moves as you drag.
+	Shows the bounding box while you move the selection or draw a shape.
+	Shows the Home screen when no document is open; off, the window stays empty until you click Home.
+	Shows the options for Arabic, Hebrew and Indic type in the Character and Paragraph panels, such as paragraph direction, kashidas and digits.
+	Shows the options for Japanese and other East Asian type in the Character, Paragraph, OpenType and Glyphs panels, and Type › Composite Fonts.
+	Shows the shadows around artboards in normal Preview.
+	Shuffle
+	Shuffle Numbers
+	Side
+	Side 1
+	Side 2
+@msg	side is left or right, not `{other}`
+@msg	side is left or right, not `{s}`
+@msg	side is left or right, not `{v}`
+	Side Length
+	Sides
+	Silver
+	Sindhi
+	Size by Edge Length
+@msg	size must be "small", "medium", "large" or a number of points over 0 up to {_1}
+@msg	size must be from 0.1 to 1296 points
+@msg	sizeMode is {MODES}, not `{other}`
+@msg	sizeMode is {MODES}, not {other}
+	Skill Icons
+	Skills
+	Skip Next
+	Skip Objects with Spot Colors
+	Skip Spaces
+	Slants objects from a reference point.
+	Slate
+	Slice Line Color
+@msg	slice {number} has no finite bounds and can't be written to PSD
+	slowest: {commands}
+	Small to Large
+@msg	smallCaps must be true or false
+	Smart Connector
+	Smart Guide Color
+	Smoke
+	Smooth Bridge
+	Smoothness:
+	Smooths images unless Pixel Preview draws its own pixel raster and uses the setting below. When off, image pixels have hard edges.
+	Smooths images while Pixel Preview draws its own pixel raster; otherwise the setting above applies. When off, image pixels have hard edges.
+	Smooths the edges of artwork on the canvas.
+	Smooth…
+	Snap to Glyph Options…
+	Snap Tolerance
+	Snap Tolerance:
+	Snap When Smart Guides Are Off
+	Snap Where the Arc Continues a Path
+	Snaps moved or resized art to the same gap as between nearby objects, and marks the equal gaps.
+	Snaps the end of a line segment so that it meets a nearby straight segment at a right angle.
+	Snaps the end of a line segment, or a circle drawn from its center, so that it touches a nearby curve.
+	Snow
+	Soft Bloom
+	Soft Blur
+	Soft Stipple
+	Solar Grain
+	Some affected artwork could not be selected. Unlock it or its artboard, or leave isolation mode, then try again.
+@msg	Some islands could not be joined to the area around the art
+@msg	some raster effects were not made into images: they would take more than 1,024 images or 256 megapixels in all
+	Some scripts were not listed

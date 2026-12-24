@@ -4661,7 +4661,10 @@ swatch	Sand	Areia
 @msg	shadings of an unknown type were left out	sombreamentos de tipo desconhecido foram omitidos
 @msg	shadings of more than 4096 patches or triangles were left out	sombreamentos com mais de 4096 retalhos ou triângulos foram omitidos
 @msg	shadings whose functions are of an unknown type are filled with their middle colour	sombreamentos cujas funções são de tipo desconhecido são preenchidos com sua cor intermediária
+	Shadow Bounds	Limites da sombra
 	Shadow Intensity	Intensidade da sombra
+@msg	shadow must be true or false	shadow deve ser true ou false
+@msg	shadowPosition must be behind or below	shadowPosition deve ser behind ou below
 	Shadows and Glows	Sombras e brilhos
 	Shape Builder	Construtor de formas
 	Shape Builder Delete	Construtor de formas (excluir)
@@ -4676,10 +4679,15 @@ swatch	Sand	Areia
 	Shape Modes:	Modos de forma:
 	Shape Properties	Propriedades da forma
 	Shape Properties:	Propriedades da forma:
+	Shape widgets	Widgets de forma
 	Shaper	Formador
+@msg	Shaper needs 1–64 source paths	O Formador precisa de 1–64 caminhos de origem
 	Shaper Tool	Ferramenta Formador
+	Shapes past the first 2,048, or more than 16 groups deep, were not compared.	As formas além das primeiras 2.048, ou a mais de 16 grupos de profundidade, não foram comparadas.
 	Shared Edge Merge Tool	Ferramenta Mesclar borda compartilhada
 	Shared Edges	Bordas compartilhadas
+	Sharp	Pontiagudo
+antiAlias	Sharp	Nítido
 	Sharp Corner Arc	Arco de canto agudo
 	Shear	Inclinar
 	Shear Tool	Ferramenta Inclinar
@@ -4687,46 +4695,69 @@ swatch	Sand	Areia
 	Shear…	Inclinar…
 	Shell Lower…	Casca inferior…
 	Shell Upper…	Casca superior…
+	Shield	Escudo
+	Shield Buff	Escudo
 	Shift to Color…	Mudar para cor…
 	Shift+Click	Shift+Clique
 	Shift+Drag	Shift+Arrastar
+	Shift-click: break into paragraphs	Clique com Shift: dividir em parágrafos
 	Shift:	Deslocamento:
 	Shifts the tints of global and spot colors; other colors stay.	Altera os tons das cores globais e spot; outras cores permanecem.
 	Short	Curto
+	Short hands-on tutorials for the essential tools, grouped by skill. Choose a skill to see its tutorials.	Tutoriais práticos curtos das ferramentas essenciais, agrupados por habilidade. Escolha uma habilidade para ver os tutoriais dela.
 	Short Lines	Linhas curtas
 	Short Strokes	Traçados curtos
 @msg	shortcut for `{k}` must be a string	o atalho de `{k}` deve ser uma string
 	Shorter Than Length	Mais curtas que o comprimento
+	Shortest Crossing	Travessia mais curta
+@msg	show `{show}`: all, missing, modified or embedded	show `{show}`: all, missing, modified ou embedded
+	Show a Center Handle on Radial Repeats	Mostrar uma alça central em repetições radiais
+	Show a panel of its own in Window › Plug-ins	Mostrar um painel próprio em Janela › Plug-ins
 	Show Active Plane Widget	Mostrar widget do plano ativo
+	Show Affected Artwork	Mostrar arte afetada
+	Show all alternates in the Glyphs panel	Mostrar todas as alternativas no painel Glifos
 	Show All Hidden Attributes	Mostrar todos os atributos ocultos
 @msg	Show All Hidden Attributes: nothing is hidden	Mostrar todos os atributos ocultos: nada está oculto
 	Show All Layers	Mostrar todas as camadas
+	Show All Menu Items	Mostrar todos os itens de menu
 	Show all open documents	Mostrar todos os documentos abertos
 	Show All Plates	Mostrar todas as placas
 	Show all plates	Mostrar todas as placas
 	Show All Swatches	Mostrar todas as amostras
 	Show and print from the Lab definition; PDF files carry it as the ink's alternate color.	Exibe e imprime a partir da definição Lab; arquivos PDF a levam como a cor alternativa da tinta.
 	Show and separate through the working CMYK space, as in older documents.	Exibe e separa pelo espaço CMYK de trabalho, como nos documentos antigos.
+	Show Artboard Shadows	Mostrar sombras das pranchetas
 	Show Artboards	Mostrar pranchetas
 	Show axis	Mostrar eixo
 	Show Bounding Box	Mostrar caixa delimitadora
 	Show Bounding Box While Moving and Drawing	Mostrar caixa delimitadora ao mover e desenhar
+	Show brightness and hue on wheel	Mostrar brilho e tom na roda
 	Show Brush Size	Mostrar tamanho do pincel
+	Show Brush Size and Intensity	Mostrar tamanho e intensidade do pincel
 	Show Center	Mostrar centro
 	Show Center Mark	Mostrar marca central
+	Show Centerline Command	Mostrar o comando Linha central
 	Show Character Alternates	Mostrar alternativas de caractere
+	Show CMYK and Gray Percents as Whole Numbers	Mostrar porcentagens de CMYK e cinza como números inteiros
 	Show Code	Mostrar código
+	Show color bars	Mostrar barras de cores
 	Show Color Groups	Mostrar grupos de cores
 	Show Color Swatches	Mostrar amostras de cor
 	Show Color Vision Preview	Mostrar visualização da visão de cores
+	Show Contour Gradient Type	Mostrar tipo de gradiente de contorno
 	Show Contrast	Mostrar contraste
 	Show Corner Widget	Mostrar widget de canto
 	Show Cross Hairs	Mostrar linhas cruzadas
+	Show Curvature Comb	Mostrar pente de curvatura
+	Show DCS Transparency Interactions	Mostrar interações de transparência DCS
 	Show Diameter	Mostrar diâmetro
 	Show Document Colors	Mostrar cores do documento
 	Show East Asian Options	Mostrar opções do Leste Asiático
 	Show Edges	Mostrar bordas
+	Show Effect	Mostrar efeito
 	Show Embedded	Mostrar incorporados
+	Show External Script Warning	Mostrar aviso de scripts externos
+	Show Fill	Mostrar preenchimento
 	Show Find Field	Mostrar campo de localização
 	Show Fold Lines	Mostrar linhas de dobra
 	Show Font Height Options	Mostrar opções de altura da fonte
@@ -4736,15 +4767,18 @@ swatch	Sand	Areia
 	Show Grid	Mostrar grade
 	Show Grid (⌘')	Mostrar grade (⌘')
 	Show handles when multiple anchors are selected	Mostrar alças quando vários pontos de ancoragem estão selecionados
+	Show Handles When Multiple Anchors Are Selected	Mostrar alças quando vários pontos de ancoragem estão selecionados
 	Show Harmony	Mostrar harmonia
 	Show Hex Field	Mostrar campo Hex
 	Show Hidden Characters	Mostrar caracteres ocultos
+	Show Hidden Panels at Edge	Mostrar painéis ocultos na borda
 	Show Images in Outline Mode	Mostrar imagens no modo de contorno
 	Show Import Options	Mostrar opções de importação
 	Show in Browser	Mostrar no navegador
 	Show in Folder	Mostrar na pasta
 	Show Indic Options	Mostrar opções do índico
 	Show Issue	Mostrar problema
+	Show its progress, see Cancel and write log lines	Mostrar seu progresso, detectar o cancelamento e gravar linhas de log
 	Show Layers Only	Mostrar somente camadas
 	Show Learn Tab	Mostrar guia Aprender
 	Show Library	Mostrar biblioteca
@@ -4752,10 +4786,14 @@ swatch	Sand	Areia
 	Show List View	Mostrar exibição de lista
 	Show Live Paint Gaps	Mostrar lacunas da pintura dinâmica
 	Show Mesh	Mostrar malha
+	Show Message	Mostrar mensagem
 	Show Missing	Mostrar ausentes
+	Show Missing Links	Mostrar vínculos ausentes
 	Show Modified	Mostrar modificados
+@msg	show must be true or false	show deve ser true ou false
 	Show Note	Mostrar nota
 	Show on Shape Creation	Mostrar ao criar formas
+	Show Only This Plate	Mostrar somente esta placa
 	Show Opacity	Mostrar opacidade
 	Show Options	Mostrar opções
 	Show Original Path	Mostrar caminho original
@@ -4765,23 +4803,33 @@ swatch	Sand	Areia
 	Show Pattern Swatches	Mostrar amostras de padrão
 	Show Perspective Grid	Mostrar grade de perspectiva
 	Show Pixel Grid (Above 600% Zoom)	Mostrar grade de pixels (acima de 600% de zoom)
+	Show Pixel Grid Above 600% Zoom	Mostrar grade de pixels acima de 600% de zoom
+	Show Plate	Mostrar placa
+	Show Presets	Mostrar predefinições
 	Show Print Tiling	Mostrar tesselação de impressão
 	Show Properties Panel	Mostrar painel Propriedades
 	Show Radii	Mostrar raios
 	Show Recent Colors	Mostrar cores recentes
 	Show Rulers (⌘R)	Mostrar réguas (⌘R)
 	Show Sample	Mostrar amostra
+	Show Samples on White	Mostrar amostras sobre branco
+	Show saturation and hue on wheel	Mostrar saturação e tom na roda
+	Show segmented color wheel	Mostrar roda de cores segmentada
 	Show Shape Widgets	Mostrar widgets de forma
 	Show Similar Fonts	Mostrar fontes semelhantes
+	Show Single Plates in Black	Mostrar placas individuais em preto
 	Show Skill	Mostrar habilidade
 	Show Slice Numbers	Mostrar números de fatia
 	Show Slices	Mostrar fatias
+	Show smooth color wheel	Mostrar roda de cores contínua
 	Show Snap to Glyph Options	Mostrar opções de ajuste ao glifo
+	Show Stroke	Mostrar traçado
 	Show Swatch Bounds	Mostrar limites das amostras
 	Show Swatch Kinds	Mostrar tipos de amostra
 	Show Template	Mostrar modelo
 	Show Text Threads	Mostrar fios de texto
 	Show The Home Screen When No Documents Are Open	Mostrar a tela inicial quando não houver documentos abertos
+	Show the Home Screen When No Documents Are Open	Mostrar a tela inicial quando não houver documentos abertos
 	Show Thumbnail	Mostrar miniatura
 	Show Thumbnail View	Mostrar exibição em miniatura
 	Show Thumbnails	Mostrar miniaturas
@@ -4798,19 +4846,66 @@ swatch	Sand	Areia
 	Show Video Safe Areas	Mostrar áreas seguras de vídeo
 	Show Vivid/Muted	Mostrar vívido/suave
 	Show Warm/Cool	Mostrar quente/frio
+	Show where this tool is	Mostrar onde está esta ferramenta
 	Show {kind} Brushes	Mostrar pincéis de {kind}
 	Show/hide plate (Alt-click: only this plate)	Mostrar/ocultar placa (Alt-clique: somente esta placa)
+	Show/hide plate (Alt-click: only this plate; Alt-click again: all plates)	Mostrar/ocultar placa (Alt-clique: somente esta placa; Alt-clique de novo: todas as placas)
+@msg	show: `answers` has no answer left for this dialog	show: `answers` não tem mais respostas para esta caixa de diálogo
+@msg	show: a container's orientation must be row, column or stack	show: a orientação de um contêiner deve ser row, column ou stack
+@msg	show: a control appears twice in the dialog	show: um controle aparece duas vezes na caixa de diálogo
+@msg	show: a dialog can hold at most {MAX_CONTROLS} controls	show: uma caixa de diálogo pode conter no máximo {MAX_CONTROLS} controles
+@msg	show: a dialog cannot open inside a callback of a built-in function, a getter, a conversion or a file $.evalFile runs; call it from the script's own code	show: não é possível abrir uma caixa de diálogo dentro de um callback de função integrada, de um getter, de uma conversão ou de um arquivo executado por $.evalFile; chame-a a partir do código do próprio script
+@msg	show: a dialog's lists hold at most {MAX_ITEMS} items in all	show: as listas de uma caixa de diálogo contêm no máximo {MAX_ITEMS} itens no total
+@msg	show: a session keeps at most {MAX_PALETTES} script palettes; close one first	show: uma sessão mantém no máximo {MAX_PALETTES} paletas de script; feche uma primeiro
+@msg	show: a slider's or progress bar's minvalue is larger than its maxvalue	show: o minvalue de um controle deslizante ou de uma barra de progresso é maior que o maxvalue
+@msg	show: controls can be nested at most {MAX_DEPTH} deep	show: os controles podem ser aninhados em no máximo {MAX_DEPTH} níveis
+@msg	show: give {what} as an array or an object	show: informe {what} como uma matriz ou um objeto
+@msg	show: no dialog is showing	show: nenhuma caixa de diálogo está sendo exibida
+@msg	show: the dialog holds something that is not a control	show: a caixa de diálogo contém algo que não é um controle
+@msg	show: the dialog's description {what}	show: a descrição da caixa de diálogo {what}
+@msg	show: the next answer in `answers` is for {_1}, not window	show: a próxima resposta em `answers` é para {_1}, não para window
+@msg	show: there is no alignment {_1}	show: não existe o alinhamento {_1}
+@msg	show: {what} is longer than 16 KiB	show: {what} tem mais de 16 KiB
+@msg	ShowExternalJSXWarning can be turned off only after the person at the computer agrees, in a run that can show a dialog	ShowExternalJSXWarning só pode ser desativado depois que a pessoa no computador concordar, em uma execução que possa mostrar uma caixa de diálogo
 	Shown with the optimised preview.	Exibido com a visualização otimizada.
+@msg	showOptionsDialog must be true or false	showOptionsDialog deve ser true ou false
 	Shows a bar of commands for the selection or tool on the canvas; it hides while you drag and in Presentation Mode.	Mostra na tela uma barra de comandos para a seleção ou a ferramenta; ela se oculta enquanto você arrasta e no Modo de apresentação.
 	Shows a card with what a toolbar tool does and what its keys do instead of its tip; it needs Show Tool Tips.	Mostra um cartão com o que uma ferramenta da barra e suas teclas fazem, no lugar da dica; requer Mostrar dicas de ferramenta.
+	Shows a handle at the center of a radial repeat that is the only selected object; drag it to move the circle the instances sit on.	Mostra uma alça no centro de uma repetição radial que é o único objeto selecionado; arraste-a para mover o círculo em que as instâncias ficam.
 	Shows a line along the edge or center that art lines up with; off, art still lines up without the line, and Snap to Glyph does not apply.	Mostra uma linha ao longo da borda ou do centro com que a arte se alinha; desativada, a arte continua se alinhando sem a linha, e Ajustar ao glifo não se aplica.
+	Shows a tip when the pointer rests on a button or field that has one.	Mostra uma dica quando o ponteiro para sobre um botão ou campo que tem uma.
+	Shows a warning before a script you choose runs.	Mostra um aviso antes de executar um script que você escolher.
+	Shows Centerline in the Path Precision Tools menu; automation can still use the command while it is hidden.	Mostra Linha central no menu Ferramentas de precisão de caminhos; a automação ainda pode usar o comando enquanto ele está oculto.
+	Shows direction handles when more than one anchor is selected; off, they show only while a single anchor is selected.	Mostra as alças de direção quando mais de um ponto de ancoragem está selecionado; desativado, elas só aparecem com um único ponto de ancoragem selecionado.
+	Shows distances, angles and how far art has moved next to the pointer while you draw or move it.	Mostra ao lado do ponteiro distâncias, ângulos e quanto a arte se moveu enquanto você desenha ou move.
+	Shows document tab names in the regular semibold interface face instead of the narrower condensed face. Large Tabs are not affected.	Mostra os nomes das guias de documentos na fonte seminegrito normal da interface, em vez da fonte condensada, mais estreita. A opção Guias grandes não é afetada.
+	Shows each slice's number in a box at its top left on the canvas; off, the slice outlines still show.	Mostra na tela o número de cada fatia em uma caixa no canto superior esquerdo dela; quando desativado, os contornos das fatias continuam visíveis.
+	Shows each tool group's name above its tools in the toolbar; off, the groups follow one another with nothing between them.	Mostra o nome de cada grupo de ferramentas acima das ferramentas dele na barra de ferramentas; desativado, os grupos seguem um após o outro sem nada entre eles.
+	Shows lines where art lines up with an edge or center, and dotted guides where art meets a gridline. With this off, Snap to Glyph does not apply.	Mostra linhas onde a arte se alinha a uma borda ou a um centro, e guias pontilhadas onde a arte encontra uma linha de grade. Com esta opção desativada, Ajustar ao glifo não se aplica.
+	Shows the artwork changing while you drag; off, outlines follow the drag and the artwork changes when you release. A ruler guide always moves as you drag.	Mostra a arte mudando enquanto você arrasta; desativado, contornos seguem o arraste e a arte muda quando você solta. Uma guia de régua sempre se move enquanto você arrasta.
+	Shows the bounding box while you move the selection or draw a shape.	Mostra a caixa delimitadora enquanto você move a seleção ou desenha uma forma.
+	Shows the Home screen when no document is open; off, the window stays empty until you click Home.	Mostra a tela Início quando nenhum documento está aberto; desativada, a janela fica vazia até você clicar em Início.
+	Shows the options for Arabic, Hebrew and Indic type in the Character and Paragraph panels, such as paragraph direction, kashidas and digits.	Mostra as opções de texto árabe, hebraico e índico nos painéis Caractere e Parágrafo, como a direção do parágrafo, as kashidas e os dígitos.
+	Shows the options for Japanese and other East Asian type in the Character, Paragraph, OpenType and Glyphs panels, and Type › Composite Fonts.	Mostra as opções de texto japonês e de outros idiomas do Leste Asiático nos painéis Caractere, Parágrafo, OpenType e Glifos, e o comando Fontes compostas.
+	Shows the shadows around artboards in normal Preview.	Mostra as sombras ao redor das pranchetas na Visualização normal.
 	Shows the size or angle next to the pointer while you scale, rotate, shear or reflect art.	Mostra o tamanho ou o ângulo ao lado do ponteiro enquanto você dimensiona, gira, inclina ou espelha a arte.
 	Shrink Text to Fit	Reduzir texto para caber
+	Shuffle	Aleatório
+	Shuffle Numbers	Embaralhar números
+	Side	Lateral
+	Side 1	Lado 1
 	Side 1:	Lado 1:
+	Side 2	Lado 2
 	Side 2:	Lado 2:
+@msg	side is left or right, not `{other}`	side é left ou right, não `{other}`
+@msg	side is left or right, not `{s}`	side é left ou right, não `{s}`
+@msg	side is left or right, not `{v}`	side é left ou right, não `{v}`
+	Side Length	Comprimento do lado
 	Side Length:	Comprimento do lado:
 	Side Tile	Ladrilho lateral
+	Sides	Lados
 	Silhouettes	Silhuetas
+	Silver	Prata
 	Silver Tide	Maré prateada
 	Simple	Simples
 	Simplified Chinese	Chinês simplificado
@@ -4827,6 +4922,7 @@ swatch	Sand	Areia
 	Simulate Paper	Simular papel
 	Simulate Paper Color	Simular cor do papel
 	Simulate prints overprints as Overprint Preview shows them; separations always keep them. A preset flattens transparency before printing (PostScript files always flatten it).	Simular imprime as sobreimpressões como a Visualização de sobreimpressão as mostra; as separações sempre as mantêm. Um predefinido achata a transparência antes de imprimir (arquivos PostScript sempre a achatam).
+	Sindhi	Sindi
 	Sine Bands	Faixas senoidais
 	Single Corner Radius	Raio de canto único
 	Single File	Arquivo único
@@ -4837,36 +4933,55 @@ swatch	Sand	Areia
 	Single Word Justification:	Justificação de palavra única:
 	Single-line Composer	Compositor de linha única
 	Sixth Space	Espaço de sexto
+	Size by Edge Length	Dimensionar pelo comprimento da aresta
+@msg	size must be "small", "medium", "large" or a number of points over 0 up to {_1}	size deve ser "small", "medium", "large" ou um número de pontos acima de 0 até {_1}
+@msg	size must be from 0.1 to 1296 points	size deve ser de 0.1 a 1296 pontos
 	Size Tile to Art	Dimensionar bloco para a arte
 	Size/Leading	Tamanho/entrelinhamento
 	Size: {size}  Tracking: {tracking}	Tamanho: {size}  Rastreamento: {tracking}
+@msg	sizeMode is {MODES}, not `{other}`	sizeMode é {MODES}, não `{other}`
+@msg	sizeMode is {MODES}, not {other}	sizeMode é {MODES}, não {other}
 	Sketched Art	Arte esboçada
 	Sketchy Line	Linha esboçada
 	Skew:	Inclinação:
+	Skill Icons	Ícones de habilidade
+	Skills	Habilidades
 	Skin Tone Ramps	Rampas de tom de pele
 	Skip Blank Artboards	Pular pranchetas em branco
+	Skip Next	Pular para o próximo
+	Skip Objects with Spot Colors	Ignorar objetos com cores spot
+	Skip Spaces	Ignorar espaços
 	Sky Gradients	Gradientes de céu
+	Slants objects from a reference point.	Inclina objetos a partir de um ponto de referência.
 	Slash	Barra inclinada
+	Slate	Ardósia
+	Slice Line Color	Cor da linha de fatia
 	Slice Options	Opções de fatia
 	Slice Options…	Opções de fatia…
 	Slice Selection Tool	Ferramenta Seleção de fatia
 	Slice Type:	Tipo de fatia:
+@msg	slice {number} has no finite bounds and can't be written to PSD	a fatia {number} não tem limites finitos e não pode ser gravada em PSD
 	slices across, evenly spaced	fatias na horizontal, espaçadas uniformemente
 	slices down, evenly spaced	fatias na vertical, espaçadas uniformemente
 	Slices:	Fatias:
 	Slide Anchor Along Path	Deslizar ponto de ancoragem pelo caminho
 	Sliding	Deslizante
 	Slope:	Inclinação:
+	slowest: {commands}	mais lentos: {commands}
 	Small Caps (on the roadmap)	Versaletes (no roadmap)
 	Small Caps:	Versaletes:
 	Small Gaps	Lacunas pequenas
 	Small List View	Exibição em lista pequena
 	Small Thumbnail View	Exibição em miniaturas pequenas
 	Small Thumbnails	Miniaturas pequenas
+	Small to Large	Do menor para o maior
+@msg	smallCaps must be true or false	smallCaps deve ser true ou false
 	Smaller ↔ Larger	Menor ↔ maior
 	Smallest File Size	Menor tamanho de arquivo
 	Smart Blur	Desfoque inteligente
 	Smart Blur…	Desfoque inteligente…
+	Smart Connector	Conector inteligente
+	Smart Guide Color	Cor das guias inteligentes
 	Smart Guides	Guias inteligentes
 	Smart Guides (View → Smart Guides)	Guias inteligentes (Exibir → Guias inteligentes)
 	Smart Guides (⌘U)	Guias inteligentes (⌘U)
@@ -4877,18 +4992,26 @@ swatch	Sand	Areia
 	Smart Punctuation…	Pontuação inteligente…
 	Smart Quotes	Aspas inteligentes
 	Smart Spaces	Espaços inteligentes
+	Smoke	Fumaça
 	Smooth	Suavizar
 	Smooth Anchors	Suavizar pontos de ancoragem
 	Smooth Anchors…	Suavizar pontos de ancoragem…
+	Smooth Bridge	Ponte suave
 	Smooth Color	Cor suave
 	Smooth Tool	Ferramenta Suavizar
 	Smoothness	Suavização
+	Smoothness:	Suavidade:
+	Smooths images unless Pixel Preview draws its own pixel raster and uses the setting below. When off, image pixels have hard edges.	Suaviza as imagens, a menos que a Visualização de pixels desenhe sua própria rasterização de pixels e use a configuração abaixo. Quando desativada, os pixels das imagens têm bordas duras.
+	Smooths images while Pixel Preview draws its own pixel raster; otherwise the setting above applies. When off, image pixels have hard edges.	Suaviza as imagens enquanto a Visualização de pixels desenha sua própria rasterização de pixels; caso contrário, vale a configuração acima. Quando desativada, os pixels das imagens têm bordas duras.
+	Smooths the edges of artwork on the canvas.	Suaviza as bordas da arte na tela.
+	Smooth…	Suavizar…
 	Smudge Stick	Bastão de borrar
 	Smudge Stick…	Bastão de borrar…
 	Snap Curves To Lines	Ajustar curvas às linhas
 	Snap Options	Opções de ajuste
 	Snap to Glyph	Ajustar ao glifo
 	Snap to Glyph Options	Opções de ajuste ao glifo
+	Snap to Glyph Options…	Opções de ajuste ao glifo…
 	Snap to Grid	Ajustar à grade
 	Snap to Last Location	Ajustar ao último local
 	Snap to Perpendicular	Ajustar à perpendicular
@@ -4899,10 +5022,18 @@ swatch	Sand	Areia
 	Snap to Point	Ajustar ao ponto
 	Snap to Tangent	Ajustar à tangente
 	Snap to Unit	Ajustar à unidade
+	Snap Tolerance	Tolerância de ajuste
+	Snap Tolerance:	Tolerância de ajuste:
+	Snap When Smart Guides Are Off	Ajustar quando as guias inteligentes estiverem desativadas
+	Snap Where the Arc Continues a Path	Ajustar onde o arco continua um caminho
 	Snapping	Ajuste
 	Snapping Tolerance	Tolerância de ajuste
 	Snaps drawing, moving and scaling to the grid's subdivisions, even while the grid is hidden; while it is on, Snap to Pixel does not apply.	Ajusta o desenho, o movimento e a escala às subdivisões da grade, mesmo com a grade oculta; enquanto está ativado, Ajustar ao pixel não se aplica.
 	Snaps drawing, moving and transforming to nearby art and shows guides and labels; Pixel Preview turns them off, and Snap to Grid snaps to the grid instead.	Ajusta o desenho, a movimentação e a transformação à arte próxima e mostra guias e rótulos; a Visualização de pixels os desativa, e Ajustar à grade ajusta à grade no lugar deles.
+	Snaps moved or resized art to the same gap as between nearby objects, and marks the equal gaps.	Ajusta a arte movida ou redimensionada ao mesmo espaço que há entre objetos próximos e marca os espaços iguais.
+	Snaps the end of a line segment so that it meets a nearby straight segment at a right angle.	Ajusta a extremidade de um segmento de linha para que encontre um segmento reto próximo em ângulo reto.
+	Snaps the end of a line segment, or a circle drawn from its center, so that it touches a nearby curve.	Ajusta a extremidade de um segmento de linha, ou um círculo desenhado a partir do centro, para que toque uma curva próxima.
+	Snow	Neve
 	Social	Redes sociais
 	Social Landscape Post 1200×630	Post social paisagem 1200×630
 	Social Portrait Post 1080×1350	Post social retrato 1080×1350
@@ -4913,7 +5044,9 @@ swatch	Sand	Areia
 effect	Soft	Suave
 	Soft Amber	Âmbar suave
 	Soft Azure	Azul-celeste suave
+	Soft Bloom	Flor suave
 	Soft Blue	Azul suave
+	Soft Blur	Desfoque suave
 	Soft Cyan	Ciano suave
 	Soft Dome	Cúpula suave
 	Soft Green	Verde suave
@@ -4926,14 +5059,20 @@ effect	Soft	Suave
 	Soft Red	Vermelho suave
 	Soft Shadow	Sombra suave
 	Soft Spectrum	Espectro suave
+	Soft Stipple	Pontilhado suave
 	Soft Teal	Verde-azulado suave
 	Soft Violet	Violeta suave
 	Soft Wash	Aguada suave
 	Soft Yellow	Amarelo suave
+	Solar Grain	Grão solar
 	Solid	Sólido
 3d	Solid	Sólido
 	Solid Arrow	Seta sólida
+	Some affected artwork could not be selected. Unlock it or its artboard, or leave isolation mode, then try again.	Não foi possível selecionar parte da arte afetada. Desbloqueie-a ou sua prancheta, ou saia do modo de isolamento, e tente novamente.
+@msg	Some islands could not be joined to the area around the art	Algumas ilhas não puderam ser unidas à área ao redor da arte
 	Some lists were cut short at their limit.	Algumas listas foram cortadas no limite.
+@msg	some raster effects were not made into images: they would take more than 1,024 images or 256 megapixels in all	alguns efeitos de raster não foram transformados em imagens: ocupariam mais de 1.024 imagens ou 256 megapixels no total
+	Some scripts were not listed	Alguns scripts não foram listados
 	Sort	Ordenar
 	Sort by Hue	Ordenar por matiz
 	Sort by Kind	Ordenar por tipo

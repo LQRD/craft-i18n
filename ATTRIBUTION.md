@@ -412,7 +412,7 @@ these keys yet.
 ## PhotoCraft: Brazilian Portuguese rows, part 1 of 3 (2026-12-24)
 
 104 rows of `locales/pt-br/photocraft.tsv`, from `16 Bit` to `Filter for embedded smart objects`; the English
-was checked against `photocraft@f1707fe6`. 3 carry over the wording of
+was checked against `photocraft@f1707fe6` or, for shared widgets, craft-libs. 3 carry over the wording of
 [photocraft#10573](https://github.com/storytold/photocraft/pull/10573) (`photocraft@8ba85cde`) by
 RicSchonfelder, AI-assisted. The other 101 were translated with Claude Code for Lucas Batista (@batistalucasv)
 from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is

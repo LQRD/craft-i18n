@@ -144,11 +144,14 @@ label, or the partitive `{n} من …`. The translator, a native speaker, read t
 
 ## DesignCraft: Brazilian Portuguese rows, part 1 of 3 (2026-12-24)
 
-128 rows of `locales/pt-br/designcraft.tsv`, from `(Paragraph Font)` to `Go To Last Page`; the English was
-checked against `designcraft@ccbf05b3`. 125 carry over the wording of `crates/ui-egui/src/i18n/pt_br.rs` by
-DesignCraft contributors at `designcraft@ccbf05b3`. The other 3 were translated with Claude Code for Lucas
-Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
-review of these rows is recorded. 128 are listed in `drafts/pt-br/designcraft.tsv`.
+128 rows of `locales/pt-br/designcraft.tsv`, from `(Paragraph Font)` to `Go To Last Page`. The English was
+checked against `designcraft@ccbf05b3`. 122 keep the wording of `crates/ui-egui/src/i18n/pt_br.rs` at
+`designcraft@ccbf05b31021b9dcc8bb98e069ea01e9041bd825`, under MIT OR Apache-2.0, by DesignCraft contributors. AI
+assistance for these rows is not stated there, and their credits stay in that file's history. 3 more started
+from that wording and were reworded in review, AI-assisted. The other 3 were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted: `Active Layer`,
+`Font Style`, `Full-Width Line-End Punctuation`. No native-speaker review of these rows is recorded. 128 are
+listed in `drafts/pt-br/designcraft.tsv`.
 
 ## WordCraft: Romanian wording corrections
 

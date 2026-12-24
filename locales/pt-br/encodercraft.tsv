@@ -38,8 +38,8 @@
 	Pixel Format & Depth:	Formato e profundidade de pixel:
 	Planar YUV 4:2:0 (8-bit Standard)	YUV planar 4:2:0 (padrão de 8 bits)
 	Planar YUV 4:2:0 10-bit (HDR10/HEVC Main 10)	YUV planar 4:2:0 de 10 bits (HDR10/HEVC Main 10)
-	Planar YUV 4:2:2 (8-bit Broadcast)	YUV planar 4:2:2 (radiodifusão de 8 bits)
-	Planar YUV 4:2:2 10-bit (ProRes 422/Broadcast)	YUV planar 4:2:2 de 10 bits (ProRes 422/radiodifusão)
+	Planar YUV 4:2:2 (8-bit Broadcast)	YUV planar 4:2:2 (transmissão de 8 bits)
+	Planar YUV 4:2:2 10-bit (ProRes 422/Broadcast)	YUV planar 4:2:2 de 10 bits (ProRes 422/transmissão)
 	Planar YUV 4:4:4 12-bit (ProRes 4444 Master)	YUV planar 4:4:4 de 12 bits (master ProRes 4444)
 	Play chime when finished encoding	Tocar um som ao terminar a codificação
 	Play in Default Media Player	Reproduzir no player de mídia padrão

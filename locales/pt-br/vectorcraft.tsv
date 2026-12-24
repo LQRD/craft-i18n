@@ -1287,7 +1287,7 @@ swatch	Cyan Green	Verde-ciano
 	dash	traço
 	Dash Dot	Traço-ponto
 	Dash Pattern	Padrão de tracejado
-	Dash:	Travessão:
+	Dash:	Traço:
 	Dashed	Tracejado
 	Dashed Arrow	Seta tracejada
 	Dashed Border	Borda tracejada
@@ -1489,7 +1489,7 @@ digits	Devanagari	Devanágari
 	Dialogue UI	Interface de diálogo
 	Diamond (open)	Losango (aberto)
 	Diamond Gradient	Gradiente em losango
-	Diamond gradient	Gradiente losango
+	Diamond gradient	Gradiente em losango
 	Diamonds	Losangos
 @msg	did not finish loading within {secs} s	não terminou de carregar em {secs} s
 	Differences from [Default]:	Diferenças em relação a [Padrão]:
@@ -1511,7 +1511,7 @@ digits	Devanagari	Devanágari
 	Dimension Text	Texto da cota
 	Dimension Tool	Ferramenta Cota
 	Dimension Tool Options	Opções da ferramenta Cota
-	Dimension Type	Tipo de dimensão
+	Dimension Type	Tipo de cota
 	Direct Selection	Seleção direta
 	Direct Selection Tool	Ferramenta Seleção direta
 @msg	direct-select anchor points of a path	selecione diretamente pontos de ancoragem de um caminho
@@ -1681,7 +1681,7 @@ digits	Devanagari	Devanágari
 	Dragging sideways on a numeric field's label changes the field's value.	Arrastar para os lados sobre o rótulo de um campo numérico muda o valor do campo.
 	Draw (Pencil)	Desenhar (lápis)
 	Draw Behind	Desenhar atrás
-	Draw Dashed Lines as Solid Lines	Desenhar linhas tracejadas como linhas sólidas
+	Draw Dashed Lines as Solid Lines	Desenhar linhas tracejadas como linhas contínuas
 	Draw Filled Lines	Desenhar linhas preenchidas
 	Draw Hidden Faces	Desenhar faces ocultas
 	Draw in Perspective	Desenhar em perspectiva

@@ -354,10 +354,11 @@ Synced from `photocraft@7c64653` to `photocraft@2772ac1` with
 
 ## encoderCraft: Brazilian Portuguese rows, part 5 of 5 (2026-12-24)
 
-125 rows of `locales/pt-br/encodercraft.tsv`, from `Set Out (O)` to `✂ Crop Tool`; the English was checked
-against `encoderCraft@51d14bfe`. They were translated with Claude Code for Lucas Batista (@batistalucasv) from
-the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
-125 are listed in `drafts/pt-br/encodercraft.tsv`.
+125 rows of `locales/pt-br/encodercraft.tsv`, from `Set Out (O)` to `✂ Crop Tool`. The English was checked
+against `encoderCraft@51d14bfe`, and for 13 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 125 are listed in `drafts/pt-br/encodercraft.tsv`.
 
 ## PhotoCraft: DDS import options
 

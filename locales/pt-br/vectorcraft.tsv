@@ -3808,6 +3808,7 @@ effect	Points	Pontos
 @msg	Preview in Browser needs the desktop app (the web downloads files instead)	Visualizar no navegador exige o aplicativo para desktop (na web, os arquivos são baixados)
 	Preview Mode	Modo de visualização
 	Preview the document as it is now	Visualizar o documento como está agora
+@msg	previewMode must be default, pixel or overprint	previewMode deve ser default, pixel ou overprint
 	Previous Artboard	Prancheta anterior
 	Previous Data Set	Conjunto de dados anterior
 	Previous Document	Documento anterior
@@ -3829,55 +3830,101 @@ file-filter	Print presets	Predefinidos de impressão
 	Print Presets…	Predefinidos de impressão…
 	Print Preview	Visualização de impressão
 @msg	print settings are not an object	as configurações de impressão não são um objeto
+@msg	print settings: {e}	configurações de impressão: {e}
 	Print Setup	Configuração de impressão
 	Print Tiling	Tesselação de impressão
 	Print Tiling Pages	Páginas de tesselação de impressão
 	Print Tiling Tool	Ferramenta Tesselação de impressão
+@msg	print's options must be a PrintOptions object	as opções de print devem ser um objeto PrintOptions
+@msg	PrintColorManagementOptions.name must name a color profile for CUSTOMPROFILE	PrintColorManagementOptions.name deve indicar um perfil de cor para CUSTOMPROFILE
+@msg	PrintCoordinateOptions.{name} above {MAX_PRINT_SCALE} is not available yet	PrintCoordinateOptions.{name} acima de {MAX_PRINT_SCALE} ainda não está disponível
 	Printer mark type:	Tipo de marca da impressora:
 	Printer profile:	Perfil da impressora:
 	Printer Setup…	Configuração da impressora…
+	Printer's Marks Type:	Tipo de marcas de impressora:
 	Printers	Impressoras
+	Printers are ready. Selected printer: {printer}.	As impressoras estão prontas. Impressora selecionada: {printer}.
 	Printing & Proofing	Impressão e prova
 	Printing / Exporting	Impressão / exportação
 	Printing allowed:	Impressão permitida:
 	Printing and Proofing	Impressão e prova
 @msg	printing isn't available here	a impressão não está disponível aqui
+@msg	Printing to a printer is not available here: set jobOptions.file to print to a file	Imprimir em uma impressora não está disponível aqui: defina jobOptions.file para imprimir em um arquivo
+@msg	PrintOptions.printerName names no installed printer: {name}	PrintOptions.printerName não indica nenhuma impressora instalada: {name}
+@msg	PrintPaperOptions.width and height apply only to custom paper, not {name}	PrintPaperOptions.width e height se aplicam somente a papel personalizado, não a {name}
 	Prism Veil	Véu prismático
 	Problems	Problemas
+@msg	procedures nest too deeply	os procedimentos estão aninhados em níveis demais
+@msg	procedures nested too deeply	procedimentos aninhados em níveis demais
 	Process Color	Cor de processo
+	Production Preflight	Comprovação de produção
+@msg	profile colour space {other} is not RGB, CMYK or Gray	o espaço de cores do perfil, {other}, não é RGB, CMYK ou Cinza
 	Profile Cover 1500×500	Capa de perfil 1500×500
 	Profile inclusion:	Inclusão de perfil:
+	Profile Mismatches:	Incompatibilidades de perfil:
 	Profile:	Perfil:
+	Program	Programa
 	Projecting Cap	Extremidade saliente
 	Prominent Colors	Cores proeminentes
+@msg	Promise must be called with new	Promise deve ser chamado com new
+@msg	Promise.prototype.finally was called on a value that is not an object	Promise.prototype.finally foi chamado em um valor que não é um objeto
+@msg	Promise.prototype.{name} was called on a value that is not a promise	Promise.prototype.{name} foi chamado em um valor que não é uma promise
+@msg	Promise.{_1}: the constructor's resolve is not a function	Promise.{_1}: o resolve do construtor não é uma função
+@msg	Promise.{name} was called on a value that is not a constructor	Promise.{name} foi chamado em um valor que não é um construtor
 	Proof Colors	Provar cores
 	Proof Setup	Configuração de prova
+@msg	properties: give the creation properties as an object	properties: forneça as propriedades de criação como um objeto
 	Proportional Lining	Alinhado proporcional
 	Proportional Metrics	Métrica proporcional
 	Proportional Oldstyle	Antigo proporcional
+	Proportional Resizing	Redimensionamento proporcional
 	Protect Corners	Proteger cantos
 	Proximity Guides	Guias de proximidade
+@msg	Proxy must be called with new	Proxy deve ser chamado com new
+@msg	PSD colour profile: {e}	Perfil de cor PSD: {e}
+@msg	PSD encoding failed: the pixel buffer doesn't match the image size	Falha na codificação PSD: o buffer de pixels não corresponde ao tamanho da imagem
 	PSD Import Options	Opções de importação PSD
+	PSD Info	Informações do PSD
 	Public Domain	Domínio público
 	Pucker	Encolher
+liquify-tool	Pucker	Encolher
 	Pucker & Bloat…	Encolher e inchar…
 	Pucker Tool	Ferramenta Encolher
+	Puffy	Inflado
+	Pulls the outlines of paths in toward the brush.	Puxa os contornos dos caminhos em direção ao pincel.
 	Pulse Stroke	Traçado pulsante
 	Pulse Violet	Violeta pulsante
 	Punctuation Space	Espaço de pontuação
+	Punjabi	Panjabi
 	Puppet Warp	Marionete
 	Puppet Warp Pins	Pinos de marionete
 	Puppet Warp Tool	Ferramenta Marionete
 swatch	Purple	Roxo
+	Push In First	Primeiro para dentro
+	Push Out First	Primeiro para fora
+	Push Out Only	Somente para fora
+	Pushes the outlines of paths in the direction you drag.	Empurra os contornos dos caminhos na direção em que você arrasta.
+	Pushes the outlines of paths out from the brush.	Empurra os contornos dos caminhos para fora a partir do pincel.
 	Put back in the dock	Devolver ao dock
 	Put back in the toolbar	Devolver à barra de ferramentas
+@msg	QName.prototype.toString needs a QName	QName.prototype.toString precisa de um QName
+@msg	quality must be a whole number from 0 to 100, not {v}	quality deve ser um número inteiro de 0 a 100, não {v}
 	Quality {quality}	Qualidade {quality}
+@msg	quality {q}: WebP quality is 0–100	quality {q}: a qualidade do WebP vai de 0–100
 	Quality:	Qualidade:
 	Quarter Space	Espaço de quarto
+	Quest Marks	Marcas de missão
+	Quest Outline	Missão
 	Quick Actions	Ações rápidas
+	Quick Pen	Caneta rápida
+	Quick Pen Tool	Ferramenta Caneta rápida
 	Quick Pen Toolbar	Barra de ferramentas da caneta rápida
+	Quick skill guide	Guia rápido de habilidades
 	Quickly start a new file	Começar rapidamente um novo arquivo
+	Quilted Squares	Quadrados acolchoados
 	Quit VectorCraft	Sair do VectorCraft
+@msg	quotes must be {double?, single?}	quotes deve ser {double?, single?}
+@msg	quotes.{k} must be an opening and a closing quote, e.g. "“”"	quotes.{k} deve ser uma aspa de abertura e uma de fechamento, por exemplo "“”"
 	Radar Graph	Gráfico de radar
 	Radar Graph Tool	Ferramenta Gráfico de radar
 gradient-kind	Radial	Radial
@@ -3885,6 +3932,7 @@ gradient-kind	Radial	Radial
 	Radial Dividers:	Divisórias radiais:
 	Radial Glows	Brilhos radiais
 	Radial Gradient	Gradiente radial
+	Radial gradient	Gradiente radial
 	Radial Repeat	Repetição radial
 swatch	Radial White, Black	Radial branco, preto
 	Radiating Lenses	Lentes radiantes
@@ -3892,34 +3940,64 @@ swatch	Radial White, Black	Radial branco, preto
 	Radius 2	Raio 2
 	Radius1	Raio1
 	Radius2	Raio2
+	Rain	Chuva
 	Rainbow	Arco-íris
 	Ramp:	Rampa:
+@msg	Ran {name}	{name} executado
 	Randomize Colors	Randomizar cores
+	Randomize Fill Colors	Randomizar cores de preenchimento
+	Randomize Fill Colors…	Randomizar cores de preenchimento…
+	Randomize Opacity	Opacidade aleatória
+	Randomize Opacity…	Opacidade aleatória…
 	Randomly change color order	Alterar aleatoriamente a ordem das cores
 	Randomly change saturation and brightness	Alterar aleatoriamente a saturação e o brilho
 @msg	range `{s}` is empty	o intervalo `{s}` está vazio
 @msg	range `{s}`: `{part}` names no number	intervalo `{s}`: `{part}` não indica um número
 @msg	range `{s}`: `{part}` runs backwards	intervalo `{s}`: `{part}` está invertido
 @msg	range `{s}`: `{t}` is not a number from 1 to {count}	intervalo `{s}`: `{t}` não é um número de 1 a {count}
+@msg	range out of order in character class	intervalo fora de ordem na classe de caracteres
 	Raster Effects	Efeitos de raster
+@msg	raster effects on object {object}: requested {requested} ppi, achieved {achieved} ppi due to the 64 million pixel cap	efeitos de rasterização no objeto {object}: solicitados {requested} ppi, obtidos {achieved} ppi devido ao limite de 64 milhões de pixels
 	Raster File Format:	Formato de arquivo raster:
 	Raster Sample Size:	Tamanho da amostra raster:
+	Raster Settings	Configurações de rasterização
+	Raster Settings…	Configurações de rasterização…
 	Raster/Vector Balance:	Equilíbrio raster/vetor:
+@msg	rasterEffectsPpi must be 1–2400 (72 screen, 150 medium, 300 high)	rasterEffectsPpi deve ser 1–2400 (72 tela, 150 médio, 300 alto)
+@msg	rasterize needs at least one page item	rasterize precisa de pelo menos um item de página
+@msg	rasterize needs the source art, a page item or a list of them	rasterize precisa da arte de origem, um item de página ou uma lista deles
+@msg	rasterize takes at most {MAX_LISTED} objects	rasterize aceita no máximo {MAX_LISTED} objetos
 	Rasterize Unsupported Art	Rasterizar arte não suportada
 	Rasterized Complex Regions	Regiões complexas rasterizadas
 	Rasterize…	Rasterizar…
+@msg	rasterResolution must be a DocumentRasterResolution value	rasterResolution deve ser um valor de DocumentRasterResolution
 	Rasters	Rasters
+@msg	rating must be a whole number from 0 to {MAX_RATING}	rating deve ser um número inteiro de 0 a {MAX_RATING}
 	Rating:	Avaliação:
+	Reach:	Alcance:
 	Read Action Set File	Ler arquivo de conjunto de ações
+	Read and write file	Ler e gravar arquivo
+	Read and write folder	Ler e gravar pasta
+	Read file	Ler arquivo
+	Read files you open in its format and make documents from them	Ler os arquivos que você abre no formato dele e criar documentos a partir deles
+	Read Proof Setup	Ler configuração de prova
 	Read Shortcut Set File	Ler arquivo de conjunto de atalhos
+	Read the objects it is given	Ler os objetos que recebe
 	Read the objects it is given, and the document's settings, artboards, layers and swatches	Ler os objetos que recebe, e as configurações, as pranchetas, as camadas e as amostras do documento
+@msg	read-only field '{field}' changed	o campo somente leitura '{field}' foi alterado
+	Reading the file…	Lendo o arquivo…
+	Reading the installed fonts…	Lendo as fontes instaladas…
 	Reads or sets environment variables	Lê ou define variáveis de ambiente
 	Real World:	Mundo real:
 	Real-time Drawing and Editing	Desenho e edição em tempo real
+	Real-Time Drawing and Editing	Desenho e edição em tempo real
+	Rearrange	Reorganizar
 	Rearrange All	Reorganizar tudo
 	Rearrange All Artboards	Reorganizar todas as pranchetas
 	Rearrange All Artboards…	Reorganizar todas as pranchetas…
 	Rearrange Artboards	Reorganizar pranchetas
+	Rearrange Artboards can only change the document where it was opened.	Reorganizar pranchetas só pode alterar o documento em que foi aberto.
+	Rearrange…	Reorganizar…
 	Recall Selection	Relembrar seleção
 	RECENT	RECENTES
 	RECENT (1)	RECENTE (1)
@@ -3944,17 +4022,34 @@ swatch	Radial White, Black	Radial branco, preto
 	Recent Font 9	Fonte recente 9
 	Recent Fonts	Fontes recentes
 	Recent URLs	URLs recentes
+	Recently Added	Adicionadas recentemente
+	Recheck	Verificar novamente
 	Recolor	Recolorir
 	Recolor Artwork	Recolorir arte
 @msg	Recolor Artwork is no longer open	Recolorir arte não está mais aberto
 @msg	Recolor Artwork is not open	Recolorir arte não está aberto
+@msg	Recolor Artwork stayed open	Recolorir arte permaneceu aberto
 	Recolor Artwork…	Recolorir arte…
+@msg	Recolor completed; {locked} and {hidden} were left unchanged	Recoloração concluída; sem alteração: {locked} e {hidden}
+@msg	Recolor completed; {objects} was left unchanged	Recoloração concluída; sem alteração: {objects}
+@msg	Recolor completed; {objects} were left unchanged	Recoloração concluída; sem alteração: {objects}
 	Recolor this row	Recolorir esta linha
 	Recolor with Preset	Recolorir com predefinido
+	Record	Gravar
 	Record Stop	Gravar parada
+	Recording	Gravando
 	Recover Documents	Recuperar documentos
 @msg	recovery copy `{file}`: {e}	cópia de recuperação `{file}`: {e}
 	Recovery Data	Dados de recuperação
+	Recovery Folder	Pasta de recuperação
+@msg	rect and {k} contradict each other: give the area or the artboards	rect e {k} se contradizem: informe a área ou as pranchetas
+@msg	rect applies to raster formats, not {_1}	rect se aplica a formatos raster, não a {_1}
+@msg	rect is [x, y, width, height] in points	rect é [x, y, width, height] em pontos
+@msg	rect is [x, y, width, height] in points, with a width and a height above 0	rect é [x, y, width, height] em pontos, com largura e altura acima de 0
+@msg	rect must be [x, y, width, height]	rect deve ser [x, y, width, height]
+@msg	rect must be [x, y, width, height] with a positive width and height	rect deve ser [x, y, width, height] com largura e altura positivas
+@msg	rect must be [x, y, width, height]: {e}	rect deve ser [x, y, width, height]: {e}
+@msg	rect needs finite numbers and a positive width and height	rect precisa de números finitos e de largura e altura positivas
 	Rectangle Cut	Corte de retângulo
 	Rectangle Cut Tool	Ferramenta Corte de retângulo
 	Rectangle Properties:	Propriedades do retângulo:
@@ -3966,6 +4061,7 @@ swatch	Radial White, Black	Radial branco, preto
 swatch	Red	Vermelho
 	Red Glow	Brilho vermelho
 	Red to Amber	Vermelho a âmbar
+@msg	redeclaration of '{ident}'	redeclaração de '{ident}'
 	Redefine Character Style	Redefinir estilo de caractere
 	Redefine Graphic Style	Redefinir estilo gráfico
 	Redefine Graphic Style “{name}”	Redefinir estilo gráfico “{name}”
@@ -3976,30 +4072,60 @@ swatch	Red	Vermelho
 	Redo Changes	Refazer alterações
 	Redo {name}	Refazer {name}
 	Redo {}	Refazer {}
+	Redos	Refazer
+@msg	redraw needs id	redraw precisa de id
+@msg	redraw within must be a finite distance of 0 or more	within de redraw deve ser uma distância finita igual ou maior que 0
 	Reduce Colors	Reduzir cores
+@msg	reduce of an empty array with no initial value	reduce de uma matriz vazia sem valor inicial
 	Reduce to Basic Appearance	Reduzir para aparência básica
+	Reduction	Redução
 	Reduction:	Redução:
 	Reference Point	Ponto de referência
+	Reference Point:	Ponto de referência:
 	Reflect	Espelhar
+@msg	reflect does not support proxy objects	reflect não dá suporte a objetos proxy
 	Reflect Horizontal	Espelhar horizontalmente
+@msg	reflect needs an object	reflect precisa de um objeto
 	Reflect Tool	Ferramenta Espelhar
 	Reflect X	Espelhar X
 	Reflect Y	Espelhar Y
+@msg	Reflect.apply: the target is not a function	Reflect.apply: o alvo não é uma função
+@msg	Reflect.construct: newTarget is not a constructor	Reflect.construct: newTarget não é um construtor
+@msg	Reflect.construct: the target is not a constructor	Reflect.construct: o alvo não é um construtor
+@msg	reflect.find: give the member's name, as a string or a number	reflect.find: forneça o nome do membro, como string ou número
+@msg	Reflect.setPrototypeOf: the prototype is neither an object nor null	Reflect.setPrototypeOf: o protótipo não é um objeto nem null
+@msg	Reflect.{function}: the argument list is not an object	Reflect.{function}: a lista de argumentos não é um objeto
+@msg	Reflect.{function}: the target is not an object	Reflect.{function}: o alvo não é um objeto
+@msg	reflect: the object has more than {MAX_REFLECTED_MEMBERS} members	reflect: o objeto tem mais de {MAX_REFLECTED_MEMBERS} membros
 	Reflect…	Espelhar…
 	Refresh Deferred Effects	Atualizar efeitos adiados
 	Refresh Font List	Atualizar lista de fontes
+	Refresh List	Atualizar lista
 	Refresh Monitor Profile	Atualizar perfil do monitor
+@msg	RegExp.prototype.{name} was called on a value that is not a RegExp object	RegExp.prototype.{name} foi chamado em um valor que não é um objeto RegExp
 	Registered Trademark Symbol	Símbolo de marca registrada
 	Registration marks	Marcas de registro
+	Registration Marks	Marcas de registro
+@msg	registration must be 0..8	registration deve ser 0..8
 	Registration:	Registro:
+@msg	registrationPoint must be a SymbolRegistrationPoint value	registrationPoint deve ser um valor de SymbolRegistrationPoint
 	Registry name:	Nome do registro:
 effect	Regular	Regular
+@msg	regular expression flag '{_1}' given twice	sinalizador de expressão regular '{_1}' informado duas vezes
 	Regular expression not closed	Expressão regular não fechada
+@msg	regular expression too large	expressão regular grande demais
+	Regular-Width Tab Titles	Títulos de aba com largura normal
 	Rejoin Path Pieces	Reunir partes de caminho
 @msg	Rejoin Path Pieces: too many paths to rejoin at once	Reunir partes de caminho: caminhos demais para reunir de uma vez
 	Rejoin Path Pieces…	Reunir partes de caminho…
 	Relative Colorimetric	Colorimétrico relativo
+@msg	relativeObject must be a TextRange or a TextFrame	relativeObject deve ser um TextRange ou um TextFrame
+@msg	relativeObject must be text of the same text frame	relativeObject deve ser texto do mesmo quadro de texto
 	Release	Liberar
+@msg	release a layer or a group	libere uma camada ou um grupo
+	Release All Containers	Liberar todos os contêineres
+@msg	Release All Containers: too many objects to release at once	Liberar todos os contêineres: objetos demais para liberar de uma só vez
+	Release All Containers…	Liberar todos os contêineres…
 	Release Blend	Liberar mesclagem
 	Release Clipping Mask	Liberar máscara de recorte
 	Release Compound Path	Liberar caminho composto
@@ -4008,6 +4134,7 @@ effect	Regular	Regular
 	Release Guides	Liberar guias
 @msg	Release Guides: no guides	Liberar guias: não há guias
 	Release Image Trace	Liberar traçado de imagem
+	Release In:	Liberar em:
 	Release Intertwine	Liberar entrelaçamento
 	Release Live Paint	Liberar pintura dinâmica
 	Release Opacity Mask	Liberar máscara de opacidade
@@ -4024,6 +4151,7 @@ effect	Regular	Regular
 	Release with Perspective	Liberar com perspectiva
 @msg	Release: no layer to put the rectangle in	Liberar: não há camada para colocar o retângulo
 	Relink	Revincular
+	Relink can only change links in the document where it was opened.	Revincular só pode alterar links no documento em que foi aberto.
 	Relink Linked Files to the Document	Revincular arquivos vinculados ao documento
 	Relink to Folder…	Revincular pasta…
 @msg	Relinked {_1} image(s)	{_1} imagem(ns) revinculada(s)
@@ -4047,19 +4175,30 @@ effect	Regular	Regular
 	Remove blank lines between paragraphs	Remover linhas em branco entre parágrafos
 	Remove Breaks	Remover quebras
 	Remove Brush Stroke	Remover traçado de pincel
+	Remove Color	Remover cor
 	Remove Color Mask	Remover máscara de cor
 	Remove Color Profile…	Remover perfil de cor…
+	Remove Color Tool	Ferramenta Remover cor
+	Remove Command	Remover comando
 	Remove Corners	Remover cantos
 	Remove Effect	Remover efeito
+	Remove Effects	Remover efeitos
+	Remove Event	Remover evento
 	Remove Fold Line Role	Remover tipo de linha
+	Remove from Selection	Remover da seleção
 	Remove from Shaper Group	Remover do grupo formador
+	Remove from Toolbar	Remover da barra de ferramentas
+	Remove Gaps	Remover distâncias
+	Remove Graphic	Remover gráfico
 	Remove Guide	Remover guia
 	Remove Item	Remover item
 	Remove JavaScript File	Remover arquivo JavaScript
+	Remove Language Pack	Remover pacote de idiomas
 	Remove Line Breaks	Remover quebras de linha
 	Remove Paragraph Breaks	Remover quebras de parágrafo
 	Remove Plug-in	Remover plug-in
 	Remove Points, Keep Shape	Remover pontos, manter forma
+	Remove Redundant Points	Remover pontos redundantes
 	Remove Selected Assets	Remover ativos selecionados
 	Remove Selected Entry	Remover entrada selecionada
 	Remove Strokes	Remover traçados

@@ -984,7 +984,7 @@ certificate	Basic constraints	Restrições básicas
 	Creates {f} files from {n} pages.	Cria {f} arquivos a partir de {n} páginas.
 	Creator	Criador
 	Credit Cards	Cartões de crédito
-	Creep:	Deslocamento:
+	Creep:	Compensação de dobra:
 	CRL Signing	Assinatura de CRL
 	Crop (% trimmed from each side)	Cortar (% aparado de cada lado)
 	Crop Image	Cortar imagem
@@ -3727,7 +3727,7 @@ calendar weekday	Th	Qui
 	The comment being edited no longer exists, so its text was not saved.	O comentário que estava sendo editado não existe mais, por isso o texto dele não foi salvo.
 	The copied comments are larger than this page; they were placed as they are	Os comentários copiados são maiores que esta página; foram colocados como estão
 	The copy to attach couldn't be written: {e}	Não foi possível gravar a cópia a anexar: {e}
-	The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep.	O deslocamento move demais as páginas da folha mais interna para essa quantidade de páginas. Reduza o deslocamento.
+	The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep.	A compensação de dobra move demais as páginas da folha mais interna para essa quantidade de páginas. Reduza a compensação de dobra.
 	The default optional content configuration (D) has no Name	A configuração padrão de conteúdo opcional (D) não tem Name
 	The desktop portal's file chooser isn't running ({packages}). Check it with systemctl --user status {first}, or log out and back in.	O seletor de arquivos do portal da área de trabalho não está em execução ({packages}). Verifique com systemctl --user status {first} ou saia da sessão e entre novamente.
 	The device's digital ID isn't available any more; start signing again to list it.	A ID digital do dispositivo não está mais disponível; inicie a assinatura novamente para listá-la.

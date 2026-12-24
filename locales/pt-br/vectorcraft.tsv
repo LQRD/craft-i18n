@@ -5410,8 +5410,8 @@ file-filter	Templates	Modelos
 @msg	the Line Breaking setting of legacy type was left out	a configuração de quebra de linha do texto no formato antigo foi omitida
 @msg	the line is too long, or the paths it passes too many, to check	a linha é longa demais, ou passa por caminhos demais, para verificar
 @msg	the lines and labels in graph group {_1} have different appearance rows: pass `aligned: true` or their ids	as linhas e os rótulos do grupo de gráfico {_1} têm linhas de aparência diferentes: passe `aligned: true` ou seus ids
-@msg	The link is inside a symbol, graph design, pattern or opacity mask and has no place on the canvas	O link está dentro de um símbolo, projeto de gráfico, padrão ou máscara de opacidade e não tem lugar na tela
-@msg	the linked image shows its preview: embed or relink it first	a imagem vinculada mostra sua prévia: incorpore-a ou revincule-a primeiro
+@msg	The link is inside a symbol, graph design, pattern or opacity mask and has no place on the canvas	O link está dentro de um símbolo, projeto do gráfico, padrão ou máscara de opacidade e não tem lugar na tela
+@msg	the linked image shows its preview: embed or relink it first	a imagem vinculada mostra sua visualização: incorpore-a ou revincule-a primeiro
 @msg	the list of Language packs hasn't been fetched	a lista de pacotes de idiomas não foi obtida
 	The list of Language packs hasn't been fetched yet: Refresh List gets it.	A lista de pacotes de idiomas ainda não foi obtida: Atualizar lista a obtém.
 	The name in the save panel was “{typed}”; VectorCraft added the file type's extension. Replacing the file overwrites its contents.	O nome no painel de salvamento era “{typed}”, e o VectorCraft adicionou a extensão do tipo de arquivo. Substituir o arquivo sobrescreve o conteúdo.

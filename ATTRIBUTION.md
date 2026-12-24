@@ -451,6 +451,16 @@ other 14 locales are carried over unchanged from [DesignCraft `39651f6603ee2aec7
 MIT OR Apache-2.0; their AI-assistance and native-speaker review status is not recorded here, and
 original wording and contributor credits remain in the upstream DesignCraft history.
 
+## VectorCraft: Brazilian Portuguese rows, part 1 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `a path, then move and click to place its…` to
+`'charDirection' must be "default", "left…`; the English was checked against `vectorcraft@a12ab85c`. 94 carry
+over the wording of the `pt-br` catalog in
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by VectorCraft
+contributors. The other 45 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
+meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 139 are
+listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## VectorCraft Chinese catalogs brought up to date
 
 `locales/zh-hans/vectorcraft.tsv` and `locales/zh-hant/vectorcraft.tsv` were synced with

@@ -14,12 +14,14 @@
 	  — missing	  — ausente
 	  — substituted by {style}	  — substituído por {style}
 	  — {n} characters from another font	  — {n} caracteres de outra fonte
+	 a path, then move and click to place its overall width or height  |  	 em um caminho, depois mova e clique para posicionar sua largura ou altura total  |  
 	 a pin to warp  |  	 um pino para distorcer  |  
 	 a point to edit it  |  	 um ponto para editá-lo  |  
 	 a stroke to add a width point  |  	 um traçado para adicionar um ponto de largura  |  
 	 across a selected object to set the gradient direction	 através de um objeto selecionado para definir a direção do gradiente
 	 across paths to push them along  |  	 ao longo de caminhos para empurrá-los  |  
 	 an anchor or path segment to select it  |  	 um ponto de ancoragem ou segmento de caminho para selecioná-lo  |  
+	 an object in a group to select it  |  	 em um objeto de um grupo para selecioná-lo  |  
 	 an object to copy its attributes  |  	 um objeto para copiar seus atributos  |  
 	 an object, then another to blend them  |  	 um objeto, e depois outro para mesclá-los  |  
 	 cancels  |  Double-click the tool for options	 cancela  |  Clique duas vezes na ferramenta para ver as opções
@@ -42,6 +44,7 @@
 	 to add a corner point  |  	 para adicionar um ponto de canto  |  
 	 to add a smooth point  |  	 para adicionar um ponto de suavização  |  
 	 to add smooth points  |  	 para adicionar pontos de suavização  |  
+	 to add the group it is in  |  	 para adicionar o grupo em que ele está  |  
 	 to apply the selection's to it  |  	 para aplicar a seleção a ele  |  
 	 to blend from it  |  	 para mesclar a partir dele  |  
 	 to change one side  |  	 para alterar um lado  |  
@@ -74,21 +77,61 @@
 	 to zoom in  |  	 para ampliar  |  
 	 to zoom into an area	 para ampliar uma área
 	 to zoom out  |  	 para reduzir  |  
+	 two points, then move and click to place an aligned, horizontal or vertical dimension  |  	 em dois pontos, depois mova e clique para posicionar uma cota alinhada, horizontal ou vertical  |  
 	 while dragging to move perpendicular to the plane  |  	 ao arrastar para mover perpendicularmente ao plano  |  
+	"In" Control Points	Pontos de controle "de entrada"
+	"Out" Control Points	Pontos de controle "de saída"
 @msg	"{0}" is not a colour: write it as #rrggbb	"{0}" não é uma cor: escreva-a como #rrggbb
+@msg	$.appEncoding: give an encoding's name, as a string	$.appEncoding: informe o nome de uma codificação, como string
+@msg	$.appEncoding: scripts here read and write UTF-8 only	$.appEncoding: aqui os scripts só leem e gravam UTF-8
+@msg	$.bp: scripts here have no debugger	$.bp: aqui os scripts não têm depurador
+@msg	$.colorPicker: scripts cannot show a dialog yet	$.colorPicker: os scripts ainda não podem mostrar uma caixa de diálogo
+@msg	$.evalFile requires a file path	$.evalFile requer um caminho de arquivo
+@msg	$.evalFile: takes a file path and a timeout	$.evalFile: recebe um caminho de arquivo e um tempo limite
+@msg	$.evalFile: the timeout must be a finite number of milliseconds, 0 or more	$.evalFile: o tempo limite deve ser um número finito de milissegundos, 0 ou mais
+@msg	$.flags: give a number	$.flags: informe um número
+@msg	$.flags: only 512, which turns localization on, or 0 can be set	$.flags: só é possível definir 512, que ativa a localização, ou 0
+@msg	$.locale: give a locale such as "en" or "de_DE", or null for the interface's	$.locale: informe uma localidade como "en" ou "de_DE", ou null para a da interface
+@msg	$.localize: give true or false	$.localize: informe true ou false
+@msg	$.memCache: the memory cache size cannot be set	$.memCache: o tamanho do cache de memória não pode ser definido
+@msg	$.setenv: a value has at most {MAX_ENV_BYTES} letters, digits and _ . - @	$.setenv: um valor tem no máximo {MAX_ENV_BYTES} letras, dígitos e _ . - @
+@msg	$.setenv: give a value, as a string	$.setenv: informe um valor, como string
+@msg	$.setenv: only {_1} can be set	$.setenv: só é possível definir {_1}
+@msg	$.sleep: a run cannot wait inside a callback of a built-in function, a getter, a conversion or a file $.evalFile runs; call it from the script's own code	$.sleep: uma execução não pode esperar dentro de um callback de uma função interna, um getter, uma conversão ou um arquivo que $.evalFile executa; chame-a a partir do próprio código do script
+@msg	$.sleep: give a number of milliseconds	$.sleep: informe um número de milissegundos
+@msg	$.sleep: give a number of milliseconds from 0 to {MAX_SLEEP_MS}	$.sleep: informe um número de milissegundos de 0 a {MAX_SLEEP_MS}
+@msg	$.{name}: give a name, as a string	$.{name}: informe um nome, como string
+@msg	'caller', 'callee' and 'arguments' cannot be used on strict mode functions	'caller', 'callee' e 'arguments' não podem ser usados em funções em modo estrito
+@msg	'super' is allowed only in constructors	'super' só é permitido em construtores
+@msg	'super' is allowed only in methods	'super' só é permitido em métodos
+@msg	'this' is used before super() is called	'this' é usado antes de super() ser chamado
+@msg	'{shown}' is not a symbol in this document	'{shown}' não é um símbolo deste documento
 	(closest)	(mais próximo)
+@msg	(fonts not copied: {fonts})	(fontes não copiadas: {fonts})
+	(No artwork selected)	(Nenhuma arte selecionada)
 	+ Add Scale	+ Adicionar escala
+	0 picks a free port; AI apps find it by themselves	0 escolhe uma porta livre; os apps de IA a encontram sozinhos
 	0.2 (quality) to 100 (speed)	0.2 (qualidade) a 100 (velocidade)
+@msg	1 adjustment layer was not applied	1 camada de ajuste não foi aplicada
 	1 bit	1 bit
 	1 Color Job	Trabalho de 1 cor
 	1 Color Job…	Trabalho de 1 cor…
+@msg	1 fill layer was not drawn (a gradient or pattern fill, a color that can't be read, or a shape that stores no pixels)	1 camada de preenchimento não foi desenhada (um preenchimento de gradiente ou de padrão, uma cor que não pode ser lida ou uma forma que não guarda pixels)
 	1 Layer	1 camada
+@msg	1 layer clipped to a fill layer that wasn't drawn was left out	1 camada recortada em uma camada de preenchimento não desenhada foi omitida
+@msg	1 layer clipped to the layer below came in unclipped: the merge needs more memory than allowed	1 camada recortada na camada abaixo entrou sem recorte: a mesclagem precisa de mais memória do que o permitido
+@msg	1 layer in blend modes VectorCraft doesn't have came in as Normal: the merge needs more memory than allowed	1 camada em um modo de mesclagem que o VectorCraft não tem entrou como Normal: a mesclagem precisa de mais memória do que o permitido
+@msg	1 layer was left out (hidden layers and the layers clipped to them)	1 camada foi omitida (camadas ocultas e as camadas recortadas nelas)
+@msg	1 slice lies outside the canvas or has no size and was left out	1 fatia fica fora da tela de pintura ou não tem tamanho e foi omitida
+@msg	1 slice would lie outside the canvas and was left out	1 fatia ficaria fora da tela de pintura e foi omitida
+@msg	1 type layer came in as pixels: the text isn't editable	1 camada de texto entrou como pixels: o texto não é editável
 	1 {unit} on the artboard stands for {real} {unit} in the scene.	1 {unit} na prancheta equivale a {real} {unit} na cena.
 	16 bits/pixel	16 bits/pixel
 	16 Colors	16 cores
 	2 Color Job	Trabalho de 2 cores
 	2 Color Job…	Trabalho de 2 cores…
 	2-Up	2-Up
+	2-Up Layout	Layout de 2
 	256 Colors	256 cores
 	2K Cinema	Cinema 2K
 	2up	2up
@@ -96,20 +139,28 @@
 	3 Color Job…	Trabalho de 3 cores…
 	3 Colors	3 cores
 	3 x 3 Average	Média 3 x 3
+	3-Up Layout	Layout de 3
 	30° Angles	Ângulos de 30°
 	3D (Classic)	3D (clássico)
 	3D and Materials	3D e materiais
+	3D Box	Caixa 3D
+	3D Box Tool	Ferramenta Caixa 3D
+@msg	3D effects are not allowed in returned effects	efeitos 3D não são permitidos em efeitos retornados
+@msg	3D effects require finite coordinates within 100 million points	Os efeitos 3D exigem coordenadas finitas de até 100 milhões de pontos
+@msg	3D effects require one to ten lights	Os efeitos 3D exigem de uma a dez luzes
 	3D Export Format	Formato de exportação 3D
 	3D Lighting Preset	Predefinição de iluminação 3D
 	3D Ribbon	Fita 3D
 	4 bit	4 bits
 	4-Up	4-Up
+	4-Up Layout	Layout de 4
 	45° Angles	Ângulos de 45°
 	4K Cinema	Cinema 4K
 	4K UHD	4K UHD
 	4up	4up
 	5 x 5 Average	Média 5 x 5
 	6 Colors	6 cores
+	6-Up Layout	Layout de 6
 	60° Angles	Ângulos de 60°
 	8 Colors	8 cores
 	8K UHD	8K UHD
@@ -119,6 +170,7 @@
 	:	:
 	< 1 sec	< 1 segundo
 	<Opacity Mask>	<máscara de opacidade>
+@msg	<{_1}> isn't an element of an SVG filter	<{_1}> não é um elemento de filtro SVG
 	@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binary_added} / −{binary_deleted} binary assets, {first} – {last}	@{login}: {prs}, {commits}, +{added} / −{deleted} linhas (Δ {delta}), +{binary_added} / −{binary_deleted} ativos binários, {first} - {last}
 	[1P-High View]	[1P-Visão alta]
 	[1P-Low View]	[1P-Visão baixa]
@@ -146,8 +198,95 @@ swatch	[Registration]	[Registro]
 	[Smallest File Size]	[Menor tamanho de arquivo]
 	[Unnamed]	[Sem nome]
 	[VectorCraft Default]	[Padrão do VectorCraft]
+@msg	[x, y] (two numbers)	[x, y] (dois números)
+@msg	\\ at end of pattern	\\ no fim do padrão
+@msg	`__category` takes text	`__category` aceita texto
+@msg	`__doc` must be a document id	`__doc` deve ser um id de documento
+@msg	`__search` takes text	`__search` aceita texto
+@msg	`a` and `b` must be two different paths	`a` e `b` devem ser dois caminhos diferentes
+@msg	`action` must be confirm or cancel	`action` deve ser confirm ou cancel
+@msg	`action` must be find, replace, replaceFind, replaceAll or done	`action` deve ser find, replace, replaceFind, replaceAll ou done
+@msg	`action` must be one of {_1}	`action` deve ser um destes: {_1}
+@msg	`actions` has more than {MAX_ALL_STEPS} steps in all	`actions` tem mais de {MAX_ALL_STEPS} etapas no total
+@msg	`actions` holds more than {MAX_ACTIONS} actions	`actions` contém mais de {MAX_ACTIONS} ações
+@msg	`actions` is larger than 16 MiB	`actions` é maior que 16 MiB
+@msg	`actions` must be a list	`actions` deve ser uma lista
+@msg	`actions{place}` is nested more than 64 levels deep	`actions{place}` tem mais de 64 níveis de aninhamento
+@msg	`activeArtboard` must be a whole number	`activeArtboard` deve ser um número inteiro
+@msg	`align` is start, center or end	`align` é start, center ou end
+@msg	`align` must be "left", "center" or "right", not {other}	`align` deve ser "left", "center" ou "right", não {other}
+@msg	`align` must be a string	`align` deve ser uma string
+@msg	`alignOn` cannot be empty	`alignOn` não pode ficar vazio
+@msg	`alignOn` must be a string	`alignOn` deve ser uma string
+@msg	`all` must be true	`all` deve ser true
+@msg	`all` must be true or false	`all` deve ser true ou false
+@msg	`amount` must be from 0 to 1	`amount` deve ser de 0 a 1
+@msg	`anchor` must be a [subpath, anchor] pair	`anchor` deve ser um par [subpath, anchor]
+@msg	`anchor` needs `id`, the path the point is on	`anchor` precisa de `id`, o caminho em que o ponto está
+@msg	`anchors` must be an array of [subpath, anchor] pairs	`anchors` deve ser uma matriz de pares [subpath, anchor]
+@msg	`anchors` must list anchor indices (0, 1, 2…), not {k}	`anchors` deve listar índices de pontos de ancoragem (0, 1, 2…), não {k}
+@msg	`anchors` must list anchor indices (0, 1, 2…), not {v}	`anchors` deve listar índices de pontos de ancoragem (0, 1, 2…), não {v}
+@msg	`angle` cannot be {angle}: ±90 and ±270 degrees have no shear	`angle` não pode ser {angle}: ±90 e ±270 graus não têm inclinação
+@msg	`angle` must be a number	`angle` deve ser um número
+@msg	`angle` must be from -180 to 180 degrees	`angle` deve estar entre -180 e 180 graus
+@msg	`angle` must be from -359 to 359 degrees, not {angle}	`angle` deve ser de -359 a 359 graus, não {angle}
+@msg	`answer` for a script's file dialog must be one of: once, always, deny, stop	`answer` para a caixa de diálogo de arquivo de um script deve ser um destes: once, always, deny, stop
+@msg	`answer` for the print question must be one of: print, cancel	`answer` para a pergunta de impressão deve ser um destes: print, cancel
+@msg	`answer` for this {_1} dialog must be one of: {_2}	`answer` para esta caixa de diálogo de {_1} deve ser um destes: {_2}
+@msg	`answer` for this {kind} dialog must be one of: {_1}	`answer` para esta caixa de diálogo {kind} deve ser um de: {_1}
+@msg	`answers` has more than {MAX_ANSWERS} answers	`answers` tem mais de {MAX_ANSWERS} respostas
+@msg	`answers` is larger than 1 MiB	`answers` tem mais de 1 MiB
+@msg	`answers` is only for a run with nobody to ask: in the app, the person answers each dialog	`answers` é só para uma execução sem ninguém a quem perguntar: no app, a pessoa responde a cada caixa de diálogo
+@msg	`answers` must be a list of answers	`answers` deve ser uma lista de respostas
+@msg	`antiAlias` must be "none", "sharp", "crisp" or "strong"	`antiAlias` deve ser "none", "sharp", "crisp" ou "strong"
+@msg	`api` is {_1}; this host implements plug-in API levels 1 to {API_LEVEL}	`api` é {_1}; este host aceita os níveis de API de plug-in de 1 a {API_LEVEL}
+@msg	`appearanceOutput` is only for a live effect that declares `paintOutput`, at `api` 3	`appearanceOutput` é só para um efeito dinâmico que declara `paintOutput`, com `api` 3
+@msg	`appearanceOutput` may only be true	`appearanceOutput` só pode ser true
+@msg	`args` is larger than 1 MiB	`args` tem mais de 1 MiB
+@msg	`args` must be an object	`args` deve ser um objeto
+@msg	`args{place}` is nested more than 64 levels deep	`args{place}` está aninhado em mais de 64 níveis
+@msg	`artboard` must be a whole number	`artboard` deve ser um número inteiro
+@msg	`artboard` must be an artboard's index	`artboard` deve ser o índice de uma prancheta
+@msg	`artboard` must be the index of an artboard of the document	`artboard` deve ser o índice de uma prancheta do documento
+@msg	`artboards` must be a list of artboard indices	`artboards` deve ser uma lista de índices de pranchetas
+@msg	`artboards` must contain whole numbers	`artboards` deve conter números inteiros
+@msg	`artboards` names an artboard the document does not have	`artboards` indica uma prancheta que o documento não tem
+@msg	`artboards` names an artboard twice	`artboards` indica uma prancheta duas vezes
+@msg	`artboards`: all or a range such as 1, 3-5, not {v}	`artboards`: all ou um intervalo como 1, 3-5, não {v}
+@msg	`artboardsAt` must be [x, y]	`artboardsAt` deve ser [x, y]
 @msg	`aspect` must be a number (%)	`aspect` deve ser um número (%)
+@msg	`aspect` must be from 0.01 to 100	`aspect` deve estar entre 0.01 e 100
+@msg	`aspect` needs objects to place the gradient on: give ids or select objects	`aspect` precisa de objetos sobre os quais posicionar o gradiente: informe ids ou selecione objetos
+@msg	`asset` is the asset id (see assets.list)	`asset` é o id do ativo (veja assets.list)
+@msg	`at` must be "start" or "end"	`at` deve ser "start" ou "end"
+@msg	`at` must be 0 or a larger whole number (got {v})	`at` deve ser 0 ou um número inteiro maior (recebido {v})
 @msg	`at` must be [x, y]	`at` deve ser [x, y]
+@msg	`at` must be [x, y] (got {at})	`at` deve ser [x, y] (recebido {at})
+@msg	`at` must be a byte offset	`at` deve ser um deslocamento em bytes
+@msg	`at` must be a point [x, y]	`at` deve ser um ponto [x, y]
+@msg	`at` must be a point: [x, y]	`at` deve ser um ponto: [x, y]
+@msg	`at` must be a whole number from 0 to {_1} (got {n})	`at` deve ser um número inteiro de 0 a {_1} (recebido {n})
+@msg	`attributes` must be an object, not {v}	`attributes` deve ser um objeto, não {v}
+@msg	`autoLeading` must be a number	`autoLeading` deve ser um número
+@msg	`axes` must be [a, b, c, d], each from -1000 to 1000, with a·d - b·c at least 0.001 from 0	`axes` deve ser [a, b, c, d], cada um de -1000 a 1000, com a·d - b·c a pelo menos 0.001 de 0
+@msg	`background` must be "", "matte" or #rrggbb	`background` deve ser "", "matte" ou #rrggbb
+@msg	`background` must be edges, corners or colors	`background` deve ser edges, corners ou colors
+@msg	`base` is empty	`base` está vazio
+@msg	`base` is in no panel	`base` não está em nenhum painel
+@msg	`base` must be a point: [x, y]	`base` deve ser um ponto: [x, y]
+@msg	`base` must be a point: [x, y], or null	`base` deve ser um ponto: [x, y], ou null
+@msg	`baseAlong` must be one of x, y	`baseAlong` deve ser um destes: x, y
+@msg	`beside` needs `side`	`beside` precisa de `side`
+@msg	`burasagari` must be "none", "standard" or "forced"	`burasagari` deve ser "none", "standard" ou "forced"
+@msg	`by` must be lines, paragraphs, words or glyphs, not {other}	`by` deve ser lines, paragraphs, words ou glyphs, não {other}
+@msg	`cap` must be "butt", "round" or "square"	`cap` deve ser "butt", "round" ou "square"
+@msg	`center` must be [x, y]	`center` deve ser [x, y]
+@msg	`center` must be an [x, y] pair of numbers, with one [x, y] pair in `points`	`center` deve ser um par [x, y] de números, com um par [x, y] em `points`
+@msg	`centerline` applies to the tangent lines: leave it out with `curved`	`centerline` se aplica às linhas tangentes: omita-o com `curved`
+@msg	`channel` must be hue, saturation, brightness, red, green or blue	`channel` deve ser hue, saturation, brightness, red, green ou blue
+@msg	`channel` must be one of {_1}	`channel` deve ser um destes: {_1}
+@msg	`charAlign` must be "romanBaseline", "emBoxTop", "emBoxCenter", "emBoxBottom", "icfTop" or "icfBottom"	`charAlign` deve ser "romanBaseline", "emBoxTop", "emBoxCenter", "emBoxBottom", "icfTop" ou "icfBottom"
+@msg	`charDirection` must be "default", "leftToRight" or "rightToLeft"	`charDirection` deve ser "default", "leftToRight" ou "rightToLeft"
 @msg	`color` must be a colour	`color` deve ser uma cor
 @msg	`command` must be a command whose menu item opens a dialog (see ui.menuDialog)	`command` deve ser um comando cujo item de menu abre uma caixa de diálogo (veja ui.menuDialog)
 @msg	`corners` must be an array of anchor indices, not {v}	`corners` deve ser uma matriz de índices de pontos de ancoragem, não {v}

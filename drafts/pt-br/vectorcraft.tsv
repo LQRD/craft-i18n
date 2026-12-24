@@ -1,0 +1,140 @@
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+	 a path, then move and click to place its overall width or height  |  
+	 an object in a group to select it  |  
+	 to add the group it is in  |  
+	 two points, then move and click to place an aligned, horizontal or vertical dimension  |  
+	"In" Control Points
+	"Out" Control Points
+@msg	$.appEncoding: give an encoding's name, as a string
+@msg	$.appEncoding: scripts here read and write UTF-8 only
+@msg	$.bp: scripts here have no debugger
+@msg	$.colorPicker: scripts cannot show a dialog yet
+@msg	$.evalFile requires a file path
+@msg	$.evalFile: takes a file path and a timeout
+@msg	$.evalFile: the timeout must be a finite number of milliseconds, 0 or more
+@msg	$.flags: give a number
+@msg	$.flags: only 512, which turns localization on, or 0 can be set
+@msg	$.locale: give a locale such as "en" or "de_DE", or null for the interface's
+@msg	$.localize: give true or false
+@msg	$.memCache: the memory cache size cannot be set
+@msg	$.setenv: a value has at most {MAX_ENV_BYTES} letters, digits and _ . - @
+@msg	$.setenv: give a value, as a string
+@msg	$.setenv: only {_1} can be set
+@msg	$.sleep: a run cannot wait inside a callback of a built-in function, a getter, a conversion or a file $.evalFile runs; call it from the script's own code
+@msg	$.sleep: give a number of milliseconds
+@msg	$.sleep: give a number of milliseconds from 0 to {MAX_SLEEP_MS}
+@msg	$.{name}: give a name, as a string
+@msg	'caller', 'callee' and 'arguments' cannot be used on strict mode functions
+@msg	'super' is allowed only in constructors
+@msg	'super' is allowed only in methods
+@msg	'this' is used before super() is called
+@msg	'{shown}' is not a symbol in this document
+@msg	(fonts not copied: {fonts})
+	(No artwork selected)
+	0 picks a free port; AI apps find it by themselves
+@msg	1 adjustment layer was not applied
+@msg	1 fill layer was not drawn (a gradient or pattern fill, a color that can't be read, or a shape that stores no pixels)
+@msg	1 layer clipped to a fill layer that wasn't drawn was left out
+@msg	1 layer clipped to the layer below came in unclipped: the merge needs more memory than allowed
+@msg	1 layer in blend modes VectorCraft doesn't have came in as Normal: the merge needs more memory than allowed
+@msg	1 layer was left out (hidden layers and the layers clipped to them)
+@msg	1 slice lies outside the canvas or has no size and was left out
+@msg	1 slice would lie outside the canvas and was left out
+@msg	1 type layer came in as pixels: the text isn't editable
+	2-Up Layout
+	3-Up Layout
+	3D Box
+	3D Box Tool
+@msg	3D effects are not allowed in returned effects
+@msg	3D effects require finite coordinates within 100 million points
+@msg	3D effects require one to ten lights
+	4-Up Layout
+	6-Up Layout
+@msg	<{_1}> isn't an element of an SVG filter
+@msg	[x, y] (two numbers)
+@msg	\\ at end of pattern
+@msg	`__category` takes text
+@msg	`__doc` must be a document id
+@msg	`__search` takes text
+@msg	`a` and `b` must be two different paths
+@msg	`action` must be confirm or cancel
+@msg	`action` must be find, replace, replaceFind, replaceAll or done
+@msg	`action` must be one of {_1}
+@msg	`actions` has more than {MAX_ALL_STEPS} steps in all
+@msg	`actions` holds more than {MAX_ACTIONS} actions
+@msg	`actions` is larger than 16 MiB
+@msg	`actions` must be a list
+@msg	`actions{place}` is nested more than 64 levels deep
+@msg	`activeArtboard` must be a whole number
+@msg	`align` is start, center or end
+@msg	`align` must be "left", "center" or "right", not {other}
+@msg	`align` must be a string
+@msg	`alignOn` cannot be empty
+@msg	`alignOn` must be a string
+@msg	`all` must be true
+@msg	`all` must be true or false
+@msg	`amount` must be from 0 to 1
+@msg	`anchor` must be a [subpath, anchor] pair
+@msg	`anchor` needs `id`, the path the point is on
+@msg	`anchors` must be an array of [subpath, anchor] pairs
+@msg	`anchors` must list anchor indices (0, 1, 2…), not {k}
+@msg	`anchors` must list anchor indices (0, 1, 2…), not {v}
+@msg	`angle` cannot be {angle}: ±90 and ±270 degrees have no shear
+@msg	`angle` must be a number
+@msg	`angle` must be from -180 to 180 degrees
+@msg	`angle` must be from -359 to 359 degrees, not {angle}
+@msg	`answer` for a script's file dialog must be one of: once, always, deny, stop
+@msg	`answer` for the print question must be one of: print, cancel
+@msg	`answer` for this {_1} dialog must be one of: {_2}
+@msg	`answer` for this {kind} dialog must be one of: {_1}
+@msg	`answers` has more than {MAX_ANSWERS} answers
+@msg	`answers` is larger than 1 MiB
+@msg	`answers` is only for a run with nobody to ask: in the app, the person answers each dialog
+@msg	`answers` must be a list of answers
+@msg	`antiAlias` must be "none", "sharp", "crisp" or "strong"
+@msg	`api` is {_1}; this host implements plug-in API levels 1 to {API_LEVEL}
+@msg	`appearanceOutput` is only for a live effect that declares `paintOutput`, at `api` 3
+@msg	`appearanceOutput` may only be true
+@msg	`args` is larger than 1 MiB
+@msg	`args` must be an object
+@msg	`args{place}` is nested more than 64 levels deep
+@msg	`artboard` must be a whole number
+@msg	`artboard` must be an artboard's index
+@msg	`artboard` must be the index of an artboard of the document
+@msg	`artboards` must be a list of artboard indices
+@msg	`artboards` must contain whole numbers
+@msg	`artboards` names an artboard the document does not have
+@msg	`artboards` names an artboard twice
+@msg	`artboards`: all or a range such as 1, 3-5, not {v}
+@msg	`artboardsAt` must be [x, y]
+@msg	`aspect` must be from 0.01 to 100
+@msg	`aspect` needs objects to place the gradient on: give ids or select objects
+@msg	`asset` is the asset id (see assets.list)
+@msg	`at` must be "start" or "end"
+@msg	`at` must be 0 or a larger whole number (got {v})
+@msg	`at` must be [x, y] (got {at})
+@msg	`at` must be a byte offset
+@msg	`at` must be a point [x, y]
+@msg	`at` must be a point: [x, y]
+@msg	`at` must be a whole number from 0 to {_1} (got {n})
+@msg	`attributes` must be an object, not {v}
+@msg	`autoLeading` must be a number
+@msg	`axes` must be [a, b, c, d], each from -1000 to 1000, with a·d - b·c at least 0.001 from 0
+@msg	`background` must be "", "matte" or #rrggbb
+@msg	`background` must be edges, corners or colors
+@msg	`base` is empty
+@msg	`base` is in no panel
+@msg	`base` must be a point: [x, y]
+@msg	`base` must be a point: [x, y], or null
+@msg	`baseAlong` must be one of x, y
+@msg	`beside` needs `side`
+@msg	`burasagari` must be "none", "standard" or "forced"
+@msg	`by` must be lines, paragraphs, words or glyphs, not {other}
+@msg	`cap` must be "butt", "round" or "square"
+@msg	`center` must be [x, y]
+@msg	`center` must be an [x, y] pair of numbers, with one [x, y] pair in `points`
+@msg	`centerline` applies to the tangent lines: leave it out with `curved`
+@msg	`channel` must be hue, saturation, brightness, red, green or blue
+@msg	`channel` must be one of {_1}
+@msg	`charAlign` must be "romanBaseline", "emBoxTop", "emBoxCenter", "emBoxBottom", "icfTop" or "icfBottom"
+@msg	`charDirection` must be "default", "leftToRight" or "rightToLeft"

@@ -97,7 +97,7 @@
 @msg	$.setenv: a value has at most {MAX_ENV_BYTES} letters, digits and _ . - @	$.setenv: um valor tem no máximo {MAX_ENV_BYTES} letras, dígitos e _ . - @
 @msg	$.setenv: give a value, as a string	$.setenv: informe um valor, como string
 @msg	$.setenv: only {_1} can be set	$.setenv: só é possível definir {_1}
-@msg	$.sleep: a run cannot wait inside a callback of a built-in function, a getter, a conversion or a file $.evalFile runs; call it from the script's own code	$.sleep: uma execução não pode esperar dentro de um callback de uma função interna, um getter, uma conversão ou um arquivo que $.evalFile executa; chame-a a partir do próprio código do script
+@msg	$.sleep: a run cannot wait inside a callback of a built-in function, a getter, a conversion or a file $.evalFile runs; call it from the script's own code	$.sleep: uma execução não pode esperar dentro de um callback de uma função interna, um getter, uma conversão ou um arquivo que $.evalFile executa; chame $.sleep a partir do próprio código do script
 @msg	$.sleep: give a number of milliseconds	$.sleep: informe um número de milissegundos
 @msg	$.sleep: give a number of milliseconds from 0 to {MAX_SLEEP_MS}	$.sleep: informe um número de milissegundos de 0 a {MAX_SLEEP_MS}
 @msg	$.{name}: give a name, as a string	$.{name}: informe um nome, como string
@@ -122,8 +122,8 @@
 @msg	1 layer clipped to the layer below came in unclipped: the merge needs more memory than allowed	1 camada recortada na camada abaixo entrou sem recorte: a mesclagem precisa de mais memória do que o permitido
 @msg	1 layer in blend modes VectorCraft doesn't have came in as Normal: the merge needs more memory than allowed	1 camada em um modo de mesclagem que o VectorCraft não tem entrou como Normal: a mesclagem precisa de mais memória do que o permitido
 @msg	1 layer was left out (hidden layers and the layers clipped to them)	1 camada foi omitida (camadas ocultas e as camadas recortadas nelas)
-@msg	1 slice lies outside the canvas or has no size and was left out	1 fatia fica fora da tela de pintura ou não tem tamanho e foi omitida
-@msg	1 slice would lie outside the canvas and was left out	1 fatia ficaria fora da tela de pintura e foi omitida
+@msg	1 slice lies outside the canvas or has no size and was left out	1 fatia fica fora da tela ou não tem tamanho e foi omitida
+@msg	1 slice would lie outside the canvas and was left out	1 fatia ficaria fora da tela e foi omitida
 @msg	1 type layer came in as pixels: the text isn't editable	1 camada de texto entrou como pixels: o texto não é editável
 	1 {unit} on the artboard stands for {real} {unit} in the scene.	1 {unit} na prancheta equivale a {real} {unit} na cena.
 	16 bits/pixel	16 bits/pixel
@@ -145,7 +145,7 @@
 	3D and Materials	3D e materiais
 	3D Box	Caixa 3D
 	3D Box Tool	Ferramenta Caixa 3D
-@msg	3D effects are not allowed in returned effects	efeitos 3D não são permitidos em efeitos retornados
+@msg	3D effects are not allowed in returned effects	Os efeitos 3D não são permitidos em efeitos retornados
 @msg	3D effects require finite coordinates within 100 million points	Os efeitos 3D exigem coordenadas finitas de até 100 milhões de pontos
 @msg	3D effects require one to ten lights	Os efeitos 3D exigem de uma a dez luzes
 	3D Export Format	Formato de exportação 3D
@@ -233,7 +233,7 @@ swatch	[Registration]	[Registro]
 @msg	`answer` for a script's file dialog must be one of: once, always, deny, stop	`answer` para a caixa de diálogo de arquivo de um script deve ser um destes: once, always, deny, stop
 @msg	`answer` for the print question must be one of: print, cancel	`answer` para a pergunta de impressão deve ser um destes: print, cancel
 @msg	`answer` for this {_1} dialog must be one of: {_2}	`answer` para esta caixa de diálogo de {_1} deve ser um destes: {_2}
-@msg	`answer` for this {kind} dialog must be one of: {_1}	`answer` para esta caixa de diálogo {kind} deve ser um de: {_1}
+@msg	`answer` for this {kind} dialog must be one of: {_1}	`answer` para esta caixa de diálogo de {kind} deve ser um destes: {_1}
 @msg	`answers` has more than {MAX_ANSWERS} answers	`answers` tem mais de {MAX_ANSWERS} respostas
 @msg	`answers` is larger than 1 MiB	`answers` tem mais de 1 MiB
 @msg	`answers` is only for a run with nobody to ask: in the app, the person answers each dialog	`answers` é só para uma execução sem ninguém a quem perguntar: no app, a pessoa responde a cada caixa de diálogo

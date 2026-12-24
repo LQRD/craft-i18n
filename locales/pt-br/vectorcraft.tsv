@@ -361,7 +361,7 @@ swatch	[Registration]	[Registro]
 @msg	a result carries at most {MAX_RESULT_EFFECTS} effect records	um resultado leva no máximo {MAX_RESULT_EFFECTS} registros de efeito
 @msg	a row can't go into itself	uma linha não pode entrar em si mesma
 @msg	a row's `swatch` must be {{name, library?}} with a name and a library id: {w}	o `swatch` de uma linha deve ser {{name, library?}} com um nome e um id de biblioteca: {w}
-@msg	a ruler guide goes only directly in a layer or sublayer	uma guia só pode ficar diretamente em uma camada ou subcamada
+@msg	a ruler guide goes only directly in a layer or sublayer	uma guia de régua só pode ficar diretamente em uma camada ou subcamada
 @msg	a run makes at most {MAX_PENDING} placed items with PlacedItems.add	uma execução cria no máximo {MAX_PENDING} itens colocados com PlacedItems.add
 @msg	a run traces a tracing again at most {MAX_RETRACES} times	uma execução retraça um traçado de imagem no máximo {MAX_RETRACES} vezes
 	A saved copy of the selected preset	Uma cópia salva do predefinido selecionado

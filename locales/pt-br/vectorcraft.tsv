@@ -434,7 +434,7 @@ swatch	Amber	Âmbar
 @msg	an image whose data is cut short was left out	uma imagem com dados incompletos foi omitida
 @msg	an importer declares 1 to {MAX_EXTENSIONS} `extensions`	um plug-in de importação declara de 1 a {MAX_EXTENSIONS} `extensions`
 @msg	an importer returns `objects` and `warnings`, not `{key}`	um plug-in de importação retorna `objects` e `warnings`, não `{key}`
-@msg	an importer returns new paths without `id`	um importador retorna caminhos novos sem `id`
+@msg	an importer returns new paths without `id`	um plug-in de importação retorna caminhos novos sem `id`
 @msg	an index must be a whole number	um índice deve ser um número inteiro
 @msg	an inline graphic has no glyphs	um gráfico em linha não tem glifos
 @msg	an integer	um inteiro
@@ -577,7 +577,7 @@ swatch	Aqua	Aqua
 	Arc too large	Arco grande demais
 	Arc Tool	Ferramenta Arco
 	Arc Upper…	Arco superior…
-	Arch	Abóbada
+	Arch	Arco
 	Arch…	Arco…
 	Arc…	Arco…
 	Area / Path Type	Texto de área / caminho

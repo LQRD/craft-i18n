@@ -770,14 +770,21 @@ Fabio D'Alessandro (@fabiodalez-dev) wrote 253 new Italian (`it`) rows in `local
 ## WordCraft: Italian rows for strings added since storytold/craft-i18n#267
 
 Fabio D'Alessandro (@fabiodalez-dev) wrote 114 new Italian (`it`) rows in `locales/it/wordcraft.tsv`, AI-assisted and reviewed row by row by the translator, a native speaker. They cover the interface strings that had no Italian row at WordCraft `8a047c33` and are not already proposed in storytold/craft-i18n#267. Every row was written from the plain meaning of the English, in the terms the catalogs already use (Revisioni, Stampa unione, Tabella Design, Record); no other product's localisation was consulted or copied.
+
 ## VectorCraft: Brazilian Portuguese rows, part 29 of 48 (2026-12-24)
 
-139 rows of `locales/pt-br/vectorcraft.tsv`, from `Pattern fills and strokes transform with…` to `previewMode
-must be a DocumentPreviewMod…`; the English was checked against `vectorcraft@a12ab85c`. 92 carry over the
-wording of the `pt-br` catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
-(`vectorcraft@776c04d7`) by VectorCraft contributors. The other 47 were translated with Claude Code for Lucas
-Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
-review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+139 rows of `locales/pt-br/vectorcraft.tsv`, from
+`Pattern fills and strokes transform with the art, unless a transform or the Transfo…` to
+`previewMode must be a DocumentPreviewMode value`. The English was checked against `vectorcraft@a12ab85c`. 88
+keep the wording of VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 4 more started from that wording and were reworded
+in review, AI-assisted. The other 47 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## DesignCraft: Hebrew Adjust Layout (designcraft#2811)
 

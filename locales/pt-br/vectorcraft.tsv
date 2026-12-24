@@ -286,7 +286,7 @@ swatch	[Registration]	[Registro]
 @msg	a symbol named `{n}` already exists	já existe um símbolo chamado `{n}`
 @msg	A tag is added to a page item's tags, not to the document's	Uma tag é adicionada às tags de um item de página, não às do documento
 @msg	a tag's {key} is longer than 65,536 bytes	o {key} de uma tag tem mais de 65.536 bytes
-@msg	a template whose strings do not match	um template cujas strings não correspondem
+@msg	a template whose strings do not match	um modelo cujas strings não correspondem
 @msg	a text in the slices has more than the {MAX_TEXT} characters read	um texto nas fatias tem mais do que os {MAX_TEXT} caracteres lidos
 @msg	a theme has 1 to {THEME_SIZE} colours	um tema tem de 1 a {THEME_SIZE} cores
 @msg	a theme is already called {name} (replace: "{name}" overwrites it)	já existe um tema chamado {name} (replace: "{name}" o sobrescreve)
@@ -300,8 +300,8 @@ swatch	[Registration]	[Registro]
 @msg	a value is outside the range the operator takes	um valor está fora do intervalo aceito pelo operador
 @msg	a variable cannot be given the kind VariableKind.Unknown	uma variável não pode receber o tipo VariableKind.Unknown
 @msg	a variable of unknown kind can't be bound to objects	uma variável de tipo desconhecido não pode ser vinculada a objetos
-@msg	a view named `{_1}` exists	já existe uma vista chamada `{_1}`
-@msg	a view named `{name}` exists	já existe uma vista chamada `{name}`
+@msg	a view named `{_1}` exists	já existe uma visualização chamada `{_1}`
+@msg	a view named `{name}` exists	já existe uma visualização chamada `{name}`
 @msg	a WebAssembly module's manifest leaves `runtime` out: "js" is for a JavaScript plug-in	o manifesto de um módulo WebAssembly omite `runtime`: "js" é para um plug-in JavaScript
 @msg	a word's `id` must be a type object's id	o `id` de uma palavra deve ser o id de um objeto de texto
 @msg	a word's `{k}` must be a whole number	o `{k}` de uma palavra deve ser um número inteiro

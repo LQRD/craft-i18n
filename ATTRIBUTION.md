@@ -856,6 +856,15 @@ Nine source-backed draft rows migrated from [DesignCraft #3006](https://github.c
 
 Eight source-backed draft rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2): one verbatim translation and seven AI-assisted refinements. Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/dialogs/paragraph_forms.rs, verifies the gap between stroke marks, gap tint and overprint, em-box edges, adjacent paragraph merging, shading clipping and nonprinting/export exclusion. Shared and pending shared keys excluded. Independent native-speaker and live RTL review pending. No other product localization consulted or copied.
 
+## VectorCraft: Brazilian Portuguese rows, part 45 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `variable '{name}' can't be saved in a va…` to `{_1} can't
+build solids from this art: i…`; the English was checked against `vectorcraft@a12ab85c`. 83 carry over the
+wording of the `pt-br` catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7`) by VectorCraft contributors. The other 56 were translated with Claude Code for Lucas
+Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
+review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## DesignCraft: clarify total ink coverage in separations preview
 
 Two AI-assisted refinements of existing Hebrew draft rows. Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/separations.rs (Separations::ink_limit) and crates/ui-egui/src/panels/separations.rs, define the limit as a percentage threshold for total ink coverage, not a limit on the amount of ink in a printer. All Inks selects the composite of every process and spot ink, consistent with the existing Hebrew ink terminology. No new keys or draft status changes. Independent native-speaker and live RTL review pending. No other product localization consulted or copied.

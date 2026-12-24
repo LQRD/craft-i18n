@@ -5362,7 +5362,7 @@ file-filter	Templates	Modelos
 @msg	these shapes are too small to measure	estas formas são pequenas demais para medir
 @msg	these shapes take too long to search	a busca demora demais para estas formas
 	Thicken	Engrossar
-@msg	thickness must be from 0.01 to 5000 pt	thickness deve estar entre 0,01 e 5000 pt
+@msg	thickness must be from 0.01 to 5000 pt	thickness deve estar entre 0.01 e 5000 pt
 	Thin	Afinar
 	Thin Space	Espaço fino
 	Third Point by Dragging	Terceiro ponto arrastando
@@ -5387,7 +5387,7 @@ file-filter	Templates	Modelos
 @msg	this file's PostScript couldn't be read ({why}): {what}	não foi possível ler o PostScript deste arquivo ({why}): {what}
 @msg	this format holds one artboard: export several as PDF or with document.exportForScreens	este formato comporta uma prancheta: exporte várias como PDF ou com document.exportForScreens
 @msg	this function's script run has ended	a execução do script desta função terminou
-	This graph design belongs to the document that opened the dialog.	Este projeto de gráfico pertence ao documento que abriu a caixa de diálogo.
+	This graph design belongs to the document that opened the dialog.	Este projeto do gráfico pertence ao documento que abriu a caixa de diálogo.
 	This graphic style belongs to the document that opened the dialog.	Este estilo gráfico pertence ao documento que abriu a caixa de diálogo.
 @msg	this host takes no effects here	este host não aceita efeitos aqui
 @msg	this is a compiled script, which cannot be run; use its source text	este é um script compilado, que não pode ser executado; use seu texto-fonte
@@ -5461,7 +5461,7 @@ file-filter	Templates	Modelos
 @msg	through: {id} is not an edge of {g}, or is given twice	through: {id} não é uma aresta de {g}, ou foi informado duas vezes
 	Thumbnail View	Exibição em miniatura
 @msg	thumbnail: no page {n} (the file has 1)	miniatura: nenhuma página {n} (o arquivo tem 1)
-@msg	thumbnail: no page {v} (the {what} has {count})	thumbnail: nenhuma página {v} ({what} tem {count})
+@msg	thumbnail: no page {v} (the {what} has {count})	miniatura: nenhuma página {v} ({what} tem {count})
 	Thumbnails:	Miniaturas:
 	Thunder	Trovão
 	Tick a target or a line of text.	Marque um destino ou uma linha de texto.

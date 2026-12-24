@@ -127,11 +127,13 @@ template, default and Reset). No native-speaker review is recorded.
 
 ## Craft Anything: Brazilian Portuguese rows, part 2 of 3 (2026-12-24)
 
-115 rows of `locales/pt-br/craft-anything.tsv`, from `Disconnect agent apps` to `Runs its tools without asking`;
-the English was checked against `craft-anything@a19c1194`. 76 carry over the wording of
-`crates/ui-egui/src/i18n/pt-br/core.tsv` by Craft Anything contributors at `craft-anything@a19c1194`. The other
-39 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
-(clean-room), AI-assisted. No native-speaker review of these rows is recorded. 115 are listed in
+115 rows of `locales/pt-br/craft-anything.tsv`, from `Disconnect agent apps` to `Runs its tools without asking`.
+The English was checked against `craft-anything@a19c1194`. 57 keep the wording of
+`crates/ui-egui/src/i18n/pt-br/core.tsv` at `craft-anything@a19c1194fe687abac672786721a37cda01d45ca4`, under MIT
+OR Apache-2.0, by Craft Anything contributors. AI assistance for these rows is not stated there, and their
+credits stay in that file's history. 19 more started from that wording and were reworded in review, AI-assisted.
+The other 39 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the
+English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 115 are listed in
 `drafts/pt-br/craft-anything.tsv`.
 
 ## WordCraft: Swedish rows kept up to date

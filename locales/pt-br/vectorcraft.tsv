@@ -2759,7 +2759,7 @@ variable-kind	Linked File	Arquivo vinculado
 @msg	linked pictures show the low-resolution preview saved in the file until their files are found: relink them in the Links panel	as imagens vinculadas mostram a visualização de baixa resolução salva no arquivo até que seus arquivos sejam encontrados: revincule-as no painel Links
 @msg	linked pictures with no preview in the file show a placeholder until their files are found: relink them in the Links panel	as imagens vinculadas sem visualização no arquivo mostram um espaço reservado até que seus arquivos sejam encontrados: revincule-as no painel Links
 @msg	linked type areas past VectorCraft's limits were left out	as áreas de texto encadeadas além dos limites do VectorCraft foram omitidas
-@msg	linkPages can't be used with textAs: outlines: linked pages show the file's own type	linkPages não pode ser usado com textAs: outlines: páginas vinculadas mostram o tipo do próprio arquivo
+@msg	linkPages can't be used with textAs: outlines: linked pages show the file's own type	linkPages não pode ser usado com textAs: outlines: páginas vinculadas mostram o próprio texto do arquivo
 @msg	linkPages can't open a file with a password: linked pages are read again without it	linkPages não pode abrir um arquivo com senha: as páginas vinculadas são lidas novamente sem ela
 @msg	linkPages must be true or false	linkPages deve ser true ou false
 @msg	linkPages needs the file's path: linked pages are read from it	linkPages precisa do caminho do arquivo: as páginas vinculadas são lidas a partir dele

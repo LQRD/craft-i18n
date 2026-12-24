@@ -2598,7 +2598,7 @@ mark-style	Japanese	Japonesas
 @msg	layer must name a layer or sublayer	layer deve indicar uma camada ou subcamada
 	Layer Names	Nomes de camadas
 	Layer Options	Opções de camada
-	Layer Options can only change the document it was opened for.	Opções de camada só pode alterar o documento para o qual foi aberta.
+	Layer Options can only change the document it was opened for.	A caixa de diálogo Opções de camada só pode alterar o documento para o qual foi aberta.
 	Layer Options…	Opções de camada…
 	Layer:	Camada:
 @msg	layers can't be intertwined: select the objects in them	camadas não podem ser entrelaçadas: selecione os objetos dentro delas
@@ -2613,7 +2613,7 @@ mark-style	Japanese	Japonesas
 	Leaded Glass	Vitral de chumbo
 	Leader:	Guia:
 	Leading	Entrelinhamento
-	Leading in the Character controls shows in this unit. Bare numbers use it unless Numbers Without Units Are Points is on for picas.	A entrelinha nos controles de Caractere é mostrada nesta unidade. Números sem unidade a usam, a menos que Números sem unidades são pontos esteja ativado para paicas.
+	Leading in the Character controls shows in this unit. Bare numbers use it unless Numbers Without Units Are Points is on for picas.	O entrelinhamento nos controles de Caractere é mostrado nesta unidade. Números sem unidade a usam, a menos que Números sem unidades são pontos esteja ativado para picas.
 @msg	leading must be a number or "auto"	leading deve ser um número ou "auto"
 @msg	leading must be from 0.1 to 5000 points	leading deve ser de 0.1 a 5000 pontos
 	Leading Zeros	Zeros à esquerda
@@ -2702,7 +2702,7 @@ swatch	Lime	Verde-limão
 	Line Cut	Corte de linha
 	Line Cut Tool	Ferramenta Corte de linha
 	Line Endings:	Finais de linha:
-	Line Gap	Espaço entre linhas
+	Line Gap	Distância entre linhas
 @msg	Line Gap must be a number	A Distância entre linhas deve ser um número
 	Line Gap:	Distância entre linhas:
 	Line Graph	Gráfico de linhas
@@ -2929,7 +2929,7 @@ swatch	Magenta	Magenta
 	Making the Concept to Vector styles	Criando os estilos de Conceito para vetor
 	Malayalam	Malaiala
 digits	Malayalam	Malaiala
-	Mana Glow	Mana
+	Mana Glow	Brilho de mana
 	Manage Presets	Gerenciar predefinidos
 	Manage Profiles	Gerenciar perfis
 	Manage Toolbars	Gerenciar barras de ferramentas
@@ -2973,8 +2973,8 @@ digits	Malayalam	Malaiala
 @msg	match applies only with scope {scopes}	match só se aplica com scope {scopes}
 	Match Case	Diferenciar maiúsculas de minúsculas
 @msg	match must be a paint as the document stores it	match deve ser uma pintura tal como o documento a armazena
-	Match Objects	Corresponder objetos
-	Match Objects…	Corresponder objetos…
+	Match Objects	Igualar objetos
+	Match Objects…	Igualar objetos…
 	Match User Interface Brightness	Corresponder ao brilho da interface do usuário
 @msg	Matches replaced: {n}	Correspondências substituídas: {n}
 	Matching fonts	Fontes correspondentes

@@ -1,0 +1,138 @@
+# Português (Brasil) (pt-br) interface catalog for encoderCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	% width	% de largura
+	(multiple presets)	(várias predefinições)
+	(No user presets created yet. Click 'New' above to create one.)	(Nenhuma predefinição do usuário criada ainda. Clique em 'Novo' acima para criar uma.)
+	({count} destination files)	({count} arquivos de destino)
+	({count} outputs)	({count} saídas)
+	+ Add Output Preset Target…	+ Adicionar destino de predefinição de saída…
+	+ New Folder	+ Nova pasta
+	-1.0 dBFS (4x Oversampled Brickwall)	-1,0 dBFS (brickwall com superamostragem de 4x)
+	16-bit Integer	Inteiro de 16 bits
+	16-bit Integer (CD Standard)	Inteiro de 16 bits (padrão de CD)
+	16-bit RGBA	RGBA de 16 bits
+	16:9 Widescreen	Widescreen 16:9
+	192,000 Hz (Studio Master)	192.000 Hz (master de estúdio)
+	1:1 Passthrough	Sem alteração 1:1
+	1:1 Square	Quadrado 1:1
+	2.39:1 Cinemascope	Cinemascope 2,39:1
+	23.976 fps (Film)	23,976 fps (cinema)
+	24-bit Integer (Broadcast/Studio)	Inteiro de 24 bits (radiodifusão/estúdio)
+	24-bit Integer (Studio Master)	Inteiro de 24 bits (master de estúdio)
+	24.0 fps (Cinema)	24,0 fps (cinema)
+	25.0 fps (PAL/Broadcast)	25,0 fps (PAL/radiodifusão)
+	270° clockwise	270° no sentido horário
+	29.97 fps (NTSC)	29,97 fps (NTSC)
+	32-bit Float	Ponto flutuante de 32 bits
+	32-bit Float RGBA (HDR)	RGBA de 32 bits em ponto flutuante (HDR)
+	32-bit Floating Point	Ponto flutuante de 32 bits
+	3D & Spatial Media	Mídia 3D e espacial
+	3D LUT / Look	LUT 3D / Look
+	3D Model	Modelo 3D
+	44,100 Hz (CD Standard)	44.100 Hz (padrão de CD)
+	48,000 Hz	48.000 Hz
+	48,000 Hz (Video Broadcast Standard)	48.000 Hz (padrão de vídeo para radiodifusão)
+	4:3 Standard	Padrão 4:3
+	5.1 Surround	Surround 5.1
+	5.1 Surround (6 Channels)	Surround 5.1 (6 canais)
+	60 s est.	60 s (estimado)
+	7.1 / 8-Ch Broadcast	Radiodifusão 7.1 / 8 canais
+	8 (Maximum Compression)	8 (compressão máxima)
+	8 Channels (7.1 / Broadcast)	8 canais (7.1 / radiodifusão)
+	8 Channels (7.1 Surround / Broadcast 8-Track)	8 canais (surround 7.1 / 8 faixas de radiodifusão)
+	8-bit RGB	RGB de 8 bits
+	8-bit RGBA	RGBA de 8 bits
+	88,200 Hz	88.200 Hz
+	90° clockwise	90° no sentido horário
+	96,000 Hz (Hi-Res Audio)	96.000 Hz (áudio de alta resolução)
+	9:16 Vertical (Reels/TikTok)	Vertical 9:16 (Reels/TikTok)
+	[NAME OVERLAY]	[SOBREPOSIÇÃO DE NOME]
+	[SDR CONFORM]	[CONFORMAÇÃO SDR]
+	[TIME-CODE OVERLAY]	[SOBREPOSIÇÃO DE TIMECODE]
+	[VIDEO LIMITER]	[LIMITADOR DE VÍDEO]
+	[WATERMARK]	[MARCA-D'ÁGUA]
+	A pure-Rust, universal media transcoding & batch queue system.	Um sistema universal de transcodificação de mídia e fila em lote, feito puramente em Rust.
+	About encoderCraft	Sobre o encoderCraft
+	Activate Workspace	Ativar espaço de trabalho
+	Add Entire Folder to Queue… (Cmd+Shift+I)	Adicionar pasta inteira à fila… (Cmd+Shift+I)
+	Add Media Files… (Cmd+I)	Adicionar arquivos de mídia… (Cmd+I)
+	Add Media to Queue	Adicionar mídia à fila
+	Add Output Target	Adicionar destino de saída
+	Add output target to selected job(s)	Adicionar destino de saída às tarefas selecionadas
+	Add Preset as Output	Adicionar predefinição como saída
+	Add this preset as an additional output target on selected job(s)	Adicionar esta predefinição como destino de saída extra nas tarefas selecionadas
+	Add Watch Folder…	Adicionar pasta monitorada…
+	Add Your First Watch Folder…	Adicionar sua primeira pasta monitorada…
+	Advanced Video Settings	Configurações avançadas de vídeo
+	Album (xmpDM:album):	Álbum (xmpDM:album):
+	All batch transcode queue jobs completed successfully!	Todas as tarefas de transcodificação da fila em lote foram concluídas com sucesso!
+	All layers	Todas as camadas
+	All releases are listed at	Todas as versões estão listadas em
+	All sequences ({count})	Todas as sequências ({count})
+	All types	Todos os tipos
+	Allow	Permitir
+	Appearance & Theme	Aparência e tema
+	Application command {command} is not registered.	O comando de aplicativo {command} não está registrado.
+	Apply 3D LUT (.cube, .3dl, .look):	Aplicar LUT 3D (.cube, .3dl, .look):
+	Apply Preset	Aplicar predefinição
+	Apply Preset to Selected Jobs	Aplicar predefinição às tarefas selecionadas
+	Apply selected preset to queue (double-click)	Aplicar a predefinição selecionada à fila (clique duplo)
+	Approve Lossy Conversion	Aprovar conversão com perdas
+	Archive (Timestamped)	Arquivar (com data e hora)
+	Archive (timestamped)	Arquivar (com data e hora)
+	Artist / Creator (dc:creator):	Artista / Criador (dc:creator):
+	Assigned Preset	Predefinição atribuída
+	Audio (Full Fidelity Broadcast)	Áudio (radiodifusão em fidelidade total)
+	Audio Channels	Canais de áudio
+	Audio Codec:	Codec de áudio:
+	Audio Format & Channels	Formato e canais de áudio
+	Audio Formats	Formatos de áudio
+	Audio Master Clock & Channels	Clock mestre de áudio e canais
+	Audio:	Áudio:
+	Auto (Default)	Automático (padrão)
+	Auto Computer Shutdown	Desligamento automático do computador
+	Auto-Encode: Active	Codificação automática: ativa
+	Auto-Encode: Paused	Codificação automática: pausada
+	Auto-Rename Collisions	Renomear automaticamente em caso de conflito
+	Auto-start queue when media is added	Iniciar a fila automaticamente quando mídia for adicionada
+	Automatically append unique increment counters (_1, _2) to colliding destinations	Acrescentar automaticamente contadores incrementais únicos (_1, _2) a destinos em conflito
+	Automatically encode watch folders	Codificar pastas monitoradas automaticamente
+	B:	I:
+	Back	Voltar
+	Background:	Plano de fundo:
+	Basic Video Settings	Configurações básicas de vídeo
+	Bicubic (Catmull-Rom)	Bicúbico (Catmull-Rom)
+	Bitrate [kbps]:	Taxa de bits [kbps]:
+	Bitrate Encoding:	Codificação da taxa de bits:
+	Bitrate Settings	Configurações de taxa de bits
+	Blend frames	Mesclar quadros
+	Bob (duplicate)	Bob (duplicar)
+	Both (H + V)	Ambos (H + V)
+	Broadcast & Production	Radiodifusão e produção
+	Broadcast Video Limiter	Limitador de vídeo para radiodifusão
+	Broadcast Wave Format (BEXT chunk)	Broadcast Wave Format (bloco BEXT)
+	Burn Captions into Video (Open Captions)	Gravar legendas no vídeo (legendas abertas)
+	by {developer}	por {developer}
+	CAD Layers	Camadas CAD
+	Cancel Shutdown	Cancelar desligamento
+	Canceled	Cancelada
+	Cannot apply video presets to audio-only files (MP3/WAV/FLAC)	Não é possível aplicar predefinições de vídeo a arquivos somente de áudio (MP3/WAV/FLAC)
+	Cannot apply video presets to Document / Vector files without rasterization	Não é possível aplicar predefinições de vídeo a arquivos de documento / vetoriais sem rasterização
+	Cannot auto-update this installation type. Please download manually.	Não é possível atualizar automaticamente este tipo de instalação. Baixe manualmente.
+	Caption File:	Arquivo de legendas:
+	Captions	Legendas
+	CBR (Constant Bitrate)	CBR (taxa de bits constante)
+	Center (1:1)	Centro (1:1)
+	Change Output…	Alterar saída…
+	Channels:	Canais:

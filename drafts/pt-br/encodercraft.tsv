@@ -1,0 +1,126 @@
+# Drafts of locales/pt-br/encodercraft.tsv: rows not yet accepted by a Reviewer.
+	% width
+	(multiple presets)
+	(No user presets created yet. Click 'New' above to create one.)
+	({count} destination files)
+	({count} outputs)
+	+ Add Output Preset Target…
+	+ New Folder
+	-1.0 dBFS (4x Oversampled Brickwall)
+	16-bit Integer
+	16-bit Integer (CD Standard)
+	16-bit RGBA
+	16:9 Widescreen
+	192,000 Hz (Studio Master)
+	1:1 Passthrough
+	1:1 Square
+	2.39:1 Cinemascope
+	23.976 fps (Film)
+	24-bit Integer (Broadcast/Studio)
+	24-bit Integer (Studio Master)
+	24.0 fps (Cinema)
+	25.0 fps (PAL/Broadcast)
+	270° clockwise
+	29.97 fps (NTSC)
+	32-bit Float
+	32-bit Float RGBA (HDR)
+	32-bit Floating Point
+	3D & Spatial Media
+	3D LUT / Look
+	3D Model
+	44,100 Hz (CD Standard)
+	48,000 Hz
+	48,000 Hz (Video Broadcast Standard)
+	4:3 Standard
+	5.1 Surround
+	5.1 Surround (6 Channels)
+	60 s est.
+	7.1 / 8-Ch Broadcast
+	8 (Maximum Compression)
+	8 Channels (7.1 / Broadcast)
+	8 Channels (7.1 Surround / Broadcast 8-Track)
+	8-bit RGB
+	8-bit RGBA
+	88,200 Hz
+	90° clockwise
+	96,000 Hz (Hi-Res Audio)
+	9:16 Vertical (Reels/TikTok)
+	[NAME OVERLAY]
+	[SDR CONFORM]
+	[TIME-CODE OVERLAY]
+	[VIDEO LIMITER]
+	[WATERMARK]
+	A pure-Rust, universal media transcoding & batch queue system.
+	About encoderCraft
+	Activate Workspace
+	Add Entire Folder to Queue… (Cmd+Shift+I)
+	Add Media Files… (Cmd+I)
+	Add Media to Queue
+	Add Output Target
+	Add output target to selected job(s)
+	Add Preset as Output
+	Add this preset as an additional output target on selected job(s)
+	Add Watch Folder…
+	Add Your First Watch Folder…
+	Advanced Video Settings
+	Album (xmpDM:album):
+	All batch transcode queue jobs completed successfully!
+	All layers
+	All releases are listed at
+	All sequences ({count})
+	All types
+	Allow
+	Appearance & Theme
+	Application command {command} is not registered.
+	Apply 3D LUT (.cube, .3dl, .look):
+	Apply Preset
+	Apply Preset to Selected Jobs
+	Apply selected preset to queue (double-click)
+	Approve Lossy Conversion
+	Archive (Timestamped)
+	Archive (timestamped)
+	Artist / Creator (dc:creator):
+	Assigned Preset
+	Audio (Full Fidelity Broadcast)
+	Audio Channels
+	Audio Codec:
+	Audio Format & Channels
+	Audio Formats
+	Audio Master Clock & Channels
+	Audio:
+	Auto (Default)
+	Auto Computer Shutdown
+	Auto-Encode: Active
+	Auto-Encode: Paused
+	Auto-Rename Collisions
+	Auto-start queue when media is added
+	Automatically append unique increment counters (_1, _2) to colliding destinations
+	Automatically encode watch folders
+	B:
+	Back
+	Background:
+	Basic Video Settings
+	Bicubic (Catmull-Rom)
+	Bitrate [kbps]:
+	Bitrate Encoding:
+	Bitrate Settings
+	Blend frames
+	Bob (duplicate)
+	Both (H + V)
+	Broadcast & Production
+	Broadcast Video Limiter
+	Broadcast Wave Format (BEXT chunk)
+	Burn Captions into Video (Open Captions)
+	by {developer}
+	CAD Layers
+	Cancel Shutdown
+	Canceled
+	Cannot apply video presets to audio-only files (MP3/WAV/FLAC)
+	Cannot apply video presets to Document / Vector files without rasterization
+	Cannot auto-update this installation type. Please download manually.
+	Caption File:
+	Captions
+	CBR (Constant Bitrate)
+	Center (1:1)
+	Change Output…
+	Channels:

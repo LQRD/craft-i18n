@@ -287,6 +287,13 @@ under MIT OR Apache-2.0. The existing wording is AI-assisted and based on the En
 keys. No native-speaker review is recorded. FilmCraft's `zh-cn` rows are in
 `zh-hans/filmcraft.tsv`; five identical translations resolve through the shared catalogs.
 
+## encoderCraft: Brazilian Portuguese rows, part 1 of 5 (2026-12-24)
+
+125 rows of `locales/pt-br/encodercraft.tsv`, from `% width` to `Channels:`; the English was checked against
+`encoderCraft@51d14bfe`. They were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
+meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 125 are
+listed in `drafts/pt-br/encodercraft.tsv`.
+
 ## PhotoCraft: Content-Aware Fill Sampling Brush tooltips (storytold/photocraft#10404)
 
 Two rows in `photocraft.tsv` of 25 locales: "Add  (hold {key} to subtract)" and "Subtract  (hold

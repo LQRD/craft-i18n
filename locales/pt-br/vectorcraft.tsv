@@ -3325,7 +3325,7 @@ swatch	Magenta	Magenta
 	Number of Recent Fonts	Número de fontes recentes
 	Number of Recent URLs:	Número de URLs recentes:
 	Number of Tiles:	Número de ladrilhos:
-	Number of Undos	Número de ações desfeitas
+	Number of Undos	Número de etapas de desfazer
 	Number Style:	Estilo de número:
 	Number to Last Text	Numerar até o último texto
 @msg	Number.prototype.{name} was called on a value that is not a number	Number.prototype.{name} foi chamado em um valor que não é um número
@@ -3334,7 +3334,7 @@ swatch	Magenta	Magenta
 	Numbers	Números
 	Numbers in Text	Números no texto
 	Numbers Without Units Are Points	Números sem unidades são pontos
-	Numerals	Números
+	Numerals	Numerais
 	Numerator	Numerador
 	Oat	Aveia
 @msg	object budget (more than {MAX_OBJECTS} read-only objects)	orçamento de objetos (mais de {MAX_OBJECTS} objetos somente leitura)
@@ -3470,7 +3470,7 @@ digits	Odia	Oriá
 	On the desktop, a save to a file is written in the background while you keep editing; off, you wait until it is written.	Na versão para desktop, um salvamento em arquivo é gravado em segundo plano enquanto você continua editando; desativado, você espera até ele ser gravado.
 	On the desktop, Copy and Cut also give other apps a PDF of the art.	No desktop, Copiar e Recortar também fornecem a outros apps um PDF da arte.
 	On the desktop, every few minutes saves the document in front to its own .vectorcraft file when it has unsaved changes; documents never saved, in another format, converted from an older version (marked [Converted]) or recovered still need File › Save. A document whose changed-on-disk question was canceled waits until its file changes again.	No desktop, a cada poucos minutos salva o documento em primeiro plano no próprio arquivo .vectorcraft quando há alterações não salvas; documentos nunca salvos, em outro formato, convertidos de uma versão anterior (marcados como [Converted]) ou recuperados ainda precisam de Arquivo › Salvar. Um documento cuja pergunta sobre alteração no disco foi cancelada aguarda até o arquivo mudar novamente.
-	On the desktop, exports to files and packages are written in the background while you keep editing, except 3D exports; off, you wait for them.	Na versão para desktop, exportações para arquivos e pacotes são gravados em segundo plano enquanto você continua editando, exceto exportações 3D; desativado, você espera por eles.
+	On the desktop, exports to files and packages are written in the background while you keep editing, except 3D exports; off, you wait for them.	Na versão para desktop, as exportações para arquivos e pacotes são gravadas em segundo plano enquanto você continua editando, exceto exportações 3D; desativado, você espera por elas.
 	On the desktop, the .wasm plug-ins in this folder load at startup and when you click OK with a new folder here, except in Safe Mode; the web version does not load them.	Na versão para desktop, os plug-ins .wasm desta pasta são carregados ao iniciar e quando você clica em OK com uma nova pasta aqui, exceto no Modo de segurança; a versão web não os carrega.
 	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	Na versão para desktop, a pasta em que Novo a partir de modelo… e Salvar como modelo… começam; deixe em branco para VectorCraft Templates na sua pasta de documentos.
 	On the desktop, the folder recovery copies are kept in; leave it blank for VectorCraft's own folder. The web version keeps them in the browser.	Na versão para desktop, a pasta onde as cópias de recuperação ficam; deixe em branco para a pasta do próprio VectorCraft. A versão web as mantém no navegador.

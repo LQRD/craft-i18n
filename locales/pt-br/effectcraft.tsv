@@ -276,11 +276,129 @@
 	Control Light with Camera	Controlar luz com a câmera
 	Convert Audio to Keyframes	Converter áudio em quadros-chave
 	Convert Expression to Keyframes	Converter expressão em quadros-chave
+	Embed up to (MB)	Incorporar até (MB)
+	Embedded / sRGB	Incorporado / sRGB
+	Empty Disk Cache	Esvaziar cache do disco
+	Enable Disk Cache	Ativar cache do disco
+	Enable JavaScript Debugger	Ativar depurador JavaScript
+	Enable Video Preview Output	Ativar saída de pré-visualização de vídeo
+	Entire Duration	Duração inteira
+	Environment Map	Mapa de ambiente
+	Every-line Composer	Compositor de todas as linhas
+	Export Adobe Premiere Pro Project	Exportar projeto do Adobe Premiere Pro
+	Export Scene to Blender...	Exportar cena para o Blender...
+	Expression Pick Whip Writes Compact English	Pick whip de expressão grava inglês compacto
+	Expressions Editor	Editor de expressões
+	Expressions use the JavaScript engine. Script errors report their file and line in the Script Console; there is no step debugger.	As expressões usam o mecanismo JavaScript. Erros de script informam o arquivo e a linha no Console de scripts; não há depurador passo a passo.
+	Extended Viewer	Visualizador estendido
+	Extrapolate Motion	Extrapolar movimento
+	Eyedropper Fill	Preenchimento com conta-gotas
+	Face Measurements	Medidas faciais
+	Face Model	Modelo de rosto
+	Face Track Points	Pontos de rastreamento facial
+	Face Tracking	Rastreamento facial
+	Face tracking in the Tracker panel (Outline Only and Detailed Features) uses the model chosen here. Models are open source, downloaded only when you ask, and checked against their published SHA-256.	O rastreamento facial no painel Rastreador (Somente contorno e recursos detalhados) usa o modelo escolhido aqui. Os modelos são de código aberto, baixados somente quando você solicita, e verificados com o SHA-256 publicado.
+	Fast Box Blur	Desfoque de caixa rápido
+	Fast Radial Blur	Desfoque radial rápido
+	Faster	Mais rápido
+	Feet + Frames (16mm)	Pés + quadros (16mm)
+	Feet + Frames (35mm)	Pés + quadros (35mm)
+	File Path	Caminho do arquivo
+	Files per Segment	Arquivos por segmento
+	Fill Color: Brightness	Cor do preenchimento: Brilho
+	Fill Color: Hue	Cor do preenchimento: Matiz
+	Fill Color: Opacity	Cor do preenchimento: Opacidade
+	Fill Color: RGB	Cor do preenchimento: RGB
+	Fill Color: Saturation	Cor do preenchimento: Saturação
+	Fill Method:	Método de preenchimento:
+	Fill Over Stroke	Preenchimento sobre traçado
+	Film Burn	Queima de filme
+	Find Edges	Localizar bordas
+	First Frame	Primeiro quadro
+	First sample at (comp seconds)	Primeira amostra em (segundos da composição)
+	Fit all graphs to view	Ajustar todos os gráficos à exibição
+	Fit selection to view	Ajustar seleção à exibição
+	Floating Window	Janela flutuante
+	Foam	Espuma
+	Folders or drives, separated by ;	Pastas ou unidades, separadas por ;
+	Force alphabetical order	Forçar ordem alfabética
+	Fractal Noise	Ruído fractal
+	Frame Rate presets	Predefinições de taxa de quadros
+	Frame rate	Taxa de quadros
+	Frame rate (fps)	Taxa de quadros (fps)
+	Frames	Quadros
+	Frames between key frames (0 = every 2 s)	Quadros entre quadros-chave (0 = a cada 2 s)
+	Frames per second	Quadros por segundo
+	Front: Color	Frente: Cor
+	GPU Acceleration (no GPU: software)	Aceleração de GPU (sem GPU: software)
+	GPU Acceleration ({})	Aceleração de GPU ({})
+	GPU Information...	Informações da GPU...
+	Gaussian Blur (Legacy)	Desfoque gaussiano (legado)
+	Generate Fill Layer	Gerar camada de preenchimento
+	Glass Relief	Relevo de vidro
+	Glass Wipe	Cortina de vidro
+	Go to Time	Ir para o tempo
+	Gradient Ramp	Rampa de gradiente
+	Gradient Wipe	Cortina com gradiente
+	Grid Wipe	Cortina em grade
+	Gridline Every	Grade a cada
+	Grids & Guides	Grades e guias
+	Grow Bounds	Expandir limites
+	Guess	Adivinhar
+	HDR Compander	Compander HDR
+	HDR Highlight Compression	Compressão de realces HDR
+	HDR on SDR displays and outputs	HDR em telas e saídas SDR
+	Hands-on tutorials that run inside EffectCraft. Do each step yourself, or press Show me.	Tutoriais práticos que rodam dentro do EffectCraft. Faça cada etapa você mesmo ou pressione Mostrar.
+	Hardware Accelerate Composition, Layer and Footage Panels	Aceleração por hardware dos painéis de composição, camada e mídia
+	Hexagonal Tiles	Blocos hexagonais
+	Horizontal ruler	Régua horizontal
+	ICC profile (replaces the numbers)	Perfil ICC (substitui os números)
+	If caching, play cached frames	Se estiver armazenando em cache, reproduzir os quadros em cache
+	Import Kind	Tipo de importação
+	Imported footage has an unlabeled alpha channel: choose how to interpret it in File ▸ Interpret Footage ▸ Main…	O material importado tem um canal alfa sem identificação: escolha como interpretá-lo em Arquivo ▸ Interpretar material ▸ Principal…
+	In	Entrada
+	Inner/Outer Key	Chave interna/externa
+	Interpret As Linear Light	Interpretar como luz linear
+	Interpret Premultiplied - Matted With Color	Interpretar como pré-multiplicado - com matte de cor
+	Interpret Straight - Unmatted	Interpretar como direto - sem matte
+	Invert Alpha	Inverter alfa
+	Iris Wipe	Cortina em íris
+	JavaScript with the After Effects scripting object model — try app.project.numItems	JavaScript com o modelo de objetos de script do After Effects — experimente app.project.numItems
+	Kaleidoscope	Caleidoscópio
+	Keyframe Rate:	Taxa de quadros-chave:
+	Keys	Quadros-chave
+	Label of {}: {}	Rótulo de {}: {}
+	Label {} color	Cor do rótulo {}
+	Label {} name	Nome do rótulo {}
+	Labels and Colors	Rótulos e cores
+	Last Frame	Último quadro
+	Latin	Latino
+	Layer Control	Controle de camada
+	Layer Controls	Controles de camada
+	Layer Name	Nome da camada
+	Layer Settings…	Configurações da camada…
+	Layer Transform	Transformação da camada
+	Layers Premiere can't show (text, shapes, effects…)	Camadas que o Premiere não consegue mostrar (texto, formas, efeitos…)
+	Leave all attributes in "{}"	Manter todos os atributos em "{}"
+	Length of Composition	Duração da composição
+	Levels (Individual Controls)	Níveis (controles individuais)
+	Levels of Undo	Níveis de desfazer
+	Light Rays	Raios de luz
+	Light Sweep	Varredura de luz
+	Light Wipe	Cortina de luz
 	Light...	Luz...
 	Lighter	Mais claro
+	Lighting Correction:	Correção de iluminação:
+	Lightning	Relâmpago
+	Light…	Luz…
+	Limited by free disk space	Limitado pelo espaço livre em disco
 	Line Anchor	Âncora de linha
+	Line Numbers	Números de linha
+	Line Removal	Remoção de linhas
 	Line Spacing	Espaçamento entre linhas
+	Line Sweep	Varredura de linhas
 	Linear (1.0 Gamma)	Linear (Gama 1.0)
+	Linear Color Key	Chave de cor linear
 	Linear Dodge	Subexposição linear
 	Link Focus Distance to Layer	Vincular distância focal à camada
 	Link Focus Distance to Point of Interest	Vincular distância focal ao ponto de interesse

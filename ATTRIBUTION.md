@@ -197,6 +197,15 @@ general knowledge of each language's unit symbols. No native-speaker review is r
 locales have no rows and show the English symbols. The `{n} byte|{n} bytes` row moved from 20
 locales' `pdfcraft.tsv` to their `common.tsv` unchanged; its credit stays with PdfCraft's above.
 
+## EffectCraft: Brazilian Portuguese rows, part 2 of 5 (2026-12-24)
+
+118 rows of `locales/pt-br/effectcraft.tsv`, from `Embed up to (MB)` to `Linear Color Key`; the English was
+checked against `effectcraft@dfa38e92`. 30 carry over the wording of the app's Portuguese tables
+(`crates/ui-egui/src/i18n.rs` and `i18n/ui.rs`) by EffectCraft contributors at `effectcraft@dfa38e92`. The other
+88 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
+(clean-room), AI-assisted. No native-speaker review of these rows is recorded. 118 are listed in
+`drafts/pt-br/effectcraft.tsv`.
+
 ## PdfCraft: rows from open pull requests (moved after the cutover)
 
 After PdfCraft read its catalogs from here (storytold/pdfcraft#6055, `pdfcraft@9ce6d89`), the

@@ -131,6 +131,15 @@ Patrik Lermon (@kler) adds and updates WordCraft's `sv` rows as WordCraft gains 
 with Claude Code (craft-sv-translate) and written from the English meaning. Terms follow the
 existing Swedish rows. No native-speaker review is recorded.
 
+## Craft Anything: Brazilian Portuguese rows, part 3 of 3 (2026-12-24)
+
+116 rows of `locales/pt-br/craft-anything.tsv`, from `Runs on a server you control; no account…` to `{}
+report.md`; the English was checked against `craft-anything@a19c1194`. 62 carry over the wording of
+`crates/ui-egui/src/i18n/pt-br/core.tsv` by Craft Anything contributors at `craft-anything@a19c1194`. The other
+54 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
+(clean-room), AI-assisted. No native-speaker review of these rows is recorded. 116 are listed in
+`drafts/pt-br/craft-anything.tsv`.
+
 ## WordCraft: Arabic rows for newer interface strings
 
 @tlomts-dev contributed 70 Arabic (`ar`) rows to `locales/ar/wordcraft.tsv` for strings in current WordCraft code that had no row yet (recovery copies, update check, custom document properties, pane menu, spelling-dictionary messages, Print page choices, tracked-change shortcuts and similar), AI-assisted with Claude Code and written from the plain meaning of the English, in the terminology already used by the file. No other product's localisation was consulted. @salehnemari-max, the catalog's Arabic author and a native speaker, read all 70 rows line by line, asked for three wording changes (four rows, applied before the merge) and approved the PR. A follow-up wrote four rows for the macro dialog (`Macro name:`, `Record…`, `Stop Recording` and its empty-list message), moved the recovery rows to the term `استرداد`, reworded the Print scaling rows, and removed three update-check rows that WordCraft no longer uses; @salehnemari-max read these changes as a native speaker, approved them, and asked for one agreement fix (`ما زال` in the local-recovery row), which is applied.

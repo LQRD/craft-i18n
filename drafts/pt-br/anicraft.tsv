@@ -1,0 +1,516 @@
+# Drafts of locales/pt-br/anicraft.tsv: rows not yet accepted by a Reviewer.
+	Frame Colour Effect
+	Frame Effects
+	Frame Picker
+	Frame Picker Panel
+	Frame for the {mouth} mouth
+	Frame rate: click to type frames per second, or drag
+	Frame shown
+	Frame shown on the stage
+	Frame step
+	Frame {done} of {total}
+	Frame {n}
+	Frame {n}: {label}
+	Frames as pictures in a grid
+	Frames between keys
+	Frames in the document
+	Frames in the span
+	Frames quieter than this share of the loudest frame are silence: the mouth rests, or closes for a short stop
+	Frames quieter than this share of the loudest frame count as silence: raise it to ignore background noise
+	Frames read
+	Frames shown each second
+	Frames to show
+	From {file}
+	Get Layer Effects
+	Give it a key in Keyboard Shortcuts
+	Give the workspace a name
+	Gradient Transform
+	Gradient swatch: {name}
+	Gradient swatches
+	Gradient: add a colour stop
+	Greyscale
+	Grid colour
+	Grid registration points stay evenly spaced.
+@plural	Group of {n} item|Group of {n} items
+	Guide colour
+	Guides in this scene
+	Handles can't be pulled out of a point where more than two lines meet.
+	Handles in line (S); off: a corner
+	Hard Shadow
+	Help for This
+	Help for what you are pointing at
+	Hex colour
+	Hex colour: #rrggbb
+	Hex colour: #rrggbb, or #rrggbbaa with alpha
+	Hide Array Handles
+	Hide Built-in Filter Preset
+	Hide Edges
+	Hide Panels
+	Hide Panels / Show Panels
+	Hide all layers
+	Higher values drop more points and allow curves to move slightly further from the original
+	History Panel
+	Hold Keyframes
+	Hold each mouth
+	Hold or open the tool menu for more tools.
+	Holds each key until the next one (no ease)
+	Horizontal guides are at y, vertical ones at x, in stage pixels from its top-left corner
+	Horizontal ruler
+	Horizontal spacing
+	How closely the outlines follow the pixels: Pixels follows them exactly, Very Smooth rounds them most
+	How closely the selection's edge follows the pixels: Pixels follows every one, Smooth evens out stair steps.
+	How deep the points are: near 0 they are thin spikes, at 1 the star is the polygon through its tips.
+	How far a pixel's colour may be from the clicked pixel's and still be selected with it: 0 takes only the same colour, 200 nearly any.
+	How far behind the stage this layer is: through the camera a deeper layer moves and zooms less, and draws behind nearer ones. Negative is in front.
+	How far the fill's edge moves, in stage pixels
+	How far the joint has slid at the playhead, from where it was drawn
+	How many bands the soft edge is made of: more are smoother, and more shapes to draw
+	How many frames the span has. Before it the instance shows the first frame's value, after it the last's
+	How many of the shape's points this bone moves. Adjust them with the Bind tool
+	How much of the stroke swells from a point at its start
+	How much of the stroke thins to a point at its end
+	How much one dab changes the weights at the brush's centre, 1 to 100; it fades to nothing at the rim
+	How much this bone moves the point, 0 to 100 %; the point's other bones share the rest
+	How quickly the spring's swing dies down, 0 to 100: 0 swings on, 100 absorbs it all
+	How rows are looked up: by row number (a row per frame), or by a column such as an age, a depth or a time
+	How stiff the bone's spring is, 0 to 100: 0 is no spring; a stiffer spring swings faster and lags less
+	How strongly the layer shows, in the movie and every export. Its artwork fades together, so overlapping parts don't show through each other; a folder fades the layers in it
+	How wide the soft edge is, in stage pixels
+	If AniCraft has trouble starting, this start-up log says why (attach it to a bug report):
+	Import Again…
+	Import Brushes
+	Import Data Table…
+	Import Filter Presets
+	Import Presets…
+	Import Swatches
+	Import Swatches…
+	Import Video
+	Import Video…
+	Import a data table (CSV, TSV or JSON)
+	Import an image into the Library first (File › Import › Import to Library), then fill with it.
+	Import as
+	Import brushes (a brush set file)
+	Import cancelled. Nothing was changed.
+	Import filter presets (a preset file)
+	Import swatches (a swatch file or a GIMP palette)
+	Import the sound track
+	Import to library (WAV, OGG or MP3 sound; PNG, JPEG, BMP, WebP or GIF image)
+	Import to stage (SVG, PNG, JPEG, BMP, WebP, GIF or PSD; WAV, OGG or MP3 onto a new layer)
+	Import video (frames in the document, or a reference layer for tracing)
+	Imported
+	Imported from {path}. Saving makes a new AniCraft document; the original is never changed.
+	Importing Video
+	Importing video runs ffmpeg, which a web browser can't start: use the desktop app, or import the frames as PNG images
+	In
+	In Out
+	In point
+	In point · drag to cut the start of the sound
+	In point: the sound starts {time} in
+	In silence
+	In the browser: settings are kept in this site's storage
+	Indent
+	Ink Pen
+	Inner radius
+	Input text
+	Input text (unnamed)
+	Input text “{name}”
+	Insert blank keyframe
+	Insert frame
+	Insert keyframe
+	Inset
+	Installed: settings are kept in your user folder
+	Instances
+	It runs on whatever is selected when you choose it in the Commands menu.
+	It takes a firm press to paint wide
+	Join Motion
+@plural	Joined {n} motion tween into one — {undo} to undo|Joined {n} motion tweens into one — {undo} to undo
+	Joint Translation
+	Joint X translation
+	Joint X translation maximum
+	Joint X translation minimum
+	Joint Y translation
+	Joint Y translation maximum
+	Joint Y translation minimum
+	Joint slide X
+	Joint slide Y
+	Keep Area
+	Keep Editing
+	Keep Settings
+	Keep area
+	Keep area: follows Scale X
+	Keep area: follows Scale Y
+	Keep simplifying until the point count stops dropping
+	Keep the picked steps as a command in the Commands menu, to run on any selection
+	Keep these filters under a name, for any document
+	Keep this ease in the document, with the presets, for any tween
+	Kept from the Animate document: an ActionScript 1.0 or 2.0 variable, which doesn't run here
+	Key
+	Key column
+	Key every
+	Key the depth on this frame: the depth then tweens between keys
+	Keyframes
+	Keyframes only
+	Keys
+	Largest size
+	Largest size (pixels)
+	Lasso Fill
+	Lasso Selection
+	Last key of the span
+	Later frames
+	Layer Colour Effect
+	Layer Depth Panel
+	Layer Depths
+	Layer Effects
+	Layer Opacity
+	Layer Parents
+	Layer depth belongs to a scene's layers. Edit the document (Edit › Edit Document) to set it.
+	Layer effects
+	Layer opacity
+	Layer opacity (percent)
+	Layer that gets the keys
+	Left margin
+@plural	Left out {n} column with no numbers ({names}).|Left out {n} columns with no numbers ({names}).
+	Length (seconds, 0 for all)
+	Let AI agents use this window
+	Let AI agents use this window could not be saved: {reason}
+	Lets the joint slide along the x axis of what the bone starts on, so the bone can stretch away from it. Posing slides it only where turning can't reach
+	Lets the joint slide along the y axis of what the bone starts on, so the bone can stretch away from it. Posing slides it only where turning can't reach
+	Library Panel
+	Library…
+	Light grey panels and dark text, for bright rooms and eyes that find dark interfaces hard.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. It does now, so it is high contrast.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. This system doesn't say whether it is light, so it is dark.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. Your system is dark now.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. Your system is light now.
+	Limit how far the joint slides, in every pose
+	Limits X
+	Limits Y
+	Line type
+	Linear RGB
+	Linear gradient, {n} colours
+	Linear gradient: colours along a line
+	Lip Sync…
+	Lip sync
+	Lips together: m, b, p and the short stops between syllables
+	List History Steps
+	List Symbol Frames
+	Load Default Swatches
+	Lock Fill
+	Lock all layers
+	Lock fill
+	Lock guides
+	Lock row and column counts
+	Lock scale
+	Lock spacing
+	Locked guides can't be dragged; new ones can still be added
+	Logs
+	Looping of the selected instance
+@plural	Low contrast in {n} place: {pair} is {ratio}:1.|Low contrast in {n} places, such as {pair}, which is {ratio}:1.
+	Lowercase (a–z)
+	Lowers how much the bone moves the points under the brush; their other bones take up the rest
+	Made a corner point. Click it again to delete it. {undo} to undo.
+	Magic Wand
+	Magic Wand Selection
+@plural	Magic Wand: an area of {n} pixel selected.|Magic Wand: an area of {n} pixels selected.
+	Magic Wand: the area's edge is very detailed, so it was evened out to within {px} bitmap pixels to select it.
+	Makes nearly straight segments into lines and flattens gentle curves; a higher strength straightens more.
+	Manage Saved Commands
+	Manage Saved Commands…
+	Manage Workspaces
+	Manage Workspaces…
+	Many corners
+	Marker
+	Marquee Takes Touched Objects
+	Mask Type
+	Mask made and locked. Unlock the mask layer to see its edge and reshape it.
+	Mask type
+	Match Brush tip
+	Match Height
+	Match Width
+	Match Width and Height
+	Max characters
+	Mesh resolution
+	Minimum area
+	Mix the colours in linear light: brighter, more even blends
+	Mixer
+	Mixer: any colour, by hue, saturation and brightness
+	Most characters a viewer may type (0: no limit)
+	Motion Editor Panel
+	Motion tween curve
+	Motion tween: {property} at frame {frame}
+	Motion tweens animate a symbol. Convert this artwork to a symbol and create the tween?
+	Mouths: the frame of {symbol} for each sound
+	Move Ease Handle
+	Move Ease Point
+	Move Filter
+	Move Guide
+	Move In Point
+	Move Layer To
+	Move Out Point
+	Move Property Keyframes
+	Move Saved Command
+	Move Spans
+	Move Swatch
+	Move Transformation Point
+	Move Warp Pin
+	Move array stop
+	Move property keyframes
+	Move {filter}: drag, or {up} and {down}
+	Move “{name}” down
+	Move “{name}” up
+@plural	Moved {n} layer — {undo} to undo|Moved {n} layers — {undo} to undo
+@plural	Moved {n} property keyframe by {by} frames — {undo} to undo|Moved {n} property keyframes by {by} frames — {undo} to undo
+@plural	Moved {n} property keyframe — {undo} to undo|Moved {n} property keyframes — {undo} to undo
+	Multiline
+	Multiline no wrap
+	Multiple passes
+	Must be close
+	Mute Sounds
+	Mute sounds
+	Mute sounds (while you work; exports keep their sound)
+	Name for the brush
+	Nearer
+	Neighbouring pixels whose colours differ by less than this are one colour: higher makes fewer shapes
+	New Scene
+	New Symbol
+	New Symbol…
+	New folder above the active layer (several selected layers go into it)
+	New guide direction
+	New guide position
+	New name for “{name}”
+	New shapes and text use these colours.
+	Next Document
+	Next Keyframe
+	Next Transformation Origin
+	Nightly: everything is kept in this preview's own profile, apart from AniCraft
+	No Ease
+	No Parent
+	No bone: the point stays where it was drawn
+	No colour
+	No colour effect, Normal blending and no filters
+	No ease: a steady speed
+	No fill
+	No fill. Choose a type above to fill again.
+	No instance of this symbol is on the stage at this frame.
+	No plug-ins installed yet. Plug-ins are WebAssembly (.wasm) files that add commands (generators, selection effects), export formats and eases.
+	No points of the bone's shape inside the box.
+	No presets yet. Set up filters, then Save as Preset.
+	No saved commands yet. Pick steps in the History panel (Ctrl+click), then Save As Command: they run again on the selection as one undo step.
+	No saved commands yet: pick steps in the History panel and Save As Command
+	No swatches. Add the current colour with +, or load the defaults from the menu.
+	None yet. Add one below, or drag one from a ruler (View › Rulers).
+	None yet. Set up a brush in Properties, then save it below.
+	Not Now
+	Not added: this AppImage is not in your applications menu
+	Not made yet
+	Not saved yet
+	Nothing erased: on the stage the Eraser keeps symbols. Double-click one with the Selection tool to erase inside it.
+	Nothing erased: the Eraser keeps drawing objects. Double-click one with the Selection tool to erase inside it.
+	Nothing erased: the Eraser keeps symbols and drawing objects. Double-click one with the Selection tool to erase inside it.
+	Nothing filled: Paint Inside fills only inside the fill where the loop starts.
+	Nothing filled: Paint Selection fills only inside the selected fills. Select them with the Selection tool first.
+	Nothing filled: the loop doesn't enclose an area to fill.
+	Nothing painted: Paint Inside paints only inside the fill where the stroke starts.
+	Nothing painted: Paint Selection paints only inside the selected fills. Select them with the Selection tool first.
+	Nothing to redo in this Array session.
+	Nothing to undo in this Array session.
+	Number of points
+	Number of sides
+	Number of steps
+	Numerals (0–9)
+	Object that gets the keys
+	Off, dragging a box with the Selection tool takes only the objects that are wholly inside it. Shapes drawn without Object Drawing are cut at the box's edges either way.
+	Off: each corner has a radius of its own.
+	Offset Columns
+	Offset Rows
+	Offset along the path
+	Offset of the value
+	Older and slower, but works with most graphics drivers. The stage is drawn on the CPU or on a graphics device of its own.
+	On change
+	On: a gradient or bitmap is poured where it lies on the stage, so it runs on across shapes. Off: each shape gets it fitted to its own bounds.
+	On: a part of the oval is closed through its centre and filled. Off: it is an open arc, a line with no fill.
+	On: agents connect on port {port}.
+	One frame a row, with its number and label
+	One picture every this many frames of the document. 2 animates on twos: half the pictures, each held for two frames
+	One play: {length} of {total}
+	One radius for all corners
+	One strength: −100 eases in, +100 eases out
+	Only the frames where a keyframe starts: one per drawn pose
+	Only workspaces of your own can be renamed
+	Open Themes Folder
+	Open documents
+	Opened the themes folder: {path}
+	Opened the user guide at “{section}”
+	Opened the user guide in your browser
+	Opened the user guide's search in your browser
+	Optimize Curves
+	Optimize Curves: nothing to remove at this strength ({before} curves)
+	Optimize Curves: {before} curves became {after}
+	Optimize Curves…
+	Or click anything on the stage to take its colour.
+	Out
+	Out point
+	Out point · drag to cut the end of the sound
+	Out point: the sound ends {time} in
+	Output Panel
+	Oval Primitive
+	Oval options
+	Overflow
+	Paint Brush
+	Paint Inside
+	Paint Selection
+	Paint Weights
+	Paints only inside the fill where the stroke starts, leaving lines alone. Started on empty stage, it paints only the empty area there.
+	Paints only inside the selected fills, leaving lines alone.
+	Panels hidden: Window › Show Panels brings them back
+	Panels hidden: {key} brings them back
+	Parent
+	Parent Layer
+	Parent layer
+	Parent of {name}: none
+	Parent of {name}: {parent}
+	Parenting View
+	Parenting View: show which layer each layer follows. Drag from a layer's dot to another layer to parent it; click the dot to pick or remove the parent
+	Parenting view
+	Parenting view: drag from a layer's dot to another layer, or click the dot to pick its parent
+	Past its ends the gradient keeps its end colours
+	Past its ends the gradient mirrors back and forth
+	Past its ends the gradient starts again
+	Paste Ease
+	Paste Filters
+@plural	Paste {n} Filter|Paste {n} Filters
+	Pasted image
+	Pasted the copied picture ({w} × {h} px) — {undo} to undo
+	Pen pressure (across) to the brush's size or opacity (up). Drag a point to move it, drag elsewhere to add one, double-click a point to remove it
+	Pen pressure sets the stroke's opacity (its average over the stroke)
+	Pen pressure varies the size, from 10 % to the full size
+	Per Segment
+	Pick a bone of a shape first (click it), then drag a box around the points it should move.
+	Pick a bone of a shape first (click it), then paint its weights.
+	Pick a bone of this shape first (click it), then click the points it should move.
+	Pick for Save As Command
+	Pick the steps to save first: Ctrl+click them in the History panel (Shift+click picks a range).
+	Picked {colour} from the stage.
+	Picture size
+	Pictures
+	Pin removed. {undo} to undo.
+	Pin this symbol
+	Pins
+	Pivot
+	Playback volume
+	Playback volume: {pct} %
+	Plug-in eases
+	Plug-ins run sandboxed: they can change the open document through AniCraft's commands, never your files. An export format only reads the frames; AniCraft writes its file.
+	Point size
+	Point value
+	Polygon Fill
+	Portable: everything is kept in the data folder beside AniCraft
+	Posed by its bone: drag it with the Selection tool. Colour effect, blending and filters apply on every pose of the armature.
+	Position, rotation, scale, colour and filters each with their own ease
+	Pressure as the pen measures it
+	Pressure curve
+	Preview is off
+	Preview on the stage and the timeline
+	Preview through camera is on, but the camera layer is hidden. Show the layer to look through it.
+	Preview: the sound's loudness on each frame and the mouth each frame gets. Click or drag to show a frame on the stage
+	Preview: the sound's loudness on each frame, the threshold, the value the keys follow and where the keys land. Click or drag to show a frame on the stage
+	Previewing through the camera: the Selection tool picks and moves artwork here; other tools wait. Turn off View › Preview Through Camera to draw.
+	Previous Document
+	Previous Keyframe
+	Primitive Options
+	Properties Panel
+	Property Distribution
+	Property stops
+	Property the sound drives
+	Punch
+	Punctuation and space
+	Put the in and out points back at the sound's start and end
+	Put the object to animate on a layer first: the sound's loudness then keys its scale, alpha, position or rotation.
+	Put the panel back in the dock it came from
+	Put the panels back in the docks they came from
+	Put the playhead inside a Stream sound, after its first frame
+	Put the transformation point back at the centre
+@plural	Put {n} layer in a new folder — {undo} to undo|Put {n} layers in a new folder — {undo} to undo
+	Quad
+	Quart
+	Quint
+	Quit during an Array preview?
+	Radial gradient, {n} colours
+	Radial gradient: colours out from a centre
+	Raises how much the bone moves the points under the brush
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo
+	Reading frames with ffmpeg. The document changes when it is done.
+	Reading the video with ffmpeg…
+	Reads the file again, or a revised one: the table's values change and everything bound to it follows
+	Reads the themes folder again, so a file you changed shows at once.
+	Rebind All
+	Rebind all points
+	Rectangle Primitive
+	Rectangle options
+	Redo Array edit
+	Reference Video
+	Reference layer for tracing
+	Reference video
+	Reflect
+	Release Text from Path
+	Relink the reference video (choose the video file)
+	Relink…
+	Remote control is off: port {port} is in use or not allowed ({reason}). Is another AniCraft already open with remote control?
+	Remote control is off: {reason}
+	Remote control is on, but its token could not be saved ({reason}); set ANICRAFT_CONTROL_TOKEN for the assistant.
+	Remote control on (port {port})
+	Remove All
+	Remove Data Bindings
+	Remove Depth Key
+	Remove Effects
+	Remove Filter
+	Remove Parent
+	Remove Pin
+	Remove Video
+	Remove Warp
+	Remove Warp Pin
+	Remove array stop
+	Remove every swatch but black and white
+	Remove from Applications Menu
+	Remove the depth key on this frame
+	Remove the {property} binding
+	Remove this stop (or drag it off the bar)
+	Remove warp
+	Remove warp pin
+	Removed AniCraft from the applications menu. Add it again here any time.
+	Removed the change event — {undo} to undo
+	Removed the reference video — {undo} to undo
+@plural	Removed {n} data binding. {undo} to undo.|Removed {n} data bindings. {undo} to undo.
+	Removes extra points from selected lines and fill outlines while keeping their shape.
+	Removes the bone and the bones below it; the shape's points follow the bones that are left
+	Removes the bone and the bones below it; what they moved stays where it is, on a layer of its own
+	Removes the picked pin from every keyframe (Delete)
+	Removes this binding: the property is the instance's own again
+	Rename Brush
+	Rename Filter Preset
+	Rename Preset
+	Rename Saved Command
+	Rename Saved Ease
+	Rename Swatch
+	Rename “{name}”
+	Replace these swatches with a new document's set
+	Reset Settings
+	Reset Settings to Defaults
+	Reset Transformation Point
+	Reset the remembered Array settings?
+	Reset transformation point
+	Reset “{name}”
+	Reshape the path with the Subselection tool ({key}): drag its points and handles, double-click it to add a point; the text follows
+	Resize
+	Resize the dock above the stage
+	Resize the dock below the stage
+	Resize the layer names and the frames
+	for
+	help for what you are pointing at
+	in use
+	keys stay (Shift)
+	keys stretch
+	no limit
+	no name
+	no sound
+	no value

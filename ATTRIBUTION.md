@@ -1463,6 +1463,14 @@ which had none. The correction is `Sample` in `sv`, which was a verb. No native
 speaker has reviewed them. `Sample` stays listed as a Draft in
 `drafts/sv/vectorcraft.tsv`; a draft list can't name the 32 `@id` rows.
 
+## PhotoCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-25)
+
+511 rows of `locales/pt-br/photocraft.tsv`, from `Remove tool` to `“{name}” was not exported: its replaceme…`.
+The English was checked against `photocraft@28653552` and craft-libs. They were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
+native-speaker review of these rows is recorded. 510 are listed in `drafts/pt-br/`. The other 1 are `@id` rows
+or strings other locales hold in `common.tsv`, which a draft list cannot name.
+
 ## Japanese Up and Down
 
 One corrected and three new `ja` rows: the shared `Down` ("下へ", the pair of `Up` "上へ"), the names of the

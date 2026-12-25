@@ -1,0 +1,105 @@
+# Drafts of locales/pt-br/photocraft.tsv: rows not yet accepted by a Reviewer.
+	16 Bit
+	32 Bit
+	8 Bit
+	A custom shape is placed from its preset
+	A file is still being placed; try again when it has finished.
+	Add Anchor Point
+	Add artboard
+	Add Path to Selection
+	Add the files to load
+	Add Variable
+	Adjustment Composite
+	Align Edges
+	Align To:
+	Align:
+	All Tools
+	All Visible Layers
+	Angle and roundness
+	Answer the open question first.
+	Arrange Panels
+	art history brush
+	Artboard Content Only
+	As:
+	Attribute
+	Auto Refresh
+	Auto Scale Image
+	Batch preview
+	Blend Images Together
+	Blur Pins
+	blur tool
+	browser preset storage timed out
+	Brush Preset
+	Brush tips
+	burn tool
+cameraRaw	Cancel
+	Cancel any current edits
+	Cancel current crop operation
+cameraRaw	Canceled opening {name}
+cameraRaw	Canceled {label}
+	Cancelled placing {name}
+	Canvas menu
+	Channel Options
+	Check Again
+	Checking for updates…
+	Choose a displacement map
+	Chromatic Aberration
+	Classic gradient
+	Click a note to view or edit
+	Click to refresh object finder.
+	Clone source
+	Clone source overlay
+	Close Other Panels in Group
+	Close the Color Picker first.
+	Collage
+cameraRaw	Color Priority
+	Color samplers
+	Command Palette
+	Commit
+	Commit any current edits
+	Commit current crop operation
+	Commit or cancel the transform first
+	Content-Aware Fill Transparent Areas
+	Convert Profile to sRGB
+	Copy CSS
+	Correction Options
+	Could not use the magic eraser because it does not work with Bitmap images (convert image to Grayscale mode to edit).
+	Could not use the magic eraser because it does not work with Indexed Color images (convert image to RGB Color mode to edit).
+	Could not use the perspective crop tool because it does not work with Bitmap images (convert image to Grayscale mode to edit).
+	Could not use the perspective crop tool because the image contains unsupported layers types.
+	Couldn't find an object to select. There might not be enough edge contrast, or the object might be too small.
+	couldn't read the file
+	Count Group Name
+	Count Group Name:
+	Count markers
+	Create new layer with results
+	Crop presets
+	Cylindrical
+	Data Points
+	Data Set:
+	Data Sets as Files is unavailable on the web
+	Delete Crop Preset
+	Destination Folder
+cameraRaw	Developing {name}
+	Dir
+	Distribute Spacing:
+	Distribute:
+	Document Tab
+	Don't Enlarge
+	Dropped files weren't placed: their document was closed.
+	Dropped files weren't placed: too many are waiting for their document.
+	Duplicate Group…
+	Empty
+	Entire Image
+	Equalize Histogram
+	Event
+	Export Paths to File
+	Export Selected Artboards
+	Exported to {file}
+	Eyedroppers
+	File Name Prefix
+	File Type
+	Fill from History
+	Fill Subpaths…
+	Fill Subpath…
+	Filter for embedded smart objects

@@ -391,3 +391,143 @@
 @msg	`guide` must be a guide index (guide.list)
 @msg	`guideLabel` is null, a layer color's name or #rrggbb
 @msg	`hAlign` must be default, left, center or right
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	`handles` is empty
+@msg	`handles` must be an array
+@msg	`help` must be 1-{MAX_HELP} printable characters
+@msg	`helpUrl` must be an https:// address of at most {MAX_HELP_URL} bytes
+@msg	`id` is an object id, not {v}
+@msg	`id` is not a path
+@msg	`id` must be a node id
+@msg	`id` must be an effect id of 1-{MAX_EFFECT_ID} bytes
+@msg	`id` must be an object id
+@msg	`id` must be an object id, not {v}
+@msg	`id` must be area type or type on a path
+@msg	`id` must be the id of an input object
+@msg	`ids` must be an array of non-negative integer object ids
+@msg	`ids` must contain non-negative integer object ids
+@msg	`ids` names an object twice
+@msg	`ids` takes at most {MAX_INSPECT_IDS} ids
+@msg	`imageMap` must be none, rectangle or polygon
+@msg	`importer` must be a plug-in format id (see document.formats)
+@msg	`includeArtboardFill` must be true or false
+@msg	`includeSubdirs` must be true or false
+@msg	`independent` and `symmetric` cannot both be true
+@msg	`index` and `outIndex` must be the two halves of one discontinuous width point
+@msg	`index` must be a point index
+@msg	`index` must be a whole number
+@msg	`index` must be a whole number or null
+@msg	`index` must be the index of an applied SVG filter
+@msg	`indices` must be a non-empty array of item indices
+@msg	`inputs` lists `{shown}` twice
+@msg	`inputs` names an unknown object kind `{shown}`: use type, image or symbolInstance
+@msg	`inputs` needs `api` 2 or later
+@msg	`inputs` needs the permission `doc.read`
+@msg	`inside` must be #rrggbb, the name of a swatch with a plain color, or empty for white, not {v}
+@msg	`installed` must be true, false or null
+@msg	`installed` takes a `path`, not a `source`
+@msg	`item` needs `index`
+@msg	`items` is a list of {kind, item}
+@msg	`items` is empty
+@msg	`items` must be a list of {id, points}
+@msg	`items` must be a list of {{id, anchors?}}, not {v}
+@msg	`items` must be an array of {id, anchors}
+@msg	`items` must be an array of {{id, corners?}}, not {v}
+@msg	`job` must be a job number from conceptVector.generate
+@msg	`join` must be "miter", "round" or "bevel"
+@msg	`join` must be true or false
+@msg	`kashida` must be "none", "short", "medium", "long" or "stylistic"
+@msg	`keepArt` applies only to a new symbol
+@msg	`keepModel` must be true or false
+@msg	`kerningBefore` belongs to a line's first character, not to a character style (text.setRangeStyle sets it)
+@msg	`kind` is one of {_1}
+@msg	`kind` must be "line" or "paragraph", not {other}
+@msg	`kind` must be "round", "invertedRound" or "chamfer", not {v}
+@msg	`kind` must be `text`, `visibility`, `image` or `graph`
+@msg	`kind` must be a string
+@msg	`kind` must be image, noImage or htmlText
+@msg	`kind` must be one of: rectangle, ellipse, polygon, star, ring, arrow, cross, heart, gear, bubble
+@msg	`kind` must be spotColors, colorEffects, rgbImages, cmykImages or grayImages
+@msg	`kinds` must be a list of issue kinds
+@msg	`kinsoku_set` goes with `kinsoku` Hard: give `kinsoku` as `hard` or leave it out
+@msg	`kinsoku_set` needs the name of one of the document's Kinsoku sets
+@msg	`kinsoku_set`: the document has no Kinsoku set named `{name}`
+@msg	`kinsoku` must be "none", "hard", "soft" or the name of a Kinsoku set of the document (type.kinsokuSets.list)
+@msg	`kinsokuType` must be "pushInFirst", "pushOutFirst" or "pushOutOnly"
+@msg	`label` and `group` must be 1-{MAX_LABEL} printable characters
+@msg	`label` must be a non-empty name of at most 200 characters
+@msg	`label` must be a string
+@msg	`language` must be a language name or tag, such as "Turkish" or "tr"
+@msg	`layer` must be a string
+@msg	`layer` must be at most {MAX_NAME} characters
+@msg	`layer` must not be empty
+@msg	`leader` must be a string
+@msg	`leadingModel` must be "romanBaseline" or "emBoxTop"
+@msg	`length` must be a number of at most 1000000 pt either way
+@msg	`level` must be a number from 0 to 100
+@msg	`level` must be from 0 to 100
+@msg	`level` must be one of {_1}
+@msg	`library` must be a library id or name
+@msg	`limit` must be a whole number from 1 to {MAX_SIMILAR}
+@msg	`line` must be true or false
+@msg	`linear` must be true or false
+@msg	`lineWidth` must be a number, not {w}
+@msg	`lineWidth` must be from {min} to {max} pt, not {w}
+@msg	`link` and `independent` cannot both be true
+@msg	`link` and `symmetric` cannot both be true
+@msg	`link` places a handle: give `handle`
+@msg	`locale` (a language tag like nl) is required
+@msg	`margin` must be 0 or more
+@msg	`match` must be distance or channels
+@msg	`max` must be 1 to {MAX_SUGGESTIONS}
+@msg	`max` must be 1 to {MAX_WORDS}
+@msg	`maxFuel` must be a whole number from 1 to {_1}
+@msg	`maxLength` must be 1-{MAX_TEXT}, and the default no longer
+@msg	`message` has {chars} characters; at most {MAX_CHARS} are allowed
+@msg	`message` is required
+@msg	`message` must be a string
+@msg	`message` must have a character other than whitespace
+@msg	`method` must be classic, perceptual, hue-clockwise or hue-counterclockwise
+@msg	`method` must be userDefined, average or random, not {v}
+@msg	`min` and `max` go with scheme tint or gray
+@msg	`min` is greater than `max`
+@msg	`minAnchors` and `maxAnchors` must be whole numbers
+@msg	`minAngle` ({min_angle}°) can't be more than `maxAngle` ({max_angle}°)
+@msg	`minItems` and `maxItems` must be 0-{MAX_LIST}, `maxItems` at least 1, and the default that many
+@msg	`mode` must be "free", "keepAngles" or "symmetric"
+@msg	`mode` must be "handles", "straight" or "smooth"
+@msg	`mode` must be "straight", "bezier" or "arc"
+@msg	`mode` must be a blend mode, such as "multiply" or "screen"
+@msg	`mode` must be one of {_1}
+@msg	`name` is empty
+@msg	`name` is longer than {MAX_NAME} characters
+@msg	`name` must be 1-64 printable characters
+@msg	`name` must be a name
+@msg	`name` must be a name that is not empty
+@msg	`name` must be a profile's id or label
+@msg	`name` must be a string
+@msg	`name` must be the name of a script engine
+@msg	`name` must not be empty
+@msg	`names` is a list of preset names
+@msg	`names` lists preset names
+@msg	`names` must be a list of names
+@msg	`names` must be a list of swatch names
+@msg	`names` must be an array of preset names
+@msg	`names` must be an array of style names
+@msg	`names` must hold preset names
+@msg	`neighbor` must be area type or type on a path
+@msg	`new` is a design name, or true
+@msg	`newName` is empty
+@msg	`notation` must be hex, hexAlpha, rgb, hsl, oklch or cmyk
+@msg	`notice` must be a string with visible text
+@msg	`objects` must list object indexes in increasing order, each below {count}
+@msg	`offset` must be 0 or more
+@msg	`opacity` must be a number
+@msg	`opacity` must be a number from 0 to 1
+@msg	`opacity` must be a number from 0 to 100
+@msg	`opacity` must be true or false
+@msg	`origin` must be [x, y] in points
+@msg	`output` must be "vector"
+@msg	`outputKinds` lists `{shown}` twice
+@msg	`outputKinds` names an unknown kind `{shown}`: use type, image, layer or artboard
+@msg	`outputKinds` needs plug-in API level {OUTPUT_KINDS_API}: give `api` {OUTPUT_KINDS_API}

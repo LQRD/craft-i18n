@@ -785,6 +785,15 @@ Seventeen rows from @macrobi's [DesignCraft #2268](https://github.com/storytold/
 This includes a DesignCraft-only override for Open Recent. Six matching rows are reused from
 `locales/hu/common.tsv`; the common catalog is unchanged.
 @macrobi, a native Hungarian speaker, reviewed the wording of all 17 migrated translations.
+## PdfCraft: Brazilian Portuguese rows left in English (2026-12-25)
+
+14 rows of `locales/pt-br/pdfcraft.tsv` whose translation was still the English text. For 8 of them, from `Load
+to edit` to `To print this large file…`, the wording was proposed by `MarcusDF1975`, with help from ChatGPT, in
+a comment on craft-i18n#194; one was changed to quote the button it names. `Runtime` was translated with Claude
+Code for Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. The
+other 5 rows were removed, so the app shows the translation `common.tsv` already has. No native-speaker review
+of these rows is recorded. 9 are listed in `drafts/pt-br/pdfcraft.tsv`.
+
 ## VectorCraft: Brazilian Portuguese rows, part 1 of 48 (2026-12-24)
 
 139 rows of `locales/pt-br/vectorcraft.tsv`, from

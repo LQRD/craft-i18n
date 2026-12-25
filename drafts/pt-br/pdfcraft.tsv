@@ -134,6 +134,9 @@
 	Measure diameter
 	Measure radius
 	Measuring…
+	Load to edit
+	Loading {name}…
+	Lowering this forgets the oldest files. At 0 there is no list.
 	Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}
 	Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}
 	Modes
@@ -204,6 +207,8 @@
 	Saved measurements: {n}
 	Saved signatures
 	Search for
+	Recent files to keep
+	Runtime
 	Search printers
 	Select a printer
 	Select one field to copy it into a grid
@@ -219,6 +224,7 @@
 	Signature photo
 	Signature preview
 	Snapshot area
+	Show the current page number over the document
 	Some content could not be read for device colour
 	Special:
 	Split by
@@ -260,6 +266,7 @@
 	The printer's paper sizes are still being read
 	the range selects more than {limit} pages
 	The re-read was cancelled; the words are unchanged
+	The scan was stopped: its document was closed.
 	The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary
 	The start number must be at least 1.
 	The trailer has no file identifier (ID)
@@ -280,6 +287,8 @@
 	To page
 	Toolbar
 	Top margin
+	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.
+	To print this large file, load all of it first with Load to edit.
 	Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display.
 	Turn off to keep the page display, such as continuous scrolling, in full screen.
 	two copies would be named {name}

@@ -1,0 +1,426 @@
+# Português (Brasil) (pt-br) interface catalog for ToonCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	Grain texture	Textura de grão
+	Grow	Aumentar
+	Grow Selection	Aumentar seleção
+	Guides on a layer above	Guias em uma camada acima
+	Half size	Metade do tamanho
+	Hand-drawn, frame-by-frame animation. Part of the ArtCraft Crafting Apps.	Animação desenhada à mão, quadro a quadro. Parte dos Crafting Apps do ArtCraft.
+	Handle 1 time	Tempo da alça 1
+	Handle 1 value	Valor da alça 1
+	Handle 2 time	Tempo da alça 2
+	Handle 2 value	Valor da alça 2
+	Hangs from	Preso a
+	Hard edges	Bordas duras
+	Hard eraser	Borracha dura
+	Hard light	Luz direta
+	Hard mix	Mistura sólida
+	Hard pencil	Lápis duro
+	Hard smudge	Esfumado duro
+	Hardness	Dureza
+	Harmony	Harmonia
+	Harmony colour #{hex}	Cor de harmonia #{hex}
+	Has a drawing. Arrow keys move the keyboard pen, Enter puts it down or lifts it.	Tem um desenho. As setas movem a caneta do teclado, Enter a abaixa ou levanta.
+	Held for {n} frames	Mantido por {n} quadros
+	Hide Layer	Ocultar camada
+	Hide the previous step	Ocultar o passo anterior
+	Hold	Retenção
+	hold	retenção
+	Hold each for	Manter cada um por
+	Hold each mouth at least	Manter cada boca por pelo menos
+	Hold For	Manter por
+	Hold One Frame Longer	Manter por um quadro a mais
+	Hold one frame longer	Manter por um quadro a mais
+	Hold one frame longer / shorter	Manter por um quadro a mais / a menos
+	Hold One Frame Shorter	Manter por um quadro a menos
+	Hold one frame shorter	Manter por um quadro a menos
+	Hold the pen still at the end of a stroke to turn it into a clean line or ellipse	Segure a caneta parada no fim de um traçado para transformá-lo em uma linha ou elipse limpa
+	Hold to straighten	Segurar para endireitar
+	How many frames this drawing is shown (1 to 9 in the sheet)	Por quantos quadros este desenho é exibido (1 a 9 na folha)
+	How much the colour already on the layer mixes into the paint; 0 keeps the paint pure	Quanto a cor já presente na camada se mistura à pintura; 0 mantém a pintura pura
+	How quickly the smear lets go of the colour it carries: low values drag long smears, 1 only softens (a blur)	Com que rapidez o esfumado solta a cor que carrega: valores baixos arrastam borrões longos, 1 apenas suaviza (um desfoque)
+	Hue and saturation	Matiz e saturação
+	Hue jitter	Variação do matiz
+	Hue Wheel	Roda de matiz
+	Hue wheel	Roda de matiz
+	Icon Reference	Referência de ícones
+	Import Brush…	Importar pincel…
+	Import from Other Apps	Importar de outros aplicativos
+	Import Image Sequence…	Importar sequência de imagens…
+	Import Images	Importar imagens
+	Import Mouth Sheet…	Importar folha de bocas…
+	Import Sound…	Importar som…
+	Imported	Importado
+	Imported layers from {file}	Camadas importadas de {file}
+	Imported the board {file}	Storyboard {file} importado
+	Imported {count} images	{count} imagens importadas
+	In	Entrada
+	In-between	Intermediário
+	Inbetween	Intermediário
+	Inbetweens	Intermediários
+	Include in Onion Skin	Incluir no papel vegetal
+	Include in onion skin	Incluir no papel vegetal
+	Include the paper	Incluir o papel
+	Include {layer} in onion skin	Incluir {layer} no papel vegetal
+	Ink & Paint	Arte-final e pintura
+	Ink and paint: the canvas, colour and layers, a short timeline	Arte-final e pintura: a tela de pintura, cores e camadas, uma linha do tempo curta
+	Ink pen	Caneta nanquim
+	Inks	Tintas
+	Input	Entrada
+	Input black	Preto de entrada
+	Input white	Branco de entrada
+	Insert Frame	Inserir quadro
+	Insert frame	Inserir quadro
+	Insert Frame in All Layers	Inserir quadro em todas as camadas
+	Insert Item	Inserir item
+	Insert Item Linked	Inserir item vinculado
+	Into	Dentro
+	Invert selection	Inverter seleção
+	Jitter	Tremulação
+	JPEG Sequence	Sequência JPEG
+	JPEG Sequence…	Sequência JPEG…
+	Keep in place	Manter no lugar
+	Keep Overlap	Manter sobreposição
+	Keep proportions	Manter proporções
+	Keep the bottom in place	Manter a parte inferior no lugar
+	Keep the bottom left in place	Manter o canto inferior esquerdo no lugar
+	Keep the bottom right in place	Manter o canto inferior direito no lugar
+	Keep the centre in place	Manter o centro no lugar
+	Keep the chosen item for other shots	Guardar o item escolhido para outras tomadas
+	Keep the left side in place	Manter o lado esquerdo no lugar
+	Keep the outside	Manter o exterior
+	Keep the right side in place	Manter o lado direito no lugar
+	Keep the top in place	Manter a parte superior no lugar
+	Keep the top left in place	Manter o canto superior esquerdo no lugar
+	Keep the top right in place	Manter o canto superior direito no lugar
+	Keep this layer's drawings, but stop following the line layer's timing	Mantém os desenhos desta camada, mas deixa de seguir o tempo da camada de linhas
+	Kept inside the shot; save it to My Drawings to have it as a file	Mantido dentro da tomada; salve em Meus desenhos para tê-lo como arquivo
+	Key	Quadro-chave
+	Key at frame {n}	Quadro-chave no quadro {n}
+	Key clip {n} volume here	Criar quadro-chave do volume do clipe {n} aqui
+	Key colour	Cor-chave
+	Key drawings only	Somente desenhos-chave
+	Key Here	Criar quadro-chave aqui
+	Key opacity here	Criar quadro-chave de opacidade aqui
+	Key {name} here	Criar quadro-chave de {name} aqui
+	Keyboard pen: move, put down / lift	Caneta do teclado: mover, abaixar / levantar
+	Keyboard shortcuts	Atalhos de teclado
+	Keys and breakdowns stay put; the drawings between them follow the spacing	Os quadros-chave e as passagens ficam no lugar; os desenhos entre eles seguem o espaçamento
+	Keys Only	Somente quadros-chave
+	Keys only	Somente quadros-chave
+	Label Colour	Cor do rótulo
+	Label colour	Cor do rótulo
+	Label colour of {name}	Cor do rótulo de {name}
+	Lasso fill	Preenchimento com laço
+	Lasso select	Seleção com laço
+	Last Frame	Último quadro
+	Last frame	Último quadro
+	Layer above	Camada acima
+	Layer above / below	Camada acima / abaixo
+	Layer below	Camada abaixo
+	Layer colour	Cor da camada
+	Layer locked	Camada bloqueada
+	Layer options	Opções de camada
+	Layer properties copied	Propriedades da camada copiadas
+	Layer {name}	Camada {name}
+	Layer {n}	Camada {n}
+	Layered images	Imagens em camadas
+	Layered PSB, All Frames	PSB em camadas, todos os quadros
+	Layered PSB, All Frames…	PSB em camadas, todos os quadros…
+	Layered PSD, All Frames	PSD em camadas, todos os quadros
+	Layered PSD, All Frames…	PSD em camadas, todos os quadros…
+	Layered PSD, Current Frame	PSD em camadas, quadro atual
+	Layered PSD, Current Frame…	PSD em camadas, quadro atual…
+	Layers from PSD or OpenRaster…	Camadas de PSD ou OpenRaster…
+	Layers merged	Camadas mescladas
+	Left and right	Esquerda e direita
+	Length (0: to the end)	Duração (0: até o fim)
+	Letter spacing	Espaçamento entre letras
+	Licensed under the MIT License or the Apache License 2.0.	Licenciado sob a MIT License ou a Apache License 2.0.
+	Light colour	Cor clara
+	Light or dark theme	Tema claro ou escuro
+	Light Table	Mesa de luz
+	Light table	Mesa de luz
+	Light table opacity	Opacidade da mesa de luz
+	Light table pins changed	Fixações da mesa de luz alteradas
+	Light wrap	Envoltório de luz
+	Linear burn	Superexposição linear
+	Linear light	Luz linear
+	Lip Sync	Sincronia labial
+	Lip sync	Sincronia labial
+	Load Preset…	Carregar predefinição…
+	Lock Layer	Bloquear camada
+	Lock Transparency	Bloquear transparência
+	Lock transparency	Bloquear transparência
+	Lock {layer}	Bloquear {layer}
+	Lock {name}	Bloquear {name}
+	locked	bloqueado
+	Look at	Olhar para
+	Loop	Repetir
+	Loop in	Entrada da repetição
+	Loop out	Saída da repetição
+	Loop playback	Reprodução em loop
+	Magic Wand	Varinha mágica
+	Magic wand	Varinha mágica
+	Make a new peg and hang the current layer from it	Cria um novo pino e prende a camada atual a ele
+	Mark As	Marcar como
+	Marker	Marcador
+	Marker added at frame {n}	Marcador adicionado no quadro {n}
+	Marker at frame {n}: {text}	Marcador no quadro {n}: {text}
+	Marker removed from frame {n}	Marcador removido do quadro {n}
+	Markers	Marcadores
+	Matte: keep inside	Mate: manter o interior
+	Matte: keep outside	Mate: manter o exterior
+	Merge Current Layer Down	Mesclar camada atual para baixo
+	Merge Down	Mesclar para baixo
+	Merge down	Mesclar para baixo
+	Merge every visible layer into one	Mescla todas as camadas visíveis em uma
+	Merge every visible layer into one and remove the hidden layers	Mescla todas as camadas visíveis em uma e remove as camadas ocultas
+	Merge Layer Down	Mesclar camada para baixo
+	Merge the layer into the one below it	Mescla a camada com a de baixo
+	Merge Visible	Mesclar visíveis
+	Merge Visible Layers	Mesclar camadas visíveis
+	Mirror four ways	Espelhar em quatro direções
+	Mirror left and right	Espelhar esquerda e direita
+	Mirror top and bottom	Espelhar em cima e embaixo
+	Mirror View	Espelhar vista
+	Mirror view	Espelhar vista
+	More Onion Settings…	Mais configurações de papel vegetal…
+	More than one, with position jitter, makes a spray	Mais de um, com variação de posição, cria um spray
+	Motion blur	Desfoque de movimento
+	Motion path	Caminho de movimento
+	Mouse pressure	Pressão do mouse
+	Mouth chart of {layer}	Tabela de bocas de {layer}
+	Mouth sheet	Folha de bocas
+	Mouths keyed from the sound; edit them in the exposure sheet	Quadros-chave das bocas criados a partir do som; edite-os na folha de exposição
+	Move / scale / rotate the selection	Mover / redimensionar / girar a seleção
+	Move Item Down	Mover item para baixo
+	Move Item Up	Mover item para cima
+	Move Layer Down	Mover camada para baixo
+	Move Layer Up	Mover camada para cima
+	Move the layer down	Move a camada para baixo
+	Move the layer up	Move a camada para cima
+	Move To	Mover para
+	Move X	Mover em X
+	Move Y	Mover em Y
+	Move {name} down	Mover {name} para baixo
+	Move {name} up	Mover {name} para cima
+	Move, scale and turn the selection to these numbers	Move, redimensiona e gira a seleção para estes valores
+	Moving the {kind}	Movendo: {kind}
+	Mute clip {n}	Silenciar clipe {n}
+	Mute {track}	Silenciar {track}
+	My brushes	Meus pincéis
+	My Drawings	Meus desenhos
+	name	nome
+	Name of this drawing	Nome deste desenho
+	Name, category or kind	Nome, categoria ou tipo
+	Nearest (hard edges)	Mais próximo (bordas duras)
+	Neighbours	Vizinhos
+	New Area	Nova área
+	New Drawing	Novo desenho
+	New drawing	Novo desenho
+	New drawings between this drawing and the next, placed along the spacing	Novos desenhos entre este desenho e o próximo, posicionados segundo o espaçamento
+	New Folder	Nova pasta
+	New grain every frame	Novo grão a cada quadro
+	New item	Novo item
+	New layer above the current one	Nova camada acima da atual
+	New name	Novo nome
+	New Palette	Nova paleta
+	New shot	Nova tomada
+	New shot frame rate	Taxa de quadros da nova tomada
+	New shot height	Altura da nova tomada
+	New shot length	Duração da nova tomada
+	New shot width	Largura da nova tomada
+	New Shot…	Nova tomada…
+	New-shot and onion settings apply to shots made from now on.	As configurações de nova tomada e de papel vegetal valem para as tomadas criadas a partir de agora.
+	Next Drawing	Próximo desenho
+	Next drawing	Próximo desenho
+	Next Frame	Próximo quadro
+	Next frame	Próximo quadro
+	Next Key Drawing	Próximo desenho-chave
+	Next key drawing	Próximo desenho-chave
+	Next Marker	Próximo marcador
+	Next marker	Próximo marcador
+	Next panel	Próximo painel
+	No Colour	Sem cor
+	No command matches	Nenhum comando corresponde
+	no drawing	nenhum desenho
+	No drawing files yet: save an item here to use it in other shots.	Ainda não há arquivos de desenho: salve um item aqui para usá-lo em outras tomadas.
+	No drawing here to swap	Não há desenho aqui para trocar
+	No drawing on this frame	Nenhum desenho neste quadro
+	No drawing on this frame to hold	Não há desenho neste quadro para manter
+	No drawings have names yet	Nenhum desenho tem nome ainda
+	No drawings yet: select frames on the timeline and add them.	Ainda não há desenhos: selecione quadros na linha do tempo e adicione-os.
+	No earlier drawing on this layer	Não há desenho anterior nesta camada
+	No earlier marker	Não há marcador anterior
+	No effects on this layer.	Não há efeitos nesta camada.
+	No font is available	Nenhuma fonte disponível
+	No in and out range is set	Nenhum intervalo de entrada e saída definido
+	No later drawing on this layer	Não há desenho posterior nesta camada
+	No later marker	Não há marcador posterior
+	No Mark	Sem marca
+	No mark	Sem marca
+	No markers yet	Ainda não há marcadores
+	No next drawing	Não há próximo desenho
+	No other key drawing on this layer; mark keys from a cell's right-click menu	Não há outro desenho-chave nesta camada; marque os quadros-chave no menu do botão direito de uma célula
+	No pegs yet. Add one in the Pegs panel to see its keys here.	Ainda não há pinos. Adicione um no painel Pinos para ver seus quadros-chave aqui.
+	No pegs yet. Add one, then hang the current layer from it.	Ainda não há pinos. Adicione um e depois prenda a camada atual a ele.
+	No pixels of that colour on the layer	Não há pixels dessa cor na camada
+	No pixels of this colour in the drawing	Não há pixels desta cor no desenho
+	No recent shots	Nenhuma tomada recente
+	No settings folder on this system, so My Drawings is not available.	Não há pasta de configurações neste sistema, então Meus desenhos não está disponível.
+	No sound in this shot.	Não há som nesta tomada.
+	No such layer	Camada inexistente
+	No symmetry	Sem simetria
+	none	nenhum
+	Not a matte	Não é um mate
+	not set	não definido
+	Note for frame {n}	Nota do quadro {n}
+	Nothing copied yet	Nada foi copiado ainda
+	Nothing is selected	Nada está selecionado
+	Nothing to redo	Nada para refazer
+	Nothing to select there	Nada para selecionar aí
+	Nothing to undo	Nada para desfazer
+	Now showing drawing {id}	Agora mostrando o desenho {id}
+	Nudge the selection (Shift: 10 px)	Deslocar um pouco a seleção (Shift: 10 px)
+	of {total}	de {total}
+	Off: that colour everywhere in the picture	Desativado: essa cor em toda a imagem
+	Offset X	Deslocamento X
+	Offset Y	Deslocamento Y
+	On fours	Em 4s
+	On ones	Em 1s
+	On the current layer at the current frame, as new drawings	Na camada atual, no quadro atual, como novos desenhos
+	On threes	Em 3s
+	On top	Por cima
+	On twos	Em 2s
+	Once per stroke	Uma vez por traçado
+	One colour change for the whole stroke instead of one per dab	Uma única mudança de cor para o traçado inteiro, em vez de uma por carimbo
+	One layer per file name	Uma camada por nome de arquivo
+	Onion opacity	Opacidade do papel vegetal
+	Onion opacity, {n} after	Opacidade do papel vegetal, {n} depois
+	Onion opacity, {n} before	Opacidade do papel vegetal, {n} antes
+	Onion Range	Alcance do papel vegetal
+	Onion Skin	Papel vegetal
+	Onion skin	Papel vegetal
+	Onion skin off	Papel vegetal desativado
+	Onion skin on	Papel vegetal ativado
+	Onion skin on / off	Ativar/desativar papel vegetal
+	Onion skin on every visible layer	Papel vegetal em todas as camadas visíveis
+	Onion skin reach after	Alcance do papel vegetal depois
+	Onion skin reach before	Alcance do papel vegetal antes
+	Only for files made that way; most are not	Somente para arquivos feitos dessa forma; a maioria não é
+	Only on paint	Somente sobre a pintura
+	Opacity here	Opacidade aqui
+	Opacity jitter	Variação da opacidade
+	Opacity per step	Opacidade por passo
+	Open (A I)	Aberta (A I)
+	Open Drawing File…	Abrir arquivo de desenho…
+	Open Palette…	Abrir paleta…
+	Open Stack…	Abrir pilha…
+	Open the Demo Shot	Abrir a tomada de demonstração
+	Open the menu on a brush	Abrir o menu em um pincel
+	Open the menu on a library item	Abrir o menu em um item da biblioteca
+	Open the menu on a panel tab	Abrir o menu na aba de um painel
+	Open the menu on a swatch	Abrir o menu em uma amostra
+	Open the menu on the canvas to pick there	Abrir o menu na tela de pintura para capturar ali
+	Opened {file}	{file} aberto
+	OpenEXR Sequence	Sequência OpenEXR
+	OpenEXR Sequence…	Sequência OpenEXR…
+	OpenRaster, Current Frame	OpenRaster, quadro atual
+	OpenRaster, Current Frame…	OpenRaster, quadro atual…
+	Opposite	Oposta
+	Or hold Shift to add, Alt to subtract, both to intersect	Ou segure Shift para adicionar, Alt para subtrair, ambas para fazer a interseção
+	Original colours	Cores originais
+	Other consonants	Outras consoantes
+	Other values	Outros valores
+	Out	Saída
+	Outline and fill	Contorno e preenchimento
+	Outline colour	Cor do contorno
+	Outlines	Contornos
+	Outlines only	Somente contornos
+	Output black	Preto de saída
+	Output white	Branco de saída
+	Own settings	Configurações próprias
+	Own settings for {layer}	Configurações próprias de {layer}
+	Paint	Pintura
+	Paint bucket	Balde de tinta
+	Paint on top of the drawing, behind it (only filling gaps), or only where there is already paint	Pintar por cima do desenho, por trás dele (só preenchendo lacunas) ou apenas onde já há pintura
+	Paint the text into the drawing (Ctrl+Enter)	Pintar o texto no desenho (Ctrl+Enter)
+	Palette	Paleta
+	Palette {name} added ({n} colours)	Paleta {name} adicionada ({n} cores)
+	Palette {n}	Paleta {n}
+	Palette: {name}	Paleta: {name}
+	Palettes	Paletas
+	Pan	Deslocar
+	Panels become a locked reference layer with their timings and camera moves	Os painéis viram uma camada de referência bloqueada, com seus tempos e movimentos de câmera
+	Paper colour	Cor do papel
+	Paper grain	Grão do papel
+	Paste as New Drawings	Colar como novos desenhos
+	Paste Frames	Colar quadros
+	Paste Frames, Moving Later Frames	Colar quadros, movendo os quadros posteriores
+	Paste frames, moving later frames right	Colar quadros, movendo os quadros posteriores para a direita
+	Paste Pixels	Colar pixels
+	Paste Reversed	Colar invertido
+	Pasted	Colado
+	Peg	Pino
+	Peg Current Layer	Criar pino para a camada atual
+	peg key	quadro-chave de pino
+	Peg {n}	Pino {n}
+	Peg “{name}”	Pino “{name}”
+	Pegs	Pinos
+	Pen down: arrow keys draw, Enter lifts	Caneta abaixada: as setas desenham, Enter levanta
+	Pen lifted	Caneta levantada
+	Pencils	Lápis
+	Perspective, one point	Perspectiva, um ponto
+	Perspective, three points	Perspectiva, três pontos
+	Perspective, two points	Perspectiva, dois pontos
+	Pick another colour first	Escolha outra cor primeiro
+	Pick colour	Capturar cor
+	Pick Colour Here	Capturar cor aqui
+	Picked #{hex}	#{hex} capturada
+	Picker	Seletor
+	Picker Window	Janela do seletor
+	Pin frame to the light table	Fixar quadro na mesa de luz
+	Pin light	Luz pontual
+	Pin This Frame	Fixar este quadro
+	Ping-pong	Vai e volta
+	Pivot X	Pivô X
+	Pivot Y	Pivô Y
+	Place as New Layer	Colocar como nova camada
+	Place as new layer	Colocar como nova camada
+	Place in Cell	Colocar na célula
+	Place Text	Colocar texto
+	Placement	Posicionamento
+	Play / stop	Reproduzir / parar
+	Play Around	Reproduzir ao redor
+	Play around this frame	Reproduzir ao redor deste quadro
+	Play Selection	Reproduzir seleção
+	Play Sound	Reproduzir som
+	Playback	Reprodução
+	Playback loops back after this frame	A reprodução volta ao início depois deste quadro
+	Playback speed; the sound plays only at 100 %	Velocidade de reprodução; o som só toca a 100 %
+	Playback starts here	A reprodução começa aqui
+	PNG Sequence	Sequência PNG
+	PNG Sequence per Layer	Sequência PNG por camada
+	PNG Sequence per Layer…	Sequência PNG por camada…
+	PNG Sequence…	Sequência PNG…
+	Point {n} in	Entrada do ponto {n}
+	Point {n} out	Saída do ponto {n}
+	Point {n} X	X do ponto {n}
+	Portrait, 30 fps	Retrato, 30 fps
+	Position jitter	Variação de posição
+	Posterise	Posterizar
+	Preferences not saved: {error}	Preferências não salvas: {error}
+	Preset name	Nome da predefinição
+	Press a key…	Pressione uma tecla…

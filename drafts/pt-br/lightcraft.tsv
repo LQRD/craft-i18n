@@ -5,3 +5,6 @@
 	Limits apply to whole-frame previews. Zoomed detail stays sharp; exports and 1:1 preview builds keep their own sizes.
 	Enter a positive pixel limit, or -1 for no limit.
 	No pixel limit
+# Drafts of locales/pt-br/lightcraft.tsv: rows not yet accepted by a Reviewer.
+	(default)
+	Matching

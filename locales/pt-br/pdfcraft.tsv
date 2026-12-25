@@ -322,7 +322,6 @@
 	Align middle	Centralizar verticalmente
 	Align objects	Alinhar objetos
 	Align top	Alinhar acima
-	Alignment	Alignment
 	All annotations are tagged	Todas as anotações estão marcadas
 	All document contents	Todo o conteúdo do documento
 	All document contents except metadata	Todo o conteúdo do documento, exceto metadados
@@ -1963,7 +1962,6 @@ certificate	Key usage	Uso da chave
 	Left-to-right text	Texto da esquerda para a direita
 	Legacy text encoding	Codificação de texto legada
 	Legal	Ofício
-	Less	Less
 	less than a minute left	falta menos de um minuto
 	Level {n}	Nível {n}
 	LI must be a child of L	LI deve ser filho de L
@@ -2006,8 +2004,8 @@ certificate	Key usage	Uso da chave
 	Load font…	Carregar fonte…
 	Load more sheets, then choose Continue; or choose Finish to keep what was scanned.	Coloque mais folhas e escolha “Continuar digitalização”, ou escolha “Concluir” para manter o que foi digitalizado.
 	Load sheets in the feeder, then choose Try again.	Coloque folhas no alimentador; depois escolha “Tentar novamente”.
-	Load to edit	Load to edit
-	Loading {name}…	Loading {name}…
+	Load to edit	Carregar para editar
+	Loading {name}…	Carregando {name}…
 	Loading…	Carregando…
 	Local and private	Local e privado
 	Local cross-PDF links require the desktop app	Links locais entre PDFs exigem o aplicativo para desktop
@@ -2036,7 +2034,7 @@ certificate	Key usage	Uso da chave
 	Low resolution	Baixa resolução
 	Low Resolution (150 dpi)	Baixa resolução (150 dpi)
 	LOW-CONFIDENCE WORDS	PALAVRAS DE BAIXA CONFIANÇA
-	Lowering this forgets the oldest files. At 0 there is no list.	Lowering this forgets the oldest files. At 0 there is no list.
+	Lowering this forgets the oldest files. At 0 there is no list.	Reduzir esse valor remove os arquivos mais antigos da lista. Com 0, não há lista.
 	Make accessible	Tornar acessível
 	Make Current Properties Default	Tornar as propriedades atuais padrão
 	Make default paper size	Definir como tamanho de papel padrão
@@ -2849,7 +2847,7 @@ certificate	Public key	Chave pública
 	Reasons: {reasons}	Motivos: {reasons}
 	Reassign	Reatribuir
 	Recent colours	Cores recentes
-	Recent files to keep	Recent files to keep
+	Recent files to keep	Quantidade de arquivos recentes a manter
 	Recipients	Destinatários
 	Recognize scanned text automatically	Reconhecer automaticamente o texto digitalizado
 	Recognize Text	Reconhecer texto
@@ -3110,7 +3108,7 @@ review-suggestion	Replacement text	Texto de substituição
 	Run OCR	Executar OCR
 	Running action… file {d} of {t}	Executando ação… arquivo {d} de {t}
 	Runs the Accessibility Checker's rules	Executa as regras do verificador de acessibilidade
-	Runtime	Runtime
+	Runtime	Ambiente de execução
 calendar weekday	Sa	Sáb
 	Safety margin (pt)	Margem de segurança (pt)
 	Same as interface	Igual à interface
@@ -3380,7 +3378,6 @@ key	Shift	Shift
 	Shift- or Ctrl/Command-click to select several fields.	Clique com Shift ou Ctrl/Command para selecionar vários campos.
 	Shift-click to select several objects. Drag empty space to select an area.	Use Shift e clique para selecionar vários objetos. Arraste em um espaço vazio para selecionar uma área.
 	ships in milestone {m}	será lançado no marco {m}
-	Shortcut	Shortcut
 	Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme.	Mostrar uma barra de título simples para os botões da janela em vez da barra de abas. O GNOME não desenha barras de título para os aplicativos, então esta não segue o tema dele.
 	Show a field	Exibir um campo
 	Show a notice when a document is secured	Mostrar um aviso quando um documento estiver protegido
@@ -3413,7 +3410,7 @@ key	Shift	Shift
 	Show tab numbers	Mostrar números da ordem de tabulação
 	Show template {name}	Mostrar o modelo {name}
 	Show the accessibility report	Exibir o relatório de acessibilidade
-	Show the current page number over the document	Show the current page number over the document
+	Show the current page number over the document	Mostrar o número da página atual sobre o documento
 	Show the Discord button in the title bar and the community card on Home	Mostrar o botão do Discord na barra de título e o cartão da comunidade no Início
 	Show the formatting toolbar when editing text	Mostrar a barra de formatação ao editar texto
 	Show the menus in the macOS menu bar	Mostrar os menus na barra de menus do macOS
@@ -3602,7 +3599,6 @@ certificate	Subject	Titular
 	Submit FDF data	Enviar dados FDF
 	Submit PDF document	Enviar documento PDF
 	Submit XFDF data	Enviar dados XFDF
-	Subscript	Subscript
 	Subtle background	Fundo suave
 	Success	Sucesso
 	Suggest edits	Sugerir alterações
@@ -3613,7 +3609,6 @@ certificate	Subject	Titular
 	Summarize Options	Opções de resumo
 	Summarize with AI	Resumir com IA
 	Summary: {errors} errors, {warnings} warnings, {info} information	Resumo: {errors} erros, {warnings} avisos, {info} informações
-	Superscript	Superscript
 	Surfaces	Superfícies
 	Swap width and height	Trocar largura e altura
 	Switch light / dark theme	Alternar tema claro / escuro
@@ -3938,7 +3933,7 @@ calendar weekday	Th	Qui
 	The scan produced no pages.	A digitalização não produziu páginas.
 	The scan was cancelled at the scanner.	A digitalização foi cancelada no scanner.
 	The scan was interrupted.	A digitalização foi interrompida.
-	The scan was stopped: its document was closed.	The scan was stopped: its document was closed.
+	The scan was stopped: its document was closed.	A digitalização foi interrompida: o documento foi fechado.
 	The scanner has a paper jam.	O scanner está com papel atolado.
 	The scanner is busy, or the feeder has no paper.	O scanner está ocupado ou o alimentador está sem papel.
 	The scanner is busy.	O scanner está ocupado.
@@ -4147,7 +4142,7 @@ calendar weekday	Th	Qui
 	This is the last try before the token's PIN locks. A wrong PIN here may lock it permanently.	Esta é a última tentativa antes de o PIN do token ser bloqueado. Um PIN incorreto aqui pode bloqueá-lo permanentemente.
 	This key is used for “{what}” and can't be changed.	Esta tecla é usada para “{what}” e não pode ser alterada.
 	This key moves around the interface on its own. Add Ctrl to use it.	Esta tecla se move pela interface sozinha. Adicione Ctrl para usá-la.
-	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.
+	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.	Este arquivo grande está sendo lido diretamente do disco para economizar memória; ainda não é possível editá-lo, preenchê-lo ou assiná-lo.
 	This machine: {ram} GB RAM, {disk} GB free	Esta máquina: {ram} GB de RAM, {disk} GB livres
 	This measurement needs at least {n} points.	Esta medição precisa de pelo menos {n} pontos.
 	This page contains objects that cannot be selected together.	Esta página contém objetos que não podem ser selecionados juntos.
@@ -4190,7 +4185,7 @@ calendar weekday	Th	Qui
 	Tint Strength	Intensidade da tonalidade
 	to	até
 	To change locked fields, also set Locked to No.	Para alterar campos bloqueados, defina também “Bloqueado” como “Não”.
-	To print this large file, load all of it first with Load to edit.	To print this large file, load all of it first with Load to edit.
+	To print this large file, load all of it first with Load to edit.	Para imprimir este arquivo grande, carregue-o integralmente usando “Carregar para editar”.
 	to {n}	até {n}
 	To:	Até:
 	Today	Hoje

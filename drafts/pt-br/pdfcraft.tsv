@@ -32,7 +32,10 @@
 	Full screen fills the screen with one page at a time
 	Import bookmarks
 	Inherit Zoom
+	Load to edit
+	Loading {name}…
 	locked field
+	Lowering this forgets the oldest files. At 0 there is no list.
 	Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}
 	Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}
 	Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed.
@@ -52,10 +55,13 @@
 	Re-reading the page…
 	Re-reading the region…
 	Reading the drawing for snapping…
+	Recent files to keep
+	Runtime
 	Search printers
 	Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…
 	Separation colour spaces named {} differ in their alternate space or tint transform
 	Show tab numbers
+	Show the current page number over the document
 	Some content could not be read for device colour
 	The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep.
 	The document changed. Reopen Document Properties to edit the current version.
@@ -65,6 +71,7 @@
 	The halftone for the colorant {} has no transfer function
 	the range selects more than {limit} pages
 	The re-read was cancelled; the words are unchanged
+	The scan was stopped: its document was closed.
 	The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary
 	The trailer has no file identifier (ID)
 	The XMP extension schema container in metadata stream {object} holds no rdf:Bag
@@ -75,7 +82,9 @@
 	The XMP extension schema {schema} in metadata stream {object} has no {entry} entry
 	The XMP property {property} in metadata stream {object} should have the value type {type}
 	The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}
+	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.
 	This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is.
 	This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature.
+	To print this large file, load all of it first with Load to edit.
 	Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display.
 	Turn off to keep the page display, such as continuous scrolling, in full screen.

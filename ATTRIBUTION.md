@@ -416,6 +416,14 @@ translated with Claude Code for Lucas Batista (@batistalucasv) from the plain me
 (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 118 are listed in
 `drafts/pt-br/effectcraft.tsv`.
 
+## CADCraft: Brazilian Portuguese rows (2026-12-25)
+
+592 rows of `locales/pt-br/cadcraft.tsv`, from `(1, 2, 4, 8, 16, 32, 64, 128, or 256)` to `{n} in the working
+set`. The English was checked against `cadcraft@b6737ed9` and craft-libs. 2 keep the wording of the Portuguese
+tables in `cadcraft@b6737ed9` by those apps' contributors. The other 590 were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
+native-speaker review of these rows is recorded. 592 are listed in `drafts/pt-br/`.
+
 ## WordCraft: region names and the "Language (Region)" template
 
 WordCraft builds a name such as "Spanish (Mexico)" from the translated language and the translated

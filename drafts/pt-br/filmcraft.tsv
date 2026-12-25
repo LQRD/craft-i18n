@@ -98,3 +98,102 @@
 	Jump to {caption} label
 	Keep Existing Settings
 	Left margin
+	Line {current} of {total}
+	List Color Grading Presets
+	Lookahead
+	Looks for a newer FilmCraft release and offers to update.
+	Maintain Audio Pitch
+	Manage Colors…
+	Mark Offscreen
+	Mark or clear the selected candle rows as off-screen
+	Marker changed or was removed. Reopen it to continue.
+	Marker Color:
+	Marker owner is unavailable
+	Move Left
+	Move Right
+	MPEG audio (.mp3), joint stereo 48 kHz at 320 kbps
+	Multipass
+	Next match (Enter)
+	Next: {name}
+	No markers
+	No matches
+	No matching markers
+	No saved colors
+	No sequence open
+	No source clip open
+	Notes
+	Open Link
+	Output color space: scene-linear Rec. 709
+	Pasted text exceeds the 4 MiB limit.
+	Plain text .txt supported.
+	Plain-text script
+	Previous match (Shift+Enter)
+	Previous: {name}
+	Project Colors
+	Quantizer (QP)
+	Read Video Scopes
+	Reattach this candle's source first.
+	Rebind to Selected Project Clip
+	Reconnect every matching candle in all scripts. Matching footage keeps its marks; other replacements require review.
+	Reconnected {count} Script candle(s)
+	Relink canceled; Script marks were preserved.
+	Remove Custom Color
+	Replace and Clear Marks
+	Replace matching candles and clear their marks?
+	Replace take?
+	Reset to As Shot
+	Responsive Design – Time remaps the graphic's layer keyframes; clip effects like Opacity and Motion keep media time
+	Review Script marks
+	Script help
+	Script section copied
+	Script settings
+	Script text exceeds the 4 MiB import limit
+	Script text needs room for five leading setup lines
+	Search markers
+	Search name, notes, author
+	Search text
+	Segmentation Marker
+	Select all
+	Select all visible markers
+	Select one available media clip, subclip, or multicamera source in Project first.
+	Select one clip (or a linked clip) in the Timeline, or one item in the Project panel, to rename
+	Sequence: {name}
+	Sequence: {settings}
+	Set as Default Transition
+	Set Playhead
+	Set selected candle rows to the current color; right-click for palette
+	Set Work Area Bar In Point
+	Set Work Area Bar Out Point
+	Show Audio Names
+	Show line numbers
+	Show row colors
+	Show Video Names
+	Slip: {offset} frame
+	Slip: {offset} frames
+	Source In/Out is only 1 frame. Choose Entire Source to export the whole sequence.
+	Source: {name}
+	Source: {name} (shared source markers)
+	Spatial AQ
+	Start at Cut
+	System color picker unavailable: {error}
+	Take
+	Text size
+	The clip's effects changed while the LUT was chosen; the LUT was not set.
+	The control server is disabled: FILMCRAFT_CONTROL_TOKEN must contain 64 random hex characters (see docs/control-protocol.md)
+	This clip does not match the sequence settings.
+	This replacement could be different footage. Old script marks would point to the wrong frames.
+	This updates every matching candle in all scripts.
+	Thumbnail size
+	Time is outside the supported range
+	Toggle Color Grading Section
+	Untitled Script
+	Video Scopes
+	Web Link
+	When enabled, GIF transparency is on/off: alpha below 128 is transparent; 128 and above is opaque.
+	White Balance
+	Wrap margin
+	{count} selected
+	{current} of {count}
+	{frames} frames ({seconds} s)
+	{name} already exists, so nothing was exported. To replace it, choose it in the save dialog.
+	{n} Script-linked clip(s) still need review. Select each remaining source to relink.

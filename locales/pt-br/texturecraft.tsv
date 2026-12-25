@@ -803,127 +803,377 @@
 	Save current layout...	Salvar layout atual...
 	Save current project as template	Salvar o projeto atual como modelo
 	Save layout	Salvar disposição
+	Save Preset	Salvar predefinição
+	Save project	Salvar projeto
 	Save render...	Salvar renderização...
+	Save settings	Salvar configurações
+	Save template	Salvar modelo
 	Save the changes to {name} before closing?	Salvar as alterações em {name} antes de fechar?
 	Save the changes to {name} first?	Salvar primeiro as alterações em {name}?
+	Save the current search	Salvar a pesquisa atual
+	Save the settings of each shader instance in a JSON file	Salvar as configurações de cada instância do shader em um arquivo JSON
 	Save UI Layout	Salvar layout da interface
 	Save view as camera	Salvar vista como câmera
 	Saved layout {name}	Disposição {name} salva
+	Saved presets	Predefinições salvas
+	Saved search	Pesquisa salva
+	Saved searches	Pesquisas salvas
+	Saved texture {file}	Textura {file} salva
 	Saved UI layout {path}	Layout da interface salvo em {path}
 	Saved {path}	{path} salvo
+	Saving project	Salvando o projeto
+	Saving templates to files is available in the desktop app	Salvar modelos em arquivos está disponível no aplicativo para desktop
+	Saving texture files	Salvando arquivos de textura
 	Saving UI layouts to files is available in the desktop app	Salvar layouts da interface em arquivos está disponível no aplicativo para desktop
 	Saving uses the other cores and at most this share of the free RAM. At least one core always works.	Salvar usa os outros núcleos e no máximo esta parte da RAM livre. Pelo menos um núcleo sempre trabalha.
+	scale	Escala
 	Scale / tiling	Escala / repetição
+	Scale amount	Quantidade de escala
+	Scale material fills in real-world units	Dimensionar preenchimentos de material em unidades do mundo real
+	Scale random	Escala aleatória
+	Scale random seed	Semente da escala aleatória
+	Scale the stencil	Dimensionar o estêncil
+	Scale unit	Unidade de escala
+	Scale with transform handles	Dimensionar com as alças de transformação
+	Scale X, Y and Z together	Dimensionar X, Y e Z juntos
+	Scales, turns, moves and flips the content of each UV tile.	Dimensiona, gira, move e inverte o conteúdo de cada tile UV.
 	Scaling Divisor	Divisor de escala
 	scatter	disp
 	Scatter color	Cor de dispersão
 	Scatter radius	Raio de dispersão
 	Scattering weight	Peso de dispersão
 	Scratches	Arranhões
+	scratches	arranhões
 	Screenshot of the viewport	Captura de tela da viewport
+	Seam settings	Configurações de costura
 	Seams Intensity	Intensidade das costuras
 	Search all assets	Pesquisar em todos os recursos
 	Search commands or keys	Pesquisar comandos ou teclas
 	Secondary Rays	Raios secundários
 	Seed	Semente
+	Select a 3D mesh first	Selecione primeiro uma malha 3D
 	Select a layer	Selecione uma camada
+	Select a layer to paint on	Selecione uma camada para pintar
 	Select a paint layer or a layer's mask to fill	Selecione uma camada de pintura ou uma máscara de camada para preencher
+	Select a preview shader	Selecione um shader de pré-visualização
+	Select a UI layout file.	Selecione um arquivo de layout da interface.
+	Select all visible layer rows	Selecionar todas as linhas de camadas visíveis
 	Select an output template	Selecione um modelo de saída
+	Select every texture set, UV tile and output map	Selecionar todos os conjuntos de texturas, tiles UV e mapas de saída
+	Select new resource	Selecionar novo recurso
+	Select next camera	Selecionar a próxima câmera
+	Select previous camera	Selecionar a câmera anterior
 	Select source	Selecionar origem
 	Select the layer content	Selecionar o conteúdo da camada
+	Select the layer under the cursor	Selecionar a camada sob o cursor
 	Select the mask (Alt+click: show it in the viewport)	Selecionar a máscara (Alt+clique: exibi-la na viewport)
+	Select the texture set under the cursor	Selecionar o conjunto de texturas sob o cursor
+	Select {map} map	Selecionar o mapa {map}
 	Select...	Selecionar...
 	Selection mode	Modo de seleção
 	Self Intersection	Autointerseção
 	Self Occlusion	Autooclusão
+	Separate coat, sheen and scattering maps	Separar os mapas de verniz, lustro e dispersão
+	Separate R, G and B	Separar R, G e B
+	Set clone source	Definir origem da clonagem
+	Set custom preview...	Definir pré-visualização personalizada...
+	Set layer color tag	Definir etiqueta de cor da camada
+	Set the size of one unit yourself	Definir você mesmo o tamanho de uma unidade
+	Set {setting} to {value} to pair parts by name.	Defina {setting} como {value} para emparelhar as partes pelo nome.
 	Settings...	Configurações...
 	Shader instance	Instância do shader
+	Shader Instance	Instância do shader
+	Shader model	Modelo de shader
+	Shader of {name}	Shader de {name}
+	Shader parameters	Parâmetros do shader
+	Shader pipeline cache file: {size}	Arquivo de cache do pipeline de shaders: {size}
 	Shader Settings	Configurações do shader
+	shading	sombreamento
+	shadow	sombra
+	Shadows opacity	Opacidade das sombras
+	Shape crop	Recorte da forma
+	Share of free memory that saving and imports may use. 0 % uses at least 1 %	Parcela da memória livre que o salvamento e as importações podem usar. 0 % usa pelo menos 1 %
+	Sharp	Nítido
+	sharpen	nitidez
+	Sharpen Intensity	Intensidade da nitidez
 	sheen	lustro
+	Sheen	Lustro
 	Sheen color	Cor do lustro
 	sheen color	cor lust
 	Sheen color × weight	Cor do lustro × peso
 	sheen rough	rug lust
 	Sheen roughness	Rugosidade do lustro
 	Sheen weight	Peso do lustro
+	Shelf	Prateleira
+	shift	deslocar
 	Shift + LMB	Shift + botão esquerdo
 	Shift + RMB drag	Shift + arrastar com botão direito
 	Shift + wheel	Shift + roda do mouse
+	Shifts the hue and changes the saturation and lightness of the colors.	Desloca o matiz e altera a saturação e a claridade das cores.
+	Shortcuts List	Lista de atalhos
 	Shortcuts list...	Lista de atalhos...
+	Show a quick preview after opening or resizing until the detailed CPU tiles or the first GPU composite are ready. Turn off to see the finished result as it arrives.	Mostra uma pré-visualização rápida depois de abrir ou redimensionar, até que os blocos detalhados da CPU ou a primeira composição da GPU estejam prontos. Desative para ver o resultado final conforme ele chega.
 	Show all	Mostrar tudo
+	Show All Descriptions	Mostrar todas as descrições
 	Show at startup	Mostrar ao iniciar
 	Show axis	Mostrar eixo
 	Show axis position manipulator	Mostrar manipulador da posição do eixo
 	Show cursor	Mostrar cursor
 	Show entire mesh	Exibir malha inteira
+	Show Entire Mesh/Path	Mostrar a malha/o caminho inteiro
+	Show entire mesh/path	Mostrar a malha/o caminho inteiro
 	Show for Selected Texture Set Only	Mostrar apenas para o conjunto de texturas selecionado
+	Show in	Mostrar em
+	Show in Explorer...	Mostrar no Explorer...
+	Show in file manager...	Mostrar no gerenciador de arquivos...
+	Show in Finder...	Mostrar no Finder...
+	Show in folder	Mostrar na pasta
 	Show intersection	Mostrar interseção
+	Show keyboard helper	Mostrar assistente de teclado
+	Show Log	Mostrar log
 	Show log...	Exibir log...
+	Show mesh wireframe	Mostrar o wireframe da malha
 	Show on all parts	Mostrar em todas as partes
+	Show only rows with an issue	Mostrar apenas linhas com problema
+	Show only the selected texture set	Mostrar apenas o conjunto de texturas selecionado
 	Show or hide texture sets	Mostrar ou ocultar conjuntos de texturas
 	Show or hide the layer	Exibir ou ocultar a camada
 	Show or hide the texture set	Exibir ou ocultar o conjunto de texturas
 	Show plane	Mostrar plano
+	Show projection gizmos	Mostrar gizmos de projeção
+	Show Texture Set	Mostrar conjunto de texturas
 	Show UV wireframe in the 2D view	Exibir wireframe das UVs na vista 2D
 	Show wireframe in the 3D view	Exibir wireframe na vista 3D
+	Show world axes	Mostrar os eixos do mundo
+	Show {map} in the Viewport	Mostrar {map} na viewport
+	Show/hide high poly and cage	Mostrar/ocultar high poly e gaiola
+	Showing files needs the desktop app	Mostrar arquivos requer o aplicativo para desktop
+	Shown	Exibido
+	Shows in red the base colors outside the physically plausible ranges.	Mostra em vermelho as cores base fora das faixas fisicamente plausíveis.
+	Shrink transform handles	Reduzir as alças de transformação
 	Signed addition (AddSub)	Adição com sinal (AddSub)
+	Single channel	Canal único
+	Six maps with a negative-Y normal	Seis mapas com normal de Y negativo
+	Size (cm)	Tamanho (cm)
 	Size in screen space	Tamanho no espaço da tela
 	Size jitter	Variação de tamanho
+	Size Jitter	Variação de tamanho
+	Size mode	Modo de tamanho
+	Size of map {number} ({pattern})	Tamanho do mapa {number} ({pattern})
 	Size of the textures the viewport shows: lower uses less GPU memory with large texture sets. Painting and export keep full resolution.	Tamanho das texturas exibidas na viewport: valores menores usam menos memória de GPU com conjuntos de texturas grandes. A pintura e a exportação mantêm a resolução completa.
+	Size of UV tile {udim}	Tamanho do tile UV {udim}
+	Size of {name}	Tamanho de {name}
+	Size random X	Aleatoriedade do tamanho em X
+	Size random Y	Aleatoriedade do tamanho em Y
+	Size Space	Espaço do tamanho
+	Size X	Tamanho X
+	Size Y	Tamanho Y
 	Skew Correction	Correção de inclinação
+	Skew Correction applies once a high poly mesh is loaded.	A correção de inclinação é aplicada quando uma malha high poly é carregada.
+	Skew Correction is not available while the low poly mesh is used as the high poly mesh.	A correção de inclinação não está disponível enquanto a malha low poly é usada como malha high poly.
 	Skew Correction Method	Método de Correção de Distorção
+	Skew Correction needs a distance-based cage: a custom cage file sets the ray directions itself.	A correção de inclinação requer uma gaiola baseada em distância: um arquivo de gaiola personalizada define por si mesmo as direções dos raios.
+	Skew Correction needs a distance-based cage: the automatic cage is fitted to the high poly as it is.	A correção de inclinação requer uma gaiola baseada em distância: a gaiola automática é ajustada à high poly como ela está.
+	Skew Correction needs Average Normals turned on in the cage settings.	A correção de inclinação requer que Normais médias esteja ativado nas configurações da gaiola.
+	Skip assets when their parameters mismatch	Ignorar recursos quando os parâmetros não corresponderem
+	Sky	Céu
+	Sky Color	Cor do céu
+	Sky Intensity	Intensidade do céu
+	Slides the values along and wraps them around.	Desliza os valores e faz com que deem a volta.
+	slope	inclinação
 	Slope Blur	Desfoque de inclinação
 	Slope scale	Escala da inclinação
+	Slopes the shapes down to their edge, or raises a slope around them.	Inclina as formas até a borda ou ergue uma inclinação ao redor delas.
+	Slub silk	Seda flamê
+	Smaller cache budget	Orçamento de cache menor
+	smart mask	máscara inteligente
 	Smart mask saved to {path}	Máscara inteligente salva em {path}
 	Smart masks	Máscaras inteligentes
+	smart material	material inteligente
 	Smart material saved to {path}	Material inteligente salvo em {path}
 	Smart materials	Materiais inteligentes
+	Smears the input along one direction.	Borra a entrada em uma direção.
+	Smears the values downhill along a noise height field.	Borra os valores morro abaixo ao longo de um campo de altura de ruído.
 	Smooth	Suave
+	smooth	suavizar
+	Smooth (Sobel)	Suave (Sobel)
+	Smooth fur	Pelagem lisa
+	Smoothing	Suavização
+	Smooths stair-stepped edges by blending across them.	Suaviza bordas serrilhadas mesclando através delas.
+	Smooths the input into painterly strokes that follow its direction.	Suaviza a entrada em pinceladas pictóricas que seguem sua direção.
 	Smudge	Borrar
 	Smudge on {layer}	Borrar em {layer}
+	Snap stencil rotation	Ajustar rotação do estêncil
+	Snooze Autosave	Adiar salvamento automático
+	Soft billow	Ondulação suave
 	Soft light	Luz suave
+	soften	suavizar
+	Softens the input: each texel spreads into its neighbours.	Suaviza a entrada: cada texel se espalha para os vizinhos.
+	Software and GL adapters composite layers on the CPU.	Adaptadores de software e GL compõem as camadas na CPU.
 	Solo layer	Camada em solo
 	Solo layer without its mask	Camada em solo sem a máscara
 	Solo: {layer}	Solo: {layer}
 	Solo: {layer} (mask ignored)	Solo: {layer} (máscara ignorada)
 	Source  U {u}  V {v}	Origem  U {u}  V {v}
+	Source Balance	Equilíbrio da origem
+	Source Blur	Desfoque da origem
+	Source Channel	Canal de origem
+	Source Color	Cor de origem
+	Source Color Mode	Modo de cor de origem
+	Source Contrast	Contraste da origem
+	Source histograms	Histogramas das origens
+	Source Mode	Modo de origem
+	Source Parameters	Parâmetros da origem
+	Source Tiling	Repetição da origem
+	Source Type	Tipo de origem
+	Source: none	Origem: nenhuma
+	Sources	Origens
+	Space	Espaço
+	SPARSE VIRTUAL TEXTURE	TEXTURA VIRTUAL ESPARSA
 	spec	espec
+	spec color	cor espec
+	spec weight	peso espec
+	Specific	Específico
+	Speck Definition	Definição das pintas
+	Speck Softness	Suavidade das pintas
 	Specular	Especular
 	specular	especular
+	Specular / Glossiness	Especular / Brilho
+	Specular AO	AO especular
+	Specular Cavity	Cavidade especular
+	Specular color	Cor especular
+	Specular Glossiness uses the Specular color channel for reflectance.	Specular Glossiness usa o canal Cor especular para a refletância.
 	Specular level	Nível especular
+	Specular Occlusion Intensity	Intensidade da oclusão especular
+	Specular roughness	Rugosidade especular
+	Specular weight	Peso especular
 	Sphere	Esfera
 	Spherical projection	Projeção esférica
+	Split both directions	Dividir nas duas direções
+	Split horizontally	Dividir horizontalmente
+	Split vertically	Dividir verticalmente
+	Splits every face with more than three corners into triangles; triangles stay as they are.	Divide em triângulos todas as faces com mais de três vértices; os triângulos permanecem como estão.
 	Spray	Spray
+	Spread	Espalhamento
 	Spread Angle	Ângulo de dispersão
+	Spread of both sources	Espalhamento das duas origens
+	Squeezes the values into a narrower range around a position.	Comprime os valores em uma faixa mais estreita ao redor de uma posição.
+	sss color	cor sss
+	sss radius	raio sss
 	Stamp depth	Profundidade do carimbo
+	Stamp Overlap	Sobreposição de carimbos
+	Stamp preview	Pré-visualização do carimbo
+	Standard sRGB color space	Espaço de cores sRGB padrão
+	Start From Black	Começar do preto
 	Start window	Janela inicial
+	Starter assets	Recursos iniciais
 	Starting render...	Iniciando renderização...
 	Stencil	Estêncil
+	Stencil placement	Posicionamento do estêncil
+	Stencils	Estênceis
 	Steps	Passos
+	steps	passos
+	Stop Bake and Close	Parar o bake e fechar
+	Stop Bake and Create	Parar o bake e criar
+	Stop Bake and Open	Parar o bake e abrir
+	Stop Bake and Quit	Parar o bake e sair
+	Stop Painting	Parar de pintar
+	Straight line	Linha reta
+	Streak Reach	Alcance dos escorridos
+	Streak Softness	Suavidade dos escorridos
 	Streaks	Estrias
+	Strip flooring	Piso de réguas
 	Stripes	Listras
+	stroke	traço
 	Stroke opacity	Opacidade do traço
+	stylize	estilizar
+	stylized	estilizado
+	Subdivision Count	Número de subdivisões
+	Subdivision Mode	Modo de subdivisão
 	Submesh	Submalha
 	Subsampling 2x2	Subamostragem 2x2
 	Subsampling 4x4	Subamostragem 4x4
 	Subsampling 8x8	Subamostragem 8x8
+	Subsurface	Subsuperfície
+	Subsurface color	Cor de subsuperfície
+	Subsurface radius	Raio de subsuperfície
+	Subsurface radius scale	Escala do raio de subsuperfície
+	Subsurface scatter anisotropy	Anisotropia da dispersão subsuperficial
 	Subsurface scattering	Dispersão subsuperficial
 	Subtract	Subtração
+	Sum coverage	Somar cobertura
+	Sun	Sol
+	Sun Color	Cor do sol
+	Sun Horizontal Angle	Ângulo horizontal do sol
+	Sun Intensity	Intensidade do sol
+	Sun Vertical Angle	Ângulo vertical do sol
+	Surface Size (cm)	Tamanho da superfície (cm)
+	Surfaces facing a light.	Superfícies voltadas para uma luz.
+	Surfaces facing along the world's axes.	Superfícies voltadas na direção dos eixos do mundo.
+	swap	trocar
+	Swaps one color for another, keeping the shading.	Troca uma cor por outra, mantendo o sombreamento.
+	Swatch menu	Menu de amostras
+	Switch to baking mode	Alternar para o modo de bake
+	Switch to edition mode	Alternar para o modo de edição
+	Switch to rendering mode (path traced)	Alternar para o modo de renderização (path tracing)
+	Switch transform coordinate space	Alternar o espaço de coordenadas da transformação
 	Symmetry	Simetria
+	symmetry	simetria
 	Symmetry color display	Cor de exibição da simetria
+	Symmetry mode	Modo de simetria
+	Symmetry random	Simetria aleatória
 	Symmetry settings	Configurações de simetria
+	Sync All Settings to All Texture Sets	Sincronizar todas as configurações com todos os conjuntos de texturas
+	Sync All Settings to More Texture Sets	Sincronizar todas as configurações com mais conjuntos de texturas
+	Sync All Settings to More Texture Sets...	Sincronizar todas as configurações com mais conjuntos de texturas...
+	Sync Settings...	Sincronizar configurações...
+	Synchronize Common Settings	Sincronizar configurações comuns
+	Synchronize {map} Settings	Sincronizar configurações de {map}
+	System fonts	Fontes do sistema
 	System title bar (applies on restart)	Barra de título do sistema (aplicada ao reiniciar)
+	Tags	Etiquetas
+	Tangent	Tangente
+	tangent	tangente
 	Tangent | Wrap	Tangente | Envolver
+	Target Color	Cor de destino
+	Target Color Mode	Modo da cor de destino
+	Template	Modelo
+	Template actions	Ações do modelo
 	Template name	Nome do modelo
+	Templates set the starting channels, resolution, normal map format and shader settings.	Os modelos definem os canais, a resolução, o formato do mapa normal e as configurações de shader iniciais.
 	Temporal anti-aliasing (refines the 3D view while it is still)	Antisserrilhamento temporal (refina a vista 3D enquanto está parada)
+	Tensor Smoothness	Suavidade do tensor
+	Tessellation	Tesselação
+	Text file	Arquivo de texto
+	Text to draw	Texto a desenhar
+	texture	textura
+	Texture axes	Eixos da textura
+	Texture export complete	Exportação de texturas concluída
+	Texture Opacity	Opacidade da textura
+	Texture outline	Contorno da textura
 	Texture resolution	Resolução das texturas
+	Texture set	Conjunto de texturas
 	Texture set '{name}' is not active for painting. Select it in the Texture Sets list.	O conjunto de texturas '{name}' não está ativo para pintura. Selecione-o na lista Conjuntos de texturas.
 	Texture set channels	Canais do conjunto de texturas
+	Texture Set List	Lista de conjuntos de texturas
+	Texture set list menu	Menu da lista de conjuntos de texturas
+	Texture set list settings	Configurações da lista de conjuntos de texturas
+	Texture set overrides	Substituições do conjunto de texturas
 	Texture set resolution	Resolução do conjunto de texturas
 	Texture Set Settings	Configurações do conjunto de texturas
+	Texture set tools	Ferramentas do conjunto de texturas
+	Texture set {set}	Conjunto de texturas {set}
 	Texture Sets	Conjuntos de texturas
 	Texture sets	Conjuntos de texturas
+	Texture sets to bake	Conjuntos de texturas para o bake
+	Texture sets {first} and {second} both export {file}: add $textureSet to the template's file names or rename a texture set	Os conjuntos de texturas {first} e {second} exportam {file}: adicione $textureSet aos nomes de arquivo do modelo ou renomeie um conjunto de texturas
+	TextureCraft already restarted once after the graphics driver reset the GPU	O TextureCraft já reiniciou uma vez depois que o driver gráfico redefiniu a GPU
+	TextureCraft did not close normally. These autosave copies may hold work your saved projects lack.	O TextureCraft não foi fechado normalmente. Estas cópias de salvamento automático podem conter trabalho que seus projetos salvos não têm.
 	TextureCraft had to close:	O TextureCraft precisou ser fechado:
+	TextureCraft keeps meshes as triangles, so the exported mesh is always triangulated.	O TextureCraft mantém as malhas como triângulos, portanto a malha exportada é sempre triangulada.
+	TextureCraft Nightly could not record session health in its profile; abnormal-exit detection is unavailable.	O TextureCraft Nightly não conseguiu registrar a integridade da sessão no perfil; a detecção de encerramento anormal não está disponível.
+	TextureCraft Nightly is updated by ArtCraft Launcher.	O TextureCraft Nightly é atualizado pelo ArtCraft Launcher.
+	TextureCraft Nightly keeps its data in its own profile.	O TextureCraft Nightly mantém os dados em um perfil próprio.
 	TextureCraft PBR - Metallic Roughness	TextureCraft PBR - Metálico Rugosidade
 	TextureCraft PBR - Specular Glossiness	TextureCraft PBR - Especular Brilho
 	TextureCraft project	Projeto TextureCraft
@@ -932,35 +1182,149 @@
 	Textures embedded; for game engines and most viewers	Texturas incorporadas; para engines de jogos e a maioria dos visualizadores
 	Textures packaged; for USD tools and AR Quick Look	Texturas empacotadas; para ferramentas USD e AR Quick Look
 	That name is taken	Esse nome já está em uso
+	The active texture set’s shader can affect the available map names.	O shader do conjunto de texturas ativo pode afetar os nomes de mapas disponíveis.
+	The active view composites no layers.	A vista ativa não compõe nenhuma camada.
+	The AI agent settings were not saved: {error}	As configurações do agente de IA não foram salvas: {error}
+	The autosave copy is in use. Try again.	A cópia de salvamento automático está em uso. Tente novamente.
+	The bake was canceled before this file was loaded.	O bake foi cancelado antes de este arquivo ser carregado.
+	The bake was canceled before this map was kept.	O bake foi cancelado antes de este mapa ser mantido.
 	The bake worker stopped	O processo de bake parou
+	The cage applies once a high poly mesh is loaded.	A gaiola é aplicada quando uma malha high poly é carregada.
+	The cage changed after this bake.	A gaiola mudou depois deste bake.
+	The cage is not used while the low poly mesh is used as the high poly mesh.	A gaiola não é usada enquanto a malha low poly é usada como malha high poly.
+	The canceled load is still stopping	O carregamento cancelado ainda está sendo interrompido
+	The color space layers are blended in	O espaço de cores em que as camadas são mescladas
+	The color space of material inputs that do not state one	O espaço de cores das entradas de material que não informam um
+	The color space of sRGB images and colors	O espaço de cores das imagens e cores sRGB
+	The common bake settings changed after this bake.	As configurações comuns de bake mudaram depois deste bake.
+	The copy may not be offered for recovery. {error}	A cópia pode não ser oferecida para recuperação. {error}
+	the copy was written, but it may not be offered for recovery: {error}	a cópia foi gravada, mas pode não ser oferecida para recuperação: {error}
 	The eraser removes paint from the enabled channels.	A borracha remove a pintura dos canais ativados.
 	The file dialog couldn't be shown: {error}	Não foi possível mostrar a caixa de diálogo de arquivos: {error}
 	The first stroke sets the offset from the source.	O primeiro traço define o deslocamento em relação à origem.
+	The generator reads a flat value until this map is baked.	O gerador lê um valor uniforme até que seja feito o bake deste mapa.
+	The GPU composites over cached material from the CPU.	A GPU compõe sobre o material em cache vindo da CPU.
+	The GPU compositor cannot take this material. See the app log for details.	O compositor da GPU não consegue processar este material. Consulte o log do aplicativo para ver detalhes.
 	The GPU couldn't render this scene: {error}	A GPU não conseguiu renderizar esta cena: {error}
+	The GPU renderer is unavailable.	O renderizador da GPU não está disponível.
+	The graphics card composes the displayed mask.	A placa de vídeo compõe a máscara exibida.
+	The graphics card composes the material.	A placa de vídeo compõe o material.
+	The graphics driver reset the GPU, and the project could not be saved: {error}. TextureCraft will restart without it.	O driver gráfico redefiniu a GPU e não foi possível salvar o projeto: {error}. O TextureCraft vai reiniciar sem ele.
+	The graphics driver reset the GPU, and the recovery copy could not be saved: {error}. TextureCraft will restart without the project. Check the previous project path at {file}.	O driver gráfico redefiniu a GPU e não foi possível salvar a cópia de recuperação: {error}. O TextureCraft vai reiniciar sem o projeto. Verifique o caminho do projeto anterior em {file}.
+	The graphics driver reset the GPU. TextureCraft will restart.	O driver gráfico redefiniu a GPU. O TextureCraft vai reiniciar.
+	The graphics driver reset the GPU. The project was saved to {file}. TextureCraft will restart and open it.	O driver gráfico redefiniu a GPU. O projeto foi salvo em {file}. O TextureCraft vai reiniciar e abri-lo.
+	The high poly files changed after this bake.	Os arquivos high poly mudaram depois deste bake.
 	The image's alpha cuts the decal's shape; faces turned away and surfaces beyond its depth stay clear.	O alpha da imagem recorta a forma do decalque; faces voltadas para trás e superfícies além da sua profundidade ficam intactas.
+	The keyboard helper and selected-material view preferences are saved for future use.	As preferências do assistente de teclado e da vista do material selecionado são salvas para uso futuro.
 	The last edit of the template "{name}" is not saved: {error}. Switching away drops it.	A última edição do modelo "{name}" não foi salva: {error}. Ao trocar de modelo, ela será descartada.
+	The map preview worker stopped	O processo de pré-visualização de mapas parou
+	The mesh changed after this bake.	A malha mudou depois deste bake.
 	The mesh file the project is built on. Hover the path to see it in full.	O arquivo de malha em que o projeto se baseia. Passe o mouse sobre o caminho para vê-lo por inteiro.
+	The mesh file the project is built on. Select... chooses another one, read when you press OK.	O arquivo de malha no qual o projeto se baseia. Selecionar... escolhe outro, que é lido quando você clica em OK.
+	The mesh file to paint. Create is available once one is selected.	O arquivo de malha a pintar. Criar fica disponível depois que um é selecionado.
+	The mesh loading worker stopped	O processo de carregamento da malha parou
+	The name $project stands for in export file names. The project file keeps its own name.	O nome que $project representa nos nomes dos arquivos exportados. O arquivo do projeto mantém o próprio nome.
 	The next click in the 3D view moves the decal there	O próximo clique na vista 3D move o decalque para lá
+	The open project changed while loading, so the loaded project was not opened	O projeto aberto mudou durante o carregamento, por isso o projeto carregado não foi aberto
+	The OpenColorIO configuration that defines the color spaces	A configuração do OpenColorIO que define os espaços de cores
+	The parameters are already the defaults	Os parâmetros já estão nos valores padrão
+	The path tracer adds samples while the view stands still. Environment and camera come from Display Settings.	O path tracer adiciona amostras enquanto a vista está parada. O ambiente e a câmera vêm de Configurações de exibição.
+	The pattern inputs are drawn when the shape type is Custom image input.	As entradas de padrão são desenhadas quando o tipo de forma é Entrada de imagem personalizada.
+	The previous TextureCraft Nightly session did not finish normally. No diagnostics have been sent.	A sessão anterior do TextureCraft Nightly não foi encerrada normalmente. Nenhum diagnóstico foi enviado.
 	The project changed while the dialog was open, so nothing was done	O projeto mudou enquanto a caixa de diálogo estava aberta, então nada foi feito
+	The project changed while the high polys loaded, so they were not added	O projeto mudou enquanto as high polys eram carregadas, por isso elas não foram adicionadas
+	The project loader stopped	O processo de carregamento do projeto parou
+	The project save worker stopped	O processo de salvamento do projeto parou
+	The real-world size of one unit of the mesh	O tamanho no mundo real de uma unidade da malha
 	The resize worker stopped	O processo de redimensionamento parou
+	The shader settings file was not written: {error}	O arquivo de configurações do shader não foi gravado: {error}
+	The stroke in progress may be missing.	O traço em andamento pode estar faltando.
+	The template file name must be valid text	O nome do arquivo do modelo deve ser um texto válido
+	The template path must be valid text	O caminho do modelo deve ser um texto válido
+	The texture set has no covered UV texels.	O conjunto de texturas não tem texels UV cobertos.
+	The texture set is missing.	O conjunto de texturas está ausente.
+	The texture size of every texture set. It can be changed later.	O tamanho de textura de todos os conjuntos de texturas. Pode ser alterado depois.
 	The UV tiles (UDIMs) of each texture set, shown for reference. Change them in Texture Set Settings.	Os tiles UV (UDIM) de cada conjunto de texturas, apenas para consulta. Altere-os em Configurações do conjunto de texturas.
+	The viewport and background GPU devices belong to different graphics instances.	Os dispositivos de GPU da viewport e de segundo plano pertencem a instâncias gráficas diferentes.
+	The {map} preview can't bake: {error}	Não é possível fazer o bake da pré-visualização de {map}: {error}
+	The {map} preview failed: {error}	A pré-visualização de {map} falhou: {error}
 	There is no mesh file to read again. Select one.	Não há nenhum arquivo de malha para ler novamente. Selecione um.
 	These are the brush's material channels, the same ones Paint writes and the Material tab shows. A channel the selected layer does not have is skipped.	Estes são os canais de material do pincel, os mesmos que Pintura grava e que a aba Material mostra. Um canal que a camada selecionada não tem é ignorado.
+	These autosave copies may hold work your saved projects lack.	Estas cópias de salvamento automático podem conter trabalho que seus projetos salvos não têm.
+	These autosave copies of {name} may hold work its saved file lacks.	Estas cópias de salvamento automático de {name} podem conter trabalho que o arquivo salvo não tem.
+	These settings apply once a high poly mesh is loaded.	Estas configurações são aplicadas quando uma malha high poly é carregada.
+	thickness	espessura
 	Thin areas	Áreas finas
+	Thin film	Película fina
+	thin film	película fina
+	Thin film thickness	Espessura da película fina
+	Thin parts of the mesh.	Partes finas da malha.
+	Thin-film weight	Peso da película fina
+	This happens once per material and GPU; the view updates when they are ready.	Isso acontece uma vez por material e GPU; a vista é atualizada quando estiverem prontos.
+	This layer	Esta camada
+	This map's bake settings changed after this bake.	As configurações de bake deste mapa mudaram depois deste bake.
+	This map's own size, which wins over the export size	O tamanho próprio deste mapa, que prevalece sobre o tamanho de exportação
+	This mask	Esta máscara
+	This MaterialCraft package is stored in the project. Its cooked maps are separate image resources.	Este pacote do MaterialCraft está armazenado no projeto. Seus mapas processados são recursos de imagem separados.
+	This padding mode does not use a dilation width	Este modo de margem não usa largura de dilatação
+	This painting tool uses CPU compositing.	Esta ferramenta de pintura usa composição na CPU.
+	This session uses the graphics driver's allocation limits. Auto frees cached layer inputs and retries when a GPU allocation fails. When the layer cache exceeds the selected budget, TextureCraft frees inputs from other texture sets, least recently used first. The active texture set keeps its inputs even if they exceed the budget. Compatible desktop texture exports use the CPU when their GPU working buffers exceed the selected budget.	Esta sessão usa os limites de alocação do driver gráfico. Automático libera entradas de camada em cache e tenta novamente quando uma alocação na GPU falha. Quando o cache de camadas excede o orçamento selecionado, o TextureCraft libera entradas de outros conjuntos de texturas, começando pelas usadas há mais tempo. O conjunto de texturas ativo mantém suas entradas mesmo que excedam o orçamento. As exportações de textura compatíveis no desktop usam a CPU quando os buffers de trabalho da GPU excedem o orçamento selecionado.
+	Thorn	Espinho
+	Threads that paint, bake and export. Applies on restart.	Threads que pintam, fazem bake e exportam. Aplica-se ao reiniciar.
+	threshold	limiar
+	Thumbnail size	Tamanho das miniaturas
+	Tick a texture set to export	Marque um conjunto de texturas para exportar
+	Tick Use UV Tile workflow first	Marque primeiro Usar fluxo de trabalho com tiles UV
 	Tile	Repetir
+	Tile Generator	Gerador de ladrilhos
+	Tile preview	Pré-visualização do ladrilho
+	Tile Safe Rotation	Rotação segura para repetição
 	Tiles	Ladrilhos
+	Tiling	Repetição
+	Tiling mode	Modo de repetição
 	Tint	Tonalizar
+	tint	tonalidade
+	Tints the shadows, midtones and highlights each towards a color.	Tonaliza as sombras, os meios-tons e os realces, cada um em direção a uma cor.
 	Title bar	Barra de título
+	Toggle animation	Ativar/desativar animação
+	Toggle layer visibility	Alternar a visibilidade da camada
+	Toggle lazy mouse	Ativar/desativar lazy mouse
 	Toggle mask	Alternar máscara
+	Toggle path corner	Alternar canto do caminho
+	Toggle quick mask editing	Ativar/desativar a edição da máscara rápida
+	Toggle symmetry	Ativar/desativar simetria
+	Toggle texture set visibility	Alternar a visibilidade do conjunto de texturas
+	Toggle transform handles	Ativar/desativar as alças de transformação
+	Toggle warp editing	Ativar/desativar a edição de deformação
 	Tone mapping	Mapeamento de tons
+	Tool shelf	Prateleira de ferramentas
+	Top background	Fundo superior
+	Top To Bottom	De cima para baixo
 	Top view	Vista superior
 	Torus	Toro
+	Tracer	Traçador
+	trail	rastro
+	transform	transformar
+	Transform stencil	Transformar o estêncil
+	Transform tool	Ferramenta de transformação
+	Transform warp	Transformar deformação
 	transm	transm
+	transm color	cor transm
 	Transmission	Transmissão
+	Transmission color	Cor de transmissão
+	Transmissive	Transmissivo
+	transmissive	transmissivo
 	Tri-planar projection	Projeção triplanar
 	Triangle fill	Preenchimento de triângulos
 	Triangle fills single triangles, Polygon whole quads and n-gons, Mesh the connected geometry, UV island the UV islands	Triângulo preenche triângulos isolados, Polígono quads e n-gons inteiros, Malha a geometria conectada, Ilha UV as ilhas UV
+	Triplanar Contrast	Contraste triplanar
+	Truchet arcs	Arcos de Truchet
+	Turn off the issues filter to see every row.	Desative o filtro de problemas para ver todas as linhas.
 	Turn the environment light (3D view)	Girar a luz de ambiente (vista 3D)
+	Turns dark into light and light into dark.	Transforma o escuro em claro e o claro em escuro.
+	Turns the colors into grays.	Transforma as cores em tons de cinza.
+	Turns the layer's height into its normal.	Transforma a altura da camada na normal dela.
+	Turns the values into a sharp or soft cut at a chosen position.	Transforma os valores em um corte nítido ou suave em uma posição escolhida.
 	Twill weave	Tecido sarja
 	UDIM plane	Plano UDIM
 	UDIM tiles painted by this texture set, each at the set's size	Tiles UDIM pintados por este conjunto de texturas, cada um no tamanho do conjunto
@@ -968,62 +1332,263 @@
 	UI layout: {error}	Layout da interface: {error}
 	UI layouts	Layouts da interface
 	UI {ms} ms	Interface {ms} ms
+	Unassigned	Não atribuído
+	Unavailable	Indisponível
+	Uncheck all	Desmarcar tudo
+	Uncheck All Mesh Maps	Desmarcar todos os mapas de malha
+	Uncheck All Texture Sets	Desmarcar todos os conjuntos de texturas
+	Undo history steps	Passos do histórico de desfazer
+	Undo steps each project keeps; the oldest are dropped beyond them. 0 keeps every step.	Passos de desfazer que cada projeto mantém; os mais antigos além desse número são descartados. 0 mantém todos os passos.
 	Unfinished template edit	Edição de modelo não concluída
+	Unfinished Template Edit	Edição de modelo não concluída
 	Uniform value	Valor uniforme
+	Unit scale	Escala da unidade
+	Unprocessed	Sem processamento
+	Up to date	Atualizado
+	Update All	Atualizar todos
+	Update Assets panel	Atualizar o painel Recursos
+	Update every	Atualizar a cada
+	Update resources	Atualizar recursos
+	Update resources used in project	Atualizar os recursos usados no projeto
+	Updated {count} resources	{count} recursos atualizados
+	Updated {count} resources; could not update {failed}	{count} recursos atualizados; não foi possível atualizar {failed}
+	Usage	Uso
+	Usages	Usos
 	USD binary, textures alongside	USD binário, texturas ao lado
 	USD text, textures alongside	USD em texto, texturas ao lado
 	USDZ with textures	USDZ com texturas
+	Use a separate texture set for each tile	Usar um conjunto de texturas separado para cada bloco
 	Use an equirectangular .hdr or .exr image as the environment	Usar uma imagem equirretangular .hdr ou .exr como ambiente
 	Use as brush alpha	Usar como alpha do pincel
+	Use both on every channel	Usar ambos em todos os canais
+	Use IOR for specular reflection	Usar IOR para a reflexão especular
 	Use Low Poly Mesh as High Poly Mesh	Usar a malha low poly como malha high poly
+	Use Micro Details	Usar microdetalhes
+	Use simplified thumbnails (improves performance)	Usar miniaturas simplificadas (melhora o desempenho)
+	Use Texture	Usar textura
 	Use the control channel or `texturecraft-cli render` for screenshots	Use o canal de controle ou `texturecraft-cli render` para capturas de tela
+	Use the mesh file’s unit scale	Usar a escala de unidade do arquivo de malha
 	Use the operating system's window frame and buttons instead of TextureCraft's own title bar	Usar a moldura e os botões de janela do sistema operacional em vez da barra de título própria do TextureCraft
+	Use the unit scale stored in the mesh file	Usar a escala de unidade armazenada no arquivo de malha
+	Use thickness map	Usar mapa de espessura
+	Use this blend mode on every channel	Usar este modo de mesclagem em todos os canais
 	Use this brush (keeps its size)	Usar este pincel (mantém o tamanho)
+	Use this brush (with its size)	Usar este pincel (com o tamanho dele)
+	Use this opacity on every channel	Usar esta opacidade em todos os canais
+	Use tool	Usar ferramenta
+	Use UV Tile workflow	Usar fluxo de trabalho com tiles UV
+	Use World Units	Usar unidades do mundo
+	Used on a Mask	Usado em uma máscara
+	User fonts	Fontes do usuário
+	User0	Usuário0
+	user0	usuário0
+	User1	Usuário1
+	user1	usuário1
+	User10	Usuário10
+	user10	usuário10
+	User11	Usuário11
+	user11	usuário11
+	User12	Usuário12
+	user12	usuário12
+	User13	Usuário13
+	user13	usuário13
+	User14	Usuário14
+	user14	usuário14
+	User15	Usuário15
+	user15	usuário15
+	User16	Usuário16
+	user16	usuário16
+	User17	Usuário17
+	user17	usuário17
+	User18	Usuário18
+	user18	usuário18
+	User19	Usuário19
+	user19	usuário19
+	User2	Usuário2
+	user2	usuário2
+	User20	Usuário20
+	user20	usuário20
+	User21	Usuário21
+	user21	usuário21
+	User22	Usuário22
+	user22	usuário22
+	User23	Usuário23
+	user23	usuário23
+	User24	Usuário24
+	user24	usuário24
+	User25	Usuário25
+	user25	usuário25
+	User26	Usuário26
+	user26	usuário26
+	User27	Usuário27
+	user27	usuário27
+	User28	Usuário28
+	user28	usuário28
+	User29	Usuário29
+	user29	usuário29
+	User3	Usuário3
+	user3	usuário3
+	User30	Usuário30
+	user30	usuário30
+	User31	Usuário31
+	user31	usuário31
+	User4	Usuário4
+	user4	usuário4
+	User5	Usuário5
+	user5	usuário5
+	User6	Usuário6
+	user6	usuário6
+	User7	Usuário7
+	user7	usuário7
+	User8	Usuário8
+	user8	usuário8
+	User9	Usuário9
+	user9	usuário9
+	Uses the index of refraction for dielectric reflectance at normal incidence. Specular level adjusts the surface reflection.	Usa o índice de refração para a refletância dielétrica na incidência normal. O nível especular ajusta a reflexão da superfície.
+	UV Border Distance	Distância da borda UV
+	UV Borders Color	Cor das bordas UV
+	UV Borders Width	Largura das bordas UV
 	UV checker	Xadrez UV
+	UV Checker	Xadrez UV
 	UV island fill	Preenchimento de ilhas UV
+	UV padding	Margem UV
 	UV projection	Projeção UV
+	UV Random Color	Cor aleatória de UV
 	UV Seams	Costuras UV
+	UV tile	Tile UV
+	UV tile files	Arquivos de tiles UV
+	UV tile grid	Grade de tiles UV
+	UV tile info	Informações do tile UV
+	UV tile layout	Layout de tiles UV
 	UV Tile settings (UDIMs)	Configurações de tiles UV (UDIM)
 	UV tile {tile} resolution	Resolução do tile UV {tile}
+	UV tile {udim}	Tile UV {udim}
 	UV tiles	Tiles UV
 	UV tiles (UDIM)	Tiles UV (UDIM)
 	UV transformations	Transformações UV
+	UV Wrap	Envolvimento UV
+	validate	validar
+	Validation Mode	Modo de validação
+	Value bounds	Limites de valor
 	Value Bounds Max	Limite máximo
 	Value Bounds Min	Limite mínimo
 	Version: {version} ({gpu})	Versão: {version} ({gpu})
 	Vertex Color	Cor do vértice
+	Vertical Angle	Ângulo vertical
+	Vertical mask	Máscara vertical
+	Vertical offset	Deslocamento vertical
+	Vertical Rotation	Rotação vertical
+	Very High (128 spp)	Muito alta (128 spp)
+	Very Low (4 spp)	Muito baixa (4 spp)
+	View camera	Câmera de visualização
+	View layout	Layout da vista
+	View mode	Modo de exibição
+	View the UV tiles assigned to each texture set	Ver os tiles UV atribuídos a cada conjunto de texturas
 	View through this camera	Ver por esta câmera
 	Viewer settings	Configurações do visualizador
+	Viewers layout: 2D only	Layout dos visualizadores: somente 2D
+	Viewers layout: 3D only	Layout dos visualizadores: somente 3D
+	Viewers layout: 3D/2D	Layout dos visualizadores: 3D/2D
+	Viewers layout: Swap 3D/2D	Layout dos visualizadores: trocar 3D/2D
 	Viewport	Viewport
 	Viewport and brush (fixed)	Viewport e pincel (fixos)
+	Viewport GPU input cache: {usage}	Cache de entradas da GPU da viewport: {usage}
+	Viewport Scaling	Dimensionamento da viewport
 	Views	Vistas
+	Vignette	Vinheta
 	Visible polygons only	Apenas polígonos visíveis
+	Visualization settings	Configurações de visualização
 	Vivid light	Luz brilhante
 	Voronoi	Voronoi
+	Waiting	Aguardando
+	Waiting for the first material update	Aguardando a primeira atualização do material
+	Warning: {message}	Aviso: {message}
 	Warp	Deformar
+	warp	distorcer
 	Warp Directional	Deformar direcional
+	Warp Mode	Modo de deformação
+	Warp mode	Modo de deformação
+	Warp projection	Projeção com deformação
+	Wave scales	Escamas onduladas
 	Wavefront OBJ with MTL, textures alongside	Wavefront OBJ com MTL, texturas ao lado
+	Waves	Ondas
+	Wear Coverage	Cobertura do desgaste
+	Wear Definition	Definição do desgaste
 	WebGPU isn't available in this browser, so TextureCraft runs on WebGL2: Rendering mode path traces on the CPU (slower) and large texture sets show at reduced resolution. A current Chrome, Edge or Safari has WebGPU.	O WebGPU não está disponível neste navegador, então o TextureCraft usa WebGL2: o modo de renderização faz path tracing na CPU (mais lento) e conjuntos de texturas grandes aparecem em resolução reduzida. As versões atuais do Chrome, Edge e Safari têm WebGPU.
 	What the 3D view shows while the bake runs: the newest finished map, one finished map, or the material. Maps not baked yet show a neutral value.	O que a vista 3D mostra durante o bake: o último mapa concluído, um mapa concluído à escolha ou o material. Mapas ainda não gerados mostram um valor neutro.
+	Wheel	Roda
 	Wheel / Alt + RMB drag	Roda do mouse / Alt + arrastar com botão direito
+	Wheel speed	Velocidade da roda
+	Which part of {map}?	Qual parte de {map}?
 	Width (texels at 2K)	Largura (texels em 2K)
+	Wireframe color	Cor do wireframe
+	Wireframe opacity	Opacidade do wireframe
+	With displacement/tessellation	Com deslocamento/tesselação
+	Without displacement/tessellation	Sem deslocamento/tesselação
 	Wood grain	Veio de madeira
+	Working color space	Espaço de cores de trabalho
 	Works in texture space, like the blur: it does not cross UV seams.	Funciona no espaço de textura, como o desfoque: não atravessa costuras de UV.
+	World axes	Eixos do mundo
+	World space	Espaço do mundo
 	World Space Normal	Normal no espaço do mundo
+	World space normal	Normal no espaço do mundo
+	World Space Normals	Normais no espaço do mundo
+	Worn fibreglass edges.	Bordas de fibra de vidro desgastadas.
+	Worn Metal Edges	Bordas de metal desgastadas
+	Worn metal edges, scratched.	Bordas de metal desgastadas e arranhadas.
+	wrap	dar a volta
 	Write 1 minus the value in this channel	Gravar 1 menos o valor neste canal
+	Write the selected textures, and the extra files ticked in the settings	Gravar as texturas selecionadas e os arquivos extras marcados nas configurações
+	X amount	Quantidade em X
+	Y amount	Quantidade em Y
 	Yellow / blue	Amarelo / azul
+	You can enable or disable UV tiles later in Texture Set Settings.	Você pode ativar ou desativar os tiles UV depois em Configurações do conjunto de texturas.
+	Young bark	Casca jovem
+	Your assets	Seus recursos
+	Zoom axis	Eixo do zoom
+	Zoom speed	Velocidade do zoom
+	Zoom: press and drag down to zoom in, up to zoom out	Zoom: pressione e arraste para baixo para aproximar, para cima para afastar
+	Zoom: press and drag left to zoom in, right to zoom out	Zoom: pressione e arraste para a esquerda para aproximar, para a direita para afastar
+	Zoom: press and drag right to zoom in, left to zoom out	Zoom: pressione e arraste para a direita para aproximar, para a esquerda para afastar
 	Zoom: press and drag up to move closer, down to move away	Zoom: pressione e arraste para cima para aproximar e para baixo para afastar
 	Zoom: press and drag up to zoom in, down to zoom out	Zoom: pressione e arraste para cima para ampliar e para baixo para reduzir
 	{action} (undone)	{action} (desfeito)
+	{channel} format	Formato de {channel}
+	{channel} formats	Formatos de {channel}
+	{count} cores in total	{count} núcleos no total
+	{count} differing settings	{count} configurações diferentes
 	{count} effects	{count} efeitos
+	{count} resources changed on disk	{count} recursos alterados no disco
 	{file}: add above the selected layer (or drag it into the layer stack or onto the viewport)	{file}: adicionar acima da camada selecionada (ou arraste-o para a pilha de camadas ou para a viewport)
 	{file}: replace the selected layer's mask (or drag it onto a layer in the stack)	{file}: substituir a máscara da camada selecionada (ou arrastá-la para uma camada da pilha)
 	{key} + LMB	{key} + botão esquerdo
 	{key} + LMB drag	{key} + arrastar com botão esquerdo
 	{key} + MMB drag	{key} + arrastar com botão do meio
 	{key} + RMB drag	{key} + arrastar com botão direito
+	{layer} / mask / {name}	{layer} / máscara / {name}
+	{map} map not baked	Sem bake do mapa {map}
+	{map} map out of date	Mapa {map} desatualizado
+	{map} Settings	Configurações de {map}
+	{names} and {count} more	{names} e mais {count}
+	{name}  +{n} more	{name}  +{n} mais
 	{name} copy	Cópia de {name}
+	{name} dial	Seletor giratório de {name}
+	{name} has changed since this list was made	{name} mudou desde que esta lista foi criada
+	{name} now reads {path}	{name} agora lê {path}
 	{n} bits	{n} bits
 	{n} control points. Click the mesh (or the 2D view) to add points and drag them to adjust; click the first point to close the path. Enter paints it with the brush (a closed, filled path fills its inside), Esc cancels.	{n} pontos de controle. Clique na malha (ou na vista 2D) para adicionar pontos e arraste-os para ajustar; clique no primeiro ponto para fechar o caminho. Enter pinta o caminho com o pincel (um caminho fechado e preenchido preenche o interior), Esc cancela.
+	{n} files ignored	{n} arquivos ignorados
 	{n} items share a shortcut; the first one listed wins.	{n} itens compartilham um atalho; o primeiro listado prevalece.
+	{n} maps of {count} texture sets failed.	{n} mapas de {count} conjuntos de texturas falharam.
+	{n} maps of {set} failed.	{n} mapas de {set} falharam.
+	{n} output maps will be exported	{n} mapas de saída serão exportados
+	{n} textures selected for export	{n} texturas selecionadas para exportação
+	{n}x{n} (Texture Set size)	{n}x{n} (tamanho do conjunto de texturas)
+	{overlay} Color	Cor de {overlay}
 	{pattern} (scale {scale}, seed {seed})	{pattern} (escala {scale}, semente {seed})
+	{settings} Sync	Sincronização de {settings}
+	{setting} override	Substituição de {setting}
+	{set}: no high poly part matches {names}	{set}: nenhuma parte high poly corresponde a {names}
+	{set}: {percent}% of the UV layout overlaps, so those texels bake one place for several	{set}: {percent}% do layout UV se sobrepõe, portanto o bake desses texels usa um só lugar para vários
+	{values} · {count} more	{values} · mais {count}
+	{width}x{height} (Texture Set size)	{width}x{height} (tamanho do conjunto de texturas)

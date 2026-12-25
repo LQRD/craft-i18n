@@ -4487,42 +4487,115 @@ file-filter	Flattener presets	Predefinidos de achatamento
 @msg	give `x` and `y` (and a `tolerance` of 0 or more)	informe `x` e `y` (e uma `tolerance` igual ou maior que 0)
 @msg	give `xml`, one SVG <filter> element	informe `xml`, um elemento SVG <filter>
 @msg	give `{a}` and `{b}`	informe `{a}` e `{b}`
+@msg	give `{key}` or `{other}`, not both	informe `{key}` ou `{other}`, não ambos
+@msg	give a character's Unicode code point, as U+3001	informe o ponto de código Unicode de um caractere, como U+3001
+@msg	give a CoordinateSystem value	informe um valor de CoordinateSystem
 @msg	give a fraction `t` from 0 to 1	informe uma fração `t` de 0 a 1
+@msg	give a mode or r/g/b, c/m/y/k, gray or tint adjustments	informe um modo ou ajustes de r/g/b, c/m/y/k, gray ou tint
+@msg	give a name or an index	informe um nome ou um índice
+@msg	give a name, as a string	informe um nome, como uma string
+@msg	give a name, or paint the active proxy with a saved preset	informe um nome, ou pinte o proxy ativo com uma predefinição salva
+@msg	give a name, or select a stroke with a saved profile	informe um nome, ou selecione um traçado com um perfil salvo
+@msg	give a pattern name or select an object painted with a pattern	informe o nome de um padrão ou selecione um objeto pintado com um padrão
+@msg	give a ScreenMode value	informe um valor de ScreenMode
+@msg	give a Variable or null	informe uma Variable ou null
+@msg	give anchor or side, not both	informe anchor ou side, não ambos
+@msg	give at least one of `name`, `kind`, `text`, `within`, `intersects`, `minWidth`, `maxWidth`, `minHeight`, `maxHeight`, `minThickness`, `maxThickness`, `minArea`, `maxArea`, `minAnchors`, `maxAnchors`	informe pelo menos um de `name`, `kind`, `text`, `within`, `intersects`, `minWidth`, `maxWidth`, `minHeight`, `maxHeight`, `minThickness`, `maxThickness`, `minArea`, `maxArea`, `minAnchors`, `maxAnchors`
+@msg	give at least one of clip, invert, disabled, linked	informe pelo menos um de clip, invert, disabled, linked
+@msg	give base: "none", "hard", "soft" or a set's name	informe base: "none", "hard", "soft" ou o nome de um conjunto
 @msg	give both `start` and `end` [x, y] (or neither)	informe `start` e `end` [x, y] (ou nenhum dos dois)
+@msg	give color, none, swatch or gradient	informe color, none, swatch ou gradient
+@msg	give color, none, swatch, gradient or opacity	informe color, none, swatch, gradient ou opacity
 @msg	give corners of the path: anchors between two straight sides	informe cantos do caminho: pontos de ancoragem entre dois lados retos
 @msg	give corners of the path: anchors where its sides meet at an angle	informe os cantos do caminho: pontos de ancoragem onde os lados se encontram em ângulo
+@msg	give dataBase64	informe dataBase64
+@msg	give either `start` for a new path or `id`, not both	informe `start` para um novo caminho ou `id`, mas não ambos
+@msg	give either at (a click) or area (a path drawn around the overlaps)	informe at (um clique) ou area (um caminho desenhado em volta das sobreposições)
+@msg	give exactly one of `at`, `rect` and `points`	informe exatamente um de `at`, `rect` e `points`
+@msg	give exactly one of `path` and `dataBase64`	informe exatamente um entre `path` e `dataBase64`
+@msg	give exactly one of `path` and `source`	informe exatamente um de `path` e `source`
+@msg	give exactly one of `path`, `data` and `dataBase64`	informe exatamente um de `path`, `data` e `dataBase64`
+@msg	give exactly one of `through` and `toward`	informe exatamente um entre `through` e `toward`
+@msg	give fill, stroke, opacity and/or blend	informe fill, stroke, opacity e/ou blend
+@msg	give formats or a preset, not both	informe formats ou uma predefinição, não ambos
 @msg	give horizontal or vertical	informe horizontal ou vertical
+@msg	give index or indexes, not both	informe index ou indexes, não ambos
+@msg	give name or value	informe name ou value
+@msg	give newName or delete	informe newName ou delete
+@msg	give offset or by	informe offset ou by
+@msg	give one <filter> element	informe um elemento <filter>
+@msg	give one of `path`, `name`, `data` or `dataBase64`	informe um entre `path`, `name`, `data` ou `dataBase64`
+@msg	give one of `to`, `rect` or `at`	informe um de `to`, `rect` ou `at`
+@msg	give one of assets, layers, selection or fullDocument	informe um de assets, layers, selection ou fullDocument
+@msg	give one of path, data or dataBase64	informe path, data ou dataBase64
+@msg	give one page item	informe um item de página
+@msg	give only one of `index`, `indices` and `t`	informe apenas um entre `index`, `indices` e `t`
+@msg	give only one of onto, above, below, icon and a column place	informe apenas um de onto, above, below, icon e uma posição de coluna
 @msg	give only one of onto, below and above	informe apenas um entre onto, below e above
+@msg	give opacity or blend	informe opacity ou blend
+@msg	give origin: [x, y], or reset: true	informe origin: [x, y], ou reset: true
+@msg	give overprintFill, overprintStroke, showCenter, imageMap, url or note	informe overprintFill, overprintStroke, showCenter, imageMap, url ou note
+@msg	give path (a file) or folder	informe path (um arquivo) ou folder
+@msg	give path, or name and dataBase64	informe path, ou name e dataBase64
+@msg	give paths or files	informe paths ou files
+@msg	give rows, rowHeight, columns or columnWidth	informe rows, rowHeight, columns ou columnWidth
+@msg	give svg, or dataBase64 of an SVG or SVGZ file	informe svg, ou o dataBase64 de um arquivo SVG ou SVGZ
+@msg	give text	informe text
+@msg	give the asset a name	dê um nome ao ativo
+@msg	give the image ids to replace	informe os ids das imagens a substituir
 @msg	give the path `id`	informe o `id` do caminho
 @msg	give the path `id` and the width point `index`	informe o `id` do caminho e o `index` do ponto de largura
+@msg	give the preset a `name`	dê um `name` à predefinição
+@msg	give the preset a name	dê um nome à predefinição
+@msg	give the preset a name (1–64 characters)	dê um nome à predefinição (1–64 caracteres)
+@msg	give the style a name	dê um nome ao estilo
+@msg	give two or more style `names`	informe dois ou mais `names` de estilos
+@msg	give two or more swatches	informe duas ou mais amostras
+@msg	give x, y, or a handle's length or angle	informe x, y, ou o comprimento ou ângulo de uma alça
+@msg	give {key, value} or {values}	informe {key, value} ou {values}
 	Glass…	Vidro…
 	Global Adjust	Ajuste global
 	Global Brush Dimensions	Dimensões globais do pincel
+@msg	Global Edit is off	A edição global está desativada
 	Global Edit Options	Opções de edição global
 @msg	Global Edit works on paths, compound paths, symbol instances and groups of them	A edição global funciona com caminhos, caminhos compostos, instâncias de símbolos e grupos deles
+@msg	global must be true or false	global deve ser true ou false
 	Global Process Color	Cor global de processo
 	Global Process Color, CMYK	Cor de processo global, CMYK
+	Glossy	Brilhante
 	Glow Amount	Quantidade de brilho
 	Glow Orb	Orbe luminoso
 	Glowing Edges	Bordas brilhantes
 	Glowing Edges…	Bordas brilhantes…
 	Glyph Bounds	Limites do glifo
+	Glyph Categories	Categorias de glifos
+	Glyph Scaling	Dimensionamento de glifos
 	Glyph Scaling:	Dimensionamento de glifos:
 @msg	glyph {_1} is not drawn for {ch} with the character's style (such as All Caps, Small Caps or a numeral system)	o glifo {_1} não é desenhado para {ch} com o estilo do caractere (como Tudo em maiúsculas, Versaletes ou um sistema de numerais)
+@msg	glyph {g} is not an alternate of {ch} in {_1} {_2}	o glifo {g} não é uma alternativa de {ch} em {_1} {_2}
 	glyph {id}	glifo {id}
+breakText	Glyphs	Glifos
 	Go to Artboard	Ir para prancheta
 	Go to Conflict	Ir para o conflito
 	Go To Link	Ir para o link
+	Gold	Ouro
+	Golden	Dourado
 	GPL palettes keep solid colours only, as RGB.	Paletas GPL mantêm apenas cores sólidas, como RGB.
 	GPU Performance	Desempenho da GPU
 	Grab bag	Todos juntos
+	Gradient (. or Shift+.)	Gradiente (. ou Shift+.)
 	Gradient (.)	Gradiente (.)
 	Gradient across stroke	Gradiente através do traçado
 	Gradient along stroke	Gradiente ao longo do traçado
 	Gradient and Mesh Resolution:	Resolução do gradiente e da malha:
+	Gradient Fill	Preenchimento gradiente
 	Gradient Fill: click to apply, drag onto art	Preenchimento de gradiente: clique para aplicar, arraste sobre a arte
 	Gradient Finishes	Finalizações de gradiente
 	Gradient Mesh	Malha de gradiente
+	Gradient Meshes	Malhas de gradiente
+@msg	gradient must be "objects" or "mesh"	gradient deve ser "objects" ou "mesh"
+	Gradient Objects	Objetos com gradientes
+	Gradient Presets	Predefinições de gradiente
 	Gradient swatches	Amostras de gradiente
 	Gradient Vector	Vetor de gradiente
 	Gradient within stroke	Gradiente dentro do traçado
@@ -4540,6 +4613,7 @@ variable-kind	Graph Data	Dados do gráfico
 	Graph Options	Opções do gráfico
 	Graph Type	Tipo de gráfico
 	Graph Type…	Tipo de gráfico…
+	Graphic handles	Alças do gráfico
 	Graphic Pen	Caneta gráfica
 	Graphic Pen…	Caneta gráfica…
 	Graphic Style	Estilo gráfico
@@ -4547,20 +4621,31 @@ variable-kind	Graph Data	Dados do gráfico
 	Graphic Style Libraries Menu	Menu de bibliotecas de estilos gráficos
 	Graphic Style Library	Biblioteca de estilos gráficos
 	Graphic Style Options	Opções de estilo gráfico
+@msg	Graphic Style Options needs one selected style	Opções de estilo gráfico precisa de um estilo selecionado
 	Graphic Style Options…	Opções de estilo gráfico…
 	Graphic Styles	Estilos gráficos
 	Graphic Styles (4)	Estilos gráficos (4)
 	Graphic Styles Options	Opções de estilos gráficos
+	Graphic Styles Override Character Color	Estilos gráficos substituem a cor do caractere
+@msg	Graphics map onto the Plane, Extrude, Revolve and Inflate object types	Os gráficos são mapeados nos tipos de objeto Plano, Extrusão, Revolver e Inflar
+	Graphics map onto the Plane, Extrude, Revolve and Inflate object types.	Os gráficos são mapeados nos tipos de objeto Plano, Extrusão, Revolver e Inflar.
 	Graphics Processor	Processador gráfico
 	Graphics: {adapter}	Gráficos: {adapter}
 	Graphite Pencil	Lápis de grafite
+liquify-kind	graphs	gráficos
+@msg	graphs come in as plain art, without their data or settings	os gráficos são importados como arte comum, sem seus dados nem configurações
 	Grass Fan	Leque de grama
 	Gravity	Gravidade
 	Grays	Cinzas
 swatch	Grays	Tons de cinza
 	Grays and Neutrals	Cinzas e neutros
+@msg	grays must be "profile" or "black", not `{g}`	grays deve ser "profile" ou "black", não `{g}`
 	Grayscale	Escala de cinza
 	Grayscale images	Imagens em escala de cinza
+	Grayscale Images	Imagens em escala de cinza
+@msg	grayscale profiles can't be working spaces yet	perfis em escala de cinza ainda não podem ser espaços de trabalho de cores
+@msg	grayscale Targa depth {_1}: 8 or 16 bits per pixel	profundidade {_1} de Targa em tons de cinza: 8 ou 16 bits por pixel
+	Greek	Grego
 	Greek & Cyrillic	Grego e cirílico
 swatch	Green	Verde
 	Green Glow	Brilho verde
@@ -4569,25 +4654,47 @@ swatch	Green	Verde
 	Grey	Cinza
 	Grid by Column	Grade por coluna
 	Grid by Row	Grade por linha
+	Grid Color	Cor da grade
 	Grid Color & Opacity	Cor e opacidade da grade
+	Grid Color 1	Cor da grade 1
+	Grid Color 2	Cor da grade 2
 	Grid Colors	Cores da grade
 	Grid Colors:	Cores da grade:
+	Grid Colors: {number}	Cores da grade: {number}
 	Grid Repeat	Repetição em grade
 	Grid Size	Tamanho da grade
 	Grid Size:	Tamanho da grade:
+	Grid Style	Estilo da grade
 	Grid View	Exibição em grade
+@msg	gridColors must be a preset name or two colours	gridColors deve ser o nome de uma predefinição ou duas cores
+	Gridline Every	Linha de grade a cada
 	Gridline every:	Linha de grade a cada:
+@msg	gridlineIntersection must be true or false	gridlineIntersection deve ser true ou false
+@msg	gridPlane must be a PerspectiveGridPlaneType value	gridPlane deve ser um valor de PerspectiveGridPlaneType
 	Grids In Back	Grades atrás
+	Grids in Back	Grades atrás
+@msg	gridSize must be small, medium or large	gridSize deve ser small, medium ou large
+@msg	gridType must be a PerspectiveGridType value	gridType deve ser um valor de PerspectiveGridType
+	Grit Textures	Texturas granuladas
+	Group by Column	Agrupar por coluna
+	Group by Row	Agrupar por linha
+	Group by Row…	Agrupar por linha…
 @msg	group must be the id of a Shaper Group	group deve ser o ID de um grupo do Formador
 @msg	group must be true or false	group deve ser true ou false
+	Group Overlapping Objects	Agrupar objetos sobrepostos
 	Group Selection	Seleção de grupo
 	Group Selection Tool	Ferramenta Seleção de grupo
 	Grout Width	Largura do rejunte
 	Growth:	Crescimento:
 	Guide	Guia
+	Guide Color	Cor das guias
 	Guide Label:	Rótulo das guias:
+	Guide Style	Estilo das guias
+@msg	guide {g} is not selected	a guia {g} não está selecionada
 	Guides & Grid	Guias e grade
 @msg	guides are locked	as guias estão bloqueadas
+	Gujarati	Guzerate
+digits	Gujarati	Guzerate
 	Gunmetal	Grafite metálico
 	Gutter	Medianiz
 	Gutter:	Medianiz:
@@ -4595,34 +4702,66 @@ swatch	Green	Verde
 	H Spacing:	Espaçamento H:
 	H:	H:
 	Hair Space	Espaço ultrafino
+	Hairline Slivers…	Lascas finíssimas…
 	Half Arrow (left)	Meia seta (esquerda)
 	Half Arrow (right)	Meia seta (direita)
 	Half Circle	Semicírculo
+	Halftone Field	Campo de meios-tons
 	Halftone Pattern…	Padrão de meio-tom…
 	Halo	Halo
 	Hand-Drawn	Desenhado à mão
+@msg	handle must be 0..3	handle deve ser 0..3
 @msg	handle must be in or out	handle deve ser in ou out
+	Handle Style	Estilo das alças
+@msg	handler at {_1} expects {_2} values but its range starts with {d}	o manipulador em {_1} espera {_2} valores, mas o intervalo dele começa com {d}
+@msg	handler depth too large	profundidade do manipulador grande demais
+@msg	handler range {_1}..{_2} out of range	intervalo do manipulador {_1}..{_2} fora do intervalo
 	Handles	Alças
 	Handwriting	Manuscrita
+@msg	handles[{i}] must be an object	handles[{i}] deve ser um objeto
+@msg	handles[{i}]: `which` must be "in" or "out"	handles[{i}]: `which` deve ser "in" ou "out"
+@msg	handles[{i}]: missing anchor	handles[{i}]: falta anchor
+@msg	handles[{i}]: missing id	handles[{i}]: falta id
+@msg	handles[{i}]: object {id} has no anchor {ai} in subpath {si}	handles[{i}]: o objeto {id} não tem o ponto de ancoragem {ai} no subcaminho {si}
+@msg	handles[{i}]: object {id} is not a path	handles[{i}]: o objeto {id} não é um caminho
+	Hanging Punctuation	Pontuação suspensa
 	Hard Light	Luz forte
 	Hard Shadow	Sombra dura
+	Harmony color	Cor da harmonia
 	Harmony Rule	Regra de harmonia
 	Harmony Rules	Regras de harmonia
 	Harmony Rules:	Regras de harmonia:
 	Harmony Sets	Conjuntos de harmonia
+	Harmony wheel	Roda de harmonia
+@msg	has a step {i} that is not a valid click, change or close	tem uma etapa {i} que não é um clique, uma alteração nem um fechamento válido
+	Hazard Signs	Placas de perigo
+	Haze	Bruma
 	HDTV 1080p	HDTV 1080p
 	HDTV 720p	HDTV 720p
+	Heal	Cura
 	Health Check	Verificação de integridade
+	Health Fill	Vida
+	Heavy Blur	Desfoque intenso
 	Heavy Ink	Tinta pesada
+@msg	HEIC and HEIF images can't be opened in this build	imagens HEIC e HEIF não podem ser abertas nesta versão
+@msg	heightWidth must be from 1 to 1000 %	heightWidth deve estar entre 1 e 1000 %
+	Help Bar	Barra de ajuda
 	Help › Safe Mode…	Ajuda › Modo de segurança…
 	Help › Search Commands…	Ajuda › Pesquisar comandos…
+	Hem	Bainha
 	Hex by Column	Hexágono por coluna
 	Hex by Row	Hexágono por linha
+	Hex Color	Cor hex
+	Hex color	Cor hex
 	Hex or CSS color	Cor Hex ou CSS
+	Hex with Alpha	Hex com alfa
 	Hexagon (open)	Hexágono (aberto)
 	Hidden	Ocultos
 	Hidden Layer	Camada oculta
 	Hidden Objects:	Objetos ocultos:
+@msg	hiddenLayers applies to a PSD file placed with layers: true	hiddenLayers se aplica a um arquivo PSD colocado com layers: true
+@msg	hiddenLayers must be true or false	hiddenLayers deve ser true ou false
+@msg	hiddenObjects {v}: "layer" (the default), "omit" or "visible"	hiddenObjects {v}: "layer" (o padrão), "omit" ou "visible"
 	Hide Artboards	Ocultar pranchetas
 	Hide Bar	Ocultar barra
 	Hide Bounding Box	Ocultar caixa delimitadora

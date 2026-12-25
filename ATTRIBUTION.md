@@ -970,6 +970,19 @@ were written clean-room from the English meaning, using shared Bengali
 terminology. English keys were checked against `vectorcraft@142d6534f27c6f374953b011e91e4c1d4c1f5a44`.
 No native speaker reviewed these rows. Eligible rows are listed as Drafts.
 
+## VectorCraft: Brazilian Portuguese rows, part 19 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `` give `{key}` or `{other}`, not both `` to
+`hiddenObjects {v}: "layer" (the default), "omit" or "visible"`. The English was checked against
+`vectorcraft@a12ab85c`. 89 keep the wording of VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. The other 50 were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
+native-speaker review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## VectorCraft Telugu starter catalog (2026-12-11)
 
 Fifteen original Telugu translations for Type, Layers, Artboards, and Export,

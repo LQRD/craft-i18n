@@ -2491,3 +2491,143 @@ arrowhead	Feather
 @msg	give `x` and `y` (and a `tolerance` of 0 or more)
 @msg	give `xml`, one SVG <filter> element
 @msg	give `{a}` and `{b}`
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	give `{key}` or `{other}`, not both
+@msg	give a character's Unicode code point, as U+3001
+@msg	give a CoordinateSystem value
+@msg	give a mode or r/g/b, c/m/y/k, gray or tint adjustments
+@msg	give a name or an index
+@msg	give a name, as a string
+@msg	give a name, or paint the active proxy with a saved preset
+@msg	give a name, or select a stroke with a saved profile
+@msg	give a pattern name or select an object painted with a pattern
+@msg	give a ScreenMode value
+@msg	give a Variable or null
+@msg	give anchor or side, not both
+@msg	give at least one of `name`, `kind`, `text`, `within`, `intersects`, `minWidth`, `maxWidth`, `minHeight`, `maxHeight`, `minThickness`, `maxThickness`, `minArea`, `maxArea`, `minAnchors`, `maxAnchors`
+@msg	give at least one of clip, invert, disabled, linked
+@msg	give base: "none", "hard", "soft" or a set's name
+@msg	give color, none, swatch or gradient
+@msg	give color, none, swatch, gradient or opacity
+@msg	give dataBase64
+@msg	give either `start` for a new path or `id`, not both
+@msg	give either at (a click) or area (a path drawn around the overlaps)
+@msg	give exactly one of `at`, `rect` and `points`
+@msg	give exactly one of `path` and `dataBase64`
+@msg	give exactly one of `path` and `source`
+@msg	give exactly one of `path`, `data` and `dataBase64`
+@msg	give exactly one of `through` and `toward`
+@msg	give fill, stroke, opacity and/or blend
+@msg	give formats or a preset, not both
+@msg	give index or indexes, not both
+@msg	give name or value
+@msg	give newName or delete
+@msg	give offset or by
+@msg	give one <filter> element
+@msg	give one of `path`, `name`, `data` or `dataBase64`
+@msg	give one of `to`, `rect` or `at`
+@msg	give one of assets, layers, selection or fullDocument
+@msg	give one of path, data or dataBase64
+@msg	give one page item
+@msg	give only one of `index`, `indices` and `t`
+@msg	give only one of onto, above, below, icon and a column place
+@msg	give opacity or blend
+@msg	give origin: [x, y], or reset: true
+@msg	give overprintFill, overprintStroke, showCenter, imageMap, url or note
+@msg	give path (a file) or folder
+@msg	give path, or name and dataBase64
+@msg	give paths or files
+@msg	give rows, rowHeight, columns or columnWidth
+@msg	give svg, or dataBase64 of an SVG or SVGZ file
+@msg	give text
+@msg	give the asset a name
+@msg	give the image ids to replace
+@msg	give the preset a `name`
+@msg	give the preset a name
+@msg	give the preset a name (1–64 characters)
+@msg	give the style a name
+@msg	give two or more style `names`
+@msg	give two or more swatches
+@msg	give x, y, or a handle's length or angle
+@msg	give {key, value} or {values}
+@msg	Global Edit is off
+@msg	global must be true or false
+	Glossy
+	Glyph Categories
+	Glyph Scaling
+@msg	glyph {g} is not an alternate of {ch} in {_1} {_2}
+breakText	Glyphs
+	Gold
+	Golden
+	Gradient (. or Shift+.)
+	Gradient Fill
+	Gradient Meshes
+@msg	gradient must be "objects" or "mesh"
+	Gradient Objects
+	Gradient Presets
+	Graphic handles
+@msg	Graphic Style Options needs one selected style
+	Graphic Styles Override Character Color
+@msg	Graphics map onto the Plane, Extrude, Revolve and Inflate object types
+	Graphics map onto the Plane, Extrude, Revolve and Inflate object types.
+liquify-kind	graphs
+@msg	graphs come in as plain art, without their data or settings
+@msg	grays must be "profile" or "black", not `{g}`
+	Grayscale Images
+@msg	grayscale profiles can't be working spaces yet
+@msg	grayscale Targa depth {_1}: 8 or 16 bits per pixel
+	Greek
+	Grid Color
+	Grid Color 1
+	Grid Color 2
+	Grid Colors: {number}
+	Grid Style
+@msg	gridColors must be a preset name or two colours
+	Gridline Every
+@msg	gridlineIntersection must be true or false
+@msg	gridPlane must be a PerspectiveGridPlaneType value
+	Grids in Back
+@msg	gridSize must be small, medium or large
+@msg	gridType must be a PerspectiveGridType value
+	Grit Textures
+	Group by Column
+	Group by Row
+	Group by Row…
+	Group Overlapping Objects
+	Guide Color
+	Guide Style
+@msg	guide {g} is not selected
+	Gujarati
+digits	Gujarati
+	Hairline Slivers…
+	Halftone Field
+@msg	handle must be 0..3
+	Handle Style
+@msg	handler at {_1} expects {_2} values but its range starts with {d}
+@msg	handler depth too large
+@msg	handler range {_1}..{_2} out of range
+@msg	handles[{i}] must be an object
+@msg	handles[{i}]: `which` must be "in" or "out"
+@msg	handles[{i}]: missing anchor
+@msg	handles[{i}]: missing id
+@msg	handles[{i}]: object {id} has no anchor {ai} in subpath {si}
+@msg	handles[{i}]: object {id} is not a path
+	Hanging Punctuation
+	Harmony color
+	Harmony wheel
+@msg	has a step {i} that is not a valid click, change or close
+	Hazard Signs
+	Haze
+	Heal
+	Health Fill
+	Heavy Blur
+@msg	HEIC and HEIF images can't be opened in this build
+@msg	heightWidth must be from 1 to 1000 %
+	Help Bar
+	Hem
+	Hex Color
+	Hex color
+	Hex with Alpha
+@msg	hiddenLayers applies to a PSD file placed with layers: true
+@msg	hiddenLayers must be true or false
+@msg	hiddenObjects {v}: "layer" (the default), "omit" or "visible"

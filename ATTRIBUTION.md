@@ -265,6 +265,18 @@ all three rows on 1 November 2026. This credit and review cover these additions
 only, not the whole Romanian catalog. No in-app review is recorded. All wording
 was prepared from the English meaning without consulting another product’s localization.
 
+## DesignCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-24)
+
+127 rows of `locales/pt-br/designcraft.tsv`, from `Paragraph Border` to `⚠ out of date`. The English was checked
+against `designcraft@ccbf05b3`. 116 keep the wording of `crates/ui-egui/src/i18n/pt_br.rs` at
+`designcraft@ccbf05b31021b9dcc8bb98e069ea01e9041bd825`, under MIT OR Apache-2.0, by DesignCraft contributors. AI
+assistance for these rows is not stated there, and their credits stay in that file's history. 1 more started
+from that wording and was reworded in review, AI-assisted. The other 10 were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted: `Plate`,
+`Separating…`, `Separations`, `Shows the plates the exported PDF prints.`, `Simplified Chinese Punctuation`,
+`Single Column`, `Span Columns`, `Split Column`, `Traditional Chinese Punctuation`, `not separated`. No
+native-speaker review of these rows is recorded. 127 are listed in `drafts/pt-br/designcraft.tsv`.
+
 ## WordCraft: Options > Language rows (Your languages, Add a language)
 
 The rows for WordCraft's Options > Language page (Your languages with its proofing status, Set as

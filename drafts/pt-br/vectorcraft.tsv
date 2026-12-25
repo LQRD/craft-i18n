@@ -2631,3 +2631,143 @@ digits	Gujarati
 @msg	hiddenLayers applies to a PSD file placed with layers: true
 @msg	hiddenLayers must be true or false
 @msg	hiddenObjects {v}: "layer" (the default), "omit" or "visible"
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	invalid color
+@msg	invalid colour {c}
+@msg	invalid delta
+@msg	Invalid dimension offset
+@msg	invalid group
+@msg	invalid ICC profile: {0}
+@msg	invalid id {_1}: use 1-64 characters from A-Z a-z 0-9 . _ -
+@msg	Invalid measured point
+@msg	invalid object id {v}: expected a non-negative integer
+	Invalid panel layout; restored the default dock
+@msg	invalid parameter name {k}
+@msg	invalid pattern tile choice
+@msg	Invalid point
+@msg	invalid point
+@msg	invalid regular expression flag '{_1}'
+@msg	invalid regular expression: {m}
+@msg	invalid scale {scale}
+@msg	invalid size
+@msg	invalid t
+@msg	invalid time value
+@msg	invalid tolerance
+	Invalid VectorCraft workspace file
+	Invalid VectorCraft workspace layout
+@msg	InvalidPerspectiveGridType has no presets
+	Inventory Icons
+@msg	is a color picker's answer, whose `value` must be a color or null
+@msg	is a confirm's answer, whose `value` must be true or false
+@msg	is a prompt's answer, whose `value` must be a string or null
+@msg	is a window's answer, whose `value` must be a list of steps
+@msg	is an alert's answer, whose `value` must be "ok"
+@msg	is listed twice
+@msg	is longer than 16 KiB
+	Isolation mode
+	Isolation path
+	Issues
+	Issues fixed: {count}
+@msg	it changed or went away while it loaded
+@msg	it didn't install
+@msg	it draws its image through a clipping path
+@msg	it draws no image
+@msg	it ends inside a group or compound path
+@msg	it ends inside a multi-layer mask
+@msg	it has only a getter
+@msg	it is larger than {MAX_DICTIONARY_FILE_BYTES} bytes
+@msg	it is read-only
+@msg	it isn't a file
+	It may take minutes, so it runs in the background, where you can cancel it.
+@msg	it names {_1} plates, and at most {MAX_PLATES} are read
+	Items that open a dialog, and File, Window and Help menu items, are not listed.
+@msg	items: give a list's items as an array
+@msg	itemToExport must be an ExportForScreensItemToExport object
+@msg	its 3D effect builds no solid
+@msg	its art is not one open path
+@msg	its art is too long or too detailed for a head
+@msg	its art paints nothing
+@msg	its artboards all lie beyond the canvas (more than {_1} pt from the origin)
+@msg	its clipping masks are nested too deeply
+@msg	its ends are not apart both across and down
+@msg	its image is too large to read
+@msg	its localized names take more than {_1} KB
+@msg	its metadata has no description
+@msg	its metadata has no direct length
+@msg	its objects are nested too deep ({e})
+@msg	its path has no length
+@msg	its path has too many anchors for a bevel
+@msg	its path is too detailed for a bevel
+@msg	its plates are too large: more than {MAX_SAMPLES} pixels together
+@msg	its plates are too large: {_1} plates of {w} × {h} pixels
+@msg	its plates can't be kept together
+@msg	its shapes could not be combined into one
+@msg	its tag table lists the `{_1}` tag more than once
+	Ivory
+font-script	Japanese
+	Japanese Double Postcard
+	Japanese Envelope #3
+	Japanese Envelope #4
+	Japanese Postcard
+@msg	JavaScript Files has no field `{field}`
+@msg	job {job} has no results to insert: it was canceled
+@msg	job {job} no longer applies: its document, image or image placement changed, so generate again
+	Join to Open Path Ends
+@msg	join two different paths
+@msg	Join: a subpath went missing
+@msg	JPEG colour profile: {e}
+@msg	JPEG encoding failed: pixel buffer doesn't match the image size
+@msg	JPEG encoding failed: {e}
+@msg	JSON.parse: {why} (at offset {at})
+@msg	JSON.stringify cannot write a structure that contains itself
+@msg	jump to {pc}, past the end
+@msg	justification must be a Justification value
+@msg	justify must be auto|left|center|right|justifyAll
+	Kannada
+digits	Kannada
+@msg	kbps must be a positive number, not {kbps}
+	Keep a cache of its own, which you can clear
+	Keep data of its own with the document
+	Keep Ends of Selected Segments
+	Keep existing fields, but append those the template has
+	Keep existing fields, but replace those the template has
+	Keep Handle Angles When Reshaping Segments
+	Keep Originals
+	Keep Point Type in Place When Changing Alignment
+	Keep settings of its own
+@msg	keepColors: none of the colors the trace found matches {c}, so nothing of it is traced.
+@msg	kerning must be a number, "auto", or "optical"
+	Key
+	Key Color
+@msg	Keyboard Shortcuts closed before the set was read
+@msg	Keyboard Shortcuts is open: change the shortcuts there
+@msg	keywords must be a list of words or a comma-separated string
+@msg	keywords must be at most {MAX_KEYWORD} characters, without control characters
+@msg	kind must be 1, 2 or 3, or give a preset `name` (see perspective.presets.list)
+@msg	kind must be a VariableKind value
+@msg	kind must be graphic, fillColor, strokeColor, fillGradient, strokeGradient, fillPattern, strokePattern, charStyle or paraStyle
+	Kinsoku Set Base
+	Kinsoku Sets
+	Kinsoku Shori Settings
+	Kinsoku Shori Settings…
+	Kinsoku Shori Type
+@msg	knockout groups with brushed strokes over other translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully
+@msg	knockout groups with too many overlapping translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully
+@msg	knockout must be "on", "off", "neutral" or a bool, not {v}
+	Konkani
+	Label Each Font
+@msg	label must be a string (got {v})
+	Label:
+	Lagoon
+	Language Packs
+	Language packs add spelling and hyphenation for languages other than English. They are shared with the other Craft apps.
+	Language packs aren't available: there is no font store folder for this user.
+	Language packs can't be installed in the browser yet: only English is spell-checked here.
+	Language unavailable
+	Lantern String
+	Large to Small
+	Laser Bolt
+	Last Filter…
+	Lattice Braid
+	Lavender
+@msg	layer `{name}` has no art to export

@@ -196,6 +196,17 @@ English (clean-room), AI-assisted. No native-speaker review of these rows is rec
 
 @tlomts-dev contributed 70 Arabic (`ar`) rows to `locales/ar/wordcraft.tsv` for strings in current WordCraft code that had no row yet (recovery copies, update check, custom document properties, pane menu, spelling-dictionary messages, Print page choices, tracked-change shortcuts and similar), AI-assisted with Claude Code and written from the plain meaning of the English, in the terminology already used by the file. No other product's localisation was consulted. @salehnemari-max, the catalog's Arabic author and a native speaker, read all 70 rows line by line, asked for three wording changes (four rows, applied before the merge) and approved the PR. A follow-up wrote four rows for the macro dialog (`Macro name:`, `Record…`, `Stop Recording` and its empty-list message), moved the recovery rows to the term `استرداد`, reworded the Print scaling rows, and removed three update-check rows that WordCraft no longer uses; @salehnemari-max read these changes as a native speaker, approved them, and asked for one agreement fix (`ما زال` in the local-recovery row), which is applied.
 
+## ArtCraft Launcher: Brazilian Portuguese rows (2026-12-24)
+
+2 rows of `locales/pt-br/craft-launcher.tsv`, from
+`{name} was installed from the AUR ({pkg}). Update it with {cmd}` to
+`{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with…`. The English was checked
+against `craft-launcher@ad0fd3af`. 2 started from the wording of `crates/ui-egui/src/i18n/pt-BR.tsv` at
+`craft-launcher@ad0fd3af2cdcb5bc43b56deb27ff66ec17d57147`, under MIT OR Apache-2.0, by ArtCraft Launcher
+contributors. AI assistance for these rows is not stated there, and their credits stay in that file's history.
+They were reworded in review, AI-assisted. No native-speaker review of these rows is recorded. 2 are listed in
+`drafts/pt-br/craft-launcher.tsv`.
+
 ## WordCraft: Arabic number agreement
 
 Saleh Hassan Alnemari (@salehnemari-max), AI-assisted with Claude Code (Opus 5.5), reworded 12

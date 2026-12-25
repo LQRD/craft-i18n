@@ -681,7 +681,7 @@ axis	Both	Obě
 @msg	closing needs three anchors	uzavření vyžaduje tři kotevní body
 	Clumped	Shluky
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	Barvy CMYK se tisknou s vlastními hodnotami; při vypnutí projdou také nastavením barev.
+	CMYK colors print with their own values; off, they go through the color settings too.	Barvy CMYK se tisknou s vlastními hodnotami; při vypnutí projdou také nastavením barev.
 	CMYK Equivalents	Ekvivalenty CMYK
 	CMYK profile in effect	Platný profil CMYK
 	Collapse Panels to Icons	Sbalit panely na ikony
@@ -749,7 +749,7 @@ axis	Both	Obě
 	Complementary 2	Komplementární 2
 	Complete	Úplná
 	Complexity:	Složitost:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Kompozitní barvy se na něj převádějí; separace podle něj separují, pokud je to profil CMYK.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Kompozitní barvy se na něj převádějí; separace podle něj separují, pokud je to profil CMYK.
 	Compound	Složená
 	Compound 2	Složená 2
 	Compound Path	Složená cesta
@@ -1663,7 +1663,7 @@ effect	Horizontal	Vodorovný
 	Horizontal Plane	Vodorovná rovina
 	Horizontal Scale %	Vodorovná změna velikosti %
 	Horizontal:	Vodorovně:
-	How colours outside the press's gamut are separated.	Jak se separují barvy mimo gamut tiskového stroje.
+	How colors outside the press's gamut are separated.	Jak se separují barvy mimo gamut tiskového stroje.
 	HTML and Images	HTML a obrazy
 	Hyphen Limit:	Limit spojovníků:
 	Hyphenate	Dělit slova

@@ -679,7 +679,7 @@ axis	Both	Molemmat
 @msg	closing needs three anchors	sulkeminen vaatii kolme ankkuria
 	Clumped	Kasautunut
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK-värit tulostetaan omilla arvoillaan; pois päältä ne kulkevat myös väriasetusten kautta.
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK-värit tulostetaan omilla arvoillaan; pois päältä ne kulkevat myös väriasetusten kautta.
 	CMYK Equivalents	CMYK-vastineet
 	CMYK profile in effect	Käytössä oleva CMYK-profiili
 	Collapse Panels to Icons	Pienennä paneelit kuvakkeiksi
@@ -747,7 +747,7 @@ axis	Both	Molemmat
 	Complementary 2	Vastaväri 2
 	Complete	Kokonainen
 	Complexity:	Monimutkaisuus:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Yhdistelmävärit muunnetaan siihen; erottelut tehdään sen mukaan, kun se on CMYK-profiili.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Yhdistelmävärit muunnetaan siihen; erottelut tehdään sen mukaan, kun se on CMYK-profiili.
 	Compound	Yhdistelmä
 	Compound 2	Yhdistelmä 2
 	Compound Path	Yhdistelmäpolku
@@ -1655,7 +1655,7 @@ effect	Horizontal	Vaaka
 	Horizontal Plane	Vaakataso
 	Horizontal Scale %	Vaakaskaalaus %
 	Horizontal:	Vaaka:
-	How colours outside the press's gamut are separated.	Miten painokoneen väriavaruuden ulkopuoliset värit erotellaan.
+	How colors outside the press's gamut are separated.	Miten painokoneen väriavaruuden ulkopuoliset värit erotellaan.
 	HTML and Images	HTML ja kuvat
 	Hyphen Limit:	Tavuviivaraja:
 	Hyphenate	Tavuta

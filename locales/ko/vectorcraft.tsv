@@ -675,7 +675,7 @@ swatch	Chocolate	초콜릿색
 @msg	closing needs three anchors	닫으려면 앵커가 세 개 필요합니다
 	Clumped	뭉침
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK 색상은 자체 값으로 인쇄되며, 끄면 색상 설정도 거칩니다.
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK 색상은 자체 값으로 인쇄되며, 끄면 색상 설정도 거칩니다.
 	CMYK Equivalents	CMYK 대응 색상
 	CMYK profile in effect	적용 중인 CMYK 프로파일
 swatch	Coffee	커피색
@@ -745,7 +745,7 @@ swatch	Coffee	커피색
 	Complementary 2	보색 2
 	Complete	전체
 	Complexity:	복잡도:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	합성 색상은 이 프로필로 변환되며, CMYK 프로필이면 분판에도 사용됩니다.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	합성 색상은 이 프로필로 변환되며, CMYK 프로필이면 분판에도 사용됩니다.
 	Compound	복합
 	Compound 2	복합 2
 	Compound Path	컴파운드 패스
@@ -1647,7 +1647,7 @@ effect	Horizontal	가로
 	Horizontal Plane	수평면
 	Horizontal Scale %	가로 비율 %
 	Horizontal:	가로:
-	How colours outside the press's gamut are separated.	프레스의 색상 영역을 벗어난 색상을 분리하는 방식입니다.
+	How colors outside the press's gamut are separated.	프레스의 색상 영역을 벗어난 색상을 분리하는 방식입니다.
 	HTML and Images	HTML 및 이미지
 	Hyphen Limit:	연속 하이픈 제한:
 	Hyphenate	하이픈 넣기

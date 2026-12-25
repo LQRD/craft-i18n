@@ -7895,34 +7895,74 @@ file-filter	Templates	Modelos
 	Toolbar: Advanced / Basic	Barra de ferramentas: Avançada / básica
 	Toolbar: Remove Command	Barra de ferramentas: Remover comando
 	Toolbar: Remove Tool	Barra de ferramentas: Remover ferramenta
+	Toolbar: Rename Button	Barra de ferramentas: Renomear botão
 	Toolbar: Reset	Barra de ferramentas: Redefinir
 	Toolbar: Show Controls	Barra de ferramentas: Mostrar controles
 	Toolbar: Single/Double Column	Barra de ferramentas: Coluna única/dupla
 	Toolbars	Barras de ferramentas
+	Toolpaths on the media	Percursos de corte na mídia
 	Tools take a single key (optionally with Shift)	Ferramentas usam uma única tecla (opcionalmente com Shift)
 	Tooth Height:	Altura do dente:
 	Top in Front	Superior na frente
+	Top Left Corner	Canto superior esquerdo
 	Top Left:	Superior esquerdo:
+	Top Right Corner	Canto superior direito
 	Top Right:	Superior direito:
+@msg	top scope out of range	escopo superior fora do intervalo
 	Top to Bottom	De cima para baixo
 	Top-Justified Tab	Parada de tabulação superior
 	Top-to-Top Leading	Entrelinha de topo a topo
+@msg	toPrecision() argument must be between 1 and 21	o argumento de toPrecision() deve estar entre 1 e 21
 	Torn Edges	Bordas rasgadas
 	Torn Edges…	Bordas rasgadas…
+@msg	toSource: a getter cannot be written as source	toSource: um getter não pode ser gravado como código-fonte
+@msg	toSource: a Symbol cannot be written as source	toSource: um Symbol não pode ser escrito como código-fonte
+@msg	toSource: an array with properties besides its elements, a property that is not enumerable or another prototype cannot be written as source	toSource: uma matriz com propriedades além dos elementos, com uma propriedade não enumerável ou com outro protótipo não pode ser gravada como código-fonte
+@msg	toSource: an object with a property that is not enumerable, or whose prototype is not Object.prototype, cannot be written as source	toSource: um objeto com uma propriedade não enumerável, ou cujo protótipo não é Object.prototype, não pode ser gravado como código-fonte
+@msg	toSource: an object with a Symbol property cannot be written as source	toSource: um objeto com uma propriedade Symbol não pode ser escrito como código-fonte
+@msg	toSource: the source is too long	toSource: o código-fonte é longo demais
+@msg	toSource: the value contains itself	toSource: o valor contém a si mesmo
+@msg	toSource: the value has too many entries	toSource: o valor tem entradas demais
+@msg	toSource: the value is nested too deep	toSource: o valor está aninhado em níveis demais
+@msg	toString is not a function	toString não é uma função
+	Total Width	Largura total
 	Total Width:	Largura total:
+	Touch	Toque
 	Touch Type	Texto de toque
 	Touch Type Tool	Ferramenta Texto de toque
+	Touching	Objetos tocados
 	Trace	Traçar
 	Trace the image with the Default preset	Traçar a imagem com a predefinição padrão
 	Tracing	Traçado de imagem
+	Tracing images and comparing fonts…	Traçando imagens e comparando fontes…
+	Tracing images…	Traçando imagens…
 	Tracing Presets	Predefinições de traçado
+	Tracing presets	Predefinições de traçado
 file-filter	Tracing presets	Predefinições de traçado
 	Tracing Presets…	Predefinições de traçado…
 	Tracing Result	Resultado do traçado
 	Tracing Result with Outlines	Resultado do traçado com contornos
+	Tracing Settings	Configurações de traçado de imagem
 	Tracing the colors…	Traçando as cores…
+@msg	TracingObject.expandTracing(true) is not implemented	TracingObject.expandTracing(true) não está implementado
+@msg	TracingOptions requires fills or strokes	TracingOptions exige preenchimentos ou traçados
+@msg	TracingOptions.loadFromPreset: no built-in or saved preset has that name	TracingOptions.loadFromPreset: nenhuma predefinição integrada ou salva tem esse nome
+@msg	TracingOptions.palette must be a string	TracingOptions.palette deve ser uma string
+@msg	TracingOptions.tracingMode has no value for this tracing's mode	TracingOptions.tracingMode não tem valor para o modo deste traçado de imagem
+@msg	TracingOptions.tracingMode must be a TracingModeType value	TracingOptions.tracingMode deve ser um valor de TracingModeType
+@msg	TracingOptions.{method} needs a preset name, as a string	TracingOptions.{method} precisa do nome de uma predefinição, como string
+@msg	TracingOptions.{method}: a preset name cannot hold / \\ : or control characters	TracingOptions.{method}: o nome de uma predefinição não pode conter / \\ : nem caracteres de controle
+@msg	TracingOptions.{method}: a preset name has at most {MAX_PRESET_NAME} bytes	TracingOptions.{method}: o nome de uma predefinição tem no máximo {MAX_PRESET_NAME} bytes
+@msg	TracingOptions.{method}: the preset name is empty	TracingOptions.{method}: o nome da predefinição está vazio
+@msg	TracingOptions.{name} has an invalid value	TracingOptions.{name} tem um valor inválido
+@msg	TracingOptions.{name} has no value for the Split view	TracingOptions.{name} não tem valor para a Visualização dividida
+@msg	TracingOptions.{name} is out of range: {range}	TracingOptions.{name} está fora do intervalo: {range}
+@msg	TracingOptions.{name} must be a {kind} value	TracingOptions.{name} deve ser um valor de {kind}
+	Track cube	Cubo de rotação
+@msg	tracking must be from -1000 to 10000	tracking deve ser de -1000 a 10000
 	Trackpad Gesture to Rotate View	Girar visualização com gesto do trackpad
 	Trademark Symbol	Símbolo de marca comercial
+	Trailing Zeros	Zeros à direita
 	Transform Again	Transformar novamente
 	Transform Both	Transformar ambos
 	Transform Each	Transformar cada um
@@ -7938,20 +7978,32 @@ file-filter	Tracing presets	Predefinições de traçado
 	Transform Tools	Ferramentas de transformação
 	Transforms	Transformações
 	Transform…	Transformar…
+	Transparency Dither Amount:	Intensidade do pontilhado de transparência:
+	Transparency Dither:	Pontilhado de transparência:
 	Transparency Flattener Presets	Predefinidos de achatamento de transparência
 	Transparency Flattener Presets…	Predefinidos de achatamento de transparência…
 	Transparency Grid	Grade de transparência
+	Transparency Grid Preview	Visualização da grade de transparência
 	Transparency Info	Informações de transparência
 	Transparency is flattened with the preset. Type is written as outlines; gradients as bands of colour.	A transparência é achatada com o predefinido. O texto é escrito como contornos; gradientes como faixas de cor.
 	Transparency is flattened with the preset. Type is written as outlines; gradients stay smooth.	A transparência é achatada com o predefinido. O texto é escrito como contornos; gradientes permanecem suaves.
 	Transparency Options	Opções de transparência
+@msg	transparencyDither must be {IDS}, not {v}	transparencyDither deve ser {IDS}, não {v}
+@msg	transparencyDitherAmount must be a whole number from 0 to 100, not {v}	transparencyDitherAmount deve ser um número inteiro de 0 a 100, não {v}
 	Transparent (Default)	Transparente (padrão)
 	Transparent Background	Fundo transparente
 	Transparent Images:	Imagens transparentes:
 	Transparent Objects	Objetos transparentes
+	Transparent, or overlaps transparent objects: check its separations	Transparente ou sobrepõe objetos transparentes: verifique as separações
+@msg	transparentImages {v}: "flatten" (the default) or "omit"	transparentImages {v}: "flatten" (o padrão) ou "omit"
 	Transpose	Transpor
 	Transverse (the page a quarter turn on the paper)	Transversal (a página um quarto de volta no papel)
-	Traps with Process Color	Armadilhas com cores de processo
+	Trap	Trapping
+@msg	Trap: more than {_1} pairs of objects lie close enough to trap, or too many objects share a horizontal range; trap fewer objects at a time	Trapping: mais de {_1} pares de objetos estão próximos o bastante para o trapping, ou objetos demais compartilham uma faixa horizontal; aplique o trapping a menos objetos por vez
+@msg	Trap: no edges of different colours meet among the selected objects	Trapping: nenhuma borda de cores diferentes se encontra entre os objetos selecionados
+@msg	Trap: select two or more objects filled with solid colours	Trapping: selecione dois ou mais objetos preenchidos com cores sólidas
+	Traps with Process Color	Trapping com cores de processo
+	Tree	Árvore
 	Triad	Tríade
 	Triad 2	Tríade 2
 	Triad 3	Tríade 3
@@ -7959,26 +8011,52 @@ file-filter	Tracing presets	Predefinições de traçado
 	Triad Teal	Verde-azulado em tríade
 	Triangle (open)	Triângulo (aberto)
 	Triangle to Bar	Triângulo para barra
+	Triangles	Triângulos
 	Trim	Aparar
 	Trim at Crossings	Aparar nos cruzamentos
 	Trim at Crossings Tool	Ferramenta Aparar nos cruzamentos
 	Trim covered geometry on Expand Appearance. Live preview keeps the full surface. Transparent paints and surfaces exceeding visibility limits retain all faces.	Recortar a geometria coberta ao expandir a aparência. A visualização ao vivo mantém toda a superfície. Pinturas transparentes e superfícies que excedem os limites de visibilidade mantêm todas as faces.
+	Trim Inner Stroke Lobes on Tight Curves	Aparar lóbulos internos do traçado em curvas acentuadas
+@msg	trim keeps the image's pixels as they are: leave out ppi	trim mantém os pixels da imagem como estão: omita ppi
 	Trim mark weight:	Peso da marca de corte:
+	Trim Mark Weight:	Peso da marca de corte:
 	Trim marks	Marcas de corte
+	Trim Marks	Marcas de corte
 	Trim View	Modo de aparar
+@msg	Trim View hides the guides and the grid; turn it off first	o Modo de aparar oculta as guias e a grade; desative-o primeiro
 	Triple Rule	Fio triplo
 	True Colors	Cores reais
 	True colour needs version 2004 or later: the nearest of 256 colours is written.	A cor verdadeira requer a versão 2004 ou posterior: a cor mais próxima das 256 cores é escrita.
+@msg	true or false	true ou false
 @msg	truncated	truncado
 	Try Again	Tentar novamente
 	Try another name.	Tente outro nome.
+	Turkish	Turco
+	Turn Off	Desativar
 	Turn off Data Recovery for complex documents	Desligar recuperação de dados para documentos complexos
+	Turn Off Data Recovery for Complex Documents	Desligar recuperação de dados para documentos complexos
+	Turn On	Ativar
+@msg	turn on at least one side	ative pelo menos um lado
 @msg	turn on Use Monitor Profile for Canvas first	ative primeiro "Usar perfil do monitor para a tela"
+	Turn the Contour into plain paths	Transformar o contorno em caminhos simples
+	Turns objects around a reference point.	Gira objetos em torno de um ponto de referência.
+@msg	tutorial `{id}` has no practice sample	o tutorial `{id}` não tem amostra de prática
 	Tweak…	Torcer…
+	Twin Curl	Voluta dupla
+liquify-tool	Twirl	Redemoinho
 	Twirl Rate:	Taxa de redemoinho:
 	Twirl Tool	Ferramenta Redemoinho
 	Twist	Torcer
+	Twisted	Torcido
+	Twists the outlines of paths into swirls.	Torce os contornos dos caminhos em espirais.
 	Twist…	Torcer…
+@msg	two character sets are named `{name}`	dois conjuntos de caracteres se chamam `{name}`
+@msg	two composite fonts are named `{_1}`	duas fontes compostas se chamam `{_1}`
+@msg	Two fold lines lie on top of each other.	Duas linhas de dobra estão sobrepostas.
+@msg	two incoming composite fonts are named `{_1}`	duas fontes compostas recebidas se chamam `{_1}`
+@msg	two Kinsoku sets are named `{_1}`	dois conjuntos Kinsoku se chamam `{_1}`
+@msg	two Kinsoku sets come from `{f}`	dois conjuntos Kinsoku vêm de `{f}`
+@msg	Two panels pass through each other.	Dois painéis se atravessam.
 	Two Point	Dois pontos
 	Two Point Perspective	Perspectiva de dois pontos
 	Two Point Perspective Preset 1	Predefinido de perspectiva de dois pontos 1
@@ -7986,43 +8064,104 @@ file-filter	Tracing presets	Predefinições de traçado
 	Two Point Perspective Preset 3	Predefinido de perspectiva de dois pontos 3
 	Two Point Perspective Preset 4	Predefinido de perspectiva de dois pontos 4
 	Two Point Perspective Preset 5	Predefinido de perspectiva de dois pontos 5
+@msg	two saved selections would be named `{_1}`	duas seleções salvas se chamariam `{_1}`
+@msg	two shapes need a `radius`	duas formas precisam de um `radius`
+	Two Tone	Bicolor
 	Type	Texto
+liquify-kind	type	texto
+@msg	Type a resolution from 1 to 2400 ppi	Digite uma resolução de 1 a 2400 ppi
+	Type a sample text.	Digite um texto de exemplo.
 	Type becomes outlines, and strokes a CAD line can't draw become filled shapes.	O texto vira contornos, e os traçados que uma linha CAD não pode desenhar viram formas preenchidas.
 @msg	type characters have no opacity of their own: add a fill or stroke with the Appearance panel's Add New Fill or Add New Stroke	os caracteres do texto não têm opacidade própria: adicione um preenchimento ou traçado com Adicionar novo preenchimento ou Adicionar novo traçado do painel Aparência
+@msg	type dimension cannot be represented with this text transform	a dimensão do texto não pode ser representada com esta transformação de texto
+@msg	type dimension must be finite	a dimensão do texto deve ser finita
+	Type is written as glyph outlines, which need no fonts.	O texto é gravado como contornos de glifos, que não precisam de fontes.
+@msg	type must be static or dynamic, not {v}	type deve ser static ou dynamic, não {v}
+@msg	type needs at least one run	o texto precisa de pelo menos um trecho
 	Type Object Selection by Path Only	Seleção de objetos de texto somente por caminho
+	Type Objects	Objetos de texto
+@msg	type objects can't be isolated	objetos de texto não podem ser isolados
 	Type on a Path	Texto em um caminho
 @msg	type on a path in a thread cannot use Dynamic Text: {frames}	o texto em um caminho de um texto encadeado não pode usar Texto dinâmico: {frames}
+@msg	type on a path keeps at least two anchors on its path, within the canvas (object {id})	o texto em caminho mantém pelo menos dois pontos de ancoragem no caminho, dentro da tela (objeto {id})
 	Type on a Path Options	Opções de texto em um caminho
 	Type on a Path Options…	Opções de texto em um caminho…
 	Type on a Path Tool	Ferramenta Texto em um caminho
 	Type Optimized	Otimizado para texto
 	Type Orientation	Orientação do texto
+	Type Size:	Tamanho do texto:
 	Type stays text, and every stroke is a line with its lineweight and dashes.	O texto permanece texto, e todo traçado é uma linha com sua espessura e tracejados.
+@msg	type that changes writing direction inside a text object opens in the direction of its first character	o texto que muda de direção de escrita dentro de um objeto de texto abre na direção do primeiro caractere
+	Type to find a command	Digite para encontrar um comando
+	Type Tools	Ferramentas de texto
+@msg	type used as a mask in linked areas, wraparound text or a compound path doesn't clip	o texto usado como máscara em áreas encadeadas, texto com quebra ou um caminho composto não recorta
+	Type your text to preview	Digite o texto da visualização
+@msg	TypedArray cannot be called or constructed; use a typed array constructor such as Uint8Array	TypedArray não pode ser chamado nem construído; use um construtor de matriz tipada, como Uint8Array
+@msg	TypedArray.from must be called on a typed array constructor	TypedArray.from deve ser chamado em um construtor de matriz tipada
+@msg	TypedArray.of must be called on a typed array constructor	TypedArray.of deve ser chamado em um construtor de matriz tipada
+@msg	TypedArray.prototype.{name} was called on a value that is not a typed array	TypedArray.prototype.{name} foi chamado em um valor que não é uma matriz tipada
+@msg	TypedArray.{name} constructor returned a typed array that is too short	o construtor de TypedArray.{name} retornou uma matriz tipada curta demais
+@msg	TypedArray.{name} must be called on a typed array constructor	TypedArray.{name} deve ser chamado em um construtor de matriz tipada
+	Typing a list marker such as 1. or * and then a space at the start of a paragraph makes the paragraph a list.	Digitar um marcador de lista como 1. ou * e depois um espaço no início de um parágrafo transforma o parágrafo em uma lista.
+@msg	typing in progress isn't in what the plug-in was given: nothing was changed	a digitação em andamento não está no que o plug-in recebeu: nada foi alterado
 	Typography	Tipografia
 diagnostics	ui	interface
+	UI Badges	Selos da interface
 	UI Brightness	Brilho da interface
+	UI Frames	Molduras da interface
 	UI Scaling	Escala da interface
 	Unavailable	Indisponível
+@msg	ui.character.set needs value	ui.character.set precisa de value
+@msg	ui.character.{action} needs {name}	ui.character.{action} precisa de {name}
+@msg	ui.dock `{operation}` is not available in VectorCraft	ui.dock `{operation}` não está disponível no VectorCraft
+@msg	ui.glyphs.glyphForm needs a form	ui.glyphs.glyphForm precisa de uma forma
+@msg	ui.glyphs.show needs a category	ui.glyphs.show precisa de uma categoria
+	Umber	Terra de sombra
 	Unbind Variable	Desassociar variável
 	Underpainting	Pintura de base
 	Underpainting…	Pintura de base…
 	Undo Changes	Desfazer alterações
 	Undo {name}	Desfazer {name}
 	Undo {}	Desfazer {}
+	Undock Panel	Desencaixar painel
+	Undock Panel Group	Desencaixar grupo de painéis
+	Undos	Ações de desfazer
 	Unembed	Desincorporar
 @msg	Unembedded to {_1}	Desincorporado para {_1}
 	Unembedded to {}	Desincorporado para {}
 	Unembed…	Desincorporar…
+@msg	unexpected host trap	trap inesperada do host
+@msg	unexpected resources	recursos inesperados
 	Ungroup Color Group	Desagrupar grupo de cores
+	Ungroup Keeps Clipping Masks	Desagrupar mantém máscaras de recorte
+	Ungroup leaves clipping masks whole. Object › Clipping Mask › Release still removes the mask.	Desagrupar mantém as máscaras de recorte inteiras. Objeto › Máscara de recorte › Liberar ainda remove a máscara.
 	Unicode	Unicode
 	Unicode (UTF-16)	Unicode (UTF-16)
 	Unicode (UTF-8)	Unicode (UTF-8)
+@msg	Uniform stays first in the Profile list	Uniforme permanece em primeiro na lista Perfil
 	Uniformly Scaled	Em escala uniforme
 	Unique	Único
+	Unit	Unidade
+	Unit Converter	Conversor de unidades
+	Unit Converter Panel	Painel Conversor de unidades
 	Unite	Unir
 	Unite and Simplify	Unir e simplificar
+	Units & Scale	Unidades e escala
+@msg	units must be a RulerUnits value	units deve ser um valor de RulerUnits
 	Units:	Unidades:
+@msg	units: px, pt, mm, cm or in	units: px, pt, mm, cm ou in
 	Units: {units}	Unidades: {units}
+variable-kind	Unknown	Desconhecido
+@msg	unknown `by` "{name}": expected one of {_1}	`by` "{name}" desconhecido: esperado um de {_1}
+@msg	unknown agent setting `{unknown}` ({_1})	configuração de agente desconhecida `{unknown}` ({_1})
+@msg	unknown align `{other}`	alinhamento desconhecido `{other}`
+@msg	unknown arrowhead {v}	ponta de seta desconhecida {v}
+@msg	unknown artboardLayout key `{k}` (layout, columns, rows, spacing, rightToLeft)	chave artboardLayout desconhecida `{k}` (layout, columns, rows, spacing, rightToLeft)
+@msg	unknown attribute `{attribute}`	atributo desconhecido `{attribute}`
+@msg	unknown attribute `{key}`	atributo desconhecido `{key}`
+@msg	unknown attribute `{k}`	atributo desconhecido `{k}`
+@msg	unknown axis `{other}` (vertical|horizontal|free)	eixo desconhecido `{other}` (vertical|horizontal|free)
+@msg	unknown blend mode `{b}`	modo de mesclagem desconhecido `{b}`
 @msg	unknown command `{0}`	comando desconhecido `{0}`
 @msg	unknown control `{name}`: fillStroke, coloring, drawMode or screenMode	controle desconhecido `{name}`: fillStroke, coloring, drawMode ou screenMode
 @msg	Unknown dimension mode	Modo de cota desconhecido

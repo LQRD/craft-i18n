@@ -2490,3 +2490,143 @@ digits	Telugu
 @msg	toolbar name can't be empty
 	Toolbar: Add Command
 	Toolbar: Remove Command
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+	Toolbar: Rename Button
+	Toolpaths on the media
+	Top Left Corner
+	Top Right Corner
+@msg	top scope out of range
+@msg	toPrecision() argument must be between 1 and 21
+@msg	toSource: a getter cannot be written as source
+@msg	toSource: a Symbol cannot be written as source
+@msg	toSource: an array with properties besides its elements, a property that is not enumerable or another prototype cannot be written as source
+@msg	toSource: an object with a property that is not enumerable, or whose prototype is not Object.prototype, cannot be written as source
+@msg	toSource: an object with a Symbol property cannot be written as source
+@msg	toSource: the source is too long
+@msg	toSource: the value contains itself
+@msg	toSource: the value has too many entries
+@msg	toSource: the value is nested too deep
+@msg	toString is not a function
+	Total Width
+	Touch
+	Touching
+	Tracing images and comparing fonts…
+	Tracing images…
+	Tracing presets
+	Tracing Settings
+@msg	TracingObject.expandTracing(true) is not implemented
+@msg	TracingOptions requires fills or strokes
+@msg	TracingOptions.loadFromPreset: no built-in or saved preset has that name
+@msg	TracingOptions.palette must be a string
+@msg	TracingOptions.tracingMode has no value for this tracing's mode
+@msg	TracingOptions.tracingMode must be a TracingModeType value
+@msg	TracingOptions.{method} needs a preset name, as a string
+@msg	TracingOptions.{method}: a preset name cannot hold / \\ : or control characters
+@msg	TracingOptions.{method}: a preset name has at most {MAX_PRESET_NAME} bytes
+@msg	TracingOptions.{method}: the preset name is empty
+@msg	TracingOptions.{name} has an invalid value
+@msg	TracingOptions.{name} has no value for the Split view
+@msg	TracingOptions.{name} is out of range: {range}
+@msg	TracingOptions.{name} must be a {kind} value
+	Track cube
+@msg	tracking must be from -1000 to 10000
+	Trailing Zeros
+	Transparency Dither Amount:
+	Transparency Dither:
+	Transparency Grid Preview
+@msg	transparencyDither must be {IDS}, not {v}
+@msg	transparencyDitherAmount must be a whole number from 0 to 100, not {v}
+	Transparent, or overlaps transparent objects: check its separations
+@msg	transparentImages {v}: "flatten" (the default) or "omit"
+	Trap
+@msg	Trap: more than {_1} pairs of objects lie close enough to trap, or too many objects share a horizontal range; trap fewer objects at a time
+@msg	Trap: no edges of different colours meet among the selected objects
+@msg	Trap: select two or more objects filled with solid colours
+	Tree
+	Triangles
+	Trim Inner Stroke Lobes on Tight Curves
+@msg	trim keeps the image's pixels as they are: leave out ppi
+	Trim Mark Weight:
+	Trim Marks
+@msg	Trim View hides the guides and the grid; turn it off first
+@msg	true or false
+	Turkish
+	Turn Off
+	Turn Off Data Recovery for Complex Documents
+	Turn On
+@msg	turn on at least one side
+	Turn the Contour into plain paths
+	Turns objects around a reference point.
+@msg	tutorial `{id}` has no practice sample
+	Twin Curl
+liquify-tool	Twirl
+	Twisted
+	Twists the outlines of paths into swirls.
+@msg	two character sets are named `{name}`
+@msg	two composite fonts are named `{_1}`
+@msg	Two fold lines lie on top of each other.
+@msg	two incoming composite fonts are named `{_1}`
+@msg	two Kinsoku sets are named `{_1}`
+@msg	two Kinsoku sets come from `{f}`
+@msg	Two panels pass through each other.
+@msg	two saved selections would be named `{_1}`
+@msg	two shapes need a `radius`
+	Two Tone
+liquify-kind	type
+@msg	Type a resolution from 1 to 2400 ppi
+	Type a sample text.
+@msg	type dimension cannot be represented with this text transform
+@msg	type dimension must be finite
+	Type is written as glyph outlines, which need no fonts.
+@msg	type must be static or dynamic, not {v}
+@msg	type needs at least one run
+	Type Objects
+@msg	type objects can't be isolated
+@msg	type on a path keeps at least two anchors on its path, within the canvas (object {id})
+	Type Size:
+@msg	type that changes writing direction inside a text object opens in the direction of its first character
+	Type to find a command
+	Type Tools
+@msg	type used as a mask in linked areas, wraparound text or a compound path doesn't clip
+	Type your text to preview
+@msg	TypedArray cannot be called or constructed; use a typed array constructor such as Uint8Array
+@msg	TypedArray.from must be called on a typed array constructor
+@msg	TypedArray.of must be called on a typed array constructor
+@msg	TypedArray.prototype.{name} was called on a value that is not a typed array
+@msg	TypedArray.{name} constructor returned a typed array that is too short
+@msg	TypedArray.{name} must be called on a typed array constructor
+	Typing a list marker such as 1. or * and then a space at the start of a paragraph makes the paragraph a list.
+@msg	typing in progress isn't in what the plug-in was given: nothing was changed
+	UI Badges
+	UI Frames
+@msg	ui.character.set needs value
+@msg	ui.character.{action} needs {name}
+@msg	ui.dock `{operation}` is not available in VectorCraft
+@msg	ui.glyphs.glyphForm needs a form
+@msg	ui.glyphs.show needs a category
+	Umber
+	Undock Panel
+	Undock Panel Group
+	Undos
+@msg	unexpected host trap
+@msg	unexpected resources
+	Ungroup Keeps Clipping Masks
+	Ungroup leaves clipping masks whole. Object › Clipping Mask › Release still removes the mask.
+@msg	Uniform stays first in the Profile list
+	Unit
+	Unit Converter
+	Unit Converter Panel
+	Units & Scale
+@msg	units must be a RulerUnits value
+@msg	units: px, pt, mm, cm or in
+variable-kind	Unknown
+@msg	unknown `by` "{name}": expected one of {_1}
+@msg	unknown agent setting `{unknown}` ({_1})
+@msg	unknown align `{other}`
+@msg	unknown arrowhead {v}
+@msg	unknown artboardLayout key `{k}` (layout, columns, rows, spacing, rightToLeft)
+@msg	unknown attribute `{attribute}`
+@msg	unknown attribute `{key}`
+@msg	unknown attribute `{k}`
+@msg	unknown axis `{other}` (vertical|horizontal|free)
+@msg	unknown blend mode `{b}`

@@ -11,6 +11,10 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
+	    Clear Recently Used	    Limpar usados recentemente
+	    Refresh List	    Atualizar lista
+	  Delete  	  Excluir  
+	 Open Auto-Save 	 Abrir salvamento automático 
 	(missing)	(ausente)
 	(no composition)	(sem composição)
 	({}) Selected Objects	({}) Objetos selecionados
@@ -21,18 +25,23 @@
 	32 bits per channel (float)	32 bits por canal (flutuante)
 	360 View Orientation	Orientação da vista 360
 	3:2 Pulldown: {}	Pulldown 3:2: {}
+	3D Camera Tracker	Rastreador de câmera 3D
 	3D Channel	Canal 3D
 	3D Channel Extract	Extração de canal 3D
+	3D Glasses	Óculos 3D
 	3D Layer	Camada 3D
 	3D Layer Instance	Instância de camada 3D
+	3D Point Control	Controle de ponto 3D
 	3D Primitive...	Primitiva 3D...
 	3D Reference Axes	Eixos de referência 3D
 	3D Renderer	Renderizador 3D
 	3D View	Vista 3D
 	3D...	3D...
 	4 Views	4 vistas
+	4-Color Gradient	Gradiente de 4 cores
 	8 bits per channel	8 bits por canal
 	A built-in preset has this name	Uma predefinição integrada já tem este nome
+	A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the ArtCraft family of creative apps.	Um compositor de código aberto, desenvolvido em clean-room, para motion graphics e efeitos visuais: nativo no macOS, Windows e Linux, e no navegador. Parte da família de aplicativos criativos ArtCraft.
 	A script wants to open a file	Um script deseja abrir um arquivo
 	A/V Features	Recursos A/V
 	About EffectCraft	Sobre o EffectCraft
@@ -80,6 +89,8 @@
 	Adobe Premiere Pro Project...	Projeto do Adobe Premiere Pro...
 	Adobe-style built-in	Integrado no estilo Adobe
 	Advanced 3D	3D avançado
+	Advanced Lightning	Relâmpago avançado
+	Advanced Spill Suppressor	Supressor de vazamento de cor avançado
 	Affect all layers that use this solid	Afetar todas as camadas que usam este sólido
 	After Effects project	Projeto do After Effects
 	Align Layers to:	Alinhar camadas a:
@@ -110,6 +121,7 @@
 	Anchor Point	Ponto de ancoragem
 	Anchor Point...	Ponto de ancoragem...
 	Anchor:	Âncora:
+	Angle Control	Controle de ângulo
 	Animate Text	Animar texto
 	Animation Presets...	Predefinições de animação...
 	Aperture	Abertura
@@ -119,6 +131,7 @@
 	Append Bit Depth to File Name	Acrescentar profundidade de bits ao nome do arquivo
 	Application Scripting	Scripts da aplicação
 	Apply Animation Preset...	Aplicar predefinição de animação...
+	Apply Color LUT	Aplicar LUT de cor
 	Apply Dimensions:	Aplicar dimensões:
 	Apply Interpretation	Aplicar interpretação
 	Apply Motion To:	Aplicar movimento a:
@@ -134,6 +147,8 @@
 	Attach Point	Ponto de fixação
 	Audio Hardware	Hardware de áudio
 	Audio Output Mapping	Mapeamento de saída de áudio
+	Audio Spectrum	Espectro de áudio
+	Audio Waveform	Forma de onda de áudio
 	Audio...	Áudio...
 	Auto Bezier	Bézier automático
 	Auto Contrast	Contraste automático
@@ -142,6 +157,7 @@
 	Auto-Orientation	Auto-orientação
 	Auto-Save	Salvamento automático
 	Auto-Save Location	Local do salvamento automático
+	Auto-Select Graph Type (speed graph for spatial properties, else value graph)	Selecionar tipo de gráfico automaticamente (gráfico de velocidade para propriedades espaciais; caso contrário, gráfico de valores)
 	Auto-complete	Autocompletar
 	Auto-saves	Salvamentos automáticos
 	Auto-trace	Traçado automático
@@ -154,9 +170,14 @@
 	Background Color:	Cor de fundo:
 	Backwards	Para trás
 	Ball Grid	Grade de esferas
+	Basic 3D	3D básico
+	Basic Text	Texto básico
 	Bass & Treble	Graves e agudos
+	Beam	Feixe
 	Best	Melhor
 	Bevel	Chanfro
+	Bevel Alpha	Chanfro alfa
+	Bevel Edges	Chanfrar bordas
 	Bevel and Emboss	Chanfro e entalhe
 	Bevel: Color	Chanfro: cor
 	Bezier Warp	Distorção Bézier
@@ -166,6 +187,8 @@
 	Blend	Mesclar
 	Blend Mode:	Modo de mesclagem:
 	Blend colors using 1.0 gamma	Mesclar cores usando gama 1.0
+	Block Dissolve	Dissolução em blocos
+	Block Reveal	Revelação em blocos
 	Blur & Sharpen	Desfoque e nitidez
 	Blur (pixels before auto-trace)	Desfoque (pixels antes do traçado automático)
 	Blur In	Entrada com desfoque
@@ -190,7 +213,9 @@
 	Caching frames	Armazenando quadros em cache
 	Calculations	Cálculos
 	Camera	Câmera
+	Camera Lens Blur	Desfoque de lente de câmera
 	Camera Settings...	Configurações da câmera...
+	Camera-Shake Deblur	Remoção de desfoque por tremor de câmera
 	Camera...	Câmera...
 	Camera…	Câmera…
 	Cancel Capture	Cancelar captura
@@ -198,23 +223,31 @@
 	Cannot open dropped project {}: {}	Não é possível abrir o projeto solto {}: {}
 	Capture speed at:	Velocidade de captura em:
 	Card Dance	Dança de cartões
+	Card Wipe	Cortina de cartões
+	Cartoon	Desenho animado
 	Cascade (farther pins trail longer)	Cascata (pinos mais distantes atrasam mais)
 	Casts Shadows	Projeta sombras
 	Caustics	Cáusticas
+	Cell Pattern	Padrão de células
 	Center Anchor Point in Layer Content	Centralizar ponto de ancoragem no conteúdo da camada
 	Center In View	Centralizar na vista
 	Change Color	Alterar cor
 	Change Renderer…	Alterar renderizador…
+	Change the frame rate, alpha and start frame later with File ▸ Interpret Footage.	Altere a taxa de quadros, o alfa e o quadro inicial depois em Arquivo ▸ Interpretar material.
 	Change to Color	Alterar para cor
 	Changing a shortcut creates a custom preset; the default stays as it is.	Alterar um atalho cria uma predefinição personalizada; a padrão permanece inalterada.
+	Channel Blur	Desfoque de canal
 	Channel Combiner	Combinador de canais
 	Channel Offset	Deslocamento de canal
+	Channel Threshold	Limiar de canal
 	Channel:	Canal:
 	Chapter:	Capítulo:
 	Character Offset	Deslocamento de caracteres
 	Character Value	Valor do caractere
+	Checkbox Control	Controle de caixa de seleção
 	Choose grid and guide options	Escolher opções de grade e guias
 	Choose...	Escolher...
+	Cineon Converter	Conversor Cineon
 	Classic 3D	3D clássico
 	Classic Color Burn	Superexposição de cores clássica
 	Classic Color Dodge	Subexposição de cores clássica
@@ -228,8 +261,12 @@
 	Click above the bar to add an opacity stop, below it to add a color stop.	Clique acima da barra para adicionar uma parada de opacidade e abaixo para adicionar uma parada de cor.
 	Click adds a point (½ height = no change)	Clique para adicionar um ponto (½ altura = sem alteração)
 	Click adds a point; drag one off to remove	Clique para adicionar um ponto; arraste para fora para remover
+	Click in the Composition panel to sample text {}	Clique no painel Composição para amostrar o texto {}
+	Click the ring to add a colour; Alt-click a stop (or drag it off) to remove it	Clique no anel para adicionar uma cor; Alt+clique em uma parada (ou arraste-a para fora) para removê-la
 	Click to make this viewer active	Clique para ativar este visualizador
 	Click to reveal the expression in the timeline	Clique para revelar a expressão na linha do tempo
+	Click to sample color	Clique para obter uma amostra de cor
+	Click to sample text {}	Clique para amostrar o texto {}
 	Click to show the active composition here	Clique para mostrar a composição ativa aqui
 	Click, then click in the Composition panel	Clique e depois clique no painel Composição
 	Clip	Limitar
@@ -237,23 +274,34 @@
 	Clone Source Overlay:	Sobreposição da origem da clonagem:
 	Clone Stamp Tool	Ferramenta Carimbo
 	Close Project	Fechar projeto
+	Close font search	Fechar pesquisa de fontes
 	Close tutorial	Fechar tutorial
 	Closed	Fechado
 	Collect Files...	Coletar arquivos...
+	Color (#rrggbb)	Cor (#rrggbb)
 	Color Balance (HLS)	Equilíbrio de cores (HLS)
 	Color Burn	Superexposição de cores
+	Color Control	Controle de cor
 	Color Correction	Correção de cor
 	Color Depth: {}	Profundidade de cor: {}
+	Color Difference Key	Chave por diferença de cor
 	Color Dodge	Subexposição de cores
+	Color Emboss	Relevo colorido
 	Color Grading	Gradação de cores
+	Color Key	Chave de cor
 	Color Link	Vínculo de cor
 	Color Neutralizer	Neutralizador de cor
 	Color Overlay	Sobreposição de cores
+	Color Profile Converter	Conversor de perfil de cores
 	Color Range	Intervalo de cores
 	Color Stabilizer	Estabilizador de cor
+	Color engine	Mecanismo de cores
 	Colour map	Mapa de cores
+	Comment of {}: {}	Comentário de {}: {}
 	Comment:	Comentário:
+	Compand	Compandir
 	Composition	Composição
+	Composition - Retain Layer Sizes	Composição - Manter tamanhos de camada
 	Composition Flowchart	Fluxograma da composição
 	Composition Mini-Flowchart	Minifluxograma da composição
 	Composition Name:	Nome da composição:
@@ -263,19 +311,89 @@
 	Composition Settings…	Configurações da composição…
 	Composition marker bin: drag a marker to the time ruler	Marcadores da composição: arraste um marcador para a régua de tempo
 	Composition...	Composição...
+	Compositions that use this item	Composições que usam este item
 	Compound Arithmetic	Aritmética composta
+	Compound Blur	Desfoque composto
 	Compressor	Compressor
 	Cone Angle	Ângulo do cone
 	Cone Feather	Difusão do cone
+	Conformed Audio Folder	Pasta de áudio conformado
 	Consolidate All Footage	Consolidar todos os materiais
 	Constrain Proportions	Restringir proporções
 	Content-Aware Fill	Preenchimento sensível ao conteúdo
 	Content-Aware Fill Layer...	Camada de preenchimento sensível ao conteúdo...
 	Contextual Alternates	Alternativas contextuais
+	Continue Tracking	Continuar rastreamento
 	Continuous (Lock Outgoing to Incoming)	Contínua (travar saída na entrada)
+	Continuous Bezier	Bézier contínuo
 	Control Light with Camera	Controlar luz com a câmera
 	Convert Audio to Keyframes	Converter áudio em quadros-chave
 	Convert Expression to Keyframes	Converter expressão em quadros-chave
+	Convert Vertex Tool	Ferramenta Converter vértice
+	Convert selected keyframes to Auto Bezier	Converter quadros-chave selecionados em Bézier automático
+	Convert selected keyframes to Hold	Converter quadros-chave selecionados em fixos
+	Convert selected keyframes to Linear	Converter quadros-chave selecionados em lineares
+	Copying {}	Copiando {}
+	Corner Roundness (%)	Arredondamento dos cantos (%)
+	Create Camera	Criar câmera
+	Create Layers at Composition Start Time	Criar camadas no tempo inicial da composição
+	Create Markers	Criar marcadores
+	Create Null and Camera	Criar objeto nulo e câmera
+	Create Shadow Catcher, Camera and Light	Criar coletor de sombras, câmera e luz
+	Create Solid and Camera	Criar sólido e câmera
+	Create Split Layers Above Original Layer	Criar camadas divididas acima da camada original
+	Create Text and Camera	Criar texto e câmera
+	Create a new Composition	Criar uma nova composição
+	Create a new Folder	Criar uma nova pasta
+	Cross Blur	Desfoque em cruz
+	Cross Dissolve Front and Back Layers	Dissolução cruzada das camadas da frente e de trás
+	Curl Noise	Ruído curl
+	Current Frame	Quadro atual
+	Current Track:	Faixa atual:
+	Current time	Tempo atual
+	Custom Location	Local personalizado
+	Cycle Mask Colors	Alternar cores das máscaras
+	Cylinder Wrap	Envolver em cilindro
+	Dashed Lines	Linhas tracejadas
+	Database and Cache Folder	Pasta de banco de dados e de cache
+	Default 3D Renderer	Renderizador 3D padrão
+	Default Drag Import As	Importação padrão ao arrastar como
+	Default Figure Style	Estilo de algarismos padrão
+	Default Output Folder	Pasta de saída padrão
+	Delay (s)	Atraso (s)
+	Delete Preset	Excluir predefinição
+	Detail-preserving Upscale	Ampliação com preservação de detalhes
+	Difference Matte	Máscara por diferença
+	Directional Blur	Desfoque direcional
+	Disable Video Output When in Background	Desativar saída de vídeo em segundo plano
+	Disk	Disco
+	Disk Cache Folder	Pasta de cache do disco
+	Display Color Space	Espaço de cores da exibição
+	Dissolve Front Layer	Dissolver camada da frente
+	Dolly Towards Cursor Tool	Ferramenta Dolly em direção ao cursor
+	Dolly to Camera POI Tool	Ferramenta Dolly até o ponto de interesse da câmera
+	Dolly to Cursor Tool	Ferramenta Dolly até o cursor
+	Drag properties here from the timeline,\nor use Animation > Add Property to Essential Graphics.	Arraste propriedades da linha do tempo para cá,\nou use Animação > Adicionar propriedade aos Gráficos essenciais.
+	Drop file to import	Solte o arquivo para importar
+	Drop {} files to import	Solte {} arquivos para importar
+	Dropdown Menu Control	Controle de menu suspenso
+	Dual Lens Warp	Distorção de lente dupla
+	Duration (Seconds)	Duração (segundos)
+	Duration (s)	Duração (s)
+	Duration (seconds)	Duração (segundos)
+	Easy Ease (F9)	Suavizar entrada e saída (F9)
+	Easy Ease In (Shift+F9)	Suavizar entrada (Shift+F9)
+	Easy Ease Out (Ctrl+Shift+F9)	Suavizar saída (Ctrl+Shift+F9)
+	Edge Blend	Mesclagem de bordas
+	Edge Tile Repeat	Repetir blocos nas bordas
+	Edit Speed Graph	Editar gráfico de velocidade
+	Edit Value Graph	Editar gráfico de valores
+	Edit Workspaces	Editar espaços de trabalho
+	EffectCraft always uses its own colour picker (the same on every platform and the web).	O EffectCraft sempre usa o próprio seletor de cores (o mesmo em todas as plataformas e na web).
+	EffectCraft may use: {} (installed RAM unknown)	O EffectCraft pode usar: {} (RAM instalada desconhecida)
+	EffectCraft may use: {} of {}	O EffectCraft pode usar: {} de {}
+	EffectCraft on getartcraft.com	EffectCraft em getartcraft.com
+	Embed footage files	Incorporar arquivos de material
 	Light...	Luz...
 	Lighter	Mais claro
 	Line Anchor	Âncora de linha

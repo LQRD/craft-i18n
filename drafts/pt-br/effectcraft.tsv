@@ -782,3 +782,122 @@
 	⌘/Ctrl-drag a pin to record its motion
 	▣ {}
 	⚠ {} is used by:
+# Drafts of locales/pt-br/effectcraft.tsv: rows not yet accepted by a Reviewer.
+	    Clear Recently Used
+	    Refresh List
+	  Delete  
+	 Open Auto-Save 
+	3D Camera Tracker
+	3D Glasses
+	3D Point Control
+	4-Color Gradient
+	A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the ArtCraft family of creative apps.
+	Advanced Lightning
+	Advanced Spill Suppressor
+	Angle Control
+	Apply Color LUT
+	Audio Spectrum
+	Audio Waveform
+	Auto-Select Graph Type (speed graph for spatial properties, else value graph)
+	Basic 3D
+	Basic Text
+	Beam
+	Bevel Alpha
+	Bevel Edges
+	Block Dissolve
+	Block Reveal
+	Camera Lens Blur
+	Camera-Shake Deblur
+	Card Wipe
+	Cartoon
+	Cell Pattern
+	Change the frame rate, alpha and start frame later with File ▸ Interpret Footage.
+	Channel Blur
+	Channel Threshold
+	Checkbox Control
+	Cineon Converter
+	Click in the Composition panel to sample text {}
+	Click the ring to add a colour; Alt-click a stop (or drag it off) to remove it
+	Click to sample color
+	Click to sample text {}
+	Close font search
+	Color (#rrggbb)
+	Color Control
+	Color Difference Key
+	Color Emboss
+	Color Key
+	Color Profile Converter
+	Color engine
+	Comment of {}: {}
+	Compand
+	Composition - Retain Layer Sizes
+	Compositions that use this item
+	Compound Blur
+	Conformed Audio Folder
+	Continue Tracking
+	Continuous Bezier
+	Convert Vertex Tool
+	Convert selected keyframes to Auto Bezier
+	Convert selected keyframes to Hold
+	Convert selected keyframes to Linear
+	Copying {}
+	Corner Roundness (%)
+	Create Camera
+	Create Layers at Composition Start Time
+	Create Markers
+	Create Null and Camera
+	Create Shadow Catcher, Camera and Light
+	Create Solid and Camera
+	Create Split Layers Above Original Layer
+	Create Text and Camera
+	Create a new Composition
+	Create a new Folder
+	Cross Blur
+	Cross Dissolve Front and Back Layers
+	Curl Noise
+	Current Frame
+	Current Track:
+	Current time
+	Custom Location
+	Cycle Mask Colors
+	Cylinder Wrap
+	Dashed Lines
+	Database and Cache Folder
+	Default 3D Renderer
+	Default Drag Import As
+	Default Figure Style
+	Default Output Folder
+	Delay (s)
+	Delete Preset
+	Detail-preserving Upscale
+	Difference Matte
+	Directional Blur
+	Disable Video Output When in Background
+	Disk
+	Disk Cache Folder
+	Display Color Space
+	Dissolve Front Layer
+	Dolly Towards Cursor Tool
+	Dolly to Camera POI Tool
+	Dolly to Cursor Tool
+	Drag properties here from the timeline,\nor use Animation > Add Property to Essential Graphics.
+	Drop file to import
+	Drop {} files to import
+	Dropdown Menu Control
+	Dual Lens Warp
+	Duration (Seconds)
+	Duration (s)
+	Duration (seconds)
+	Easy Ease (F9)
+	Easy Ease In (Shift+F9)
+	Easy Ease Out (Ctrl+Shift+F9)
+	Edge Blend
+	Edge Tile Repeat
+	Edit Speed Graph
+	Edit Value Graph
+	Edit Workspaces
+	EffectCraft always uses its own colour picker (the same on every platform and the web).
+	EffectCraft may use: {} (installed RAM unknown)
+	EffectCraft may use: {} of {}
+	EffectCraft on getartcraft.com
+	Embed footage files

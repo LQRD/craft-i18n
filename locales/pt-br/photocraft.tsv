@@ -11,6 +11,9 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
+	% of height	% da altura
+	% of width	% da largura
+	'{name}' appears more than once in the first line.	'{name}' aparece mais de uma vez na primeira linha.
 	(coming soon)	(em breve)
 	(No neutral color exists for {mode} mode.)	(Não existe cor neutra para o modo {mode}.)
 	(print to the printer)	(imprimir na impressora)
@@ -29,13 +32,16 @@
 	15 fps	15 fps
 	150%	150%
 	16 Bit	16 bits
+	16 Bits	16 bits
 	16 Bits/Channel	16 bits/canal
+	16bit	16 bits
 	175%	175%
 	180°	180°
 	2-up Horizontal	2 janelas horizontal
 	2-up Vertical	2 janelas vertical
 	200%	200%
 	24 fps	24 fps
+	24bit	24 bits
 	25 fps	25 fps
 	250%	250%
 	3 by 3 Average	Média de 3 × 3
@@ -49,11 +55,14 @@
 	31 by 31 Average	Média de 31 × 31
 	32 Bit	32 bits
 	32 bit (float)	32 bits (flutuante)
+	32 Bits	32 bits
 	32 Bits/Channel	32 bits/canal
 	32-bit Preview Options	Opções de visualização de 32 bits
 	32-bit Preview Options…	Opções de visualização de 32 bits…
+	32bit	32 bits
 	3D	3D
 	3D LUT File	Arquivo LUT 3D
+	3DLUT File	Arquivo 3DLUT
 	3D…	3D…
 	4 x 4	4 × 4
 	4-up	4 janelas
@@ -61,11 +70,13 @@
 	5 Columns, 3 Rows	5 colunas, 3 linhas
 	5 x 5	5 × 5
 	50% Gray	Cinza 50%
+	50% gray	Cinza 50%
 	50% Threshold	Limiar de 50%
 	51 by 51 Average	Média de 51 × 51
 	6-up	6 janelas
 	75%	75%
 	8 Bit	8 bits
+	8 Bits	8 bits
 	8 Bits/Channel	8 bits/canal
 	8 Columns	8 colunas
 	80%	80%
@@ -75,18 +86,35 @@
 	90° Counter Clockwise	90° no sentido anti-horário
 	95%	95%
 	@{login}: {prs} PRs, {commits} commits, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: {prs} PRs, {commits} commits, +{added} / −{deleted} linhas (Δ {delta}), +{binAdded} / −{binDeleted} arquivos binários, {first} – {last}
+	[Select Image Folder]	[Selecionar pasta de imagens]
+	A Background layer cannot be moved, reordered, or given a different blending mode or opacity. Convert it to a normal layer to make those changes.	A camada de plano de fundo não pode ser movida, reordenada nem receber outro modo de mesclagem ou opacidade. Converta-a em uma camada normal para fazer essas alterações.
+	A bleed this wide leaves no image inside the trim. Use a width of {limit} {unit} or less.	Uma sangria dessa largura não deixa nenhuma imagem dentro da área de corte. Use uma largura de {limit} {unit} ou menos.
+	A brush preset keeps everything such a tool preset keeps, and also shows a stroke preview and can be sorted into groups.	Uma predefinição de pincel guarda tudo o que esse tipo de predefinição de ferramenta guarda, além de mostrar uma prévia do traçado e poder ser organizada em grupos.
+	A brush preset keeps the brush tip and its settings and is listed in the Brushes panel.	Uma predefinição de pincel guarda a ponta do pincel e suas configurações e aparece no painel Pincéis.
 	A brush preset with this name already exists	Já existe uma predefinição de pincel com este nome
+	A command was canceled or stopped during batch processing. Continue with the next file or stop?	Um comando foi cancelado ou interrompido durante o processamento em lote. Continuar com o próximo arquivo ou parar?
+	A connected scanner or camera is not found either; importing through WIA is not available in this version.	Também não foi encontrado nenhum scanner ou câmera conectado; a importação via WIA não está disponível nesta versão.
 	A custom shape is placed from its preset	Uma forma personalizada é inserida a partir da sua predefinição
 	A file is still being placed; try again when it has finished.	Um arquivo ainda está sendo inserido; tente novamente quando terminar.
 	A frame supports affine transforms; select its image for perspective transforms	Uma moldura permite transformações afins; selecione sua imagem para transformações de perspectiva
 	A frame supports affine transforms; select its image to warp it	Uma moldura permite transformações afins; selecione sua imagem para deformá-la
+	A light touch already paints strongly.	Um toque leve já pinta com força.
+	A line with arrowheads can't be shorter than {w} px or thinner than {h} px.	Uma linha com pontas de seta não pode ter menos de {w} px de comprimento nem menos de {h} px de espessura.
+	A menu set file was not read: {error}	Um arquivo de conjunto de menus não foi lido: {error}
 	A picked document is no longer a grayscale document of the same size.	Um dos documentos escolhidos não é mais um documento em tons de cinza do mesmo tamanho.
 	A picked document is no longer open.	Um dos documentos escolhidos não está mais aberto.
+	A Save Images is still running	Um comando Salvar imagens ainda está em execução
 	A save to {name} is still running; try again when it finishes	Um salvamento em {name} ainda está em andamento; tente novamente quando terminar
+	a smart object's contents are open for editing; close the contents document (save it first to keep its edits) before converting it	o conteúdo de um objeto inteligente está aberto para edição; feche o documento de conteúdo (salve-o antes para manter as edições) antes de convertê-lo
+	A tool preset keeps the tool together with its options.	Uma predefinição de ferramenta guarda a ferramenta junto com as opções dela.
+	A tool preset with this name already exists	Já existe uma predefinição de ferramenta com este nome
+	a Type Path takes no pasted components	um texto em demarcador não aceita componentes colados
 	A:	A:
 	About PhotoCraft	Sobre o PhotoCraft
 	About {app}	Sobre o {app}
 	Absolute Colorimetric	Colorimétrico absoluto
+	Abstract	Abstrato
+	Abstract Profile	Perfil abstrato
 	Accelerated	Acelerada
 	Accented Edges	Bordas acentuadas
 	Accept and Go to Conflict	Aceitar e ir para o conflito
@@ -95,8 +123,11 @@
 	Action playback failed: {error}	Falha ao reproduzir a ação: {error}
 	Action playback stopped	Reprodução da ação interrompida
 	Activate Panel	Ativar painel
+	Active Layers	Camadas ativas
 	Actual Color	Cor real
 	Actual Pixels	Pixels reais
+	Actual Size uses Screen Resolution because the display's physical size is unavailable	Tamanho real usa a Resolução da tela porque o tamanho físico do monitor não está disponível
+	Actual Size uses the display's physical resolution	Tamanho real usa a resolução física do monitor
 	Adaptive Wide Angle	Grande angular adaptável
 	Adaptive Wide Angle isn't open	Grande angular adaptável não está aberto
 	Adaptive Wide Angle…	Grande angular adaptável…
@@ -107,43 +138,67 @@
 	Add an adjustment	Adicionar um ajuste
 	Add Anchor Point	Adicionar ponto de ancoragem
 	Add Anchor Point Tool	Ferramenta Adicionar ponto de ancoragem
+	Add Anchor Point tool	Ferramenta Adicionar ponto de ancoragem
 	Add artboard	Adicionar prancheta
 	Add beauty precomp from the AOVs	Adicionar a pré-composição da beleza a partir dos AOVs
 	Add disk	Adicionar disco
+	Add Frame to Layer	Adicionar quadro à camada
+	Add from device	Adicionar do dispositivo
+	Add image	Adicionar imagem
 	Add Layer Above to Selection	Adicionar camada acima à seleção
 	Add Layer Below to Selection	Adicionar camada abaixo à seleção
 	Add Layer Mask	Adicionar máscara de camada
 	Add Mask	Adicionar máscara
 	Add Mask to Selection	Adicionar máscara à seleção
+	Add Mask To Selection	Adicionar máscara à seleção
 	Add New Artboard	Adicionar nova prancheta
 	Add Noise	Adicionar ruído
+	Add Noise Layer…	Camada de adição de ruído…
 	Add Noise…	Adicionar ruído…
 	Add Open Files	Adicionar arquivos abertos
+	Add or generate images	Adicionar ou gerar imagens
 	Add pair	Adicionar par
 	Add Path to Selection	Adicionar demarcador à seleção
+	Add Pin	Adicionar alfinete
 	Add Pins	Adicionar alfinetes
 	Add Shortcut	Adicionar atalho
 	Add space after paragraph	Adicionar espaço depois do parágrafo
 	Add space before paragraph	Adicionar espaço antes do parágrafo
 	Add Stop	Adicionar parada
+	Add the default gradients to the end of the gradient presets?	Adicionar os degradês padrão ao final das predefinições de degradê?
 	Add the files to load	Adicione os arquivos a carregar
 	Add to	Adicionar a
+	Add to brushed area	Adicionar à área pincelada
 	Add to Favorites	Adicionar aos favoritos
+	Add to mask	Adicionar à máscara
+	Add to mask areas to apply adjustment to more of the image	Adicione áreas à máscara para aplicar o ajuste a uma parte maior da imagem
 	Add to Sample	Adicionar à amostra
+	Add To Selection	Adicionar à seleção
 	Add to selection  ({key})	Adicionar à seleção  ({key})
 	Add to selection  (⇧)	Adicionar à seleção  (⇧)
 	Add to Swatches	Adicionar às amostras
+	Add Transparency Mask	Adicionar máscara de transparência
 	Add Variable	Adicionar variável
 	Add Vector Mask	Adicionar máscara vetorial
 	Add vector mask	Adicionar máscara vetorial
 	Add “copy” to Copied Layers and Groups	Adicionar “cópia” às camadas e grupos copiados
 	Added swatch {name}	Amostra adicionada: {name}
 	Additional plugins folder	Pasta adicional de plug-ins
+	Adds an anchor point to a path.	Adiciona um ponto de ancoragem a um demarcador.
+	Adds crispness to the area you paint over.	Dá mais nitidez à área pincelada.
 	Adds grain to the soft edges of the brush tip.	Adiciona granulação às bordas suaves da ponta do pincel.
+	Adds or removes color saturation where you paint.	Aumenta ou reduz a saturação das cores onde você pinta.
+	Adds text that runs across the page.	Adiciona texto que corre na horizontal pela página.
+	Adds text that runs down the page.	Adiciona texto que corre na vertical pela página.
 	Adds the current gradient to the Gradients panel	Adiciona o degradê atual ao painel Degradês
+	Adds, moves and resizes artboards.	Adiciona, move e redimensiona pranchetas.
 	Adjust for Zoom	Ajustar ao zoom
 	Adjust Interval For Loops	Ajustar intervalo para laços
+	Adjust spacing to fit	Ajustar espaçamento para caber
+	Adjust the degree of diffusion	Ajuste o grau de difusão
+	Adjust the text selection box to include up to 3 lines of text.	Ajuste a caixa de seleção de texto para incluir até 3 linhas de texto.
 	Adjustment	Ajuste
+	Adjustment Brush tool	Ferramenta Pincel de ajuste
 	Adjustment Composite	Composição do ajuste
 	Adjustment Layer	Camada de ajuste
 	Adjustment Layers	Camadas de ajuste
@@ -151,6 +206,7 @@
 	Adjustment Preview	Visualização do ajuste
 	Adjustment Properties	Propriedades do ajuste
 	Adjustment visible	Ajuste visível
+	Adjustment:	Ajuste:
 	Adobe	Adobe
 	Adobe rgb	Adobe RGB
 	Adobe RGB (1998)	Adobe RGB (1998)
@@ -167,10 +223,17 @@
 	After	Depois
 	After (X)	Depois (X)
 	Again	Novamente
+	Agent	Agente
 	AHD (adaptive homogeneity)	AHD (homogeneidade adaptativa)
+	AI agents may not use PhotoCraft now. Let them in Preferences › AI Integrations, then ask the agent here.	Agentes de IA não podem usar o PhotoCraft no momento. Permita o acesso em Preferências › Integrações de IA e depois faça o pedido ao agente aqui.
+	AI apps such as Claude can open, edit and save documents in this window. Only programs on this computer can connect.	Apps de IA, como o Claude, podem abrir, editar e salvar documentos nesta janela. Somente programas neste computador podem se conectar.
+	AI Blend into Scene	Mesclar na cena com IA
+	AI Fill…	Preenchimento com IA…
 	AI Integrations	Integrações de IA
 	AI Integrations…	Integrações de IA…
 smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded source; format-specific features may change.	O conteúdo AI/PDF/EPS será editado como SVG. Salvar substitui a origem incorporada; recursos específicos do formato podem mudar.
+	Airbrush Pressure Flow	Fluxo por pressão do aerógrafo
+	Airbrush Soft	Aerógrafo suave
 	Airbrush: keeps depositing paint while the pointer rests.	Aerógrafo: continua depositando tinta enquanto o ponteiro fica parado.
 	Airbrush: keeps painting while the pointer rests.	Aerógrafo: continua pintando enquanto o ponteiro fica parado.
 	Align and Distribute	Alinhar e distribuir
@@ -178,12 +241,14 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Align bottom edges	Alinhar bordas inferiores
 	Align Edges	Alinhar bordas
 	Align horizontal centers	Alinhar centros horizontais
+	Align Layers to Selection	Alinhar camadas à seleção
 	Align left edges	Alinhar bordas esquerdas
 	Align right edges	Alinhar bordas direitas
 	Align To:	Alinhar a:
 	Align top edges	Alinhar bordas superiores
 	Align vertical centers	Alinhar centros verticais
 	Align with layer	Alinhar com a camada
+	Align with Layer	Alinhar com a camada
 	Align {what}	Alinhar {what}
 	Align:	Alinhar:
 	Aligned	Alinhado
@@ -191,6 +256,7 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	All Classes	Todas as classes
 	All Layers	Todas as camadas
 	All Layers No Adjustments	Todas as camadas sem ajustes
+	All Paths	Todos os demarcadores
 	All shortcuts reset to PhotoCraft defaults.	Todos os atalhos foram redefinidos para os padrões do PhotoCraft.
 	All Slices	Todas as fatias
 	All Tools	Todas as ferramentas
@@ -200,45 +266,73 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Allow Continue	Permitir continuar
 	Allow Non-Linear History	Permitir histórico não linear
 	Allow scripts to connect	Permitir conexão de scripts
+	Allows rotation and scaling of selection	Permite girar e dimensionar a seleção
+	Also process images in nested source folders	Processar também imagens em pastas de origem aninhadas
 	Alt-click a plane to set the clone source	Clique com Alt em um plano para definir a origem da clonagem
 	Alt-click to define a source point to clone from	Alt-clique para definir um ponto de origem da clonagem
 	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	O Alt-clique foi para o desktop, que move janelas com Alt-arrastar. Mude a tecla de mover janelas dele para Super ou trave o Alt em Janela › Teclas modificadoras.
+	Alternate patterns	Alternar padrões
+	Alternate {n} of {count}	Alternativa {n} de {count}
 	Alternates for Current Selection	Alternativas para a seleção atual
 	Alternative	Alternativa
 	Altitude	Altitude
 	Always create smart objects when placing	Sempre criar objetos inteligentes ao inserir
+	Always Show Guides	Sempre mostrar guias
 	Always Show Overlay	Sempre mostrar sobreposição
 	Always use pressure for opacity	Sempre usar a pressão para a opacidade
+	Always use Pressure for Opacity. When off, Brush Preset controls pressure	Sempre usar a pressão para a opacidade. Quando desativado, a predefinição de pincel controla a pressão
 	Always use pressure for size	Sempre usar a pressão para o tamanho
+	Always use Pressure for Size. When off, Brush Preset controls pressure	Sempre usar a pressão para o tamanho. Quando desativado, a predefinição de pincel controla a pressão
+	Always use sidecar XMP files	Sempre usar arquivos auxiliares XMP
 	Ambience	Ambiência
 	Ambient	Ambiente
 cameraRaw	Amount	Quantidade
 	Amplitude Max	Amplitude máx.
 	Amplitude Min	Amplitude mín.
+	An integer between 1 and 5000 is required. Closest value inserted.	É necessário um número inteiro entre 1 e 5000. Foi inserido o valor mais próximo.
+	An integer between 1% and 100% is required. Closest value inserted.	É necessário um número inteiro entre 1% e 100%. Foi inserido o valor mais próximo.
 	Analysis	Análise
 	Anamorphic 2:1 (2)	Anamórfico 2:1 (2)
 	Anchor:	Âncora:
 	Android 1080p	Android 1080p
 	Angle and roundness	Ângulo e arredondamento
+	Angle from path	Ângulo a partir do demarcador
 	Angle Gradient	Degradê angular
 	Angle Jitter	Variação do ângulo
 	Angled Strokes	Traçados angulares
 	Animated zoom	Zoom animado
 	Animation Options	Opções de animação
 	Anisotropic	Anisotrópico
+	Another file operation is active in this folder. Try again when it finishes.	Há outra operação de arquivo em andamento nesta pasta. Tente novamente quando ela terminar.
+	Answer the layer warning to continue	Responda ao aviso sobre a camada para continuar
 	Answer the open import question first, then import this file again.	Responda primeiro à pergunta de importação aberta e importe este arquivo novamente.
+	Answer the open question first, then add the tool preset again.	Responda primeiro à pergunta em aberto e depois adicione a predefinição de ferramenta novamente.
+	Answer the open question first, then append the default gradients again.	Responda primeiro à pergunta em aberto e depois anexe os degradês padrão novamente.
+	Answer the open question first, then convert the smart object again.	Responda primeiro à pergunta em aberto e depois converta o objeto inteligente novamente.
+	Answer the open question first, then delete the group again.	Responda primeiro à pergunta em aberto e depois exclua o grupo novamente.
+	Answer the open question first, then delete the tool preset again.	Responda primeiro à pergunta em aberto e depois exclua a predefinição de ferramenta novamente.
+	Answer the open question first, then try again.	Responda primeiro à pergunta em aberto e depois tente novamente.
 	Answer the open question first.	Responda primeiro à pergunta em aberto.
 	Answer the unsaved-changes prompt first	Responda primeiro ao aviso de alterações não salvas
 	Anti-Alias	Suavização de serrilhado
 	Anti-alias	Suavização de serrilhado
+	Anti-alias brush application	Suavizar serrilhado na aplicação do pincel
 	Anti-aliased	Suavizado
 	Anti-aliasing method	Método de suavização de serrilhado
+	Any bleed leaves no image inside the trim at this print size. Enter 0 {unit} for no bleed.	Qualquer sangria não deixa nenhuma imagem dentro da área de corte neste tamanho de impressão. Digite 0 {unit} para não usar sangria.
 	Aperture	Abertura
 shape	Appearance	Aparência
 	Appearance (Layer Style)	Aparência (estilo de camada)
 	Appearance Mode	Modo de aparência
+	Append	Anexar
+	Append adds them after the current tool presets.	Anexar as adiciona depois das predefinições de ferramentas atuais.
+	Append Default Gradients	Anexar degradês padrão
+	Append Default Gradients…	Anexar degradês padrão…
+	Append Default Patterns…	Anexar padrões padrão…
 	Apple RGB	Apple RGB
 	Apple Watch 45mm	Apple Watch 45mm
+	Application Menu Command	Comando de menu do aplicativo
+	Application Menus	Menus do aplicativo
 	Applies at next launch.	Aplica-se na próxima inicialização.
 	Applies immediately when saved. Memory is not reserved in advance.	Aplica-se ao salvar. A memória não é reservada antecipadamente.
 	Apply At Canvas Bounds	Aplicar efeito nos limites da tela
@@ -257,15 +351,23 @@ shape	Appearance	Aparência
 	Apply the pen's tilt and rotation to the tip shape	Aplicar a inclinação e a rotação da caneta à forma da ponta
 	Apply the removal ({key})	Aplicar a remoção ({key})
 	Apply to All	Aplicar a tudo
+	Apply to All Commands	Aplicar a todos os comandos
+	Apply to current strokes	Aplicar aos traçados atuais
+	Apply to object	Aplicar ao objeto
 	Apply Vanishing Point ({key})	Aplicar ponto de fuga ({key})
 	Apply {option}: {state}	Aplicar {option}: {state}
+	Applying abstract profiles is not supported yet: {name} was not applied, the layer keeps its LUT.	A aplicação de perfis abstratos ainda não é compatível: {name} não foi aplicado, e a camada mantém sua LUT.
+	Applying device link profiles is not supported yet: {name} was not applied, the layer keeps its LUT.	A aplicação de perfis de vínculo de dispositivo ainda não é compatível: {name} não foi aplicado, e a camada mantém sua LUT.
 	Aqua	Aqua
 cameraRaw	Aqua	Aqua
+	Arabic	Árabe
+	Arabic-Indic	Indo-arábicos
 	Arbitrary	Arbitrário
 	Arbitrary…	Arbitrário…
 	Arc Lower	Arco inferior
 	Arc Upper	Arco superior
 	Arch	Arco inferior
+	Are you sure you want to delete all notes?	Tem certeza de que deseja excluir todas as anotações?
 	Are you sure you want to quit?	Tem certeza de que deseja sair?
 	Are you sure?	Tem certeza?
 	Around Center	Ao redor do centro
@@ -277,21 +379,29 @@ cameraRaw	Aqua	Aqua
 	Art History Brush	Pincel do histórico da arte
 	art history brush	o Pincel do histórico da arte
 	Art History Brush Tool	Ferramenta Pincel do histórico da arte
+	Art History Brush tool	Ferramenta Pincel do histórico da arte
 	Artboard Background Color	Cor de fundo da prancheta
 	Artboard Content Only	Somente conteúdo da prancheta
 	Artboard from Group	Prancheta a partir de grupo
 	Artboard from Group…	Prancheta a partir de grupo…
 	Artboard from Layers	Prancheta a partir de camadas
 	Artboard from Layers…	Prancheta a partir de camadas…
+	Artboard guide color	Cor das guias da prancheta
+	Artboard guide style	Estilo das guias da prancheta
 	Artboard Guides	Guias da prancheta
+	Artboard Names	Nomes das pranchetas
 	Artboard Tool	Ferramenta Prancheta
+	Artboard tool	Ferramenta Prancheta
 	Artboards	Pranchetas
 	Artboards to Files	Pranchetas em arquivos
 	Artboards to Files…	Pranchetas em arquivos…
 	Artboards to PDF	Pranchetas em PDF
+	Artboards To PDF was successful.	A exportação de Pranchetas para PDF foi concluída.
 	Artboards to PDF…	Pranchetas em PDF…
 	Artboard…	Prancheta…
 	Artist	Artista
+	As Is keeps the original image size, even if the image extends beyond the layer.	Como está mantém o tamanho original da imagem, mesmo que ela ultrapasse a camada.
+	As Typed	Como digitado
 	As:	Como:
 	Ask	Perguntar
 	Ask before saving layered tiff	Perguntar antes de salvar TIFF em camadas
@@ -299,13 +409,16 @@ cameraRaw	Aqua	Aqua
 	Ask On Mismatch	Perguntar se não corresponder
 	Ask On Missing	Perguntar se estiver ausente
 	Ask On Paste	Perguntar ao colar
+	Ask When Opening	Perguntar ao abrir
 	Ask When Pasting	Perguntar ao colar
+	Ask where to export each time	Perguntar onde exportar todas as vezes
 	Assign Profile	Atribuir perfil
 	Assign Profile…	Atribuir perfil…
 	Assign working space	Atribuir espaço de trabalho
 	At	Em
 	Attempt to Automatically Align Source Images	Tentar alinhar automaticamente as imagens de origem
 	Attribute	Atributo
+	Audio Track	Faixa de áudio
 	Author Title	Cargo do autor
 	auto	automático
 	Auto Add/Delete	Adicionar/excluir automaticamente
@@ -321,6 +434,7 @@ cameraRaw	Aqua	Aqua
 	Auto Refresh	Atualização automática
 	Auto Scale	Escala automática
 	Auto Scale Image	Redimensionar imagem automaticamente
+	Auto Show Guides	Mostrar guias automaticamente
 	Auto show hidden panels	Mostrar automaticamente painéis ocultos
 	Auto show home screen	Mostrar automaticamente a tela inicial
 	Auto Show Overlay	Mostrar sobreposição automaticamente
@@ -334,6 +448,7 @@ cameraRaw	Aqua	Aqua
 	Auto-leading %	Entrelinha automática %
 	Auto-nest Layers	Aninhar camadas automaticamente
 	Auto-Select:	Seleção automática:
+	Auto-Show Hidden Panels	Mostrar painéis ocultos automaticamente
 	Auto-size Canvas	Ajustar tamanho da tela automaticamente
 	Automatic (recommended)	Automático (recomendado)
 	Automatic paragraph direction	Direção automática do parágrafo
@@ -347,6 +462,7 @@ cameraRaw	Aqua	Aqua
 	Autosave	Salvamento automático
 	Autosave failed: {error}	Falha ao salvar automaticamente: {error}
 	Autosave minutes	Minutos entre salvamentos automáticos
+	Average the colors of all visible layers, not just this one	Calcular a média das cores de todas as camadas visíveis, não apenas desta
 	Avoid Widows/Orphans	Evitar viúvas/órfãs
 	Back	Voltar
 	Backend: {backend} ({type})	Backend: {backend} ({type})
@@ -356,6 +472,7 @@ cameraRaw	Aqua	Aqua
 	Background Contents	Conteúdo do plano de fundo
 	Background Eraser	Borracha de plano de fundo
 	Background Eraser Tool	Ferramenta Borracha de plano de fundo
+	Background Eraser tool	Ferramenta Borracha de plano de fundo
 	Background From Layer	Plano de fundo a partir da camada
 	Background from Layer	Plano de fundo a partir da camada
 	Background Level	Nível do plano de fundo
@@ -367,6 +484,8 @@ cameraRaw	Balance	Equilíbrio
 	Baseline ("Standard")	Linha de base ("Padrão")
 	Baseline Optimized	Linha de base otimizada
 	Baseline shift	Deslocamento da linha de base
+	Batch completed with errors. See the error log for details.	Lote concluído com erros. Consulte o registro de erros para ver os detalhes.
+	Batch finished, but the error log could not be saved.	O lote terminou, mas não foi possível salvar o registro de erros.
 	Batch preview	Pré-visualização do lote
 	Beep when done	Emitir som ao concluir
 	Before	Antes
@@ -391,9 +510,12 @@ cameraRaw	Balance	Equilíbrio
 	Bicubic Smoother (enlargement)	Bicúbica mais suave (ampliação)
 	Bilinear	Bilinear
 	Bit depth	Profundidade de bits
+	Bit Depth	Profundidade de bits
 	Bitmap…	Bitmap…
+	black	preto
 fontWeight	Black	Ultranegrito
 	Black & White…	Preto e branco…
+	Black and White	Preto e branco
 	Black Clip	Recorte de preto
 	Black Intensity	Intensidade do preto
 	Black Matte	Fundo preto
@@ -405,13 +527,17 @@ cameraRaw	Blacks	Pretos
 	BLANK DOCUMENT PRESETS ({n})	PREDEFINIÇÕES DE DOCUMENTO EM BRANCO ({n})
 	Blast	Explosão
 	Bleach Bypass	Retenção de prata
+	Bleed	Sangria
+	Bleed...	Sangria...
 	Blend	Mesclar
 	Blend Clipped Layers as Group	Mesclar camadas recortadas como grupo
 	Blend If	Mesclar se
 	Blend If:	Mesclar se:
 	Blend Images Together	Mesclar imagens
 	Blend Interior Effects as Group	Mesclar efeitos internos como grupo
+	Blend Method	Método de mesclagem
 	Blend RGB Colors Using Gamma 1.0	Mesclar cores RGB usando gama 1.0
+	Blend Text Colors Using Gamma	Mesclar cores do texto usando gama
 	Blend Text Gamma	Gama de mesclagem de texto
 	Blending	Mesclagem
 cameraRaw	Blending	Mesclagem
@@ -421,22 +547,29 @@ cameraRaw	Blending	Mesclagem
 	Bloat	Inflar
 cameraRaw	Blue	Azul
 	blue	azul
+	Blue Filter	Filtro azul
 	Blue Primary	Primária azul
 	Blue Yellow	Azul/Amarelo
 	Blue, Red, Yellow	Azul, vermelho, amarelo
 	Blues	Azuis
 	Blur Gallery	Galeria de desfoque
+	Blur Layer	Camada de desfoque
 	Blur More	Desfocar mais
+	Blur More Layer	Camada de desfocar mais
 	Blur Pins	Alfinetes de desfoque
 	Blur Tool	Ferramenta Desfoque
 	blur tool	a ferramenta Desfoque
+	Blur tool	Ferramenta Desfoque
 fontWeight	Bold	Negrito
 	Bold Italic	Negrito itálico
 	Border Thickness	Espessura da borda
 	Border…	Borda…
 	Both Axes	Ambos os eixos
+	Bottom align text	Alinhar texto pela base
 	Bottom Edges	Bordas inferiores
+	Bow	Arco
 	Box Blur	Desfoque de caixa
+	Box Blur Layer…	Camada de desfoque de caixa…
 	Box Blur…	Desfoque de caixa…
 	Bpc	Compensação de ponto preto
 	Branches Color	Cor dos galhos
@@ -449,8 +582,12 @@ fontWeight	Bold	Negrito
 	Breeze Light	Breeze Claro
 	Breeze light	Breeze claro
 	Breeze Light Theme	Tema Breeze Claro
+	Brick Fill	Preenchimento de tijolos
+	Bricks	Tijolos
+	Bright Highlights	Realces intensos
 	Brightness Cube	Cubo de brilho
 	Brightness Jitter	Variação do brilho
+	Brightness randomness	Aleatoriedade do brilho
 	Brightness/Contrast	Brilho/contraste
 	Brightness/Contrast…	Brilho/contraste…
 	Bring Forward	Avançar
@@ -460,6 +597,10 @@ fontWeight	Bold	Negrito
 	Browser storage is unavailable; brushes are session-only. Keep this tab open to retain them.	O armazenamento do navegador não está disponível; os pincéis valem apenas para esta sessão. Mantenha esta aba aberta para mantê-los.
 	Brush	Pincel
 	Brush Detail	Detalhe do pincel
+	Brush group deleted.	Grupo de pincéis excluído.
+	Brush Leash	Linha de ligação do pincel
+	Brush Leash Color	Cor da linha de ligação do pincel
+	Brush Leash Color:	Cor da linha de ligação do pincel:
 	Brush Name	Nome do pincel
 	Brush name	Nome do pincel
 	Brush picker	Seletor de pincéis
@@ -470,45 +611,65 @@ fontWeight	Bold	Negrito
 	Brush Preset picker	Seletor de predefinições de pincel
 	Brush Preview	Visualização do pincel
 	Brush preview color	Cor da visualização do pincel
+	Brush Preview Color	Cor da visualização do pincel
 	Brush Projection	Projeção do pincel
 	Brush Reconstruct Options	Opções de reconstrução do pincel
 	Brush Settings	Configurações do pincel
 	Brush Settings…  (F5): every option of this brush	Configurações do pincel…  (F5): todas as opções deste pincel
+	Brush strength follows pen pressure evenly.	A intensidade do pincel acompanha a pressão da caneta de maneira uniforme.
 	Brush Stroke	Traçado do pincel
 	Brush Strokes	Traçados de pincel
 	Brush Tip	Ponta do pincel
+	Brush Tip Outline	Contorno da ponta do pincel
+	Brush tip preview	Visualização da ponta do pincel
+	Brush tip preview unavailable	Visualização da ponta do pincel indisponível
 	Brush Tip Shape	Forma da ponta do pincel
 	Brush tips	Pontas de pincel
 	Brush Tool	Ferramenta Pincel
+	Brush tool	Ferramenta Pincel
+	brush tool	a ferramenta Pincel
 	Brush Tool Options	Opções da ferramenta Pincel
 	Brush Type	Tipo de pincel
+	Brushed area	Área pincelada
 	brushes	pincéis
+	Brushes (*.abr)	Pincéis (*.abr)
 	Build-up	Acúmulo
+	Bulgarian	Búlgaro
+	Bulleted list	Lista com marcadores
 	Bundle Arrow-Key Nudges	Agrupar deslocamentos com as setas
 	Burlap	Aniagem
 	Burn	Superexposição
 	Burn Tool	Ferramenta Superexposição
 	burn tool	a ferramenta Superexposição
+	Burn tool	Ferramenta Superexposição
 	Butt / Flat	Plano
 	Button Mode	Modo de botão
 	Button Mode On	Modo de botão ativado
 	Byline	Autoria
 	Byline Title	Cargo do autor
+	Byte Order	Ordem dos bytes
 	Cache Level:	Nível do cache:
 	Cache levels	Níveis do cache
+	Cache Levels and Cache Tile Size changed.	Os níveis do cache e o tamanho do bloco do cache foram alterados.
+	Cache Levels changed.	Os níveis do cache foram alterados.
 	Cache tile size	Tamanho do bloco do cache
+	Cache Tile Size changed.	O tamanho do bloco do cache foi alterado.
 	Calculating…	Calculando…
 	Calculations	Cálculos
 	Calculations…	Cálculos…
 	Calibration	Calibração
+	Calligraphy Flat	Caligrafia chata
 	Camera Calibration	Calibração da câmera
 	Camera Data	Dados da câmera
 	Camera Make	Fabricante da câmera
 	Camera Model	Modelo da câmera
+	Camera Raw Defaults	Padrões do Camera Raw
+	Camera Raw Filter	Filtro Camera Raw
 cameraRaw	Cancel	Cancelar
 	Cancel (Esc)	Cancelar (Esc)
 	Cancel any current edits	Cancelar as edições atuais
 	Cancel any current edits (Esc)	Cancelar as edições atuais (Esc)
+	Cancel could not take back the replacements: other changes came after them.	Cancelar não pôde desfazer as substituições: outras alterações foram feitas depois delas.
 	Cancel current crop operation	Cancelar a operação de corte atual
 	Cancel current crop operation  (Esc)	Cancelar a operação de corte atual  (Esc)
 	Cancel opening	Cancelar abertura
@@ -523,16 +684,21 @@ cameraRaw	Canceled {label}	{label} cancelado
 	Cancelled placing {name}	Inserção de {name} cancelada
 	Cancelled {label}	{label} cancelado
 	Candle Light	Luz de vela
+	Cannot erase to history because the source history state has no matching layer.	Não é possível apagar para o histórico porque o estado do histórico de origem não tem uma camada correspondente.
 	Canvas	Tela de pintura
 	Canvas border	Borda da tela de pintura
 	Canvas color	Cor da tela de pintura
+	Canvas Color	Cor da tela de pintura
 	Canvas custom color	Cor personalizada da tela de pintura
+	Canvas Extension	Extensão da tela de pintura
+	Canvas Extension Color	Cor da extensão da tela de pintura
 	Canvas extension color:	Cor da extensão da tela de pintura:
 	Canvas Guides	Guias da tela de pintura
 	Canvas menu	Menu da tela de pintura
 	Canvas rotation	Rotação da tela de pintura
 	Canvas Size	Tamanho da tela de pintura
 	Canvas Size…	Tamanho da tela de pintura…
+	Canvas Texture	Textura da tela de pintura
 	Caps	Pontas
 	Caption Credits	Autor da legenda
 	Capture	Capturar
@@ -540,14 +706,17 @@ cameraRaw	Canceled {label}	{label} cancelado
 	Capture Comp	Capturar composição
 	Capture the visibility, position and style of every layer with + below, then switch between versions.	Capture a visibilidade, a posição e o estilo de cada camada com o + abaixo e depois alterne entre as versões.
 	Cascade	Cascata
+	Catalan	Catalão
 	Catch-up on Stroke End	Recuperar no fim do traço
 	Ccw	Anti-horário
 	Cell Size	Tamanho da célula
 	Center Columns	Centralizar colunas
+	Center Content in Frame	Centralizar conteúdo no quadro
 	Center Crop Marks	Marcas de corte centrais
 	Center text	Centralizar texto
 	Center the gradient (offset 0, 0)	Centralizar o degradê (deslocamento 0, 0)
 	Centre the gradient (offset 0, 0)	Centralizar o degradê (deslocamento 0, 0)
+	Chalk	Giz
 	Chalk & Charcoal	Giz e carvão
 	Chalk Area	Área do giz
 	Change All	Alterar tudo
@@ -555,11 +724,16 @@ cameraRaw	Canceled {label}	{label} cancelado
 	Change Panel Group	Alterar grupo de painéis
 	Change Panel Layout	Alterar disposição dos painéis
 	Change Screen Mode  (F)	Alterar modo de tela  (F)
+	Change Text Orientation	Alterar orientação do texto
 	Change To:	Alterar para:
+	Change/Find	Alterar/localizar
+	Changes all layers below. Click to change only the layer below.	Altera todas as camadas abaixo. Clique para alterar somente a camada abaixo.
 	Changes have not been saved.	As alterações não foram salvas.
+	Changes only the layer below. Click to change all layers below.	Altera somente a camada abaixo. Clique para alterar todas as camadas abaixo.
 	Changes Saved	Alterações salvas
 	Changes undone.	Alterações desfeitas.
 	Change…	Alterar…
+	Changing modes will discard an adjustment layer; change mode anyway?	Mudar de modo descartará uma camada de ajuste; mudar de modo mesmo assim?
 	Channel Color	Cor do canal
 	Channel Mixer…	Misturador de canais…
 	Channel Options	Opções de canal
@@ -570,34 +744,74 @@ cameraRaw	Canceled {label}	{label} cancelado
 	Channel4	Canal 4
 	Channel:	Canal:
 	Channels:	Canais:
+	Character Alignment	Alinhamento de caracteres
 	Character Panel	Painel Caractere
 	Character Styles	Estilos de caractere
 	Character Styles Panel	Painel Estilos de caractere
 	Charcoal	Carvão
 	Charcoal Area	Área do carvão
 	Charcoal Thickness	Espessura do carvão
+	Chartreuse	Verde-limão
 	Check Again	Verificar novamente
 	Check All Layers	Verificar todas as camadas
 	Check for Updates…	Verificar atualizações…
 	Check Spelling	Verificar ortografia
 	Check Spelling…	Verificar ortografia…
+	Check that the device is connected to the computer and switched on.	Verifique se o dispositivo está conectado ao computador e ligado.
 	Checking for updates…	Verificando atualizações…
+	Chinese (Simplified)	Chinês (simplificado)
+	Chinese (Traditional)	Chinês (tradicional)
 	Chisel Hard	Cinzel duro
 	Chisel Soft	Cinzel suave
 	Choke	Contrair
+	Choose a batch folder…	Escolher uma pasta de lote…
+	Choose a brush file (.abr).	Escolha um arquivo de pincéis (.abr).
+	Choose a brush file to save.	Escolha um arquivo de pincéis para salvar.
 	Choose a displacement map	Escolha um mapa de deslocamento
+	Choose a file type that supports this document's colour mode and bit depth.	Escolha um tipo de arquivo compatível com o modo de cores e a profundidade de bits deste documento.
+	Choose a folder for the droplet's output...	Escolha uma pasta para a saída do droplet...
+	Choose a format that keeps it, such as PhotoCraft (.pcraft), or save a copy.	Escolha um formato que o preserve, como PhotoCraft (.pcraft), ou salve uma cópia.
 	Choose a format that keeps it, such as Photoshop (PSD), or save a copy.	Escolha um formato que mantenha tudo, como Photoshop (PSD), ou salve uma cópia.
 	Choose a gradient file (.grd).	Escolha um arquivo de degradês (.grd).
+	Choose a gradient file to save.	Escolha um arquivo de degradês para salvar.
 	Choose a new shortcut for this command, or leave it without one.	Escolha um novo atalho para este comando ou deixe-o sem atalho.
+	Choose a patch mode	Escolha um modo de correção
+	Choose a pattern file (.pat).	Escolha um arquivo de padrões (.pat).
+	Choose a pattern first.	Escolha um padrão primeiro.
+	Choose a remix mode	Escolha um modo de remixagem
+	Choose a saved tool preset set from the Tool Presets panel menu.	Escolha um conjunto salvo de predefinições de ferramentas no menu do painel Predefinições de ferramentas.
+	Choose a source folder.	Escolha uma pasta de origem.
+	Choose a Workspace	Escolher um espaço de trabalho
+	Choose an action to run.	Escolha uma ação para executar.
+	Choose an object and have the adjustment applied to it	Escolha um objeto para aplicar o ajuste a ele
+	Choose an object rectangle	Escolha um retângulo de objeto
+	Choose an unused filename with Save As while the update is active.	Escolha um nome de arquivo não utilizado em Salvar como enquanto a atualização estiver ativa.
+	Choose artboard guide color	Escolher a cor das guias da prancheta
 smartSvg	Choose executable…	Escolher executável…
+	Choose files for batch lens correction.	Escolha os arquivos para a correção de lente em lote.
 	Choose Folder	Escolher pasta
+	Choose inactive artboard guide color	Escolher a cor das guias de prancheta inativa
+	Choose package destination	Escolher o destino do pacote
 	Choose Stack Mode:	Escolher modo de pilha:
 smartSvg	Choose the application used to edit this SVG:	Escolha o aplicativo usado para editar este SVG:
+	Choose the folder containing source images	Escolha a pasta que contém as imagens de origem
+	Choose the layer you're defining this variable for.	Escolha a camada para a qual você está definindo esta variável.
+	Choose the pattern to heal with	Escolha o padrão a ser usado na recuperação
+	Choose two or more files from a set of exposures to merge and create a High Dynamic Range image.	Escolha dois ou mais arquivos de um conjunto de exposições para combinar e criar uma imagem High Dynamic Range.
+	Choose two or more files to compute the statistics operation on.	Escolha dois ou mais arquivos para calcular a operação estatística.
+	Choose two or more files to load into an image stack.	Escolha dois ou mais arquivos para carregar em uma pilha de imagens.
+	Choose two or more files to merge	Escolha dois ou mais arquivos para combinar
+	Choose where the healing texture comes from	Escolha de onde vem a textura de recuperação
+	Choose whether the Remove tool can use generative AI. Auto decides depending on the scene	Escolha se a ferramenta Remover pode usar IA generativa. Automático decide conforme a cena
+	Choose which layers to sample	Escolha de quais camadas coletar amostras
+	Choose...	Escolher...
 	Chromatic Aberration	Aberração cromática
 	Chrome	Cromo
 	CIE RGB	CIE RGB
 	Circularity	Circularidade
 cameraRaw	Clarity	Claridade
+	Clarity and dehaze	Claridade e remoção de névoa
+	Clarity and dehaze…	Claridade e remoção de névoa…
 	Classic gradient	Degradê clássico
 	Classic Theme	Tema clássico
 	Clean Brush	Limpar pincel
@@ -609,6 +823,7 @@ cameraRaw	Clarity	Claridade
 	Clear Brush Strokes	Limpar traços do pincel
 	Clear Canvas Guides	Limpar guias da tela de pintura
 	Clear Existing Guides	Limpar guias existentes
+	Clear Formats	Limpar formatos
 	Clear Layer Style	Limpar estilo de camada
 	Clear Override	Limpar substituição
 	Clear Recent File List	Limpar arquivos recentes
@@ -618,10 +833,22 @@ cameraRaw	Clarity	Claridade
 	Clear Selection	Limpar seleção
 	Clear Slices	Limpar fatias
 	Clear Smart Filters	Limpar filtros inteligentes
+	Clear Tools	Limpar ferramentas
 	Click a note to view or edit	Clique em uma anotação para ver ou editar
 	Click a red pupil to neutralize it	Clique em uma pupila vermelha para corrigi-la
 	Click a segment to add an anchor point · {alt}-click an anchor to delete it	Clique em um segmento para adicionar um ponto de ancoragem · {alt}-clique em um ponto de ancoragem para excluí-lo
 	Click an anchor point to delete it · {alt}-click a segment to add one	Clique em um ponto de ancoragem para excluí-lo · {alt}-clique em um segmento para adicionar um
+	Click and drag to adjust the satin effect.	Clique e arraste para ajustar o efeito de acetinado.
+	Click and drag to mark an area with the Selection Brush.	Clique e arraste para marcar uma área com o Pincel de seleção.
+	Click and drag to reposition the effect.	Clique e arraste para reposicionar o efeito.
+	Click and drag to reposition the gradient.	Clique e arraste para reposicionar o degradê.
+	Click and drag to reposition the pattern.	Clique e arraste para reposicionar o padrão.
+	Click image to choose new color	Clique na imagem para escolher uma nova cor
+	Click or drag over the image to enlarge it. The options bar sets the zoom direction.	Clique ou arraste sobre a imagem para ampliá-la. A barra de opções define a direção do zoom.
+	Click outside the text to accept it; Escape, or Command and period, discard the edit.	Clique fora do texto para aceitá-lo; Escape, ou Command e ponto, descartam a edição.
+	Click outside the text to accept it; Escape, or Ctrl and period, discard the edit.	Clique fora do texto para aceitá-lo; Escape, ou Ctrl e ponto, descartam a edição.
+	Click outside the text, or press Escape, to accept it; Command and period discard the edit.	Clique fora do texto, ou pressione Escape, para aceitá-lo; Command e ponto descartam a edição.
+	Click outside the text, or press Escape, to accept it; Ctrl and period discard the edit.	Clique fora do texto, ou pressione Escape, para aceitá-lo; Ctrl e ponto descartam a edição.
 	Click sets foreground · right-click sets background	O clique define a cor de primeiro plano · o clique direito define a cor de fundo
 	Click the first point or press {key} to close · Esc cancels	Clique no primeiro ponto ou pressione {key} para fechar · Esc cancela
 	Click the first point or press {key} to close · {del} removes a point · Esc cancels	Clique no primeiro ponto ou pressione {key} para fechar · {del} remove um ponto · Esc cancela
@@ -633,10 +860,19 @@ cameraRaw	Clarity	Claridade
 	Click to add text	Clique para adicionar texto
 	Click to apply, {key}-click to clear overrides, double-click for Style Options	Clique para aplicar, {key}-clique para limpar substituições, clique duplo para Opções de estilo
 	Click to apply, ⌥-click to clear overrides, double-click for Style Options	Clique para aplicar, ⌥-clique para limpar substituições, clique duplo para Opções de estilo
+	Click to choose a new background color.	Clique para escolher uma nova cor do plano de fundo.
+	Click to choose a new foreground color	Clique para escolher uma nova cor do primeiro plano
+	Click to choose a new foreground color; Shift, Alt and Ctrl add options.	Clique para escolher uma nova cor do primeiro plano; Shift, Alt e Ctrl adicionam opções.
+	Click to choose a new foreground color; Shift, Option and Command add options.	Clique para escolher uma nova cor do primeiro plano; Shift, Option e Command adicionam opções.
+	Click to delete the color sampler.	Clique para excluir o amostrador de cores.
 	Click to edit the gradient	Clique para editar o degradê
 	Click to fill similar colors	Clique para preencher cores semelhantes
 	Click to fill similar colours	Clique para preencher cores semelhantes
+	Click to open the Brush Preset picker	Clique para abrir o Seletor de predefinições de pincel
 	Click to pick · Esc to cancel	Clique para escolher · Esc para cancelar
+	Click to place a new color sampler.	Clique para posicionar um novo amostrador de cores.
+	Click to place the selection's points; Shift, Alt and Ctrl add options.	Clique para posicionar os pontos da seleção; Shift, Alt e Ctrl adicionam opções.
+	Click to place the selection's points; Shift, Option and Command add options.	Clique para posicionar os pontos da seleção; Shift, Option e Command adicionam opções.
 	Click to place · Alt-click or drag off-canvas to remove	Clique para posicionar · Alt-clique ou arraste para fora da tela para remover
 	Click to refresh histogram with uncached data	Clique para atualizar o histograma com dados sem cache
 	Click to refresh object finder.	Clique para atualizar o localizador de objetos.
@@ -644,8 +880,14 @@ cameraRaw	Clarity	Claridade
 	Click to restore the current colour	Clique para restaurar a cor atual
 	Click to sample the foreground color  ·  {key}-click for background	Clique para obter a cor de primeiro plano  ·  {key}-clique para a cor de fundo
 	Click to sample the foreground colour  ·  {key}-click for background	Clique para obter a cor de primeiro plano  ·  {key}-clique para a cor de fundo
+	Click to set the first fastening point; Shift, Alt and Ctrl add options.	Clique para definir o primeiro ponto de fixação; Shift, Alt e Ctrl adicionam opções.
+	Click to set the first fastening point; Shift, Option and Command add options.	Clique para definir o primeiro ponto de fixação; Shift, Option e Command adicionam opções.
 	Click to zoom in  ·  {key}-click to zoom out  ·  drag right/left to zoom in/out	Clique para aumentar o zoom  ·  {key}-clique para diminuir  ·  arraste para a direita/esquerda para aumentar/diminuir
 	Click to zoom in  ·  ⌥-click to zoom out	Clique para aumentar o zoom  ·  ⌥-clique para diminuir
+	Click to zoom in, or drag a marquee to zoom to that area.  Alt and Ctrl give more options.	Clique para ampliar ou arraste um retângulo de seleção para aplicar zoom a essa área.  Alt e Ctrl oferecem mais opções.
+	Click to zoom in, or drag a marquee to zoom to that area.  Option and Command give more options.	Clique para ampliar ou arraste um retângulo de seleção para aplicar zoom a essa área.  Option e Command oferecem mais opções.
+	Click to zoom out. Alt and Ctrl give more options.	Clique para reduzir. Alt e Ctrl oferecem mais opções.
+	Click to zoom out. Option and Command give more options.	Clique para reduzir. Option e Command oferecem mais opções.
 	Click with the Note tool to add a note.	Clique com a ferramenta Anotação para adicionar uma anotação.
 	Click, then move along an edge · click to fasten a point · {alt}-click for a straight segment · double-click to close	Clique e siga uma borda · clique para fixar um ponto · {alt}-clique para um segmento reto · clique duas vezes para fechar
 	Click: corner · Drag: smooth · Click first point: close · {key} finish · Esc cancel	Clique: canto · Arrastar: suave · Clique no primeiro ponto: fechar · {key}: concluir · Esc: cancelar
@@ -661,6 +903,7 @@ cameraRaw	Clarity	Claridade
 	Clipping Mask	Máscara de corte
 	Clipping Path	Demarcador de corte
 	Clipping Path…	Demarcador de corte…
+	Clockwise	Sentido horário
 	Clone Source	Origem da clonagem
 	Clone source	Origem da clonagem
 	Clone source overlay	Sobreposição da origem da clonagem
@@ -668,12 +911,21 @@ cameraRaw	Clarity	Claridade
 	Clone source {n} ({key}-click with Clone Stamp to set)	Origem da clonagem {n} ({key}-clique com o Carimbo para definir)
 	Clone Stamp	Carimbo
 	Clone Stamp Tool	Ferramenta Carimbo
+	Clone Stamp tool	Ferramenta Carimbo
+	clone stamp tool	a ferramenta Carimbo
+	Close All Other Groups	Fechar todos os outros grupos
 	Close Other Panels in Group	Fechar outros painéis do grupo
 	Close Others	Fechar outros
 	Close Style Options	Fechar opções de estilo
 	Close Tab Group	Fechar grupo de guias
 	Close the Color Picker first.	Feche primeiro o Seletor de cores.
+	Close the current confirmation before changing modes.	Feche a confirmação atual antes de mudar de modo.
+	Close the end-of-search message to continue	Feche a mensagem de fim da pesquisa para continuar
+	Close the open dialog before opening a history copy.	Feche a caixa de diálogo aberta antes de abrir uma cópia do histórico.
+	Close This Group	Fechar este grupo
 	Close Window	Fechar janela
+	Closed document	Documento fechado
+	Cloud	Nuvem
 	Clouds	Nuvens
 	Clumped	Agrupado
 	Cmyk	CMYK
@@ -691,7 +943,10 @@ cameraRaw	Clarity	Claridade
 cameraRaw	Color	Cor
 	Color & Swatches	Cor e amostras
 	Color Adaptation	Adaptação de cor
+	Color and vibrance	Cor e vibração
+	Color and vibrance…	Cor e vibração…
 	Color Aware	Com reconhecimento de cor
+	Color Balance reset. Midtones selected.	Equilíbrio de cores redefinido. Meios-tons selecionados.
 	Color Balance…	Equilíbrio de cores…
 	Color Blindness - Deuteranopia-type	Daltonismo - tipo deuteranopia
 	Color Blindness - Protanopia-type	Daltonismo - tipo protanopia
@@ -710,6 +965,7 @@ cameraRaw	Color Detail	Detalhe da cor
 cameraRaw	Color Grading	Gradação de cores
 	Color Halftone	Meio-tom em cores
 	Color Halftone…	Meio-tom colorido…
+	Color Handling	Tratamento de cores
 	Color indicates	A cor indica
 	Color Indicates Masked Areas	A cor indica áreas mascaradas
 	Color Indicates Selected Areas	A cor indica áreas selecionadas
@@ -720,6 +976,8 @@ cameraRaw	Color Grading	Gradação de cores
 	Color Lookup…	Pesquisa de cores…
 	Color Management Policies	Políticas de gerenciamento de cores
 	Color management: {error}	Gerenciamento de cores: {error}
+	Color marks masked areas	A cor indica as áreas mascaradas
+	Color marks selected areas	A cor indica as áreas selecionadas
 	Color Mixer	Misturador de cores
 cameraRaw	Color Mixer	Misturador de cores
 	Color Mode	Modo de cor
@@ -734,6 +992,7 @@ cameraRaw	Color Mixer	Misturador de cores
 	Color Picker (Fill Color)	Seletor de cores (Cor de preenchimento)
 	Color Picker (Foreground Color)	Seletor de cores (Cor de primeiro plano)
 	Color Picker (Layer Style Color)	Seletor de cores (cor do estilo de camada)
+	Color Picker (Satin Color)	Seletor de cores (cor do acetinado)
 	Color Picker (Solid Color)	Seletor de Cores (Cor sólida)
 	Color Picker (Stroke Color)	Seletor de cores (Cor do traçado)
 	Color Picker (Text Color)	Seletor de cores (Cor do texto)
@@ -741,23 +1000,29 @@ cameraRaw	Color Mixer	Misturador de cores
 	Color Priority	Prioridade de cor
 cameraRaw	Color Priority	Prioridade de cor
 	Color Profile	Perfil de cores
+	Color randomness	Aleatoriedade da cor
 	Color Range	Intervalo de cores
 	Color Range preview	Visualização do intervalo de cores
 	Color Range…	Intervalo de cores…
 	Color Replacement	Substituição de cor
 	Color Replacement Tool	Ferramenta Substituição de cor
+	Color Replacement tool	Ferramenta Substituição de cor
 	Color Sampler Tool	Ferramenta Amostrador de cores
+	Color Sampler tool	Ferramenta Amostrador de cores
 	Color samplers	Amostradores de cores
 	Color Settings	Configurações de cores
 	Color Settings…	Configurações de cores…
 	Color space	Espaço de cores
+	Color Swatch Name	Nome da amostra de cor
 	Color Swatches	Amostras de cores
 	Color Table	Tabela de cores
 	Color Table…	Tabela de cores…
 	Color to Alpha…	Cor para alfa…
+	Color to use for out of gamut image areas	Cor a ser usada nas áreas da imagem fora da gama
 	Color Wheel	Roda de cores
 	Colored Pencil	Lápis de cor
 	ColorMatch RGB	ColorMatch RGB
+	Colors to use for the transparency background	Cores a serem usadas no fundo de transparência
 	ColorSync	ColorSync
 	Combine Shapes	Combinar formas
 	Comic Book	Quadrinhos
@@ -780,6 +1045,7 @@ cameraRaw	Color Priority	Prioridade de cor
 	Commit transform (↩)	Confirmar transformação (↩)
 	Commit warp ({key})	Confirmar deformação ({key})
 	Commit warp (↩)	Confirmar deformação (↩)
+	Common	Comum
 	Compose	Compor
 	Concavity	Concavidade
 	Concise	Conciso
@@ -788,13 +1054,19 @@ cameraRaw	Color Priority	Prioridade de cor
 	Conditional Mode Change…	Alteração de modo condicional…
 	Cone (Inverted)	Cone (invertido)
 	Cone - Inverted	Cone - invertido
+	Confetti	Confete
 	Confirm	Confirmar
 	Confirm or cancel the open action step dialog first	Confirme ou cancele primeiro a caixa de diálogo aberta da etapa da ação
+	Confirm or cancel the pending menu item first.	Primeiro confirme ou cancele o item de menu pendente.
+	Confirm or cancel the pending Record Again editor first.	Primeiro confirme ou cancele o editor de Gravar novamente pendente.
+	Confirm this history copy in the editor.	Confirme esta cópia do histórico no editor.
 	Conform	Conformar
+	Conform stretches the image to match the layer's width and height exactly.	Conformar estica a imagem para corresponder exatamente à largura e à altura da camada.
 	Consolidate All to Here	Consolidar tudo aqui
 	Consolidate All to Tabs	Consolidar tudo em guias
 	Constant	Constante
 	Constrain proportions	Restringir proporções
+	Constrain Within	Restringir dentro de
 	Constraints	Restrições
 	Constraints ({n})	Restrições ({n})
 	Contact Sheet II	Folha de contato II
@@ -806,9 +1078,12 @@ cameraRaw	Color Priority	Prioridade de cor
 	Content-Aware Fill Transparent Areas	Preencher áreas transparentes com base no conteúdo
 	Content-Aware Fill…	Preenchimento sensível ao conteúdo…
 	Content-Aware Move	Mover sensível ao conteúdo
+	Content-Aware Move Selection	Seleção de Mover sensível ao conteúdo
 	Content-Aware Move Tool	Ferramenta Mover sensível ao conteúdo
+	Content-Aware Move tool	Ferramenta Mover sensível ao conteúdo
 	Content-Aware Scale	Escala sensível ao conteúdo
 	Contents:	Conteúdo:
+	Contextual	Contextuais
 	Contextual Alternates	Alternativas contextuais
 	Contextual Task Bar	Barra de tarefas contextual
 	Contiguous	Contíguo
@@ -820,20 +1095,33 @@ cameraRaw	Contrast	Contraste
 	Contrasty	Alto contraste
 	Contributors	Colaboradores
 	Contributors: {contributors} · Commits: {commits}	Colaboradores: {contributors} · Commits: {commits}
+	Control	Controle
+	Control Color	Cor dos controles
+	Control how closely the patch preserves edges and texture	Controla com que precisão a correção preserva bordas e textura
+	Control how much the patch color adapts to its surroundings	Controla quanto a cor da correção se adapta ao entorno
 	Control port	Porta de controle
 	Control:	Controle:
 	Conté Crayon	Crayon Conté
+	Conversion Options	Opções de conversão
+	Convert All to Brush Presets…	Converter tudo em predefinições de pincel…
 	Convert for Smart Filters	Converter para filtros inteligentes
 	Convert Frames > Video Layers	Converter quadros > Camadas de vídeo
+	Convert Point and Paragraph Text	Converter texto de ponto e de parágrafo
 	Convert Point Tool	Ferramenta Converter ponto
+	Convert Point tool	Ferramenta Converter ponto
 	Convert Profile to sRGB	Converter perfil em sRGB
 	Convert to Alpha Channel	Converter em canal alfa
+	Convert to Brush Preset	Converter em predefinição de pincel
+	Convert to Dynamic Text	Converter em texto dinâmico
 	Convert to Embedded	Converter em incorporado
+	Convert to Frame	Converter em moldura
 	Convert to Frame…	Converter em moldura…
 	Convert to Grayscale	Converter em tons de cinza
 	Convert to Layers	Converter em camadas
 	Convert to Linked	Converter em vinculado
 	Convert to Linked…	Converter em vinculado…
+	Convert to Mockup	Converter em mockup
+	Convert to Normal Layer	Converter em camada normal
 	Convert to Paragraph Text	Converter em texto de parágrafo
 	Convert to Point Text	Converter em texto de ponto
 	Convert to Profile	Converter em perfil
@@ -842,6 +1130,12 @@ cameraRaw	Contrast	Contraste
 	Convert to Smart Object	Converter em objeto inteligente
 	Convert to srgb	Converter para sRGB
 	Convert to the working space ({profile})	Converter para o espaço de trabalho ({profile})
+	Convert to Working CMYK	Converter para CMYK de trabalho
+	Convert to Working Gray	Converter para cinza de trabalho
+	Convert to Working RGB	Converter para RGB de trabalho
+	Convert Tool Presets	Converter predefinições de ferramentas
+	Converted to a linked Smart Object	Convertido em um objeto inteligente vinculado
+	Converted to layers. Smart filters that could not be kept were discarded: {count}	Convertido em camadas. Os filtros inteligentes que não puderam ser mantidos foram descartados: {count}
 	Cool	Frio
 	Cooling Filter (80)	Filtro frio (80)
 	Cooling Filter (82)	Filtro frio (82)
@@ -857,6 +1151,8 @@ cameraRaw	Contrast	Contraste
 	Copy Fill	Copiar preenchimento
 	Copy Layer Style	Copiar estilo de camada
 	Copy Merged	Copiar mesclado
+	Copy Shape Attributes	Copiar atributos da forma
+	Copy SVG	Copiar SVG
 	Copy Texture to Other Tools	Copiar textura para outras ferramentas
 	Copyright	Direitos autorais
 	Copyright and Contact Info	Direitos autorais e informações de contato
@@ -872,32 +1168,68 @@ cameraRaw	Contrast	Contraste
 	Correct Vignette	Corrigir vinheta
 	Correction Options	Opções de correção
 	Could not complete the Free Transform command because the layer is locked.	Não foi possível concluir o comando Transformação livre porque a camada está bloqueada.
+	Could not complete your request because its group is locked	Não foi possível concluir a solicitação porque o grupo dela está bloqueado
+	Could not complete your request because the tool does not work with Indexed Color images. Please convert the image to RGB or another supported mode before using.	Não foi possível concluir a solicitação porque a ferramenta não funciona com imagens em Cores indexadas. Converta a imagem para RGB ou outro modo compatível antes de usar.
+	Could not complete your request because the tool has an unavailable adjustment type selected for the current image mode.	Não foi possível concluir a solicitação porque a ferramenta tem selecionado um tipo de ajuste indisponível no modo atual da imagem.
+	Could not create a new sampler because the maximum number of samplers is {max}.	Não foi possível criar um novo amostrador porque o número máximo de amostradores é {max}.
+	Could not define the custom shape because the current path is empty.	Não foi possível definir a forma personalizada porque o demarcador atual está vazio.
 	Could not open	Não foi possível abrir
+	Could not open "{name}" because PhotoCraft does not recognize this type of file.	Não foi possível abrir "{name}" porque o PhotoCraft não reconhece este tipo de arquivo.
+	Could not open the Image Processor settings file.	Não foi possível abrir o arquivo de configurações do Processador de imagens.
+	Could not parse the file contents as a data set.	Não foi possível interpretar o conteúdo do arquivo como um conjunto de dados.
+	Could not read Image Processor settings: {error}	Não foi possível ler as configurações do Processador de imagens: {error}
 	Could not rename the action: {error}	Não foi possível renomear a ação: {error}
+	Could not set the clone source because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Não foi possível definir a origem da clonagem porque isso não funciona com imagens em Cores indexadas (converta a imagem para o modo Cor RGB para editar).
 	Could not transform because the layer is locked.	Não foi possível transformar porque a camada está bloqueada.
 	Could not transform: the layer is empty	Não foi possível transformar: a camada está vazia
+	Could not use Free Transform because the layer has no bounds to transform.	Não foi possível usar a Transformação livre porque a camada não tem limites para transformar.
 	Could not use Perspective Warp: the layer is empty	Não foi possível usar a distorção de perspectiva: a camada está vazia
 	Could not use Puppet Warp: no opaque pixels	Não foi possível usar a distorção de marionete: não há pixels opacos
 	Could not use Puppet Warp: the layer is empty	Não foi possível usar a distorção de marionete: a camada está vazia
+	Could not use the background eraser because it does not work with 32 bit per channel images (convert image to 8 or 16 bit per channel to edit).	Não foi possível usar a borracha de plano de fundo porque ela não funciona com imagens de 32 bits por canal (converta a imagem para 8 ou 16 bits por canal para editar).
+	Could not use the background eraser because it does not work with Bitmap images (convert image to Grayscale mode to edit).	Não foi possível usar a borracha de plano de fundo porque ela não funciona com imagens Bitmap (converta a imagem para o modo Tons de cinza para editar).
+	Could not use the brush tool because the target channel is hidden.	Não foi possível usar a ferramenta pincel porque o canal de destino está oculto.
+	Could not use the clone stamp tool because the area to clone has not been defined (Alt-click to define a source point).	Não foi possível usar a ferramenta carimbo porque a área a clonar não foi definida (clique com Alt para definir um ponto de origem).
+	Could not use the clone stamp tool because the area to clone has not been defined (Option-click to define a source point).	Não foi possível usar a ferramenta carimbo porque a área a clonar não foi definida (clique com Option para definir um ponto de origem).
+	Could not use the Content-Aware Move tool because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Não foi possível usar a ferramenta Mover sensível ao conteúdo porque ela não funciona com imagens em Cores indexadas (converta a imagem para o modo Cor RGB para editar).
+	Could not use the Content-Aware Move tool because the layer is locked.	Não foi possível usar a ferramenta Mover sensível ao conteúdo porque a camada está bloqueada.
+	Could not use the Content-Aware Move tool because the selected area is empty.	Não foi possível usar a ferramenta Mover sensível ao conteúdo porque a área selecionada está vazia.
+	Could not use the Content-Aware Move tool because the target layer is hidden.	Não foi possível usar a ferramenta Mover sensível ao conteúdo porque a camada de destino está oculta.
+	Could not use the gradient tool because the pixels in a type layer cannot be edited without first rasterizing the layer.	Não foi possível usar a ferramenta degradê porque os pixels de uma camada de texto não podem ser editados sem antes rasterizar a camada.
+	Could not use the gradient tool because the smart object is not directly editable.	Não foi possível usar a ferramenta degradê porque o objeto inteligente não pode ser editado diretamente.
 	Could not use the magic eraser because it does not work with Bitmap images (convert image to Grayscale mode to edit).	Não foi possível usar a borracha mágica porque ela não funciona com imagens Bitmap (converta a imagem para o modo Tons de cinza para editar).
 	Could not use the magic eraser because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Não foi possível usar a borracha mágica porque ela não funciona com imagens em Cores indexadas (converta a imagem para o modo Cor RGB para editar).
 	Could not use the move tool because the layer is locked.	Não foi possível usar a ferramenta Mover porque a camada está bloqueada.
+	Could not use the patch tool because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Não foi possível usar a ferramenta correção porque ela não funciona com imagens em Cores indexadas (converta a imagem para o modo Cor RGB para editar).
+	Could not use the patch tool because the layer is locked.	Não foi possível usar a ferramenta correção porque a camada está bloqueada.
+	Could not use the patch tool because the selected area is empty.	Não foi possível usar a ferramenta correção porque a área selecionada está vazia.
+	Could not use the patch tool because the target layer is hidden.	Não foi possível usar a ferramenta correção porque a camada de destino está oculta.
 	Could not use the perspective crop tool because it does not work with Bitmap images (convert image to Grayscale mode to edit).	Não foi possível usar a ferramenta Corte demarcado em perspectiva porque ela não funciona com imagens Bitmap (converta a imagem para o modo Tons de cinza para editar).
+	Could not use the perspective crop tool because the center point is not correctly placed or the corners are not properly selected.	Não foi possível usar a ferramenta de corte em perspectiva porque o ponto central não está posicionado corretamente ou os cantos não estão selecionados de forma adequada.
 	Could not use the perspective crop tool because the image contains unsupported layers types.	Não foi possível usar a ferramenta Corte demarcado em perspectiva porque a imagem contém tipos de camada não compatíveis.
+	Could not use the spot healing brush because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Não foi possível usar o pincel de recuperação para manchas porque ele não funciona com imagens em Cores indexadas (converta a imagem para o modo Cor RGB para editar).
+	Could not use the type tool because the layer is locked.	Não foi possível usar a ferramenta texto porque a camada está bloqueada.
+	Could not use the {tool} because the target layer is a group.	Não foi possível usar a {tool} porque a camada de destino é um grupo.
 	Could not write {name}: {error}	Não foi possível gravar {name}: {error}
 	Couldn't find an object to select. There might not be enough edge contrast, or the object might be too small.	Não foi possível encontrar um objeto para selecionar. Talvez não haja contraste suficiente nas bordas ou o objeto seja pequeno demais.
+	Couldn't find the text	Não foi possível encontrar o texto
 	Couldn't open {name}: {error}	Não foi possível abrir {name}: {error}
 	Couldn't place {name}: {error}	Não foi possível inserir {name}: {error}
 	couldn't read the file	não foi possível ler o arquivo
 	Couldn't save preferences: {error}. Retrying…	Não foi possível salvar as preferências: {error}. Tentando novamente…
 	Count	Contagem
+	Count Color	Cor da contagem
+	Count Group	Grupo de contagem
+	Count group color	Cor do grupo de contagem
 	Count Group Name	Nome do grupo de contagem
 	Count Group Name:	Nome do grupo de contagem:
 	Count Jitter	Variação da contagem
 	Count markers	Marcadores de contagem
 	Count Tool	Ferramenta Contagem
+	Count tool	Ferramenta Contagem
 	Count:	Contagem:
 	Count: {n}	Contagem: {n}
+	Counter clockwise	Sentido anti-horário
 	Cove - Deep	Enseada - profunda
 	Cove - Shallow	Enseada - rasa
 	CPU (no GPU acceleration)	CPU (sem aceleração por GPU)
@@ -916,6 +1248,7 @@ cameraRaw	Contrast	Contraste
 	Create a new layer  (⇧⌘N)	Criar uma nova camada  (⇧⌘N)
 	Create a new polygonal frame	Criar nova moldura poligonal
 	Create a new rectangular frame	Criar um quadro retangular
+	Create a new set based on the current set of menus	Criar um novo conjunto baseado no conjunto de menus atual
 	Create a new triangular frame	Criar nova moldura triangular
 	Create a single history state	Criar um único estado de histórico
 	Create By	Criar por
@@ -925,6 +1258,7 @@ cameraRaw	Contrast	Contraste
 	Create Droplet…	Criar droplet…
 	Create Ellipse	Criar elipse
 	Create Layer	Criar camada
+	Create mask from selection	Criar máscara a partir da seleção
 	Create Multiple Picture Packages	Criar vários pacotes de imagens
 	Create new action	Criar nova ação
 	Create new brush from the current settings	Criar novo pincel a partir das configurações atuais
@@ -963,12 +1297,19 @@ cameraRaw	Contrast	Contraste
 	Create…	Criar…
 	Credit	Crédito
 	Crisp	Definido
+	Croatian	Croata
 	Crop and Straighten Photos	Cortar e endireitar fotos
 	Crop Factor	Fator de corte
 	Crop presets	Predefinições de corte
+	Crop Preview	Visualização do corte
 	Crop Shield color	Cor da proteção de corte
+	Crop the image before closing?	Cortar a imagem antes de fechar?
+	Crop the image?	Cortar a imagem?
 	Crop Tool	Ferramenta Corte demarcado
+	Crop tool	Ferramenta Corte demarcado
+	Crops a four-cornered area and straightens its perspective.	Corta uma área de quatro cantos e corrige sua perspectiva.
 	Cross Process	Processamento cruzado
+	Cross Weave	Trama cruzada
 	Crosshatch	Hachura
 	Crosswise	Em cruz
 	Currency	Moedas
@@ -986,6 +1327,7 @@ cameraRaw	Contrast	Contraste
 	Cursors	Cursores
 	Cursors…	Cursores…
 	Curvature Pen Tool	Ferramenta Caneta de curvatura
+	Curvature Pen tool	Ferramenta Caneta de curvatura
 cameraRaw	Curve	Curva
 	Curve Darks	Escuros da curva
 	Curve Fit:	Ajuste de curva:
@@ -995,7 +1337,9 @@ cameraRaw	Curve	Curva
 	Curve Splits	Divisões da curva
 	Custom background color	Cor de fundo personalizada
 	Custom Branch Color	Cor personalizada dos galhos
+	Custom Canvas Color	Cor personalizada da tela de pintura
 	Custom dark	Personalizado escuro
+	Custom Grid Size	Tamanho de grade personalizado
 	Custom light	Personalizado claro
 	Custom Pattern	Padrão personalizado
 	Custom pattern	Padrão personalizado
@@ -1003,9 +1347,14 @@ cameraRaw	Curve	Curva
 	Custom Pixel Aspect Ratio	Proporção de pixel personalizada
 	Custom Pixel Aspect Ratio…	Proporção de pixels personalizada…
 	Custom Shape Tool	Ferramenta Forma personalizada
+	Custom Shape tool	Ferramenta Forma personalizada
 	Custom Shapes	Formas personalizadas
+	Customize Save Dialog File Formats	Personalizar formatos de arquivo da caixa de diálogo Salvar
+	Customize Save Dialog File Formats…	Personalizar formatos de arquivo da caixa de diálogo Salvar…
+	Customize Toolbar	Personalizar barra de ferramentas
 	Custom…	Personalizado…
 	Cutout	Recorte de jornal
+	Cuts the image into slices for export.	Corta a imagem em fatias para exportação.
 	Cw	Horário
 	Cyan  ·  Red	Ciano  ·  Vermelho
 	Cyans	Cianos
@@ -1014,6 +1363,7 @@ cameraRaw	Curve	Curva
 	Cycle Screen Mode	Alternar modo de tela
 	Cylindrical	Cilíndrico
 	Cyrillic	Cirílico
+	Czech	Tcheco
 	D1/DV NTSC (0.91)	D1/DV NTSC (0.91)
 	D1/DV NTSC Widescreen (1.21)	D1/DV NTSC widescreen (1.21)
 	D1/DV PAL (1.09)	D1/DV PAL (1.09)
@@ -1021,13 +1371,17 @@ cameraRaw	Curve	Curva
 	Dab	Toque
 	Daisies	Margaridas
 	Damaged Photoshop document	Documento do Photoshop danificado
+	Danish	Dinamarquês
 	Dark Gray	Cinza-escuro
 	Dark Intensity	Intensidade do escuro
 	Dark Rough	Áspero escuro
 	Dark Strokes	Traçados escuros
 	Darken Amount	Quantidade de escurecimento
+	Darken Amount:	Quantidade de escurecimento:
 	Darken Interface	Escurecer interface
 	Darken Only	Apenas escurecer
+	Darkens the area you paint over.	Escurece a área pincelada.
+	Darker	Mais escuro
 	Darker Color	Cor mais escura
 	Darks	Escuros
 cameraRaw	Darks	Escuros
@@ -1037,12 +1391,23 @@ cameraRaw	Darks	Escuros
 	Dashed	Tracejado
 	Dashed line	Linha tracejada
 	Dashed lines	Linhas tracejadas
+	Dashed Lines	Linhas tracejadas
+	Data Order	Ordem dos dados
+	Data Point Selection	Seleção de pontos de dados
 	Data Points	Pontos de dados
+	Data points must be set before measurements can be recorded.	Os pontos de dados precisam ser definidos antes de registrar medidas.
+	Data Points:	Pontos de dados:
+	Data set {set} was incomplete.	O conjunto de dados {set} estava incompleto.
 	Data Set:	Conjunto de dados:
 	Data Set: {name}  ({index}/{total})	Conjunto de dados: {name}  ({index}/{total})
 	Data Sets as Files	Conjuntos de dados como arquivos
 	Data Sets as Files is unavailable on the web	Conjuntos de dados como arquivos não está disponível na web
+	Data Sets as Files stopped at “{name}”	Conjuntos de dados como arquivos parou em “{name}”
+	Data Sets as Files stopped at “{name}”. Data sets not exported (replacement file not found): {names}	Conjuntos de dados como arquivos parou em “{name}”. Conjuntos de dados não exportados (arquivo de substituição não encontrado): {names}
+	Data Sets as Files stopped: another question is open	Conjuntos de dados como arquivos parou: há outra pergunta em aberto
+	Data Sets as Files stopped: the document changed while the question was open	Conjuntos de dados como arquivos parou: o documento mudou enquanto a pergunta estava aberta
 	Data Sets as Files…	Conjuntos de dados como arquivos…
+	Data sets not exported (replacement file not found): {names}	Conjuntos de dados não exportados (arquivo de substituição não encontrado): {names}
 	Data Sets…	Conjuntos de dados…
 cameraData	Date Taken	Data de captura
 	DateTime Original	Data e hora originais
@@ -1051,6 +1416,7 @@ cameraData	Date Taken	Data de captura
 	DDS Options	Opções de DDS
 	De-Interlace	Desentrelaçamento
 	De-Interlace…	Desentrelaçar…
+	Decide how the frame and its content fit in relation to each other	Defina como o quadro e seu conteúdo se ajustam um ao outro
 	Decontaminate	Descontaminar
 	Decontaminate Colors	Descontaminar cores
 	Decorative	Decorativa
@@ -1062,7 +1428,9 @@ cameraData	Date Taken	Data de captura
 	Deep Blue	Azul profundo
 	Deep Emerald	Esmeralda profundo
 	Deep Red	Vermelho profundo
+	Deep Shadows	Sombras profundas
 	Deep Yellow	Amarelo profundo
+	Default / Photos	Padrão / Fotos
 	Default colours (D)	Cores padrão (D)
 	Default Features	Recursos padrão
 	Default Foreground and Background Colors	Cores padrão de primeiro plano e plano de fundo
@@ -1089,7 +1457,9 @@ cameraData	Date Taken	Data de captura
 	Dehaze	Remover névoa
 cameraRaw	Dehaze	Remover névoa
 	Delete All Empty Layers	Excluir todas as camadas vazias
+	Delete Anchor Point	Excluir ponto de ancoragem
 	Delete Anchor Point Tool	Ferramenta Excluir ponto de ancoragem
+	Delete Anchor Point tool	Ferramenta Excluir ponto de ancoragem
 	Delete and Fill Selection	Excluir e preencher seleção
 	Delete Brush	Excluir pincel
 	Delete brush	Excluir pincel
@@ -1105,6 +1475,7 @@ cameraRaw	Dehaze	Remover névoa
 	Delete effect layer	Excluir camada de efeito
 	Delete Filter Mask	Excluir máscara de filtro
 	Delete Frame	Excluir quadro
+	Delete Gradient…	Excluir degradê…
 	Delete Group	Excluir grupo
 	Delete Hidden Layers	Excluir camadas ocultas
 	Delete layer	Excluir camada
@@ -1115,16 +1486,28 @@ cameraRaw	Dehaze	Remover névoa
 	Delete Layers	Excluir camadas
 	Delete Layer…	Excluir camada…
 	Delete note	Excluir anotação
+	Delete Note	Excluir anotação
 	Delete Path	Excluir demarcador
 	Delete path	Excluir demarcador
+	Delete Pattern…	Excluir padrão…
+	Delete Pin	Excluir alfinete
 	Delete Pins	Excluir alfinetes
+	Delete Pixel Aspect Ratio	Excluir proporção de pixels
+	Delete Pixel Aspect Ratio…	Excluir proporção de pixels…
 	Delete Preset…	Excluir predefinição…
 	Delete selected measurements	Excluir as medidas selecionadas
 	Delete Shortcut	Excluir atalho
 	Delete Smart Filters	Excluir filtros inteligentes
 	Delete Snapshot	Excluir instantâneo
 	Delete style	Excluir estilo
+	Delete the current set of menus	Excluir o conjunto de menus atual
+	Delete the currently selected count group	Excluir o grupo de contagem selecionado
+	Delete the group “{group}” and its brushes?	Excluir o grupo “{group}” e seus pincéis?
+	Delete the group “{group}” and its contents or delete only the group?	Excluir o grupo “{group}” e seu conteúdo ou excluir apenas o grupo?
+	Delete the tool preset "{name}"?	Excluir a predefinição de ferramenta "{name}"?
 	Delete the vector mask?	Excluir a máscara vetorial?
+	Delete this adjustment layer.	Excluir esta camada de ajuste.
+	Delete this note?	Excluir esta anotação?
 	Delete this set	Excluir este conjunto
 	Delete Timeline	Excluir linha do tempo
 	Delete Tool Preset	Excluir predefinição de ferramenta
@@ -1141,17 +1524,26 @@ cameraRaw	Dehaze	Remover névoa
 	Depth Map	Mapa de profundidade
 	Depth Mode	Modo de profundidade
 	Desaturate Monitor Colors By	Dessaturar as cores do monitor em
+	Describe "{name}": ({bytes} bytes)	Descrever "{name}": ({bytes} bytes)
 	Deselect Layers	Desmarcar camadas
 	Despeckle	Remover manchas
+	Despeckle Layer	Camada de remoção de manchas
+	Destination does not exist.	O destino não existe.
 	Destination Folder	Pasta de destino
 	Detail	Detalhe
 cameraRaw	Detail	Detalhe
 	Detailed	Detalhado
 	Detect Faces	Detectar rostos
 	Determines if pixel data outside the crop box is retained or deleted	Determina se os pixels fora da moldura de corte são mantidos ou excluídos
+	Determines the spread of replaced color	Determina o alcance da cor substituída
+	Devanagari	Devanágari
 	Developing {name}	Revelando {name}
 cameraRaw	Developing {name}	Revelando {name}
+	Device	Dispositivo
+	Device Link	Vínculo de dispositivo
+	Device Link Profile	Perfil de vínculo de dispositivo
 	Diagonal (Descending)	Diagonal (descendente)
+	Diagonal Lines	Linhas diagonais
 	Diamond	Diamante
 	Diamond Gradient	Degradê de diamante
 	Difference Clouds	Nuvens por diferença
@@ -1160,19 +1552,27 @@ cameraRaw	Developing {name}	Revelando {name}
 	Diffuse…	Difundir…
 	Diffusion Dither	Pontilhamento de difusão
 	Digits	Algarismos
+	Digits:	Dígitos:
 	Dimensions:	Dimensões:
 	Dir	Pasta
 	Direct Selection Tool	Ferramenta Seleção direta
+	Direct Selection tool	Ferramenta Seleção direta
 	Direction Balance	Equilíbrio de direção
 	Direction of Stroke	Direção do traço
 	DirectX 12	DirectX 12
 	Disable	Desativar
 	Disable Filter Mask	Desativar máscara de filtro
+	Disable Format	Desativar formato
+	Disable Layer Effects	Desativar efeitos de camada
 	Disable Layer Mask	Desativar máscara de camada
 	Disable Mask	Desativar máscara
+	Disable mask	Desativar máscara
+	Disable Shortcuts for Hidden Toolbar Extras	Desativar atalhos das ferramentas extras ocultas da barra de ferramentas
 	Disable Smart Filters	Desativar filtros inteligentes
 	Disable Symmetry Path	Desativar demarcador de simetria
+	Disable Vector Mask	Desativar máscara vetorial
 	Disabled	Desativado
+	Disabled File Formats	Formatos de arquivo desativados
 	Discard Changes	Descartar alterações
 	Discard Layers and Save a Copy	Descartar camadas e salvar uma cópia
 	Discard the embedded profile (don't color manage)	Descartar o perfil incorporado (não gerenciar cores)
@@ -1191,6 +1591,7 @@ cameraRaw	Developing {name}	Revelando {name}
 	Displays pop-up help for the fill methods	Mostra a ajuda pop-up dos métodos de preenchimento
 	Dissolve	Dissolver
 	Dissolve is approximated: it blends without Photoshop's dither.	Dissolver é aproximado: a mesclagem ocorre sem o dither do Photoshop.
+	Distance from path	Distância do demarcador
 	Distribute Heights	Distribuir alturas
 	Distribute horizontally	Distribuir horizontalmente
 	Distribute Spacing:	Distribuir espaçamento:
@@ -1202,6 +1603,7 @@ cameraRaw	Developing {name}	Revelando {name}
 	Divide	Divisão
 	Divide…	Dividir…
 	Do not append "copy" to filename when saving a copy	Não acrescentar "copy" ao nome do arquivo ao salvar uma cópia
+	Do not erase the foreground swatch color	Não apagar a cor da amostra do primeiro plano
 	Do you want to save the changes you made to “{name}” before closing?	Deseja salvar as alterações feitas em “{name}” antes de fechar?
 	Do you want to save the changes you made to “{name}” before quitting?	Deseja salvar as alterações feitas em “{name}” antes de sair?
 	Do you want to save you made to “{name}” before quitting?	Deseja salvar as alterações feitas em “{name}” antes de sair?
@@ -1210,23 +1612,33 @@ cameraRaw	Developing {name}	Revelando {name}
 	Dock Panel	Encaixar painel
 	Document Bounds	Limites do documento
 	Document Dimensions	Dimensões do documento
+	Document Per Artboard	Um documento por prancheta
 	Document Profile	Perfil do documento
 	Document Size	Tamanho do documento
 	Document Sizes	Tamanhos do documento
 	Document Tab	Guia do documento
 	Documentation	Documentação
+	Documents must be saved before they can be merged.	Os documentos precisam ser salvos antes de serem combinados.
+	Documents saved: {saved}	Documentos salvos: {saved}
+	Documents saved: {saved}. Not saved: {unsaved}	Documentos salvos: {saved}. Não salvos: {unsaved}
 	Dodge	Subexposição
 	Dodge Tool	Ferramenta Subexposição
+	Dodge tool	Ferramenta Subexposição
+	dodge tool	a ferramenta Subexposição
 	Dodge/Burn	Subexposição/superexposição
 	Domed	Abaulado
 	Domed (Inverted)	Abaulado (invertido)
 	Don't also tick Mirror Image in Print Settings…: the two flips cancel out.	Não ative também a imagem espelhada nas configurações de impressão: as duas inversões se anulam.
+	Don't Crop	Não cortar
 	Don't Enlarge	Não ampliar
+	Don't Flatten	Não achatar
 	Don't Import	Não importar
+	Don't Replace	Não substituir
 	Don't Save	Não salvar
 	Don't show again	Não mostrar novamente
 	Dont Enlarge	Não ampliar
 	Double click layer mask launches select and mask	Clique duplo na máscara de camada abre Selecionar e mascarar
+	Double click to change Quick Mask Mode options	Clique duas vezes para alterar as opções do modo de máscara rápida
 	Double Line	Linha dupla
 	Drag (lasso) or click points (polygonal) · {add} add · {sub} subtract	Arraste (laço) ou clique nos pontos (poligonal) · {add} adicionar · {sub} subtrair
 	Drag a box or click four corners · drag the corners onto the edges of a skewed shape · {commit} commits · Esc cancels	Arraste uma caixa ou clique em quatro cantos · arraste os cantos até as bordas de uma forma inclinada · {commit} confirma · Esc cancela
@@ -1234,6 +1646,7 @@ cameraRaw	Developing {name}	Revelando {name}
 	Drag a crop box · drag inside to move · edges resize ({ratio} ratio, {centre} centre) · Space moves while drawing · arrows nudge · X swaps orientation · {commit} commits · Esc cancels	Arraste uma caixa de corte · arraste dentro para mover · as bordas redimensionam ({ratio} proporção, {centre} centro) · Espaço move durante o desenho · setas deslocam · X troca a orientação · {commit} confirma · Esc cancela
 	Drag a crop box · drag inside to move · edges resize ({ratio} ratio, {centre} centre) · Space moves while drawing · {commit} commits · Esc cancels	Arraste uma caixa de corte · arraste por dentro para mover · bordas redimensionam (proporção {ratio}, centro {centre}) · Espaço move ao desenhar · {commit} confirma · Esc cancela
 	Drag a rectangle around the object	Arraste um retângulo ao redor do objeto
+	Drag and drop file formats to customize the saved lists. Save As and Save a Copy still use their standard lists.	Arraste e solte formatos de arquivo para personalizar as listas de salvamento. Salvar como e Salvar uma cópia continuam usando as listas padrão.
 	Drag around the center to rotate the view  ·  Shift constrains to 15°	Arraste ao redor do centro para girar a visualização  ·  Shift restringe a 15°
 	Drag around the centre to rotate the view  ·  Shift constrains to 15°	Arraste ao redor do centro para girar a visualização  ·  Shift restringe a 15°
 	Drag on the image to add a constraint; Shift for horizontal/vertical; right-click a constraint to change or delete it.	Arraste sobre a imagem para adicionar uma restrição; Shift para horizontal/vertical; clique direito em uma restrição para alterá-la ou excluí-la.
@@ -1245,42 +1658,87 @@ cameraRaw	Developing {name}	Revelando {name}
 	Drag the pin to move the band, or its ring to change its blur. Drag the solid lines to widen the sharp band, the dashed lines to set the transition, and the dots to turn it.	Arraste o alfinete para mover a faixa ou o anel para alterar o desfoque. Arraste as linhas contínuas para alargar a faixa nítida, as tracejadas para definir a transição e os pontos para girá-la.
 	Drag to draw a gradient	Arraste para desenhar um degradê
 	Drag to draw the curve · {key}-click draws a straight line	Arraste para desenhar a curva · {key}-clique traça uma linha reta
+	Drag to fill with a gradient.	Arraste para preencher com um degradê.
 	Drag to move the active layer	Arraste para mover a camada ativa
 	Drag to move the active shape's path or the Work Path	Arraste para mover o demarcador da forma ativa ou o demarcador de trabalho
+	Drag to move the color sampler.	Arraste para mover o amostrador de cores.
+	Drag to move the color sampler; Alt deletes it.	Arraste para mover o amostrador de cores; Alt o exclui.
+	Drag to move the color sampler; Option deletes it.	Arraste para mover o amostrador de cores; Option o exclui.
 	Drag to move the layer	Arraste para mover a camada
+	Drag to move the layer or a copy of the selection.	Arraste para mover a camada ou uma cópia da seleção.
+	Drag to move the layer or selection in 45 degree steps.	Arraste para mover a camada ou a seleção em passos de 45 graus.
+	Drag to move the layer or selection.	Arraste para mover a camada ou a seleção.
 	Drag to move the selected path	Arraste para mover o demarcador selecionado
+	Drag to paint with the foreground color. Shift, Alt and Ctrl change the brush options.	Arraste para pintar com a cor do primeiro plano. Shift, Alt e Ctrl alteram as opções do pincel.
+	Drag to paint with the foreground color. Shift, Option and Command change the brush options.	Arraste para pintar com a cor do primeiro plano. Shift, Option e Command alteram as opções do pincel.
 	Drag to pan  ·  hold Space with any tool	Arraste para mover a visualização  ·  segure Espaço com qualquer ferramenta
 	Drag to pan · Scroll to zoom · Double-click to fit	Arraste para mover · Role para ampliar · Clique duas vezes para ajustar
+	Drag to rotate the box. Enter applies the transform; Escape cancels it.	Arraste para girar a caixa. Enter aplica a transformação; Escape a cancela.
+	Drag to rotate the box. Return applies the transform; Escape cancels it.	Arraste para girar a caixa. Return aplica a transformação; Escape a cancela.
+	Drag to scale the box from its corner. Enter applies the transform; Escape cancels it.	Arraste para dimensionar a caixa pelo canto. Enter aplica a transformação; Escape a cancela.
+	Drag to scale the box from its corner. Return applies the transform; Escape cancels it.	Arraste para dimensionar a caixa pelo canto. Return aplica a transformação; Escape a cancela.
+	Drag to scroll the image in any direction.  Alt and Ctrl give more options	Arraste para rolar a imagem em qualquer direção.  Alt e Ctrl oferecem mais opções
+	Drag to scroll the image in any direction.  Option and Command give more options	Arraste para rolar a imagem em qualquer direção.  Option e Command oferecem mais opções
+	Drag to skew the box. Enter applies the transform; Escape cancels it.	Arraste para inclinar a caixa. Enter aplica a transformação; Escape a cancela.
+	Drag to skew the box. Return applies the transform; Escape cancels it.	Arraste para inclinar a caixa. Return aplica a transformação; Escape a cancela.
+	Drag to turn the view in the direction you move.  Hold Alt or Ctrl for more options.	Arraste para girar a visualização na direção do movimento.  Segure Alt ou Ctrl para ver mais opções.
+	Drag to turn the view in the direction you move.  Hold Option or Command for more options.	Arraste para girar a visualização na direção do movimento.  Segure Option ou Command para ver mais opções.
 	Drag: draw freehand · Release on the start point: close	Arraste: desenhar à mão livre · Solte no ponto inicial: fechar
 	Drag: draw freehand · {alt}-click: straight segment · Release on the start point: close	Arrastar: desenhar à mão livre · {alt}-clique: segmento reto · Soltar no ponto inicial: fechar
+	Dragged tools	Ferramentas arrastadas
+	Drags layers and selected pixels to a new place.	Arrasta camadas e pixels selecionados para um novo local.
+	Draw the outline freehand, or drag a rectangle or an ellipse	Desenhe o contorno à mão livre ou arraste um retângulo ou uma elipse
 	Draw to modify the curve	Desenhar para modificar a curva
 	Draw with the Pen tool (P) or make a work path from a selection.	Desenhe com a ferramenta Caneta (P) ou crie um demarcador de trabalho a partir de uma seleção.
 	Drawn on the CPU: {reason}. Click for System Info.	Desenhado na CPU: {reason}. Clique para ver Informações do sistema.
+	Draws a crosshair at the center of the brush outline.	Desenha uma mira no centro do contorno do pincel.
+	Draws a frame that holds and masks an image.	Desenha um quadro que contém e mascara uma imagem.
+	Draws a path that follows the pointer.	Desenha um demarcador que segue o ponteiro.
+	Draws a shape from the shape library.	Desenha uma forma da biblioteca de formas.
+	Draws ellipses and circles.	Desenha elipses e círculos.
+	Draws paths and shapes from anchor points and curves.	Desenha demarcadores e formas a partir de pontos de ancoragem e curvas.
+	Draws rectangles and rounded rectangles.	Desenha retângulos e retângulos arredondados.
+	Draws shapes with as many sides as you set.	Desenha formas com quantos lados você definir.
+	Draws smooth paths from the points you click.	Desenha demarcadores suaves a partir dos pontos em que você clica.
+	Draws stars with as many points as you set.	Desenha estrelas com quantas pontas você definir.
+	Draws straight lines and arrows.	Desenha linhas retas e setas.
+	Draws triangles.	Desenha triângulos.
 	Driver: {driver}	Driver: {driver}
 	Drop an image or PSD anywhere to open it.	Solte uma imagem ou um PSD em qualquer lugar para abri-lo.
+	Drop files to open them	Solte arquivos para abri-los
 	Drop shadow	Sombra projetada
 	Dropped files weren't placed: their document was closed.	Os arquivos soltos não foram inseridos: o documento deles foi fechado.
 	Dropped files weren't placed: too many are waiting for their document.	Os arquivos soltos não foram inseridos: há arquivos demais aguardando o documento deles.
+	Dry Bristle	Cerdas secas
 	Dry Brush	Pincel seco
+	Dry Media Brushes	Pincéis de materiais secos
 	Dual Axis	Eixo duplo
 	Dual Brush	Pincel duplo
+	Dual Grain	Granulado duplo
 	Duotone	Duotônico
 	Duotone…	Duotônico…
+	Duplicate Artboard	Duplicar prancheta
 	Duplicate Channel	Duplicar canal
 	Duplicate Frame	Duplicar quadro
+	Duplicate Group	Duplicar grupo
 	Duplicate Group…	Duplicar grupo…
 	Duplicate Layer	Duplicar camada
+	Duplicate layer	Duplicar camada
 	Duplicate Layer Comp	Duplicar composição de camadas
 	Duplicate Layers	Duplicar camadas
 	Duplicate Layers…	Duplicar camadas…
 	Duplicate Layer…	Duplicar camada…
 	Duplicate Path	Duplicar demarcador
 	Duplicate style	Duplicar estilo
+	Duplicate:	Duplicar:
 	Duplicated selection name	Nome da seleção duplicada
 	Dust & Scratches	Poeira e rabiscos
+	Dust & Scratches Layer…	Camada de poeira e arranhões…
 	Dust & Scratches…	Poeira e arranhões…
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1.5)
 	Dynamic color sliders	Controles deslizantes de cor dinâmicos
+	Dynamic fit	Ajuste dinâmico
+	Dynamic Text	Texto dinâmico
 	East asian	Leste Asiático
 	East Asian Features	Recursos do Leste Asiático
 	Edge Brightness	Brilho da borda
@@ -1289,6 +1747,8 @@ cameraRaw	Developing {name}	Revelando {name}
 	Edge Fidelity	Fidelidade da borda
 	Edge Intensity	Intensidade da borda
 	Edge Simplicity	Simplicidade da borda
+	Edit Adjustment…	Editar ajuste…
+	Edit Artboards	Editar pranchetas
 	Edit Brush…	Editar pincel…
 	Edit Contents	Editar conteúdo
 	Edit in Quick Mask Mode	Editar no modo de máscara rápida
@@ -1314,13 +1774,17 @@ smartSvg	Edit SVG Smart Object	Editar objeto inteligente SVG
 cameraRaw	Effects	Efeitos
 	Efficiency	Eficiência
 	Efficiency: 100%	Eficiência: 100%
+	Ellipse tool	Ferramenta Elipse
 	Elliptical Marquee Tool	Ferramenta Letreiro elíptico
+	Elliptical Marquee tool	Ferramenta Letreiro elíptico
 	Email	E-mail
 	Embed All Linked	Incorporar todos os vinculados
 	Embed Color Profile	Incorporar perfil de cores
 	Embed Linked	Incorporar vinculado
 	Embed profiles	Incorporar perfis
 	Embedded Profile Mismatch	Perfil incorporado não corresponde
+	Embedded the linked Smart Object	Objeto inteligente vinculado incorporado
+	Emboss Layer…	Camada de entalhe…
 	Emboss…	Entalhe…
 	Empty	Vazia
 	Emulsion Down	Emulsão para baixo
@@ -1329,24 +1793,42 @@ cameraRaw	Effects	Efeitos
 	Enable Crop Shield	Ativar proteção de corte
 	Enable flick panning	Ativar movimento por gesto rápido
 	Enable floating document window docking	Ativar encaixe de janelas de documento flutuantes
+	Enable Format	Ativar formato
 	Enable Generator	Ativar gerador
+	Enable Layer Effects	Ativar efeitos de camada
 	Enable Layer Mask	Ativar máscara de camada
 	Enable Mask	Ativar máscara
+	Enable mask	Ativar máscara
 	Enable narrow options bar	Ativar barra de opções estreita
+	Enable quiet mode	Ativar modo silencioso
 	Enable Smart Filters	Ativar filtros inteligentes
 	Enable Timeline Quick Config	Ativar configuração rápida da linha do tempo
+	Enable to remix all layers	Ative para remixar todas as camadas
 	Enable Vector Mask	Ativar máscara vetorial
 	Enable {name}	Ativar {name}
 	Enabled	Ativado
+	Encoding	Codificação
+	Encoding:	Codificação:
 	End	Fim
 	End X	Fim X
 	End Y	Fim Y
+	English (Canada)	Inglês (Canadá)
+	English (UK)	Inglês (Reino Unido)
+	English (US)	Inglês (EUA)
 	Enhance Edge	Aprimorar borda
+	Enhance edge	Aprimorar borda
 	Enhanced Controls	Controles aprimorados
 	Enhanced Controls…	Controles aprimorados…
 	Enter a name for the brush preset	Digite um nome para a predefinição de pincel
 	Enter a name for the crop preset	Digite um nome para a predefinição de corte
+	Enter a name for the gradient	Digite um nome para o degradê
+	Enter a name for the swatch.	Digite um nome para a amostra.
+	Enter a name for the tool preset	Digite um nome para a predefinição de ferramenta
+	Enter a pixel value between {low} and {high}. The previous value was kept.	Digite um valor em pixels entre {low} e {high}. O valor anterior foi mantido.
+	Enter applies the transform; Escape cancels it.	Enter aplica a transformação; Escape a cancela.
 	Enter description…	Insira uma descrição…
+	Enter Select and Mask	Entrar em Selecionar e mascarar
+	Enter text to find	Digite o texto a localizar
 	Entire Document	Documento inteiro
 	Entire Font	Fonte inteira
 	Entire Image	Imagem inteira
@@ -1355,11 +1837,24 @@ cameraRaw	Effects	Efeitos
 	Equalize Entire Image Based On Selected Area	Equalizar a imagem inteira com base na área selecionada
 	Equalize Histogram	Equalizar histograma
 	Equalize Selected Area Only	Equalizar somente a área selecionada
+	Erase only contiguous pixels	Apagar somente pixels contíguos
+	Erase range of similar colors	Apagar um intervalo de cores semelhantes
+	Erase to History is unavailable because the canvas and history source have different sizes.	Apagar para o histórico não está disponível porque a tela de pintura e a origem do histórico têm tamanhos diferentes.
 	Erase with Brush or Pencil (hold)	Apagar com o Pincel ou Lápis (manter pressionado)
+	eraser	Borracha
+	Eraser tool	Ferramenta Borracha
+	Erases pixels of a similar color with one click.	Apaga pixels de cor semelhante com um clique.
+	Erases pixels to transparency or the background color.	Apaga pixels, deixando-os transparentes ou com a cor do plano de fundo.
+	Erases the color under the brush center and keeps edges.	Apaga a cor sob o centro do pincel e preserva as bordas.
 	Error File	Arquivo de erros
 	Errors	Erros
 	Esc to cancel	Esc para cancelar
 	Essentials	Essenciais
+	Estonian	Estoniano
+	Europe General Purpose 3	Europa: uso geral 3
+	Europe Prepress 3	Europa: pré-impressão 3
+	Europe Web/Internet 2	Europa: web/internet 2
+	Even Color Weights	Pesos de cor uniformes
 	Even Fields	Campos pares
 	Event	Evento
 	Exclude Overlapping Shapes	Excluir formas sobrepostas
@@ -1367,6 +1862,7 @@ cameraRaw	Effects	Efeitos
 	EXIF	EXIF
 	EXIF Version	Versão EXIF
 	Exit Quick Mask	Sair da máscara rápida
+	Exit Quick Mask Mode	Sair do modo de máscara rápida
 	Expand All Groups	Expandir todos os grupos
 	Expand Detection Area	Expandir área de detecção
 	Expand group  ({key}-click: all groups)	Expandir grupo  ({key}-clique: todos os grupos)
@@ -1382,24 +1878,34 @@ cameraRaw	Effects	Efeitos
 	Export clipboard	Exportar área de transferência
 	Export Contents	Exportar conteúdo
 	Export Contents…	Exportar conteúdo…
+	Export Data Sets as Files	Exportar conjuntos de dados como arquivos
+	Export files to an assets folder next to the current document	Exportar arquivos para uma pasta de recursos ao lado do documento atual
 	Export Image	Exportar imagem
+	Export Layers To Files	Exportar camadas para arquivos
 	Export Paths to File	Exportar demarcadores para arquivo
 	Export Preferences	Preferências de exportação
 	Export Preferences…	Preferências de exportação…
 	Export Presets	Exportar predefinições
 	Export Selected Artboards	Exportar pranchetas selecionadas
+	Export Selected Brushes…	Exportar pincéis selecionados…
+	Export Selected Gradients…	Exportar degradês selecionados…
 	Export selected measurements (CSV)	Exportar as medidas selecionadas (CSV)
+	Export Selected Patterns…	Exportar padrões selecionados…
 	Export Selected Styles…	Exportar estilos selecionados…
 	Export Settings	Exportar configurações
 	Export Styles…	Exportar estilos…
 	Export Swatches for Exchange…	Exportar amostras para troca…
 	Export Swatches…	Exportar amostras…
+	Export the mockup to a different file to preserve the editable original.	Exporte o mockup para um arquivo diferente para preservar o original editável.
 	Export/Import Presets	Exportar/Importar predefinições
 	Export/Import Presets…	Exportar/importar predefinições…
 	Exported contents to {path}	Conteúdo exportado para {path}
 	Exported presets to {path}	Predefinições exportadas para {path}
+	Exported the lookup table	Tabela de pesquisa exportada
 	Exported to {file}	Exportado para {file}
+@plural	Exported {n} brush to {file}|Exported {n} brushes to {file}	{n} pincel exportado para {file}|{n} pincéis exportados para {file}
 	Exported {n} files	{n} arquivos exportados
+@plural	Exported {n} gradient to {file}|Exported {n} gradients to {file}	{n} degradê exportado para {file}|{n} degradês exportados para {file}
 @plural	Exported {n} style to {file}|Exported {n} styles to {file}	{n} estilo exportado para {file}|{n} estilos exportados para {file}
 @plural	Exported {n} swatch to {file}|Exported {n} swatches to {file}	{n} amostra exportada para {file}|{n} amostras exportadas para {file}
 	Exported {path}	Exportado: {path}
@@ -1409,7 +1915,10 @@ cameraRaw	Effects	Efeitos
 cameraData	Exposure	Tempo de exposição
 cameraRaw	Exposure	Exposição
 	Exposure and Gamma	Exposição e gama
+	Exposure needs an RGB or Grayscale document (this one is {mode})	Exposição requer um documento RGB ou em Tons de cinza (este é {mode})
 	Exposure Program	Programa de exposição
+	Exposure Time, f-Stop and ISO	Tempo de exposição, f-stop e ISO
+	Exposure Time:	Tempo de exposição:
 	Exposure:	Exposição:
 	Exposure…	Exposição…
 	EXR	EXR
@@ -1426,11 +1935,13 @@ fontWeight	ExtraLight	Extrafina
 	Extras	Extras
 	Extrude	Extrusão
 	Extrude…	Extrusão…
+	Eyedropper tool	Ferramenta Conta-gotas
 	Eyedroppers	Conta-gotas
 	Eyedroppers:	Conta-gotas:
 	F	F
 	F cycles the views; hold X to see the image	F alterna as visualizações; segure X para ver a imagem
 cameraData	F-Stop	Abertura
+	f-Stop:	f-stop:
 	Facet	Facetar
 	Factor:	Fator:
 	Fade	Atenuar
@@ -1443,6 +1954,7 @@ cameraData	F-Stop	Abertura
 	Fallback: {reason}	Modo alternativo: {reason}
 	Faux Bold	Negrito falso
 	Faux Italic	Itálico falso
+	Favorite	Favorito
 	Favorite fonts	Fontes favoritas
 cameraRaw	Feather	Difusão
 	Feather Radius	Raio de difusão

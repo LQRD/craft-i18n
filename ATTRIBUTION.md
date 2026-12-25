@@ -1223,6 +1223,13 @@ in review, AI-assisted. The other 64 were translated with Claude Code for Lucas 
 the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
+## PhotoCraft: Brazilian Portuguese rows, part 1 of 3 (2026-12-25)
+
+512 rows of `locales/pt-br/photocraft.tsv`, from `% of height` to `Favorite`. The English was checked against
+`photocraft@28653552` and craft-libs. They were translated with Claude Code for Lucas Batista (@batistalucasv)
+from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is
+recorded. 512 are listed in `drafts/pt-br/`.
+
 ## VectorCraft: Hebrew rows from vectorcraft#11845 (2026-12-12)
 
 59 rows of `locales/he/vectorcraft.tsv` (58 interface rows and the `@id` row `file.close`) come from the

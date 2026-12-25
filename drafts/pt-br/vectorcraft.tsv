@@ -1790,3 +1790,143 @@ digits	Telugu
 @msg	the file is not an image
 @msg	the file is not an XMP metadata template
 @msg	the file is too large
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	the file isn't valid SVG: {e}
+@msg	the file names no plate
+@msg	the file was saved by a newer version of VectorCraft (version {v})
+@msg	the file was updated or encrypted already
+@msg	the file would be larger than {_1} MiB: export fewer with `names`
+@msg	the file's variable bindings weren't all read (bindings skipped: {_1}): those objects aren't bound to their variables
+@msg	the file's variable library couldn't be read: the Variables panel doesn't list it
+@msg	the file's variable library was partly read (entries skipped: {_1}): the Variables panel lists the rest
+@msg	the file's version {v} is newer than this version of VectorCraft reads ({TRACE_PRESET_VERSION})
+@msg	the file's {added} new presets would make more than {TRACE_PRESET_MAX_COUNT} saved tracing presets: delete some first
+@msg	the Find text is empty
+@msg	the first argument of DataView must be an ArrayBuffer
+@msg	the first character of a line has no character before it to kern: it moves only up and down (dy)
+	The first scratch disk choice: Startup, None or a folder path; VectorCraft stores it but does not use scratch disks yet.
+	The first transparency grid color. Set both colors the same for a solid background.
+@msg	the Flare Tool Options dialog is gone
+@msg	the Flatten Transparency dialog is closed
+@msg	The fold lines are too complex to check.
+@msg	the font {_1} is not available
+@msg	the format has no file extension
+@msg	the function's prototype is not an object
+@msg	the generator is already running
+@msg	the generator returned no objects
+@msg	the generator's art is larger than the {MAX_ART_BYTES} bytes a generated art object keeps
+	The gradient changed while the Color Picker was open. Reopen this dialog to continue.
+	The gradient stop popover target has changed
+@msg	the graphic can't be read: {e}
+@msg	the graphic is empty
+@msg	the graphic style target is missing
+@msg	the graphic's data is damaged
+@msg	the graphic's document has no artboard
+@msg	The graphics are too complex for this surface: simplify the symbols' art or reduce Segments
+@msg	The graphics are too complex: simplify the symbols' art
+@msg	the graphics could not be drawn
+@msg	the graphics need more than {MAX_TEXTURE_PIXELS} pixels of textures: lower textureSize (now {size})
+@msg	the grommet inset is too large for the banner
+@msg	the guide is hidden or locked
+@msg	the guide would reach past the edge of the canvas
+@msg	the header `{cell}` for `{name}` would read back as the variable `{other}`: rename one of them
+@msg	the header `{header}` for `{name}` would read back as the variable `{other}`: rename one of them
+@msg	the HEIC or HEIF file can't be read
+@msg	the HEIC or HEIF file holds a kind of image that can't be read
+@msg	the hem is too deep for the banner
+@msg	the host class {_1} describes the member {name} twice
+@msg	the host class {_1} describes {name}, which is not one of its members
+@msg	the host class {_1} is defined twice
+@msg	the host class {_1} names a member constructor, which is the name of its constructor
+@msg	the host class {_1} names the member {name} twice
+@msg	the host class {p} is not defined
+@msg	the image `{path}` isn't followed: {r}
+@msg	the image has no area to transform
+@msg	the image has no embedded pixels
+@msg	the image is distorted and has no matrix
+@msg	the image is distorted, so the results would not go beside it
+@msg	the image is empty
+@msg	the image is fully transparent
+@msg	the image is locked or hidden
+@msg	the image is not on an artboard; pass rect
+@msg	the image is on a layer with a clipping mask, which would hide the results
+@msg	the image is on a layer with an opacity mask, which would hide the results
+@msg	the image is on a layer with effects of its own, which would apply to the results
+@msg	the image is on a layer with fills or strokes of its own, which would apply to the results
+@msg	The image is the source art of a tracing
+@msg	the image is too large to change
+@msg	the image is too large to draw
+@msg	the image is {iw} × {ih} pixels and the artboard at that width is {rw} × {rh} pixels: their proportions differ
+@msg	the image or a group around it has effects that move or reshape it, so the results would not go beside it
+@msg	the image was not made
+@msg	the image would be {w} × {h} pixels; images are limited to 64 megapixels and {side} pixels a side: lower the resolution or the bounds
+@msg	the image would be {w} × {h} pixels; raster exports are limited to {MAX_RASTER_SIDE} pixels per side and {_1} megapixels: lower the scale or resolution
+@msg	the image's header does not describe its color space
+@msg	the image's header does not describe its pixels
+@msg	the image's pixels are missing
+@msg	the image's pixels are not in the document
+@msg	the image's pixels aren't in the document
+@msg	the image's pixels can't be read: {e}
+@msg	the image's proportions leave no size with both sides between 0.1 and 1000000 pt
+@msg	the image's size can't be read
+@msg	the image's transparency doesn't fit it
+@msg	the images hold more than {MAX_PIXEL_BYTES} bytes of pixels
+@msg	the import did not answer
+@msg	the import walked more layer lists than the test allows
+@msg	the importer returned no objects
+@msg	the Indexed Color dialog is gone
+@msg	the inset leaves artboard {i} ({_1}) no width or height
+@msg	the instance was not made
+@msg	the iterator has no throw method
+@msg	the iterator is not an object
+@msg	the iterator result is not an object
+@msg	the iterator's return gave something that is not an object
+@msg	the iterator's return is not a function
+@msg	the iterator's {name} is not a function
+@msg	the Japanese layout rules of legacy type were left out
+@msg	the job would print more than {_1} pages
+@msg	the job would print more than {MAX_PAGES} pages
+@msg	the JPEG 2000 file can't be read
+@msg	the JPEG 2000 file has an unsupported color space or JPX content
+@msg	the JPEG XL container is too large to read
+@msg	the JPEG XL file can't be read: {e}
+@msg	the JPEG XL file is cut short
+@msg	the key store can't read or keep the key
+@msg	the key store failed ({e})
+@msg	the key store is locked or can't be reached ({e})
+@msg	the knockout of 1 layer wasn't applied
+@msg	the knockout of {n} layers wasn't applied
+	The language of the interface; Auto uses the system's language. The dialog switches language as soon as you choose one.
+	The larger budget raises each object filter run's base instructions fivefold and keeps the same allowance per input byte; heavy filters, live effects, exporters and importers keep their own limits.
+	The last launch of VectorCraft stopped while the plug-in {name} was loading. It may not be what stopped it.
+	The last launch of VectorCraft stopped while these plug-ins were loading. Any one of them, or none, may be what stopped it.
+@msg	The last session of VectorCraft stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report
+@msg	the layer effects of 1 layer weren't drawn
+@msg	the layer effects of {n} layers weren't drawn
+	The layer holds a clipping mask.
+@msg	the layer is hidden or locked
+@msg	the layer is in another document
+@msg	the layer or group is hidden or locked
+@msg	the layer was not made
+@msg	the layers can't be read ({e}): the file opened as its merged image
+@msg	the layers can't be read ({e}): the file was placed as its merged image
+@msg	the layers hold no art to mask
+@msg	the Layers panel is not shown
+@msg	the layout moved
+@msg	the length cannot be redefined
+@msg	the library has a group `{name}` already
+@msg	the library has another item of that kind named `{name}`
+@msg	the library has no group `{name}`
+@msg	the library has no item `{item}`
+@msg	the library has no item `{other}`
+@msg	the library holds {MAX_GROUPS} groups already
+@msg	the library holds {MAX_ITEMS} items of this kind already
+@msg	the library item is damaged
+@msg	the library's file is outside the read roots
+@msg	the Line Breaking setting of legacy type was left out
+@msg	the line is too long, or the paths it passes too many, to check
+@msg	the lines and labels in graph group {_1} have different appearance rows: pass `aligned: true` or their ids
+@msg	The link is inside a symbol, graph design, pattern or opacity mask and has no place on the canvas
+@msg	the linked image shows its preview: embed or relink it first
+@msg	the list of Language packs hasn't been fetched
+	The list of Language packs hasn't been fetched yet: Refresh List gets it.

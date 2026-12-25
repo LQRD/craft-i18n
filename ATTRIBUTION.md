@@ -1098,6 +1098,20 @@ the plain meaning of the English (clean-room), AI-assisted. No native-speaker re
 
 Adds 16 source-backed Hebrew labels: 11 verbatim from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2), four AI-assisted refinements and one AI-assisted English-source translation (Note, consistent with the existing Hebrew PdfCraft catalog). Exact English source callsites checked in official DesignCraft 58aadea52b8bdef5a4210dd139354fbe34e84a24, crates/ui-egui/src/panels/conditions.rs, notes.rs and story.rs. Optical Margin Size denotes the type size used for hanging punctuation, not the margin width. Shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
 
+## VectorCraft: Brazilian Portuguese rows, part 38 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `the file isn't valid SVG: {e}` to
+`The list of Language packs hasn't been fetched yet: Refresh List gets it.`. The English was checked against
+`vectorcraft@a12ab85c`. 69 keep the wording of VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 5 more started from that wording and were reworded
+in review, AI-assisted. The other 65 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## DesignCraft: Hebrew tab stop panel controls
 
 Migrates 11 Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2); ten verbatim and one AI-assisted refinement for the leader (repeated fill character), based on official DesignCraft 58aadea52b8bdef5a4210dd139354fbe34e84a24, crates/ui-egui/src/panels/tabs.rs. Shared and pending shared keys excluded; unchanged X: left to the English fallback. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.

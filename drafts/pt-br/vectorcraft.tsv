@@ -1651,3 +1651,143 @@ liquify-tool	Bloat
 @msg	call depth
 @msg	can't add page thumbnails: {why}
 @msg	can't add the editing data for other apps: {why}
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	can't edit the written PDF: {why}
+@msg	can't encode the input
+@msg	can't encrypt the PDF: {why}
+@msg	can't linearise the PDF: {why}
+@msg	can't open `{_1}`: not a PDF
+@msg	can't open `{_1}`: {_2}
+@msg	can't open `{_1}`: {e}
+@msg	can't open `{name}`: not a format VectorCraft reads (see document.formats)
+@msg	can't open “{name}”: {e}
+@msg	can't parse shortcut `{text}`
+@msg	can't place `{_1}`: {e}
+@msg	can't place `{name}`: not a format VectorCraft reads (see document.formats)
+@msg	can't read back the written PDF: {e}
+@msg	can't read this Word document: {why}
+@msg	can't write .{e} images: use .png, .jpg, .gif, .webp, .tif or .bmp
+@msg	can't write PDF layers, overprint or invisible text: {why}
+@msg	can't write the file's copyright: {why}
+@msg	can't write the file's modification date: {why}
+@msg	can't write the pages' user units: {why}
+	Cancel Concept to Vector
+	Cancel Concept to Vector Job
+	Cancel Font Search
+	Cancel Image Trace
+	Cancel Opening
+	Cancel Place
+	Cancel Send
+@msg	canceled
+@msg	Cannot add a path to a hidden or locked layer or group
+@msg	Cannot add an object to a Live Paint group
+@msg	cannot align zip entries to {align} bytes
+@msg	cannot apply brush `{name}`: path has no stroke
+@msg	cannot assign to property '{key}': {why}
+@msg	cannot assign to property '{name}': {why}
+@msg	Cannot change GroupItem {_1}: it is hidden or locked
+@msg	Cannot change guides on PathItem {_1}: guides are locked
+@msg	Cannot clip GroupItem {_1}: its topmost object {_2} is hidden or locked
+@msg	cannot convert a Symbol value to a number
+@msg	cannot convert a Symbol value to a string
+@msg	cannot convert the object to a primitive value
+@msg	cannot convert undefined or null to an object
+@msg	cannot declare function {ident}
+@msg	cannot declare variable {ident}
+@msg	cannot define property '{key}': {why}
+@msg	cannot define property '{name}' of a typed array
+@msg	cannot delete a clipping path while its group or layer keeps other objects; release the clipping mask first: {list}
+@msg	cannot delete hidden or locked objects: {_1}
+@msg	cannot delete hidden or locked objects: {list}
+@msg	cannot delete hidden or locked paths: {list}
+@msg	cannot delete hidden or locked symbol instances: {list}
+@msg	cannot delete hidden or locked type: {list}
+@msg	cannot delete PathItem {_1}: its id also names another object
+@msg	cannot delete property '{key}'
+@msg	cannot delete property '{key}' of a typed array
+@msg	cannot delete property '{key}': the proxy's deleteProperty trap returned false
+@msg	cannot destructure {what}
+@msg	cannot distort a zero-size or non-finite bounding box
+@msg	Cannot duplicate {name} {_1}
+@msg	Cannot edit page item {_1}
+@msg	Cannot edit page item {_1}: it, or a layer or group it is in, is hidden or locked
+@msg	Cannot edit PathItem {_1}: guides are locked
+@msg	Cannot edit PathItem {_1}: it is on a locked artboard
+@msg	Cannot edit PathItem {_1}: it, or a layer or group it is in, is hidden or locked
+@msg	Cannot edit PathItem {_1}: {id} did not change the path
+@msg	Cannot edit {class} {_1}: it is on a locked artboard
+@msg	Cannot edit {class} {_1}: it, or a layer or group it is in, is hidden or locked
+@msg	Cannot edit {name} {_1}: {why}
+	Cannot End Line
+@msg	Cannot make PathItem {_1} a guide: it is a clipping path
+@msg	cannot move an object into itself
+@msg	Cannot move PathItem {_1}: it is hidden or locked
+@msg	Cannot move {name} {_1}
+@msg	cannot open the automation {kind} root `{_1}`: {e}
+@msg	cannot read a property of {base}
+@msg	cannot read profile: {0}
+@msg	cannot read property '{key}' of {base}
+@msg	cannot read script file {specifier}: {e}
+@msg	Cannot select PathItem {_1}
+@msg	Cannot select PathItem {_1}: guides are locked
+@msg	Cannot select {name} {_1}
+@msg	cannot set a property of {base}
+@msg	cannot set property '{key}' of {base}
+@msg	Cannot set {what}: new art's pattern `{pattern}` has a placement of its own, which is not available yet
+@msg	Cannot set {what}: new art's pattern `{pattern}` is not in this document
+	Cannot Start Line
+@msg	cannot test whether a revoked proxy is an array
+@msg	cannot use super property '{name}': the home object has no prototype
+@msg	Cannot write to the location of “{name}”; choose where to save it
+@msg	cannot {what} a revoked proxy
+	Canvas display profile:
+	Canvas Weave
+	Caps Lock Cursor State
+	Case
+@msg	case must be upper|lower|title|sentence
+	Catalan
+@msg	category `{c}`: one of {_1}
+@msg	CDR envelopes were not applied, and the shapes under them keep their outlines
+@msg	CDR fountain, pattern, texture and PostScript fills were left out
+@msg	CDR lenses and object transparency were not applied, and the objects they are on show opaque
+@msg	CDR library colors that the drawing stores only by number were opened as black spot colors
+@msg	CDR outline arrowheads were left out
+@msg	CDR pages longer than 163,830 pt were opened at that length, and art near their edges lies outside the artboard
+@msg	CDR {version} drawings can't be opened: VectorCraft reads versions 1 to 27
+	Cell Value
+@msg	center must be [x, y]
+	Centerline
+	Centerline…
+@msg	centerPoint is outside the canvas
+	Central European
+	Change how the objects its effect is applied to are drawn
+	Change in Custom Dictionary
+	Change, add and delete objects in the document
+	Changed since the last check.
+@msg	changeLineWidths must be from 0 to 100000 percent
+@msg	changeLineWidths must not be negative
+@msg	changeLineWidths other than 100 or the scale itself ({own}) is not available yet
+@msg	changeLineWidths other than 100 with changePositions false is not available yet
+@msg	changeLineWidths would make the stroke weight more than 1000 points
+	Changes the width of a stroke along its length.
+@msg	Changing guides on a path inside a compound path is not available yet
+	Changing the width or height in the Transform panel, the Properties panel or the Control bar changes the other in proportion.
+	Character Alternates
+@msg	character dimensions cannot be represented with the source text transform
+@msg	character dimensions cannot be represented with the target text transform
+	Character Set
+	Characters fill swatch
+	Charge Wave
+	Check
+@msg	check an artboard to export
+	Check for Updates…
+	Check Spelling
+@msg	Check the fold lines first.
+	Checkpoint
+	Checks update after edits. Linked files are rechecked every two seconds.
+	Chinese
+	Chinese Big 5
+	Chisel
+	Chisel Flow
+@msg	choices must be 1-64 non-empty, printable strings
+@msg	Choose a .js, .mjs or .jsx script

@@ -747,6 +747,19 @@ the plain meaning of the English (clean-room), AI-assisted. No native-speaker re
 
 Five original clean-room Hebrew translations prepared by @nocturney with ChatGPT assistance, from the English prompts and keyword in `cadcraft@1dab966fad8ca5b47dc90700a04b37eebc254b5a`, `crates/engine/src/cmd/text_justify.rs` (lines 337, 518–528). Independent native-speaker and live RTL validation pending.
 
+## VectorCraft: Brazilian Portuguese rows, part 12 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `can't edit the written PDF: {why}` to
+`Choose a .js, .mjs or .jsx script`. The English was checked against `vectorcraft@a12ab85c`. 63 keep the wording
+of VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 5 more started from that wording and were reworded
+in review, AI-assisted. The other 71 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## ArtCraft Launcher: Hebrew catalog reconciliation (2026-12-08)
 

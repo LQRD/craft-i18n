@@ -2330,46 +2330,156 @@ swatch	Brown	Marrom
 	Calligraphic Nibs	Penas caligráficas
 @msg	can't add page thumbnails: {why}	não é possível adicionar miniaturas de página: {why}
 @msg	can't add the editing data for other apps: {why}	não é possível adicionar os dados de edição para outros apps: {why}
+@msg	can't edit the written PDF: {why}	não é possível editar o PDF gravado: {why}
 @msg	can't encode the document: {0}	não foi possível codificar o documento: {0}
+@msg	can't encode the input	não é possível codificar a entrada
+@msg	can't encrypt the PDF: {why}	não é possível criptografar o PDF: {why}
 	Can't export “{name}”.	Não é possível exportar “{name}”.
+@msg	can't linearise the PDF: {why}	não é possível linearizar o PDF: {why}
+@msg	can't open `{_1}`: not a PDF	não é possível abrir `{_1}`: não é um PDF
+@msg	can't open `{_1}`: {_2}	não é possível abrir `{_1}`: {_2}
+@msg	can't open `{_1}`: {e}	não é possível abrir `{_1}`: {e}
+@msg	can't open `{name}`: not a format VectorCraft reads (see document.formats)	não é possível abrir `{name}`: não é um formato que o VectorCraft lê (veja document.formats)
 	Can't open “{name}”.	Não é possível abrir “{name}”.
+@msg	can't open “{name}”: {e}	não é possível abrir “{name}”: {e}
 @msg	can't parse shortcut `{c}`	não foi possível interpretar o atalho `{c}`
 @msg	can't parse shortcut `{s}` for `{k}`	não foi possível interpretar o atalho `{s}` de `{k}`
+@msg	can't parse shortcut `{text}`	não é possível interpretar o atalho `{text}`
+@msg	can't place `{_1}`: {e}	não é possível colocar `{_1}`: {e}
+@msg	can't place `{name}`: not a format VectorCraft reads (see document.formats)	não é possível colocar `{name}`: não é um formato que o VectorCraft lê (veja document.formats)
 	Can't print these settings: see the Summary	Não é possível imprimir estas configurações: veja o Resumo
 	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	Não foi possível acessar o servidor de visualização {server}: {error}. Verifique o endereço em Configurações → Avançado.
+@msg	can't read back the written PDF: {e}	não é possível reler o PDF gravado: {e}
+@msg	can't read this Word document: {why}	não é possível ler este documento do Word: {why}
 @msg	can't save version {0}: VectorCraft writes versions {MIN_VERSION} to {VERSION}	não foi possível salvar a versão {0}: o VectorCraft grava as versões {MIN_VERSION} a {VERSION}
 	Can't save “{name}”.	Não é possível salvar “{name}”.
 @msg	can't write .{ext} images	não é possível gravar imagens .{ext}
+@msg	can't write .{e} images: use .png, .jpg, .gif, .webp, .tif or .bmp	não é possível gravar imagens .{e}: use .png, .jpg, .gif, .webp, .tif ou .bmp
+@msg	can't write PDF layers, overprint or invisible text: {why}	não é possível gravar camadas de PDF, sobreimpressão ou texto invisível: {why}
+@msg	can't write the file's copyright: {why}	não é possível gravar os direitos autorais do arquivo: {why}
+@msg	can't write the file's modification date: {why}	não é possível gravar a data de modificação do arquivo: {why}
+@msg	can't write the pages' user units: {why}	não é possível gravar as unidades de usuário das páginas: {why}
+	Cancel Concept to Vector	Cancelar Conceito para vetor
+	Cancel Concept to Vector Job	Cancelar tarefa de Conceito para vetor
 	Cancel Export	Cancelar exportação
+	Cancel Font Search	Cancelar busca de fontes
+	Cancel Image Trace	Cancelar traçado de imagem
 	Cancel Key Object	Cancelar objeto-chave
+	Cancel Opening	Cancelar abertura
 	Cancel Pattern Editing	Cancelar edição de padrão
+	Cancel Place	Cancelar colocação
 	Cancel Plug-in Run	Cancelar execução do plug-in
 	Cancel Save	Cancelar salvamento
+	Cancel Send	Cancelar envio
+@msg	canceled	cancelado
 @msg	cancelled; nothing was changed	cancelado; nada foi alterado
+@msg	Cannot add a path to a hidden or locked layer or group	Não é possível adicionar um caminho a uma camada ou grupo oculto ou bloqueado
+@msg	Cannot add an object to a Live Paint group	Não é possível adicionar um objeto a um grupo de pintura dinâmica
+@msg	cannot align zip entries to {align} bytes	não é possível alinhar as entradas do zip a {align} bytes
+@msg	cannot apply brush `{name}`: path has no stroke	não é possível aplicar o pincel `{name}`: o caminho não tem traçado
+@msg	cannot assign to property '{key}': {why}	não é possível atribuir à propriedade '{key}': {why}
+@msg	cannot assign to property '{name}': {why}	não é possível atribuir à propriedade '{name}': {why}
+@msg	Cannot change GroupItem {_1}: it is hidden or locked	Não é possível alterar GroupItem {_1}: ele está oculto ou bloqueado
+@msg	Cannot change guides on PathItem {_1}: guides are locked	Não é possível alterar guias em PathItem {_1}: as guias estão bloqueadas
+@msg	Cannot clip GroupItem {_1}: its topmost object {_2} is hidden or locked	Não é possível recortar GroupItem {_1}: o objeto superior dele, {_2}, está oculto ou bloqueado
+@msg	cannot convert a Symbol value to a number	não é possível converter um valor Symbol em número
+@msg	cannot convert a Symbol value to a string	não é possível converter um valor Symbol em string
+@msg	cannot convert the object to a primitive value	não é possível converter o objeto em um valor primitivo
+@msg	cannot convert undefined or null to an object	não é possível converter undefined ou null em um objeto
+@msg	cannot declare function {ident}	não é possível declarar a função {ident}
+@msg	cannot declare variable {ident}	não é possível declarar a variável {ident}
+@msg	cannot define property '{key}': {why}	não é possível definir a propriedade '{key}': {why}
+@msg	cannot define property '{name}' of a typed array	não é possível definir a propriedade '{name}' de uma matriz tipada
+@msg	cannot delete a clipping path while its group or layer keeps other objects; release the clipping mask first: {list}	não é possível excluir um caminho de recorte enquanto o grupo ou a camada dele mantém outros objetos; libere a máscara de recorte primeiro: {list}
+@msg	cannot delete hidden or locked objects: {_1}	não é possível excluir objetos ocultos ou bloqueados: {_1}
+@msg	cannot delete hidden or locked objects: {list}	não é possível excluir objetos ocultos ou bloqueados: {list}
+@msg	cannot delete hidden or locked paths: {list}	não é possível excluir caminhos ocultos ou bloqueados: {list}
+@msg	cannot delete hidden or locked symbol instances: {list}	não é possível excluir instâncias de símbolo ocultas ou bloqueadas: {list}
+@msg	cannot delete hidden or locked type: {list}	não é possível excluir texto oculto ou bloqueado: {list}
+@msg	cannot delete PathItem {_1}: its id also names another object	não é possível excluir PathItem {_1}: o id dele também identifica outro objeto
+@msg	cannot delete property '{key}'	não é possível excluir a propriedade '{key}'
+@msg	cannot delete property '{key}' of a typed array	não é possível excluir a propriedade '{key}' de uma matriz tipada
+@msg	cannot delete property '{key}': the proxy's deleteProperty trap returned false	não é possível excluir a propriedade '{key}': a armadilha deleteProperty do proxy retornou false
+@msg	cannot destructure {what}	não é possível desestruturar {what}
 @msg	cannot distort a zero-size bounding box	não é possível distorcer uma caixa delimitadora de tamanho zero
+@msg	cannot distort a zero-size or non-finite bounding box	não é possível distorcer uma caixa delimitadora de tamanho zero ou não finita
+@msg	Cannot duplicate {name} {_1}	Não é possível duplicar {name} {_1}
+@msg	Cannot edit page item {_1}	Não é possível editar o item de página {_1}
+@msg	Cannot edit page item {_1}: it, or a layer or group it is in, is hidden or locked	Não é possível editar o item de página {_1}: ele, ou uma camada ou grupo que o contém, está oculto ou bloqueado
+@msg	Cannot edit PathItem {_1}: guides are locked	Não é possível editar PathItem {_1}: as guias estão bloqueadas
+@msg	Cannot edit PathItem {_1}: it is on a locked artboard	Não é possível editar PathItem {_1}: ele está em uma prancheta bloqueada
+@msg	Cannot edit PathItem {_1}: it, or a layer or group it is in, is hidden or locked	Não é possível editar PathItem {_1}: ele, ou uma camada ou grupo que o contém, está oculto ou bloqueado
+@msg	Cannot edit PathItem {_1}: {id} did not change the path	Não é possível editar PathItem {_1}: {id} não alterou o caminho
+@msg	Cannot edit {class} {_1}: it is on a locked artboard	Não é possível editar {class} {_1}: está em uma prancheta bloqueada
+@msg	Cannot edit {class} {_1}: it, or a layer or group it is in, is hidden or locked	Não é possível editar {class} {_1}: o item, ou uma camada ou grupo que o contém, está oculto ou bloqueado
+@msg	Cannot edit {name} {_1}: {why}	Não é possível editar {name} {_1}: {why}
+	Cannot End Line	Proibido no fim da linha
+@msg	Cannot make PathItem {_1} a guide: it is a clipping path	Não é possível transformar PathItem {_1} em guia: é um caminho de recorte
+@msg	cannot move an object into itself	não é possível mover um objeto para dentro de si mesmo
+@msg	Cannot move PathItem {_1}: it is hidden or locked	Não é possível mover PathItem {_1}: ele está oculto ou bloqueado
+@msg	Cannot move {name} {_1}	Não é possível mover {name} {_1}
+@msg	cannot open the automation {kind} root `{_1}`: {e}	não é possível abrir a raiz de {kind} da automação `{_1}`: {e}
+@msg	cannot read a property of {base}	não é possível ler uma propriedade de {base}
 @msg	cannot read PDF: {0}	não foi possível ler o PDF: {0}
+@msg	cannot read profile: {0}	não é possível ler o perfil: {0}
+@msg	cannot read property '{key}' of {base}	não é possível ler a propriedade '{key}' de {base}
+@msg	cannot read script file {specifier}: {e}	não é possível ler o arquivo de script {specifier}: {e}
+@msg	Cannot select PathItem {_1}	Não é possível selecionar PathItem {_1}
+@msg	Cannot select PathItem {_1}: guides are locked	Não é possível selecionar PathItem {_1}: as guias estão bloqueadas
+@msg	Cannot select {name} {_1}	Não é possível selecionar {name} {_1}
+@msg	cannot set a property of {base}	não é possível definir uma propriedade de {base}
+@msg	cannot set property '{key}' of {base}	não é possível definir a propriedade '{key}' de {base}
+@msg	Cannot set {what}: new art's pattern `{pattern}` has a placement of its own, which is not available yet	Não é possível definir {what}: o padrão `{pattern}` da nova arte tem um posicionamento próprio, o que ainda não está disponível
+@msg	Cannot set {what}: new art's pattern `{pattern}` is not in this document	Não é possível definir {what}: o padrão `{pattern}` da nova arte não está neste documento
 @msg	cannot split an open path at its end point	não é possível dividir um caminho aberto em sua extremidade
+	Cannot Start Line	Proibido no início da linha
+@msg	cannot test whether a revoked proxy is an array	não é possível testar se um proxy revogado é uma matriz
+@msg	cannot use super property '{name}': the home object has no prototype	não é possível usar a propriedade super '{name}': o objeto de origem não tem protótipo
+@msg	Cannot write to the location of “{name}”; choose where to save it	Não é possível gravar no local de “{name}”; escolha onde salvá-lo
+@msg	cannot {what} a revoked proxy	não é possível executar {what} em um proxy revogado
 	Canvas Color	Cor da tela
+	Canvas display profile:	Perfil do monitor para a tela:
+	Canvas Weave	Trama de tela
 	Cap	Extremidade
 3d	Cap	Tampa
 	Cap Height	Altura das maiúsculas
 	Cap:	Extremidade:
+	Caps Lock Cursor State	Estado do cursor com Caps Lock
 	Capture Data Set	Capturar conjunto de dados
 	Cascade	Em cascata
+	Case	Maiúsculas e minúsculas
+@msg	case must be upper|lower|title|sentence	case deve ser upper|lower|title|sentence
+	Catalan	Catalão
 	Categories	Categorias
+@msg	category `{c}`: one of {_1}	categoria `{c}`: uma de {_1}
 	Category Axis	Eixo de categorias
+@msg	CDR envelopes were not applied, and the shapes under them keep their outlines	os envelopes do CDR não foram aplicados, e as formas sob eles mantêm seus contornos
+@msg	CDR fountain, pattern, texture and PostScript fills were left out	os preenchimentos gradientes, de padrão, de textura e PostScript do CDR foram omitidos
+@msg	CDR lenses and object transparency were not applied, and the objects they are on show opaque	as lentes e a transparência de objetos do CDR não foram aplicadas, e os objetos em que estão aparecem opacos
+@msg	CDR library colors that the drawing stores only by number were opened as black spot colors	cores de biblioteca do CDR que o desenho guarda apenas pelo número foram abertas como cores spot pretas
+@msg	CDR outline arrowheads were left out	as pontas de seta das linhas de contorno do CDR foram omitidas
+@msg	CDR pages longer than 163,830 pt were opened at that length, and art near their edges lies outside the artboard	páginas do CDR com mais de 163.830 pt foram abertas com esse comprimento, e a arte perto das bordas fica fora da prancheta
 @msg	CDR text, bitmaps, blends, contours, brush strokes and other objects VectorCraft doesn't read yet were left out	textos, bitmaps, mesclagens, efeitos de contorno, traçados de pincel e outros objetos do CDR que o VectorCraft ainda não lê foram omitidos
+@msg	CDR {version} drawings can't be opened: VectorCraft reads versions 1 to 27	não é possível abrir desenhos do CDR {version}: o VectorCraft lê as versões 1 a 27
 	Cell Size	Tamanho da célula
+	Cell Value	Valor da célula
 	Center Artwork	Centralizar arte
+@msg	center must be [x, y]	center deve ser [x, y]
 	Center on Artboard	Centralizar na prancheta
 	Center on Bottom	Centralizar em baixo
 	Center on Top	Centralizar em cima
 	Center-Justified Tab	Parada de tabulação centralizada
+	Centerline	Linha central
+	Centerline…	Linha central…
+@msg	centerPoint is outside the canvas	centerPoint está fora da tela
+	Central European	Europa Central
 	Chalk & Charcoal	Giz e carvão
 	Chalk & Charcoal…	Giz e carvão…
 	Chalk Grain	Grão de giz
 	Change All	Alterar tudo
 	Change Case	Alterar maiúsculas/minúsculas
+	Change how the objects its effect is applied to are drawn	Alterar como são desenhados os objetos aos quais seu efeito é aplicado
+	Change in Custom Dictionary	Alteração no dicionário personalizado
 	Change Panel Layout	Alterar layout dos painéis
 	Change Screen Mode (F)	Alterar modo de tela (F)
 	Change to Artboard Rulers	Mudar para réguas da prancheta
@@ -2377,10 +2487,20 @@ swatch	Brown	Marrom
 	Change to Left-to-Right Layout	Mudar para layout da esquerda para a direita
 	Change to Right-to-Left Layout	Mudar para layout da direita para a esquerda
 	Changed since added	Alterada desde que foi adicionada
+	Change, add and delete objects in the document	Alterar, adicionar e excluir objetos no documento
+	Changed since the last check.	Alterado desde a última verificação.
 	Changed since the last Refresh.	Alterado desde a última atualização.
+@msg	changeLineWidths must be from 0 to 100000 percent	changeLineWidths deve ser de 0 a 100000 por cento
+@msg	changeLineWidths must not be negative	changeLineWidths não pode ser negativo
+@msg	changeLineWidths other than 100 or the scale itself ({own}) is not available yet	changeLineWidths diferente de 100 ou da própria escala ({own}) ainda não está disponível
+@msg	changeLineWidths other than 100 with changePositions false is not available yet	changeLineWidths diferente de 100 com changePositions false ainda não está disponível
+@msg	changeLineWidths would make the stroke weight more than 1000 points	changeLineWidths deixaria a espessura do traçado acima de 1000 pontos
 	Changes allowed:	Alterações permitidas:
 	Changes made since it was last saved will be lost.	As alterações feitas desde o último salvamento serão perdidas.
 	Changes the reference app's preferences	Altera as preferências do aplicativo de referência
+	Changes the width of a stroke along its length.	Altera a largura de um traçado ao longo do seu comprimento.
+@msg	Changing guides on a path inside a compound path is not available yet	Alterar guias em um caminho dentro de um caminho composto ainda não está disponível
+	Changing the width or height in the Transform panel, the Properties panel or the Control bar changes the other in proportion.	Mudar a largura ou a altura no painel Transformar, no painel Propriedades ou no painel Controle muda a outra na mesma proporção.
 	Changing these settings changes how raster effects look when exported, flattened or expanded.	Alterar estas configurações muda a aparência dos efeitos de raster ao exportar, achatar ou expandir.
 	Channel 1	Canal 1
 	Channel 2	Canal 2
@@ -2388,37 +2508,56 @@ swatch	Brown	Marrom
 	Channel 4	Canal 4
 	Character / Paragraph	Caractere / parágrafo
 	Character Alignment	Alinhamento de caracteres
+	Character Alternates	Alternativas de caractere
 	Character Color	Cor do caractere
+@msg	character dimensions cannot be represented with the source text transform	as dimensões dos caracteres não podem ser representadas com a transformação do texto de origem
+@msg	character dimensions cannot be represented with the target text transform	as dimensões dos caracteres não podem ser representadas com a transformação do texto de destino
 	Character Direction	Direção de caracteres
 	Character options	Opções de caractere
 	Character Rotation	Rotação de caractere
+	Character Set	Conjunto de caracteres
 	Character Set:	Conjunto de caracteres:
 	Character Style	Estilo de caractere
 	Character Style Options	Opções de estilo de caractere
 	Character Styles	Estilos de caractere
 	Character:	Caractere:
+	Characters fill swatch	Amostra de preenchimento dos caracteres
 	Charcoal	Carvão
 	Charcoal Dust	Pó de carvão
 	Charcoal Shade	Sombra a carvão
 	Charcoal…	Carvão…
+	Charge Wave	Onda de carga
+	Check	Verificar
 @msg	check a layer to export	marque uma camada para exportar
+@msg	check an artboard to export	marque uma prancheta para exportar
 	Check an artboard to save.	Marque uma prancheta para salvar.
 @msg	check an asset to export	marque um recurso para exportar
 	Check Document	Verificar documento
 	Check Fold Lines	Verificar linhas de dobra
+	Check for Updates…	Verificar atualizações…
 	Check Hidden Layers	Verificar camadas ocultas
 	Check Links	Verificar links
 	Check Locked Layers	Verificar camadas bloqueadas
 	Check Script	Verificar script
 	Check Script…	Verificar script…
 	Check Selection	Verificar seleção
+	Check Spelling	Verificar ortografia
 	Check Spelling…	Verificar ortografia…
+@msg	Check the fold lines first.	Verifique primeiro as linhas de dobra.
 	Checked	Verificado
+	Checkpoint	Ponto de verificação
+	Checks update after edits. Linked files are rechecked every two seconds.	As verificações são atualizadas após as edições. Os arquivos vinculados são verificados novamente a cada dois segundos.
 	Chevron	Chevron
 	Chevron Arrow	Seta com divisa
 	Chevron Pulse	Pulso de chevrons
+	Chinese	Chinês
+	Chinese Big 5	Chinês Big 5
+	Chisel	Cinzel
+	Chisel Flow	Fluxo de cinzel
 swatch	Chocolate	Chocolate
 @msg	choice must be "merge" or "add", not `{choice}`	choice deve ser "merge" ou "add", não `{choice}`
+@msg	choices must be 1-64 non-empty, printable strings	as opções devem ser 1-64 strings imprimíveis não vazias
+@msg	Choose a .js, .mjs or .jsx script	Escolha um script .js, .mjs ou .jsx
 @msg	Choose a circle or a perfect arc	Escolha um círculo ou um arco perfeito
 @msg	choose a destination folder	escolha uma pasta de destino
 @msg	choose a direction to divide in	escolha uma direção para dividir

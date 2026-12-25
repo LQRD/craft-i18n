@@ -1155,6 +1155,13 @@ in review, AI-assisted. The other 54 were translated with Claude Code for Lucas 
 the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
+## MaterialCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-25)
+
+451 rows of `locales/pt-br/materialcraft.tsv`, from `Quick nodes` to `{width} × {height} draft`. The English was
+checked against `materialcraft@90845e4b` and craft-libs. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 451 are listed in `drafts/pt-br/`.
+
 ## CADCraft: Hebrew Write Block and plot style table menus (2026-12-08)
 
 Six original clean-room Hebrew translations prepared by @nocturney with ChatGPT assistance, from the official English source in `cadcraft#1778` (merged at `a974b2026f18f666dc3448e542a1121d5fc3757f`) and `cadcraft#3687` (merged at `86992cd8ef694e0d26000bd730d151c65fb1b08e`). Coverage leads: `craft-i18n#692` and `craft-i18n#693` by @icelyfire; no wording from other locales was used. Existing Hebrew wording and credits retained. Independent native-speaker review and live RTL validation pending; all six new rows are listed as Drafts.

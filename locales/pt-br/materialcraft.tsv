@@ -921,3 +921,454 @@
 	PSD EXPORTER	EXPORTADOR DE PSD
 	Publish .sbsar file	Publicar arquivo .sbsar
 	Quadrant	Quadrante
+	Quick nodes	Nós rápidos
+	Radius scale	Escala do raio
+	Raise the mesh by the height output	Eleva a malha pela saída de altura
+	Random seed	Semente aleatória
+	Raw	Bruto
+	Raw surface	Superfície bruta
+	Ray traced	Traçado de raios
+	Read-only. Use Save as to save a copy.	Somente leitura. Use Salvar como para salvar uma cópia.
+	Reading the image	Lendo a imagem
+	Reading the pixel	Lendo o pixel
+	Rebuild node thumbnails	Recriar miniaturas dos nós
+	Rebuild thumbnails	Recriar miniaturas
+	Recent documents	Documentos recentes
+	Recent packages	Pacotes recentes
+	Recent packages list contains	A lista de pacotes recentes contém
+	Recovery failed for {count} modified package(s).	Falha na recuperação de {count} pacote(s) modificado(s).
+	Rectangle links	Conexões retangulares
+	Red weight	Peso do vermelho
+	Reexport outputs	Exportar saídas novamente
+	Reference	Referência
+	Reflection	Reflexo
+	Reflections opacity	Opacidade dos reflexos
+	Reflections roughness	Rugosidade dos reflexos
+	Relative to input	Relativo à entrada
+	Relative to parent	Relativo ao pai
+	Release notes...	Notas da versão...
+	Reload library	Recarregar biblioteca
+	Reload package	Recarregar pacote
+	Reload resources	Recarregar recursos
+	Remaps the input range, midtones and output range.	Remapeia o intervalo de entrada, os meios-tons e o intervalo de saída.
+	Remaps values through a tone curve.	Remapeia os valores por meio de uma curva de tons.
+	Remove a graph or folder	Remover um grafo ou uma pasta
+	Remove all layers	Remover todas as camadas
+	Remove all node shortcuts for this graph type	Remover todos os atalhos de nós para este tipo de grafo
+	Remove from Favorites	Remover dos favoritos
+	Remove From Favorites	Remover dos favoritos
+	Remove metadata	Remover metadados
+	Remove option	Remover opção
+	Remove rule	Remover regra
+	Remove selection	Remover seleção
+	Remove shortcut {number} for {label}	Remover o atalho {number} de {label}
+	Remove the color sampler	Remover o amostrador de cor
+	Remove usage	Remover uso
+	Rename a graph or folder	Renomear um grafo ou uma pasta
+	Render copied to the clipboard	Renderização copiada para a área de transferência
+	Render height	Altura da renderização
+	Render progress	Progresso da renderização
+	Render region	Região de renderização
+	Render resolution	Resolução da renderização
+	Render resolution scale	Escala da resolução de renderização
+	Render Time	Tempo de renderização
+	Render width	Largura da renderização
+	Rendered frame	Quadro renderizado
+	Renderer	Renderizador
+	Rendering canceled	Renderização cancelada
+	Rendering Parent Size {width} × {height}	Renderizando tamanho do pai {width} × {height}
+	Rendering suspended	Renderização suspensa
+	Rendering · resized from {width} × {height}	Renderizando · redimensionado de {width} × {height}
+	Rendering · {width} × {height} draft	Renderizando · rascunho {width} × {height}
+	Renders an SVG resource from the package.	Renderiza um recurso SVG do pacote.
+	Report a bug	Relatar um bug
+	Report a bug...	Relatar um bug...
+	Report a problem	Relatar um problema
+	Republish .sbsar file	Republicar arquivo .sbsar
+	Requires GPU viewport rendering	Requer renderização da viewport na GPU
+	Reset and view in 3D view	Redefinir e ver na vista 3D
+	Reset and view outputs in 3D view	Redefinir e ver saídas na vista 3D
+	Reset Common Parameters	Redefinir parâmetros comuns
+	Reset Environment	Redefinir ambiente
+	Reset graph zoom	Redefinir zoom do grafo
+	Reset layout	Redefinir layout
+	Reset Lights	Redefinir luzes
+	Reset Material	Redefinir material
+	Reset parameters	Redefinir parâmetros
+	Reset Position	Redefinir posição
+	Reset scene	Redefinir cena
+	Reset Scene	Redefinir cena
+	Reset Selected	Redefinir selecionados
+	Reset shortcut for {label}	Redefinir atalho de {label}
+	Reset the zoom by setting a 1:1 ratio between the image and the view.	Redefine o zoom definindo uma proporção de 1:1 entre a imagem e a vista.
+	Reset timings	Redefinir tempos
+	Reset to default	Restaurar padrão
+	Reset to default value	Restaurar valor padrão
+	Reset zoom to 1	Redefinir zoom para 1
+	Resource menu	Menu de recursos
+	Resource URL	URL do recurso
+	Resources	Recursos
+	Return to parent graph	Voltar ao grafo pai
+	RGBA weights	Pesos RGBA
+	Ridged bell	Sino estriado
+	Right branch	Ramificação direita
+	Right-click a node parameter > Expose as graph input	Clique com o botão direito em um parâmetro do nó > Expor como entrada do grafo
+	RMB	Botão direito
+	Root	Raiz
+	Root graph	Grafo raiz
+	Root node	Nó raiz
+	Rotate 180°	Girar 180°
+	Rotate 90° clockwise	Girar 90° no sentido horário
+	Rotate 90° counter-clockwise	Girar 90° no sentido anti-horário
+	Rotation Angle	Ângulo de rotação
+	Roughness	Rugosidade
+	Rounded cube	Cubo arredondado
+	Rounded cylinder	Cilindro arredondado
+	Sample Color	Colher cor
+	Sample color	Colher cor
+	Sample count	Número de amostras
+	Sample gray	Amostrar cinza
+	Samplers	Amostradores
+	Samples	Amostras
+	Samples per pixel	Amostras por pixel
+	Saturation and brightness	Saturação e brilho
+	Save a copy as...	Salvar uma cópia como...
+	Save all	Salvar tudo
+	Save as...	Salvar como...
+	Save Current State As Default	Salvar estado atual como padrão
+	Save Current State As Default, in the 3D view's Scene menu, saves the whole view here	Salvar estado atual como padrão, no menu Cena da vista 3D, salva a vista inteira aqui
+	Save Current State...	Salvar estado atual...
+	Save Image	Salvar imagem
+	Save Image...	Salvar imagem...
+	Save package	Salvar pacote
+	Save preset	Salvar predefinição
+	Save Render...	Salvar renderização...
+	Save selected element	Salvar elemento selecionado
+	Save settings	Salvar configurações
+	Save the package before reloading it	Salve o pacote antes de recarregá-lo
+	Saved as the default 3D view	Salva como a vista 3D padrão
+	Saving a render needs the desktop app; copy it to the clipboard instead	Salvar uma renderização exige o aplicativo para desktop; em vez disso, copie-a para a área de transferência
+	SBS Package Download (*.zip)	Download de pacote SBS (*.zip)
+	SBS XML Package (*.sbs)	Pacote XML SBS (*.sbs)
+	Scalar	Escalar
+	Scalar multiplication	Multiplicação por escalar
+	Scan processing	Processamento de digitalização
+	Scattering	Dispersão
+	Scattering color	Cor de dispersão
+	Scattering distance	Distância de dispersão
+	Scattering distance scale	Escala da distância de dispersão
+	Scene	Cena
+	Scene browser	Navegador de cena
+	Scene stats	Estatísticas da cena
+	Search actions or categories	Pesquisar ações ou categorias
+	Search by shortcut	Pesquisar por atalho
+	Search for a node name, variable or UID. Press Enter to find the next match.	Pesquise um nome de nó, uma variável ou um UID. Pressione Enter para encontrar a próxima ocorrência.
+	Search functions	Pesquisar funções
+	Search FX-Map nodes	Pesquisar nós FX-Map
+	Search in fuzzy mode	Pesquisar no modo aproximado
+	Search in recursive mode	Pesquisar no modo recursivo
+	Search in the graph a node name, a variable or a UID	Pesquisa no grafo um nome de nó, uma variável ou um UID
+	Search nodes or categories	Pesquisar nós ou categorias
+	Search nodes...	Pesquisar nós...
+	Search options	Opções de pesquisa
+	Search the library	Pesquisar na biblioteca
+	Select a graph to edit its properties.	Selecione um grafo para editar suas propriedades.
+	Select a node	Selecione um nó
+	Select a node to edit its parameters	Selecione um nó para editar seus parâmetros
+	Select all	Selecionar tudo
+	Select an entry and click the star to add it to Favorites	Selecione um item e clique na estrela para adicioná-lo aos Favoritos
+	Select downstream nodes	Selecionar nós posteriores
+	Select mesh	Selecionar malha
+	Select output	Selecionar saída
+	Select upstream nodes	Selecionar nós anteriores
+	Select: click the mesh (Shift+click with any tool)	Selecionar: clique na malha (Shift+clique com qualquer ferramenta)
+	Selected	Selecionado
+	Selected max	Máximo selecionado
+	Selected node	Nó selecionado
+	Selected pixels	Pixels selecionados
+	Selected range	Intervalo selecionado
+	Selection tool	Ferramenta Seleção
+	Send to	Enviar para...
+	Send to TextureCraft	Enviar para o TextureCraft
+	Sent to TextureCraft: find it on the shelf under My smart materials	Enviado para o TextureCraft: encontre-o na prateleira em Meus materiais inteligentes
+	Sequence	Sequência
+	Set a node as the root	Definir um nó como raiz
+	Set as output	Definir como saída
+	Set as output node	Definir como nó de saída
+	Set as root	Definir como raiz
+	Shadow color	Cor da sombra
+	Shadow intensity	Intensidade da sombra
+	Shadow mode	Modo de sombras
+	Shadow opacity	Opacidade da sombra
+	Shadow sample count	Número de amostras de sombra
+	Sharpens local contrast with a four-neighbor Laplacian.	Realça o contraste local com um laplaciano de quatro vizinhos.
+	Sheen color	Cor do brilho aveludado
+	Sheen opacity	Opacidade do brilho aveludado
+	Sheen roughness	Rugosidade do brilho aveludado
+	SHORTCUT	ATALHO
+	Shortcut categories	Categorias de atalhos
+	Shortcut for {label}	Atalho de {label}
+	Shortcut {number} for {label}	Atalho {number} de {label}
+	Shortcuts are unavailable	Os atalhos não estão disponíveis
+	Shortcuts list...	Lista de atalhos...
+	Show at startup	Mostrar ao iniciar
+	Show Checkerboard	Mostrar quadriculado
+	Show environment as background	Mostrar ambiente como fundo
+	Show graph properties	Mostrar propriedades do grafo
+	Show in folder...	Mostrar na pasta...
+	Show node properties	Mostrar propriedades do nó
+	Show nodes for other graph types	Mostrar nós de outros tipos de grafo
+	Show nodes not in MaterialCraft yet	Mostrar nós que ainda não estão no MaterialCraft
+	Show the library as a list	Mostrar a biblioteca como lista
+	Show the parent size	Mostrar o tamanho do pai
+	Show the positions of created point lights	Mostrar as posições das luzes pontuais criadas
+	Showing	Mostrando
+	Shown on the mesh	Exibido na malha
+	Side	Lateral
+	Sine	Senoide
+	Slider	Controle deslizante
+	Small Icons	Ícones pequenos
+	Smooth	Suave
+	Snap selected nodes to grid	Ajustar nós selecionados à grade
+	Snap to grid	Ajustar à grade
+	Snap to the grid	Ajustar à grade
+	Soft light	Luz suave
+	Source alpha	Alfa de origem
+	Source Image	Imagem de origem
+	Source input	Entrada de origem
+	Source normals	Normais de origem
+	Specific parameters	Parâmetros específicos
+	Specular	Especular
+	Specular edge color	Cor da borda especular
+	Specular Glossiness	Brilho especular
+	Specular level	Nível especular
+	Sphere	Esfera
+	Sphere 2 tiles	Esfera com 2 ladrilhos
+	Spline & Path tools	Ferramentas de spline e caminho
+	Spline & Path tools/Path tools	Ferramentas de spline e caminho/Ferramentas de caminho
+	Spline & Path tools/Spline tools	Ferramentas de spline e caminho/Ferramentas de spline
+	Spline tools	Ferramentas de spline
+	Sqrt	Raiz quadrada
+	Square root	Raiz quadrada
+	Stack	Empilhar
+	Start export	Iniciar exportação
+	Start from a template	Começar a partir de um modelo
+	Starts with	Começa com
+	Status bar	Barra de status
+	Step	Passo
+	Step must be greater than zero.	O passo deve ser maior que zero.
+	Stone	Pedra
+	Stop color	Cor da parada
+	Stored value	Valor armazenado
+	Stored with the state; this renderer does not show it	Armazenado com o estado; este renderizador não o mostra
+	Straight	Direto
+	Studio Backdrop	Fundo de estúdio
+	Subsurface	Subsuperfície
+	Subtract from a box selection	Subtrair de uma seleção retangular
+	Subtraction	Subtração
+	Sunset	Pôr do sol
+	Suspend engine	Suspender mecanismo
+	SVG resource	Recurso SVG
+	Swap links	Trocar conexões
+	Switch	Alternar
+	Tab key shows the node search	A tecla Tab mostra a pesquisa de nós
+	Tag	Etiqueta
+	Tags	Etiquetas
+	Tangent	Tangente
+	Target samples per pixel	Amostras por pixel desejadas
+	Technical requirements...	Requisitos técnicos...
+	Tessellation + Displacement	Tesselação + deslocamento
+	Tessellation factor	Fator de tesselação
+	Texture depth	Profundidade da textura
+	Texture generators	Geradores de textura
+	Texture generators/Noises	Geradores de textura/Ruídos
+	Texture generators/Patterns	Geradores de textura/Padrões
+	Textures	Texturas
+	The 3D mesh export could not start. Please try again.	Não foi possível iniciar a exportação da malha 3D. Tente novamente.
+	The 3D mesh export stopped. Please try again.	A exportação da malha 3D parou. Tente novamente.
+	The 3D view could not be read from the GPU. Please try again.	Não foi possível ler a vista 3D da GPU. Tente novamente.
+	The 3D view could not read a material image from the GPU	A vista 3D não conseguiu ler uma imagem de material da GPU
+	The 3D view has not drawn a mesh yet	A vista 3D ainda não desenhou uma malha
+	The AI agent settings were not saved	As configurações do agente de IA não foram salvas
+	The background image could not be shown	Não foi possível mostrar a imagem de fundo
+	The built-in default is in use	O padrão integrado está em uso
+	The clipboard contains no hex color	A área de transferência não contém nenhuma cor hexadecimal
+	The copies are numbered files in	As cópias são arquivos numerados em
+	The displayed 3D mesh could not be read from the GPU	Não foi possível ler da GPU a malha 3D exibida
+	The export package changed. Reopen the Export window	O pacote de exportação mudou. Reabra a janela Exportar
+	The export stopped unexpectedly	A exportação parou inesperadamente
+	The file dialog could not be shown	Não foi possível mostrar a caixa de diálogo de arquivos
+	The full-resolution image is not ready yet	A imagem em resolução máxima ainda não está pronta
+	The graph view export stopped: another graph was opened	A exportação da vista do grafo parou: outro grafo foi aberto
+	The graph view export stopped: the canvas moved or changed size	A exportação da vista do grafo parou: a tela se moveu ou mudou de tamanho
+	The graph view export stopped: the graph changed while it was captured	A exportação da vista do grafo parou: o grafo mudou durante a captura
+	The graph view export stopped: the graph view changed size	A exportação da vista do grafo parou: a vista do grafo mudou de tamanho
+	The graph view export stopped: the material graph canvas is no longer visible	A exportação da vista do grafo parou: a tela do grafo de material não está mais visível
+	The graph view is too large to export at 1:1	A vista do grafo é grande demais para exportar em 1:1
+	The image could not be copied	Não foi possível copiar a imagem
+	The image could not be read from the GPU	Não foi possível ler a imagem da GPU
+	The input could not be added.	Não foi possível adicionar a entrada.
+	The instanced graph is missing	O grafo instanciado está ausente
+	The interface could not start completely: {error}	Não foi possível iniciar a interface por completo: {error}
+	The log could not be saved	Não foi possível salvar o log
+	The material could not be added.	Não foi possível adicionar o material.
+	The mesh has no parts	A malha não tem partes
+	The open graph has no view to export	O grafo aberto não tem nenhuma vista para exportar
+	The open package changed before the 3D resource could be created	O pacote aberto mudou antes que o recurso 3D pudesse ser criado
+	The package chosen for the graph is no longer open	O pacote escolhido para o grafo não está mais aberto
+	The pixel under the color sampler	O pixel sob o amostrador de cor
+	The pixel under the pointer	O pixel sob o ponteiro
+	The previous 3D mesh export is still in progress	A exportação anterior da malha 3D ainda está em andamento
+	The previous render export is still in progress	A exportação anterior da renderização ainda está em andamento
+	The render could not be copied: {reason}	Não foi possível copiar a renderização: {reason}
+	The render export could not start. Please try again.	Não foi possível iniciar a exportação da renderização. Tente novamente.
+	The render export stopped. Please try again.	A exportação da renderização parou. Tente novamente.
+	the unsaved-changes prompt	o aviso de alterações não salvas
+	The updated image has not been drawn yet	A imagem atualizada ainda não foi desenhada
+	The view center is outside the range for placing a node	O centro da vista está fora do intervalo para posicionar um nó
+	The visibility condition could not be evaluated. Check the expression and its input names.	Não foi possível avaliar a condição de visibilidade. Verifique a expressão e os nomes das entradas.
+	These wheel controls are fixed. Edit mouse buttons and trackpad gestures under Mouse.	Estes controles da roda são fixos. Edite os botões do mouse e os gestos do trackpad em Mouse.
+	Thin walled	Paredes finas
+	Thin-film	Película fina
+	This function can't use this node	Esta função não pode usar este nó
+	This graph and parameter functions	Este grafo e funções de parâmetro
+	This graph exposes no inputs	Este grafo não expõe entradas
+	This graph has no outputs	Este grafo não tem saídas
+	This graph only	Somente este grafo
+	This package	Este pacote
+	This shader has no parameters	Este shader não tem parâmetros
+	This shortcut changed while Preferences was open	Este atalho mudou enquanto as Preferências estavam abertas
+	Thorn	Espinho
+	Thumbs toolbar	Barra de miniaturas
+	Tiled view	Vista repetida
+	Tiles	Ladrilhos
+	Tiling	Repetição
+	Tiling mode	Modo de repetição
+	Tiling region	Região de repetição
+	Tiny Icons	Ícones minúsculos
+	Title Visible	Título visível
+	To Float	Para Float
+	To Float2	Para Float2
+	To Float3	Para Float3
+	To Float4	Para Float4
+	To Integer	Para Integer
+	To Integer2	Para Integer2
+	To Integer3	Para Integer3
+	To Integer4	Para Integer4
+	Toggle	Alternância
+	Toggle a node or extend a box selection	Alternar um nó ou ampliar uma seleção retangular
+	Toggle icon label	Alternar rótulo do ícone
+	Toggle repeated tiling on or off	Ativar ou desativar a repetição
+	Top left	Superior esquerdo
+	Top right	Superior direito
+	Torus	Toro
+	Transform matrix	Matriz de transformação
+	Transformation	Transformação
+	Transformation 2D	Transformação 2D
+	Transforms	Transformações
+	Transforms the input with an offset and a 2 by 2 matrix.	Transforma a entrada com um deslocamento e uma matriz 2 por 2.
+	Translucency	Translucidez
+	Transmission	Transmissão
+	Transmissive	Transmissivo
+	Transparency (alpha)	Transparência (alfa)
+	Troubleshooting...	Solução de problemas...
+	True	Verdadeiro
+	Turn the environment	Girar o ambiente
+	Turns	Voltas
+	turns	voltas
+	Tutorials	Tutoriais
+	Tutorials...	Tutoriais...
+	Twice the size	Dobro do tamanho
+	Two-finger scroll	Rolagem com dois dedos
+	Unassigned	Não atribuído
+	Unavailable	Indisponível
+	unavailable	indisponível
+	Undo history (steps)	Histórico de desfazer (etapas)
+	Uniform Color	Cor uniforme
+	Uniform color	Cor uniforme
+	units	unidades
+	Unlit	Sem iluminação
+	Unspecified	Não especificado
+	unused	não utilizado
+	Up to 3 inputs	Até 3 entradas
+	Updates are managed by ArtCraft Launcher	As atualizações são gerenciadas pelo ArtCraft Launcher
+	Updating	Atualizando
+	Usage	Uso
+	Usages	Usos
+	Use + to add an alternative and × to remove it. Select the pencil to edit a shortcut. Esc cancels recording.	Use + para adicionar uma alternativa e × para removê-la. Selecione o lápis para editar um atalho. Esc cancela a gravação.
+	Use letters, digits and underscores for the identifier.	Use letras, dígitos e sublinhados no identificador.
+	Use Save as for:	Use Salvar como para:
+	Use the built-in default	Usar o padrão integrado
+	Use the physical size to display the image	Usar o tamanho físico para exibir a imagem
+	Use this parameter; off reads as if the material had none	Usar este parâmetro; desativado, ele é lido como se o material não o tivesse
+	Use viewport resolution	Usar a resolução da viewport
+	Use {group} {label}	Usar {group} {label}
+	Used range	Intervalo usado
+	User 0	Usuário 0
+	User 1	Usuário 1
+	User 2	Usuário 2
+	User 3	Usuário 3
+	User 4	Usuário 4
+	User 5	Usuário 5
+	User 6	Usuário 6
+	User 7	Usuário 7
+	User Data	Dados do usuário
+	User project	Projeto do usuário
+	Utilities	Utilitários
+	UV scale U	Escala UV em U
+	UV scale V	Escala UV em V
+	UV Tile	Tile UV
+	Value inputs	Entradas de valor
+	Value processor	Processador de valores
+	Value type	Tipo de valor
+	Values	Valores
+	Values/Constant	Valores/Constante
+	Variable name	Nome da variável
+	Various	Diversos
+	Vector	Vetor
+	Vector Float2	Vetor Float2
+	Vector Float3	Vetor Float3
+	Vector Float4	Vetor Float4
+	Vector Graphic	Gráfico vetorial
+	Vector graphics	Gráficos vetoriais
+	Vector Integer2	Vetor Integer2
+	Vector Integer3	Vetor Integer3
+	Vector Integer4	Vetor Integer4
+	versions	versões
+	Vertex Color	Cor do vértice
+	Vertical tiling	Repetição vertical
+	Vertices	Vértices
+	Vertices: {count}	Vértices: {count}
+	View in 2D view	Ver na vista 2D
+	View in 3D view	Ver na vista 3D
+	View modes	Modos de exibição
+	View output in 2D view	Ver saída na vista 2D
+	View outputs in 3D view	Ver saídas na vista 3D
+	View Outputs In 3D View	Ver saídas na vista 3D
+	View outputs in 3D view when opening a graph	Ver saídas na vista 3D ao abrir um grafo
+	Viewpoint	Ponto de vista
+	Views	Vistas
+	Visible if	Visível se
+	Warp angle	Ângulo de deformação
+	Waves	Ondas
+	Weathering	Desgaste
+	Weighted sum of the RGBA channels.	Soma ponderada dos canais RGBA.
+	Welcome to MaterialCraft	Boas-vindas ao MaterialCraft
+	What's new	Novidades
+	What's new...	Novidades...
+	Wheel	Roda
+	When enabled, nodes that would overlap when aligned will neatly stack.	Quando ativado, os nós que se sobreporiam ao serem alinhados são empilhados de forma organizada.
+	While loop	Laço while
+	Width (%)	Largura (%)
+	Wireframe	Aramado
+	Wood	Madeira
+	Wood planks	Tábuas de madeira
+	Zoom at the pointer	Zoom no ponteiro
+	Zoom the graph and the views	Aplicar zoom ao grafo e às vistas
+	{count} GPU operations	{count} operações de GPU
+	{count} node(s) failed: see the graph	{count} nó(s) com falha: veja o grafo
+	{format} export isn't available yet	A exportação em {format} ainda não está disponível
+	{label} inheritance: {mode}	Herança de {label}: {mode}
+	{name}: {count} entries	{name}: {count} entradas
+	{text} is already the shortcut of {command}	{text} já é o atalho de {command}
+	{width} × {height} draft	rascunho {width} × {height}

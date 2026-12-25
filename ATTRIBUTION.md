@@ -470,6 +470,13 @@ keys. No native-speaker review is recorded. FilmCraft's `zh-cn` rows are in
 listed as missing for `it` at `anicraft@ea2b059` (the Italian `common.tsv` already covers the
 rest). @ktfnz4ynbs-arco with Claude Code, AI-assisted, clean-room (written from the meaning of
 the English), not recorded as native-reviewed.
+## DeckCraft: Brazilian Portuguese rows (2026-12-25)
+
+32 rows of `locales/pt-br/deckcraft.tsv`, from `Accept All ({})` to `“{from}” isn't used explicitly.`. The
+English was checked against `deckcraft@cf4aeb02` and craft-libs. They were translated with Claude Code for Lucas
+Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
+review of these rows is recorded. 32 are listed in `drafts/pt-br/`.
+
 ## encoderCraft: Brazilian Portuguese rows, part 1 of 5 (2026-12-24)
 
 125 rows of `locales/pt-br/encodercraft.tsv`, from `% width` to `Channels:`. The English was checked against

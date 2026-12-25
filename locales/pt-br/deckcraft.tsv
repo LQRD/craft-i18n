@@ -1,0 +1,45 @@
+# Português (Brasil) (pt-br) interface catalog for DeckCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	Accept All ({})	Aceitar todas ({})
+	Action Button: {k}	Botão de ação: {k}
+	Body sample  {minor}	Exemplo de texto  {minor}
+	Compared with {}	Comparada com {}
+	DeckCraft can't export “{other}”	O DeckCraft não consegue exportar “{other}”
+	Dictionary: {}	Dicionário: {}
+	From Bottom-Right	De baixo à direita
+	From Top-Left	De cima à esquerda
+	From Top-Right	De cima à direita
+	Heading sample  {major}	Exemplo de título  {major}
+	Horizontal In	Horizontal para dentro
+	Horizontal Out	Horizontal para fora
+	Inserted {} slides	{} slides inseridos
+	No recent presentations match “{}”.	Nenhuma apresentação recente corresponde a “{}”.
+	No sound: {err}	Sem som: {err}
+	No themes or templates match “{}”.	Nenhum tema ou modelo corresponde a “{}”.
+	Pasted image.png	Imagem colada.png
+	Reading the file: {secs:.0} s	Lendo o arquivo: {secs:.0} s
+	Reject All ({})	Rejeitar todas ({})
+	Replaced “{from}” with “{}”.	“{from}” substituída por “{}”.
+	Saved {path}	{path} salvo
+	Shape {}	Forma {}
+	Slide {} changed	Slide {} alterado
+	Slide {} deleted	Slide {} excluído
+	Stopped opening {}	A abertura de {} foi interrompida
+	Style {i}	Estilo {i}
+	Text: {text}	Texto: {text}
+	Timing bar {}	Barra de tempo {}
+	Vertical Out	Vertical para fora
+	{n} slides per page	{n} slides por página
+	{} of {}	{} de {}
+	“{from}” isn't used explicitly.	“{from}” não é usada explicitamente.

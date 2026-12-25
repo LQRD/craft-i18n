@@ -251,3 +251,143 @@
 	Not found: {path}
 	Not in Dictionary:
 @msg	not JSON: {e}
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	not the SVG options
+@msg	not type on a path outside perspective
+	Notes
+	Nothing is selected.
+@msg	nothing prints
+	Nothing selected
+@msg	nothing selected is in a group
+@msg	nothing to bind
+@msg	nothing to change
+@msg	nothing to change: give dx, dy, hScale, vScale or rotation
+@msg	nothing to crop
+@msg	nothing to draw: {why}
+@msg	nothing to enclose
+@msg	nothing to export
+@msg	nothing to export: the document has no visible art
+@msg	nothing to mark
+@msg	nothing to mark: the selection has no bounds
+@msg	nothing to mark: the selection is too small for corner marks
+@msg	nothing to print: every artboard picked is blank
+@msg	nothing to print: the document has no art that prints
+@msg	nothing to repeat
+@msg	Nothing to split at the cursor
+@msg	Nothing was traced: none of the colors the trace found matches keepColors ({_1}).
+@msg	Nothing was traced: the colors that match keepColors produce no paths.
+@msg	numArtBoards must be a whole number from 1 to 100
+	Number of Decimals
+	Number of Tiles:
+	Number of Undos
+	Number to Last Text
+@msg	Number.prototype.{name} was called on a value that is not a number
+	Numbers
+	Numbers in Text
+	Numerals
+	Numerator
+	Oat
+@msg	object budget (more than {MAX_OBJECTS} read-only objects)
+	Object Identification
+@msg	object is not a path
+	Object type
+@msg	object {_1} can't be set as point type
+@msg	object {_1} can't keep its size and reference point as it turns
+@msg	object {_1} can't take the requested size
+@msg	object {_1} has 64 tags, the most an object has
+@msg	object {_1} has lost its file's contents: relink it
+@msg	object {_1} has no bounds to rotate
+@msg	object {_1} has no bounds to size
+@msg	object {_1} has no path
+@msg	object {_1} has no size
+@msg	object {_1} has no tag {tag}
+@msg	object {_1} is a layer or a ruler guide, which has no tags
+@msg	object {_1} is hidden or locked, or on a locked artboard
+@msg	object {_1} is not a closed path or compound path
+@msg	object {_1} is not a placed document
+@msg	object {_1} is not an image
+@msg	object {_1} is not an image or a linked file
+@msg	object {_1} is not an image or a placed document
+@msg	object {_1} is not an Intertwine group
+@msg	object {_1} is not in this Intertwine group
+@msg	object {_1} is the source image of an Image Trace object: trace that object
+@msg	object {_1} needs a 3D effect
+@msg	object {_1} needs a 3D effect at index {index}
+@msg	object {_1}: `surface` must be from 1 to {_2}, the object's surface count
+@msg	object {_1}: surface {surface} has no map: give `symbol`
+@msg	object {_1}: with a depth of 0 the object has one face: map its graphics onto the front
+@msg	object {_1}: {_2}
+@msg	object {_1}: {e}
+@msg	object {_1}: {name} at index {index} has no lighting presets; set its lights with effect.setParams
+@msg	object {id} has anchors 0–{_1} for `corners`, not {past}
+@msg	object {id} has {n} anchors, so no anchor {past}
+@msg	object {k} must be in exactly one layer
+@msg	object {value} fills no area
+@msg	object {value} is not a closed path or compound path
+@msg	object {value} is not a path or compound path
+@msg	object {value} is not the stored path: it changed, or the document is another one
+@msg	object {value} is too complex to measure
+@msg	Object.create's prototype must be an object or null
+@msg	Object.preventExtensions: the proxy did not stop being extensible
+@msg	Object.setPrototypeOf could not set the prototype
+@msg	Object.setPrototypeOf was given undefined or null
+@msg	Object.setPrototypeOf's prototype must be an object or null
+@msg	Object.{function} was given a value that is not an object
+@msg	objectOnly needs ids or id and cannot be combined with defaultsOnly
+	Objects and Transform
+@msg	objects must be none, move or copy
+@msg	objects were left out
+	Objects with Color Effects
+	Objects with Effects
+	Objects with Spot Colors
+	Ochre
+	Odia
+digits	Odia
+	Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents.
+	Offers a gradient type that follows the outline of the painted shape.
+	Offline Image Trace styles, made on this computer
+	Offline styles do not use prompts
+	Offset Objects
+	Offset Objects…
+@msg	offset out of range
+@msg	OK was not filed
+	OKLCH needs sRGB as the working RGB space
+@msg	OKLCH needs sRGB as the working RGB space
+	Olive
+	On a touch screen, switches to the Touch workspace; turning this off, or losing the touch screen, goes back to the workspace it switched from.
+@msg	on must be true or false
+	On the desktop, a save to a file is written in the background while you keep editing; off, you wait until it is written.
+	On the desktop, Copy and Cut also give other apps a PDF of the art.
+	On the desktop, every few minutes saves the document in front to its own .vectorcraft file when it has unsaved changes; documents never saved, in another format, converted from an older version (marked [Converted]) or recovered still need File › Save. A document whose changed-on-disk question was canceled waits until its file changes again.
+	On the desktop, exports to files and packages are written in the background while you keep editing, except 3D exports; off, you wait for them.
+	On the desktop, the folder recovery copies are kept in; leave it blank for VectorCraft's own folder. The web version keeps them in the browser.
+@msg	one circle is inside the other
+	One of the artboards being renamed no longer exists.
+@msg	one of {_1}
+	One or more of the symbols are in use and cannot be deleted until their instances are expanded or deleted.
+	One Pen per Color
+@msg	onLayer must name an editable layer
+@msg	only a filter declares `inputs`
+@msg	only a filter declares `writes`
+@msg	only a filter or a live effect declares `commands`
+@msg	only an exporter or an importer declares `extensions`
+@msg	only an importer declares `outputKinds`
+@msg	only an object of the Global Edit other than the one it started from can be left out
+	Only color mode commands can target the gradient stop popover
+@msg	only groups, layers, type and images have a Contents (Characters) row
+@msg	Only Image Trace can make a tracing
+@msg	only interior mesh lines can be deleted
+@msg	Only linear dimensions are horizontal or vertical
+@msg	only paths and compound paths can be aligned to the pixel grid
+@msg	only solid colours can be added (not gradients or patterns)
+@msg	Only the fill, stroke, opacity and blend of a path, compound path or type selected in a symbol instance can change
+@msg	Only the person at the keyboard can allow a script's file access
+@msg	Only the person at the keyboard can approve installing a plug-in
+@msg	Only the person at the keyboard can print a script's print jobs
+@msg	Only the person at the keyboard can turn off the external script warning
+@msg	only this Affinity file's embedded preview could be read: use File › Open to see it with its warning, or export SVG or PDF from Affinity first
+@msg	only this Affinity file's embedded preview could be read; use File › Open to see it with its warning
+	Only {%n} Placeholder
+@msg	onto, above, below, icon and a column place belong to window.panel.float and window.panel.dock
+@msg	onto, above, below, icon and a column place take no anchor, side, zone or before
+@msg	onto, above, below, icon and a column place take no x, y, width or height

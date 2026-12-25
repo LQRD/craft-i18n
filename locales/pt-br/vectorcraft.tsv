@@ -3473,73 +3473,164 @@ swatch	Magenta	Magenta
 	Not Now	Agora não
 	Not read	Não lido
 	Not read: a limit was reached	Não lido: um limite foi atingido
+@msg	not the SVG options	não são as opções de SVG
+@msg	not type on a path outside perspective	não é texto em um caminho fora da perspectiva
 	Not valid UTF-8: unreadable bytes were replaced	UTF-8 inválido: bytes ilegíveis foram substituídos
 	Notched Ribbon	Fita entalhada
 	Note Paper	Papel de carta
 	Note Paper…	Papel de carta…
 	Note:	Nota:
+	Notes	Anotações
 @msg	nothing encoded	nada codificado
 @msg	nothing in data set {name} was applied: no object is bound to a variable it has a value for	nada no conjunto de dados {name} foi aplicado: nenhum objeto está vinculado a uma variável com valor correspondente
 	Nothing is installed until you allow downloads.	Nada é instalado até você permitir downloads.
+	Nothing is selected.	Nada está selecionado.
 	Nothing is selected. Select the art to export, then open this tab again.	Nada selecionado. Selecione a arte a exportar e abra esta guia novamente.
 	Nothing matches the Show filter.	Nada corresponde ao filtro Mostrar.
+@msg	nothing prints	nada é impresso
+	Nothing selected	Nada selecionado
 @msg	nothing selected	nada selecionado
+@msg	nothing selected is in a group	nada do que está selecionado está em um grupo
 @msg	nothing to align	nada para alinhar
+@msg	nothing to bind	nada para vincular
+@msg	nothing to change	nada para alterar
+@msg	nothing to change: give dx, dy, hScale, vScale or rotation	nada para alterar: informe dx, dy, hScale, vScale ou rotation
+@msg	nothing to crop	nada para recortar
 @msg	nothing to distort	nada para distorcer
+@msg	nothing to draw: {why}	nada para desenhar: {why}
+@msg	nothing to enclose	nada para envolver
+@msg	nothing to export	nada para exportar
+@msg	nothing to export: the document has no visible art	nada para exportar: o documento não tem arte visível
 @msg	nothing to export: the document has no visible art (or turn on Use Artboards)	nada para exportar: o documento não tem arte visível (ou ative Usar pranchetas)
+@msg	nothing to mark	nada para marcar
+@msg	nothing to mark: the selection has no bounds	nada para marcar: a seleção não tem limites
+@msg	nothing to mark: the selection is too small for corner marks	nada para marcar: a seleção é pequena demais para marcas de canto
 @msg	nothing to preview	nada para visualizar
 	Nothing to print	Nada para imprimir
 @msg	nothing to print	nada para imprimir
+@msg	nothing to print: every artboard picked is blank	nada para imprimir: todas as pranchetas escolhidas estão em branco
+@msg	nothing to print: the document has no art that prints	nada para imprimir: o documento não tem arte imprimível
 @msg	nothing to redo	nada para refazer
+@msg	nothing to repeat	nada para repetir
 @msg	nothing to save: the document has no visible art	nada para salvar: o documento não tem arte visível
+@msg	Nothing to split at the cursor	Nada a dividir no cursor
 @msg	nothing to undo	nada para desfazer
 @msg	nothing to warp	nada para deformar
 @msg	nothing to wrap	nada para envolver
 @msg	Nothing was traced: Ignore Color leaves out every area of the colors keepColors lists.	Nada foi traçado: Ignorar cor deixa de fora todas as áreas das cores listadas em keepColors.
 	Notice	Aviso legal
+@msg	Nothing was traced: none of the colors the trace found matches keepColors ({_1}).	Nada foi traçado: nenhuma das cores que o traçado encontrou corresponde a keepColors ({_1}).
+@msg	Nothing was traced: the colors that match keepColors produce no paths.	Nada foi traçado: as cores que correspondem a keepColors não geram nenhum caminho.
 	Nudge	Nudge
 	Nudge in Perspective	Nudge em perspectiva
+@msg	numArtBoards must be a whole number from 1 to 100	numArtBoards deve ser um número inteiro de 1 a 100
 	Number (####)	Número (####)
 	Number of Artboards:	Número de pranchetas:
 	Number of Colors:	Número de cores:
+	Number of Decimals	Número de casas decimais
 	Number of Decimals:	Número de casas decimais:
 	Number of Recent Files to Display	Número de arquivos recentes para exibir
 	Number of Recent Fonts	Número de fontes recentes
 	Number of Recent URLs:	Número de URLs recentes:
+	Number of Tiles:	Número de ladrilhos:
+	Number of Undos	Número de etapas de desfazer
 	Number Style:	Estilo de número:
+	Number to Last Text	Numerar até o último texto
+@msg	Number.prototype.{name} was called on a value that is not a number	Number.prototype.{name} foi chamado em um valor que não é um número
 	Number:	Número:
 	Numbered List	Lista numerada
+	Numbers	Números
+	Numbers in Text	Números no texto
 	Numbers Without Units Are Points	Números sem unidades são pontos
+	Numerals	Numerais
+	Numerator	Numerador
+	Oat	Aveia
+@msg	object budget (more than {MAX_OBJECTS} read-only objects)	orçamento de objetos (mais de {MAX_OBJECTS} objetos somente leitura)
 @msg	object has no weighted stroke	o objeto não tem um traçado com espessura válida
 	Object Highlighting	Realce de objetos
+	Object Identification	Identificação de objetos
 @msg	object ids are non-negative integers, not {v}	os ids de objeto são inteiros não negativos, não {v}
 	Object IDs:	IDs de objeto:
+@msg	object is not a path	o objeto não é um caminho
 	Object Name	Nome do objeto
 	Object Options	Opções de objeto
 	Object Properties	Propriedades do objeto
 	Object Selection by Path Only	Seleção de objetos somente por caminho
 @msg	object transparency cannot be sampled onto highlighted characters; disable Transparency in Eyedropper Options or select the whole object	a transparência do objeto não pode ser aplicada aos caracteres destacados; desative Transparência nas Opções do conta-gotas ou selecione o objeto inteiro
+	Object type	Tipo de objeto
 	Object types: {names}	Tipos de objeto: {names}
 @msg	object {0} cannot have children	o objeto {0} não pode ter filhos
+@msg	object {_1} can't be set as point type	o objeto {_1} não pode ser definido como texto de ponto
+@msg	object {_1} can't keep its size and reference point as it turns	o objeto {_1} não consegue manter o tamanho e o ponto de referência ao girar
+@msg	object {_1} can't take the requested size	o objeto {_1} não pode assumir o tamanho solicitado
+@msg	object {_1} has 64 tags, the most an object has	o objeto {_1} tem 64 tags, o máximo que um objeto pode ter
+@msg	object {_1} has lost its file's contents: relink it	o objeto {_1} perdeu o conteúdo do arquivo: revincule-o
+@msg	object {_1} has no bounds to rotate	o objeto {_1} não tem limites para girar
+@msg	object {_1} has no bounds to size	o objeto {_1} não tem limites para dimensionar
+@msg	object {_1} has no path	o objeto {_1} não tem caminho
+@msg	object {_1} has no size	o objeto {_1} não tem tamanho
+@msg	object {_1} has no tag {tag}	o objeto {_1} não tem a tag {tag}
+@msg	object {_1} is a layer or a ruler guide, which has no tags	o objeto {_1} é uma camada ou uma guia de régua, que não têm tags
 @msg	object {_1} is an image changed by Perspective Distort or Free Distort, which this command does not work on	o objeto {_1} é uma imagem alterada por Distorção de perspectiva ou Distorção livre, com a qual este comando não funciona
+@msg	object {_1} is hidden or locked, or on a locked artboard	o objeto {_1} está oculto ou bloqueado, ou em uma prancheta bloqueada
+@msg	object {_1} is not a closed path or compound path	o objeto {_1} não é um caminho fechado nem um caminho composto
+@msg	object {_1} is not a placed document	o objeto {_1} não é um documento colocado
+@msg	object {_1} is not an image	o objeto {_1} não é uma imagem
+@msg	object {_1} is not an image or a linked file	o objeto {_1} não é uma imagem nem um arquivo vinculado
+@msg	object {_1} is not an image or a placed document	o objeto {_1} não é uma imagem nem um documento colocado
+@msg	object {_1} is not an Intertwine group	o objeto {_1} não é um grupo entrelaçado
+@msg	object {_1} is not in this Intertwine group	o objeto {_1} não está neste grupo entrelaçado
+@msg	object {_1} is the source image of an Image Trace object: trace that object	o objeto {_1} é a imagem de origem de um objeto de traçado de imagem: faça o traçado desse objeto
+@msg	object {_1} needs a 3D effect	o objeto {_1} precisa de um efeito 3D
+@msg	object {_1} needs a 3D effect at index {index}	o objeto {_1} precisa de um efeito 3D no índice {index}
+@msg	object {_1}: `surface` must be from 1 to {_2}, the object's surface count	objeto {_1}: `surface` deve ser de 1 a {_2}, a quantidade de superfícies do objeto
 @msg	object {_1}: a hollow Extrude & Bevel has no caps: turn on Cap to map a graphic	objeto {_1}: uma Extrusão e bisel oca não tem tampas: ative Tampa para mapear um gráfico
 @msg	object {_1}: Inflate's back takes graphics with Both sides and Cap on	objeto {_1}: o verso de Inflar recebe gráficos apenas com Ambos os lados e Tampa ativados
+@msg	object {_1}: surface {surface} has no map: give `symbol`	objeto {_1}: a superfície {surface} não tem mapa: informe `symbol`
+@msg	object {_1}: with a depth of 0 the object has one face: map its graphics onto the front	objeto {_1}: com profundidade 0, o objeto tem uma única face: mapeie os gráficos na face frontal
+@msg	object {_1}: {_2}	objeto {_1}: {_2}
+@msg	object {_1}: {e}	objeto {_1}: {e}
+@msg	object {_1}: {name} at index {index} has no lighting presets; set its lights with effect.setParams	objeto {_1}: {name} no índice {index} não tem predefinições de iluminação; defina as luzes com effect.setParams
+@msg	object {id} has anchors 0–{_1} for `corners`, not {past}	o objeto {id} tem os pontos de ancoragem 0–{_1} para `corners`, não {past}
+@msg	object {id} has {n} anchors, so no anchor {past}	o objeto {id} tem {n} pontos de ancoragem, então não há ponto de ancoragem {past}
 @msg	object {id} is not a path	o objeto {id} não é um caminho
 @msg	object {id} is not a selected top-level object	o objeto {id} não é um objeto selecionado de nível superior
+@msg	object {k} must be in exactly one layer	o objeto {k} deve estar em exatamente uma camada
+@msg	object {value} fills no area	o objeto {value} não preenche nenhuma área
+@msg	object {value} is not a closed path or compound path	o objeto {value} não é um caminho fechado nem um caminho composto
+@msg	object {value} is not a path or compound path	o objeto {value} não é um caminho nem um caminho composto
+@msg	object {value} is not the stored path: it changed, or the document is another one	o objeto {value} não é o caminho armazenado: ele mudou, ou o documento é outro
+@msg	object {value} is too complex to measure	o objeto {value} é complexo demais para medir
+@msg	Object.create's prototype must be an object or null	O protótipo de Object.create deve ser um objeto ou null
+@msg	Object.preventExtensions: the proxy did not stop being extensible	Object.preventExtensions: o proxy não deixou de ser extensível
+@msg	Object.setPrototypeOf could not set the prototype	Object.setPrototypeOf não conseguiu definir o protótipo
+@msg	Object.setPrototypeOf was given undefined or null	Object.setPrototypeOf recebeu undefined ou null
+@msg	Object.setPrototypeOf's prototype must be an object or null	o protótipo de Object.setPrototypeOf deve ser um objeto ou null
+@msg	Object.{function} was given a value that is not an object	Object.{function} recebeu um valor que não é um objeto
+@msg	objectOnly needs ids or id and cannot be combined with defaultsOnly	objectOnly precisa de ids ou id e não pode ser combinado com defaultsOnly
 	Objects	Objetos
+	Objects and Transform	Objetos e transformação
 @msg	objects can't be nested more than 32 deep	os objetos não podem ser aninhados em mais de 32 níveis
 @msg	objects inside a blend, envelope, repeat or Intertwine group can't be attached to a path	objetos dentro de uma mesclagem, envelope, repetição ou grupo entrelaçado não podem ser anexados a um caminho
+@msg	objects must be none, move or copy	objects deve ser none, move ou copy
 	Objects on Path	Objetos no caminho
 	Objects on Path Options	Opções de objetos no caminho
 	Objects on Path Tool	Ferramenta Objetos no caminho
 	Objects using them keep their look but are no longer linked.	Os objetos que os usam mantêm sua aparência, mas não estão mais vinculados.
+@msg	objects were left out	objetos foram omitidos
+	Objects with Color Effects	Objetos com efeitos de cor
+	Objects with Effects	Objetos com efeitos
 @msg	objects with several fills or strokes, effects or brushes came in as their drawn look ({_1}): their appearance isn't editable yet	objetos com vários preenchimentos ou traçados, efeitos ou pincéis entraram com a aparência desenhada ({_1}): sua aparência ainda não é editável
 @msg	objects with several fills or strokes, variable-width strokes, effects or brushes came in as their drawn look ({_1}): their appearance isn't editable yet	objetos com vários preenchimentos ou traçados, traçados de largura variável, efeitos ou pincéis entraram com a aparência desenhada ({_1}): sua aparência ainda não é editável
+	Objects with Spot Colors	Objetos com cores spot
 swatch	Ocean	Oceano
 	Ocean Ripple	Ondulação oceânica
 	Ocean Ripple…	Ondulação oceânica…
+	Ochre	Ocre
 	Odd Fields	Campos ímpares
 	Odd-Numbered Anchors	Pontos de ancoragem ímpares
+	Odia	Oriá
+digits	Odia	Oriá
 	of	de
 	of characters used	dos caracteres usados
 	of {count}	de {count}
@@ -3553,7 +3644,14 @@ swatch	Ocean	Oceano
 	Off-Axis Top	Superior fora do eixo
 	Off: an editable copy of its art, embedded in this document.	Desativado: uma cópia editável da arte, incorporada neste documento.
 	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	Desativado: Instalar também copia as fontes para a pasta de fontes do seu sistema, para todos os apps. As fontes já instaladas mantêm sua própria configuração.
+	Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents.	Desativado: ative os agentes de IA em ArtCraft Launcher › Configurações › Agentes de IA.
+	Offers a gradient type that follows the outline of the painted shape.	Oferece um tipo de gradiente que segue o contorno da forma pintada.
+	Offline Image Trace styles, made on this computer	Estilos de traçado de imagem offline, feitos neste computador
+	Offline styles do not use prompts	Os estilos offline não usam prompts
 	Offset Keyline	Fio deslocado
+	Offset Objects	Deslocar objetos
+	Offset Objects…	Deslocar objetos…
+@msg	offset out of range	deslocamento fora do intervalo
 	Offset Path	Deslocar caminho
 @msg	Offset Path: select paths	Deslocar caminho: selecione caminhos
 @msg	Offset Path: the offset leaves nothing of the selected paths (an inset larger than the shapes)	Deslocar caminho: o deslocamento não deixa nada dos caminhos selecionados (um deslocamento para dentro maior que as formas)
@@ -3563,24 +3661,40 @@ swatch	Ocean	Oceano
 	Offset Rings	Anéis deslocados
 	Offset X	Deslocamento X
 	Ogee	Gola
+@msg	OK was not filed	OK não foi registrado
+	OKLCH needs sRGB as the working RGB space	OKLCH requer sRGB como espaço de trabalho RGB
+@msg	OKLCH needs sRGB as the working RGB space	OKLCH requer sRGB como espaço de trabalho RGB
 	OKLCH Sliders	Controles deslizantes OKLCH
+	Olive	Oliva
 	On	Ligado
+	On a touch screen, switches to the Touch workspace; turning this off, or losing the touch screen, goes back to the workspace it switched from.	Em uma tela sensível ao toque, muda para o espaço de trabalho de toque; desativar a opção ou perder a tela sensível ao toque volta ao espaço de trabalho anterior.
 	On Artboards	Nas pranchetas
 	On Both Sides	Nos dois lados
 	On Copy	Ao copiar
 	On Left Side	No lado esquerdo
+@msg	on must be true or false	on deve ser true ou false
 	On Paste	Ao colar
 	On Right Side	No lado direito
 	On Screen	Na tela
+	On the desktop, a save to a file is written in the background while you keep editing; off, you wait until it is written.	Na versão para desktop, um salvamento em arquivo é gravado em segundo plano enquanto você continua editando; desativado, você espera até ele ser gravado.
+	On the desktop, Copy and Cut also give other apps a PDF of the art.	No desktop, Copiar e Recortar também fornecem a outros apps um PDF da arte.
+	On the desktop, every few minutes saves the document in front to its own .vectorcraft file when it has unsaved changes; documents never saved, in another format, converted from an older version (marked [Converted]) or recovered still need File › Save. A document whose changed-on-disk question was canceled waits until its file changes again.	No desktop, a cada poucos minutos salva o documento em primeiro plano no próprio arquivo .vectorcraft quando há alterações não salvas; documentos nunca salvos, em outro formato, convertidos de uma versão anterior (marcados como [Converted]) ou recuperados ainda precisam de Arquivo › Salvar. Um documento cuja pergunta sobre alteração no disco foi cancelada aguarda até o arquivo mudar novamente.
+	On the desktop, exports to files and packages are written in the background while you keep editing, except 3D exports; off, you wait for them.	Na versão para desktop, as exportações para arquivos e pacotes são gravadas em segundo plano enquanto você continua editando, exceto exportações 3D; desativado, você espera por elas.
 	On the desktop, the .wasm plug-ins in this folder load at startup and when you click OK with a new folder here, except in Safe Mode; the web version does not load them.	Na versão para desktop, os plug-ins .wasm desta pasta são carregados ao iniciar e quando você clica em OK com uma nova pasta aqui, exceto no Modo de segurança; a versão web não os carrega.
 	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	Na versão para desktop, a pasta em que Novo a partir de modelo… e Salvar como modelo… começam; deixe em branco para VectorCraft Templates na sua pasta de documentos.
+	On the desktop, the folder recovery copies are kept in; leave it blank for VectorCraft's own folder. The web version keeps them in the browser.	Na versão para desktop, a pasta onde as cópias de recuperação ficam; deixe em branco para a pasta do próprio VectorCraft. A versão web as mantém no navegador.
 	On the desktop, this folder's .wasm plug-ins load at startup and when OK sets a new folder, except in Safe Mode; one that asks for permissions loads only after you grant them. The web version loads none.	Na versão para desktop, os plug-ins .wasm desta pasta são carregados ao iniciar e quando OK define uma nova pasta, exceto no Modo de segurança; um que pede permissões só é carregado depois que você as concede. A versão web não carrega nenhum.
 	On: one locked object showing the document, updated when it changes.	Ativado: um objeto bloqueado que mostra o documento, atualizado quando ele muda.
+@msg	one circle is inside the other	um círculo está dentro do outro
 	One File of the Selection	Um arquivo da seleção
 	One file per artboard: <name>-<artboard>.{ext}	Um arquivo por prancheta: <name>-<artboard>.{ext}
+	One of the artboards being renamed no longer exists.	Uma das pranchetas que estavam sendo renomeadas não existe mais.
+@msg	one of {_1}	um de {_1}
+	One or more of the symbols are in use and cannot be deleted until their instances are expanded or deleted.	Um ou mais símbolos estão em uso e não podem ser excluídos até que suas instâncias sejam expandidas ou excluídas.
 	One page per artboard.	Uma página por prancheta.
 @msg	One path lies inside the other, so they have no common tangents	Um caminho está dentro do outro, então eles não têm tangentes comuns
 @msg	One path lies inside the other, so they have no internal tangents	Um caminho está dentro do outro, então eles não têm tangentes internas
+	One Pen per Color	Uma caneta por cor
 	One Point	Um ponto
 	One Point Perspective	Perspectiva de um ponto
 	One Point Perspective Preset 1	Predefinido de perspectiva de um ponto 1
@@ -3588,13 +3702,38 @@ swatch	Ocean	Oceano
 	One Point Perspective Preset 3	Predefinido de perspectiva de um ponto 3
 	One Point Perspective Preset 4	Predefinido de perspectiva de um ponto 4
 	One Point Perspective Preset 5	Predefinido de perspectiva de um ponto 5
+@msg	onLayer must name an editable layer	onLayer deve indicar uma camada editável
 @msg	only a dock group above or below others collapses, not one beside another	apenas um grupo de encaixe acima ou abaixo de outros é recolhido, não um ao lado do outro
+@msg	only a filter declares `inputs`	somente um filtro declara `inputs`
+@msg	only a filter declares `writes`	somente um filtro declara `writes`
+@msg	only a filter or a live effect declares `commands`	só um filtro ou um efeito dinâmico declara `commands`
+@msg	only an exporter or an importer declares `extensions`	só um plug-in de exportação ou de importação declara `extensions`
+@msg	only an importer declares `outputKinds`	somente um plug-in de importação declara `outputKinds`
+@msg	only an object of the Global Edit other than the one it started from can be left out	só é possível deixar fora da edição global um objeto diferente daquele com que ela começou
+	Only color mode commands can target the gradient stop popover	Somente comandos de modo de cor podem ter como alvo o popover de parada de gradiente
+@msg	only groups, layers, type and images have a Contents (Characters) row	somente grupos, camadas, texto e imagens têm uma linha Conteúdo (Caracteres)
 @msg	only http, https and mailto URLs open in the browser, not “{url}”	apenas URLs http, https e mailto abrem no navegador, não “{url}”
 	Only in Craft apps: {reason}	Somente nos apps Craft: {reason}
+@msg	Only Image Trace can make a tracing	Somente o Traçado de imagem pode criar um traçado
+@msg	only interior mesh lines can be deleted	somente as linhas internas da malha podem ser excluídas
+@msg	Only linear dimensions are horizontal or vertical	Somente cotas lineares são horizontais ou verticais
+@msg	only paths and compound paths can be aligned to the pixel grid	somente caminhos e caminhos compostos podem ser alinhados à grade de pixels
+@msg	only solid colours can be added (not gradients or patterns)	somente cores sólidas podem ser adicionadas (não gradientes nem padrões)
 @msg	only solid-colour swatches can be spot colours	somente amostras de cor sólida podem ser cores spot
+@msg	Only the fill, stroke, opacity and blend of a path, compound path or type selected in a symbol instance can change	De um caminho, caminho composto ou texto selecionado em uma instância de símbolo só é possível alterar o preenchimento, o traçado, a opacidade e a mesclagem
+@msg	Only the person at the keyboard can allow a script's file access	Somente a pessoa ao teclado pode permitir que um script acesse arquivos
+@msg	Only the person at the keyboard can approve installing a plug-in	Somente a pessoa ao teclado pode aprovar a instalação de um plug-in
+@msg	Only the person at the keyboard can print a script's print jobs	Somente a pessoa ao teclado pode imprimir os trabalhos de impressão de um script
+@msg	Only the person at the keyboard can turn off the external script warning	Somente a pessoa ao teclado pode desativar o aviso de script externo
+@msg	only this Affinity file's embedded preview could be read: use File › Open to see it with its warning, or export SVG or PDF from Affinity first	só foi possível ler a visualização incorporada deste arquivo do Affinity: use Arquivo › Abrir para vê-la com o aviso, ou exporte SVG ou PDF pelo Affinity primeiro
+@msg	only this Affinity file's embedded preview could be read; use File › Open to see it with its warning	só foi possível ler a visualização incorporada deste arquivo do Affinity; use Arquivo › Abrir para vê-la com o aviso
 	Only Web Colors	Apenas cores da Web
+	Only {%n} Placeholder	Somente o marcador {%n}
 @msg	onto must name a floating panel	onto deve nomear um painel flutuante
 @msg	onto must name a panel floating in another group	onto deve nomear um painel flutuante em outro grupo
+@msg	onto, above, below, icon and a column place belong to window.panel.float and window.panel.dock	onto, above, below, icon e uma posição de coluna pertencem a window.panel.float e window.panel.dock
+@msg	onto, above, below, icon and a column place take no anchor, side, zone or before	onto, above, below, icon e uma posição de coluna não aceitam anchor, side, zone nem before
+@msg	onto, above, below, icon and a column place take no x, y, width or height	onto, above, below, icon e uma posição de coluna não aceitam x, y, width nem height
 	Opacity & Mask Define Knockout Shape	Opacidade e máscara definem forma de isolamento
 	Opacity Mask	Máscara de opacidade
 	Opacity Mask Info	Informações da máscara de opacidade

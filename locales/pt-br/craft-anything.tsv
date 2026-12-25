@@ -1,0 +1,128 @@
+# Português (Brasil) (pt-br) interface catalog for Craft Anything.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from Craft Anything's own catalog;
+# new entries were written from the plain meaning of the English text. No external product's
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	(1 picture and 1 video attached)	(1 imagem e 1 vídeo anexados)
+	(1 picture and {n} videos attached)	(1 imagem e {n} vídeos anexados)
+	(1 video attached)	(1 vídeo anexado)
+	({n} pictures and 1 video attached)	({n} imagens e 1 vídeo anexados)
+	({n} videos attached)	({n} vídeos anexados)
+	({p} pictures and {v} videos attached)	({p} imagens e {v} vídeos anexados)
+	A coding agent such as Claude Code builds it, and an AI answers your questions in plain words. Change this any time in Settings → AI.	Um agente de programação, como o Claude Code, cria o projeto, e uma IA responde às suas perguntas em linguagem simples. Altere isso a qualquer momento em Configurações → IA.
+	A free reverse-engineering tool from the NSA. Deep mode uses it for extra detail; Clean room mode never does.	Uma ferramenta gratuita de engenharia reversa da NSA. O modo Profundo a utiliza para obter mais detalhes; o modo Sala limpa nunca a utiliza.
+	A newer version of Ghidra is available.	Há uma versão mais nova do Ghidra disponível.
+	A rule of thumb. Usually right, sometimes wrong, so we label the result as a best guess.	Uma regra prática que costuma funcionar, mas pode falhar. Por isso, o resultado é identificado como hipótese provável.
+	a standard install folder	uma pasta de instalação padrão
+	About 60 GB, an Epic Games account, and Visual Studio's C++ tools.	Cerca de 60 GB, uma conta Epic Games e as ferramentas C++ do Visual Studio.
+	Accessibility floor	Mínimo de acessibilidade
+	Account: {account}	Conta: {account}
+	Add a brain	Adicionar uma IA
+	Add an AI brain and I'll read this evidence for you, answer follow-up questions and point at the proof.	Adicione uma IA para interpretar estas evidências, responder às suas perguntas e mostrar o que sustenta cada resposta.
+	Add more info. The builder reads it at its next step.	Adicione mais informações. O agente vai lê-las na próxima etapa.
+	Add to a running build	Adicionar a uma criação em andamento
+	Add Visual Studio's C++ tools	Adicionar as ferramentas C++ do Visual Studio
+	Added {n} picture(s). The builder uses them from your next change.	Imagens adicionadas: {n}. O agente vai usá-las a partir da próxima alteração que você pedir.
+	Adds a Raw tab to the Advanced console: everything each AI is sent and sends back, as it happens, with secrets hidden. It's kept in memory on this computer and never sent anywhere.	Adiciona uma aba Raw ao console Avançado: tudo o que é enviado a cada IA e o que ela devolve, em tempo real, com os segredos ocultos. Fica guardado na memória deste computador e nunca é enviado a lugar nenhum.
+	Adds its decompiler to Deep mode. Craft Anything can download and set it up for you.	Adiciona seu descompilador ao modo Profundo. O Craft Anything pode baixá-lo e configurá-lo para você.
+	Agent	Agente
+	AI	IA
+	AI cost	Custo de IA
+	AI cost (estimate)	Custo de IA (estimativa)
+	AI cost (part estimate)	Custo de IA (estimativa parcial)
+	AI model file	Arquivo de modelo de IA
+	AI name	Nome da IA
+	AI use this session	Uso de IA nesta sessão
+	An API key, billed per use, or a model server such as llama.cpp.	Uma chave de API, cobrada por uso, ou um servidor de modelos, como o llama.cpp.
+	An older Ghidra is installed and still works. Craft Anything can bring Ghidra {version} and the Java runtime it needs (about {mb} MB) in beside it, in its own folder. Nothing else on your computer changes.	Há uma versão mais antiga do Ghidra instalada, e ela ainda funciona. O Craft Anything pode colocar o Ghidra {version} e o ambiente Java de que ele precisa (cerca de {mb} MB) ao lado dela, em uma pasta própria. Nada mais no seu computador muda.
+	an unpacked copy	uma cópia descompactada
+	Another build is working, so this one waits its turn.	Outra criação está em andamento; esta aguarda sua vez.
+	Answers come from {brain}. To build, set up a coding agent in Settings → AI.	As respostas vêm de {brain}. Para criar projetos, configure um agente de programação em Configurações → IA.
+	Any engine that speaks the OpenAI API, such as llama.cpp, or a hosted service with its key.	Qualquer mecanismo que fale a API da OpenAI, como o llama.cpp, ou um serviço hospedado com a chave dele.
+	Approve an agent action	Aprovar uma ação do agente
+	Arguments in square brackets must be a list of quoted words, like ["--port", "8080"]. Or leave out the brackets and separate them with spaces.	Os argumentos entre colchetes devem ser uma lista de palavras entre aspas, como ["--port", "8080"]. Ou tire os colchetes e separe os argumentos com espaços.
+	Ask about a build	Perguntar sobre uma criação
+	Ask about the build	Perguntar sobre a criação
+	Ask about the build, e.g. "where are the latest files?" Nothing changes and no build starts.	Pergunte sobre a criação, por exemplo: "onde estão os arquivos mais recentes?" Isso não altera nada nem inicia uma criação.
+	Ask about this	Perguntar sobre isto
+	Ask the agent about this	Perguntar ao agente sobre este item
+	Ask the agent about this target. It cites evidence for every claim.	Pergunte ao agente sobre este alvo. Ele cita evidências para cada afirmação.
+	Ask the agent…	Perguntar ao agente…
+	at least {n}	pelo menos {n}
+	At most this many rounds of fixes after the first build.	Número máximo de rodadas de correção após a primeira criação.
+	Attach pictures or videos	Anexar imagens ou vídeos
+	Attach pictures or videos (or drop them here; paste pictures)	Anexar imagens ou vídeos (ou solte-os aqui; cole imagens)
+	Attached: {what}	Anexado: {what}
+	Auto: building tools only below a 64k window, every tool from there.	Automático: somente as ferramentas de criação abaixo de uma janela de 64k; a partir daí, todas as ferramentas.
+	Auto: every tool, as this AI is a paid service.	Automático: todas as ferramentas, pois esta IA é um serviço pago.
+	Best guess	Hipótese provável
+	Best guess: a reasonable reading, but not proven.	Hipótese provável: uma interpretação plausível, mas ainda não comprovada.
+	Build	Criar
+	Builder for a new run: {name}	Agente para uma nova execução: {name}
+	Builder's questions:	Perguntas do agente:
+	Builder's tools	Ferramentas do agente
+	Building	Criando
+	Building needs a coding agent on this computer (Claude Code, Codex or Gemini CLI: install one and sign in to it once in its own window). Many sign in with your own subscription, so no API key is needed. Or add an AI with an API key. Craft Anything never sees your account.	Para criar, é preciso ter um agente de programação neste computador (Claude Code, Codex ou Gemini CLI: instale um e entre nele uma vez, na janela do próprio agente). Muitos permitem entrar com a sua própria assinatura, então não é preciso ter uma chave de API. Ou adicione uma IA com uma chave de API. O Craft Anything nunca vê a sua conta.
+	Building needs a coding agent such as Claude Code, or an AI with an API key.	Para criar projetos, configure um agente de programação, como o Claude Code, ou uma IA com chave de API.
+	Builds	Criações
+	Builds and answers may use it again.	Esta IA poderá voltar a ser usada para criar projetos e responder a perguntas.
+	Builds aren't counted while this record can't be read.	As criações não são contadas enquanto este registro não puder ser lido.
+	Builds at once	Criações simultâneas
+	Builds keep going without stopping to ask you before an action. The builder still never deletes outside its project, changes system settings or publishes anything, and stays within each project's asset budget.	O agente continua trabalhando sem pedir autorização a cada ação. Ele não exclui arquivos fora do projeto, não altera configurações do sistema nem publica conteúdo, e respeita o orçamento de recursos de cada projeto.
+	Builds use this one. Click to choose automatically again.	Esta IA está definida para criar os projetos. Clique para voltar à seleção automática.
+	Built with {stack}, as you asked, so no game engine is needed.	Criado com {stack}, conforme solicitado. Não é necessária uma engine de jogo.
+	Call the build done	Marcar a criação como concluída
+	Capture inventories	Inventário da captura de rede
+	Change a builder's tools	Mudar as ferramentas de um agente
+	Change an AI's model	Alterar o modelo de uma IA
+	Change how hard an AI thinks	Alterar o nível de raciocínio de uma IA
+	Chat AI	IA de conversa
+	Check my build	Verificar minha criação
+	Choose an agent's model and thinking	Escolher o modelo e o nível de raciocínio do agente
+	Choose an AI's job	Definir a função de uma IA
+	Choose another AI	Escolher outra IA
+	Choose what the builder's approvals get	Definir o comportamento das aprovações do agente
+	Choose what the builder's questions get	Definir como responder às perguntas do agente
+	Clean room	Sala limpa
+	clean room	sala limpa
+	Clean room / Deep	Sala limpa / Profundo
+	Clean room never reads the original's code, files or page source. Deep mode reads them with every tool Craft Anything has.	O modo Sala limpa nunca lê o código, os arquivos ou o código-fonte das páginas do original. O modo Profundo os lê com todas as ferramentas do Craft Anything.
+	Clean room never reads the original's code, files or page source: it works from what you can see. Deep reads them with every tool, and with Ghidra when it's installed. Every finding records which was used.	O modo Sala limpa nunca lê o código, os arquivos ou o código-fonte das páginas do original: trabalha apenas com o que é visível. O modo Profundo os lê com todas as ferramentas, incluindo o Ghidra quando instalado. Cada descoberta registra o modo utilizado.
+	Clean room on	Modo Sala limpa ativado
+	Clean room or Deep	Sala limpa ou Profundo
+	Clean room: nothing inside the original is read. We work from what you can see: pictures, the page as a visitor sees it, and watching it run.	Sala limpa: nada do interior do original é lido. Trabalhamos com o que é visível: imagens, a página como aparece ao visitante e a observação da execução.
+	Close a pinned build	Fechar uma criação fixada
+	Coding agent	Agente de programação
+	Coding agent app	Aplicativo de agente de programação
+	Coding agents	Agentes de programação
+	Connect agent apps	Conectar aplicativos de agentes
+	Copy these lines	Copiar estas linhas
+	Copy this entry	Copiar este item
+	Couldn't forget the sign-in.	Não foi possível esquecer o login.
+	Couldn't set the usage record aside.	Não foi possível separar o registro de uso.
+	Couldn't sign in to the site.	Não foi possível entrar no site.
+	Count a project's usage again	Contar o uso de um projeto de novo
+	Count the usage again	Contar o uso de novo
+	Counted again since an unreadable usage record was set aside (usage.unreadable.json): earlier builds aren't included.	Contagem reiniciada depois que um registro de uso ilegível foi separado (usage.unreadable.json): as criações anteriores não estão incluídas.
+	Craft Anything reads its code and files with every tool it has. For your private use.	O Craft Anything lê o código e os arquivos com todas as ferramentas disponíveis. Para seu uso particular.
+	Craft Anything reads the original's code, files and page source with every tool it has, and with Ghidra when it's installed.	O Craft Anything lê o código, os arquivos e o código-fonte das páginas do original com todas as ferramentas disponíveis, incluindo o Ghidra quando instalado.
+	Craft Anything report.md	Craft Anything report.md
+	Custom model	Outro modelo
+	Custom model or alias…	Outro modelo ou alias…
+	cut to fit	cortado para caber
+	Deep	Profundo
+	Deep mode now decompiles with Ghidra. The first look at a large program can take several minutes.	O modo Profundo agora descompila com o Ghidra. A primeira análise de um programa grande pode levar vários minutos.
+	Deep mode on	Modo Profundo ativado
+	Deep: we read its code, files and page source with every tool we have, and with Ghidra when it's installed. Click to switch.	Profundo: lemos o código, os arquivos e o código-fonte das páginas com todas as ferramentas disponíveis, incluindo o Ghidra quando instalado. Clique para alternar.
+	Default (its own settings)	Padrão (suas próprias configurações)
+	Default follows Auto mode: with it on, what can be undone goes ahead and the rest is refused; with it off, the builder asks.	A opção Padrão segue o Modo automático: com ele ativado, o que pode ser desfeito é executado e o restante é recusado; com ele desativado, o agente pergunta antes.
+	Delivery status couldn't be confirmed: {reason}	Não foi possível confirmar o envio: {reason}
+	Device log	Log do dispositivo

@@ -1,0 +1,116 @@
+# Drafts of locales/pt-br/craft-anything.tsv: rows not yet accepted by a Reviewer.
+	(1 picture and 1 video attached)
+	(1 picture and {n} videos attached)
+	(1 video attached)
+	({n} pictures and 1 video attached)
+	({n} videos attached)
+	({p} pictures and {v} videos attached)
+	A coding agent such as Claude Code builds it, and an AI answers your questions in plain words. Change this any time in Settings → AI.
+	A free reverse-engineering tool from the NSA. Deep mode uses it for extra detail; Clean room mode never does.
+	A newer version of Ghidra is available.
+	A rule of thumb. Usually right, sometimes wrong, so we label the result as a best guess.
+	a standard install folder
+	About 60 GB, an Epic Games account, and Visual Studio's C++ tools.
+	Accessibility floor
+	Account: {account}
+	Add a brain
+	Add an AI brain and I'll read this evidence for you, answer follow-up questions and point at the proof.
+	Add more info. The builder reads it at its next step.
+	Add to a running build
+	Add Visual Studio's C++ tools
+	Added {n} picture(s). The builder uses them from your next change.
+	Adds a Raw tab to the Advanced console: everything each AI is sent and sends back, as it happens, with secrets hidden. It's kept in memory on this computer and never sent anywhere.
+	Adds its decompiler to Deep mode. Craft Anything can download and set it up for you.
+	Agent
+	AI
+	AI cost
+	AI cost (estimate)
+	AI cost (part estimate)
+	AI model file
+	AI name
+	AI use this session
+	An API key, billed per use, or a model server such as llama.cpp.
+	An older Ghidra is installed and still works. Craft Anything can bring Ghidra {version} and the Java runtime it needs (about {mb} MB) in beside it, in its own folder. Nothing else on your computer changes.
+	an unpacked copy
+	Another build is working, so this one waits its turn.
+	Answers come from {brain}. To build, set up a coding agent in Settings → AI.
+	Any engine that speaks the OpenAI API, such as llama.cpp, or a hosted service with its key.
+	Approve an agent action
+	Arguments in square brackets must be a list of quoted words, like ["--port", "8080"]. Or leave out the brackets and separate them with spaces.
+	Ask about a build
+	Ask about the build
+	Ask about the build, e.g. "where are the latest files?" Nothing changes and no build starts.
+	Ask about this
+	Ask the agent about this
+	Ask the agent about this target. It cites evidence for every claim.
+	Ask the agent…
+	at least {n}
+	At most this many rounds of fixes after the first build.
+	Attach pictures or videos
+	Attach pictures or videos (or drop them here; paste pictures)
+	Attached: {what}
+	Auto: building tools only below a 64k window, every tool from there.
+	Auto: every tool, as this AI is a paid service.
+	Best guess
+	Best guess: a reasonable reading, but not proven.
+	Build
+	Builder for a new run: {name}
+	Builder's questions:
+	Builder's tools
+	Building
+	Building needs a coding agent on this computer (Claude Code, Codex or Gemini CLI: install one and sign in to it once in its own window). Many sign in with your own subscription, so no API key is needed. Or add an AI with an API key. Craft Anything never sees your account.
+	Building needs a coding agent such as Claude Code, or an AI with an API key.
+	Builds
+	Builds and answers may use it again.
+	Builds aren't counted while this record can't be read.
+	Builds at once
+	Builds keep going without stopping to ask you before an action. The builder still never deletes outside its project, changes system settings or publishes anything, and stays within each project's asset budget.
+	Builds use this one. Click to choose automatically again.
+	Built with {stack}, as you asked, so no game engine is needed.
+	Call the build done
+	Capture inventories
+	Change a builder's tools
+	Change an AI's model
+	Change how hard an AI thinks
+	Chat AI
+	Check my build
+	Choose an agent's model and thinking
+	Choose an AI's job
+	Choose another AI
+	Choose what the builder's approvals get
+	Choose what the builder's questions get
+	Clean room
+	clean room
+	Clean room / Deep
+	Clean room never reads the original's code, files or page source. Deep mode reads them with every tool Craft Anything has.
+	Clean room never reads the original's code, files or page source: it works from what you can see. Deep reads them with every tool, and with Ghidra when it's installed. Every finding records which was used.
+	Clean room on
+	Clean room or Deep
+	Clean room: nothing inside the original is read. We work from what you can see: pictures, the page as a visitor sees it, and watching it run.
+	Close a pinned build
+	Coding agent
+	Coding agent app
+	Coding agents
+	Connect agent apps
+	Copy these lines
+	Copy this entry
+	Couldn't forget the sign-in.
+	Couldn't set the usage record aside.
+	Couldn't sign in to the site.
+	Count a project's usage again
+	Count the usage again
+	Counted again since an unreadable usage record was set aside (usage.unreadable.json): earlier builds aren't included.
+	Craft Anything reads its code and files with every tool it has. For your private use.
+	Craft Anything reads the original's code, files and page source with every tool it has, and with Ghidra when it's installed.
+	Craft Anything report.md
+	Custom model
+	Custom model or alias…
+	cut to fit
+	Deep
+	Deep mode now decompiles with Ghidra. The first look at a large program can take several minutes.
+	Deep mode on
+	Deep: we read its code, files and page source with every tool we have, and with Ghidra when it's installed. Click to switch.
+	Default (its own settings)
+	Default follows Auto mode: with it on, what can be undone goes ahead and the rest is refused; with it off, the builder asks.
+	Delivery status couldn't be confirmed: {reason}
+	Device log

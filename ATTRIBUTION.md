@@ -717,6 +717,15 @@ Also adds five info-icon tooltip and note strings of the same window (the mesh p
 format and UV tile hints, and the note that choosing or reimporting a mesh recomputes all channels) to the same nine
 catalogs, with the same AI-assisted origin and no native-speaker review.
 
+## DeckCraft: Brazilian Portuguese rows beyond craft-i18n#816, part 1 of 2 (2026-12-24)
+
+163 rows of `locales/pt-br/deckcraft.tsv`, from `(notes)` to `Inside Vertical Border`: strings the DeckCraft
+catalog in craft-i18n#816 does not have. The English was checked against `deckcraft@d188f9f8`, and for 4
+shared-widget rows against `craft-libs@38fd6de2`. Lucas Batista (@batistalucasv), a native speaker, wrote and
+reviewed them with AI assistance for craft-i18n#644 to craft-i18n#647, from the plain meaning of the English
+(clean-room). 2 of them were corrected afterwards with Claude Code and have not been reviewed since; they are
+listed in `drafts/pt-br/deckcraft.tsv`.
+
 ## PhotoCraft workspace recovery
 
 The two panel layout recovery messages were migrated from PhotoCraft commit `786d033ec` for `ar`, `cs`, `da`, `de`, `el`, `es`, `fi`, `fr`, `hi`, `hu`, `id`, `it`, `ja`, `ko`, `nb`, `nl`, `pl`, `pt-br`, `ru`, `sv`, `tr`, `uk`, `vi`, `zh-hans`, `zh-hant`. The sentence break and the Russian wording were edited with Codex assistance. No native-speaker review is recorded.
@@ -997,6 +1006,16 @@ the plain meaning of the English (clean-room), AI-assisted. No native-speaker re
 ## FilmCraft: Hebrew Script window incremental sync (2026-11-27)
 
 20 existing clean-room Hebrew rows by @nocturney (AI-assisted, ChatGPT; saved in `nocturney/filmcraft@5016dc02`), synced from `filmcraft@71e9bbf8` (base `a3b8b29c`; two incremental syncs), source strings checked at official `filmcraft@7b8e522d` after `filmcraft#2726` merged. Existing translations and contributor provenance preserved. Independent native-speaker and running RTL review pending; no new translation count. This is a scoped incremental contribution, not the final app cutover sync.
+
+## DeckCraft: Brazilian Portuguese rows beyond craft-i18n#816, part 2 of 2 (2026-12-24)
+
+162 rows of `locales/pt-br/deckcraft.tsv`, from `Inspect Presentation` to `◀ Previous`: strings the DeckCraft
+catalog in craft-i18n#816 does not have. The English was checked against `deckcraft@d188f9f8`, and for 3
+shared-widget rows against `craft-libs@38fd6de2`. Lucas Batista (@batistalucasv), a native speaker, wrote and
+reviewed them with AI assistance for craft-i18n#644 to craft-i18n#647, from the plain meaning of the English
+(clean-room). 3 of them were corrected afterwards with Claude Code and have not been reviewed since; they are
+listed in `drafts/pt-br/deckcraft.tsv`. `Pitch` was also corrected afterwards, with
+wording chosen by Lucas Batista.
 
 ## CADCraft: Hebrew current catalog reconciliation (2026-11-27)
 

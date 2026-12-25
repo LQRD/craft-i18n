@@ -112,6 +112,3178 @@
 	{what} {percent} %
 	{what}…
 # Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	no selected or given object has a visible 3D effect
+@msg	no series {i}
+@msg	no sheet to fill
+@msg	no similar objects found (reflected copies are not matched); change the Global Edit Options and try again
+@msg	no slice {n} in the image (see slice.list)
+@msg	no source art
+@msg	no startup preset called {name}
+@msg	no stop {i} (the gradient has {n})
+@msg	no style `{name}`
+@msg	no such action set
+@msg	no such action step
+@msg	no such assets (see assets.list)
+@msg	no such color
+@msg	no such frame anchor, or the frame would reach past the canvas
+@msg	no such function key
+@msg	no such Kinsoku set
+@msg	no such object id {_1}
+@msg	no such objects
+@msg	no such path anchor, or the path would reach past the canvas
+@msg	no such rows
+@msg	no such toolbar
+@msg	no SVG filter at index {k}
+@msg	no swatch `{keep}`
+@msg	no swatch `{n}`
+@msg	no swatch `{n}` (swatches and colour groups move separately)
+@msg	no swatch library `{key}` (see swatch.library.list)
+@msg	no swatch library `{key}` (see swatch.library.list; "document": the document's swatches)
+@msg	no swatch named `{name}`
+@msg	no swatch named `{n}`
+@msg	no swatch or colour group `{n}`
+@msg	no swatch or colour group `{n}` in `{_1}`
+@msg	no symbol `{n}`
+@msg	no symbol `{n}` in `{_1}`
+@msg	no symbol library `{key}` (see symbol.libraries)
+@msg	no symbol named `{_1}`
+@msg	no symbol named `{name}`
+@msg	no symbol named `{name}` in the document it came from
+@msg	no symbol set selected
+@msg	no tab stop to delete
+@msg	no tab stop to repeat
+	No tangent circle here
+@msg	no target has that fill or stroke to take the opacity
+@msg	no text
+@msg	no text objects selected
+@msg	no thread was left to load it
+	No timed recovery copies are made of documents with more than 20,000 objects.
+@msg	No tool is named "{name}"
+@msg	no toolbar named `{_1}`
+@msg	no toolbar named `{bar}`
+@msg	no toolbar named `{name}`
+@msg	no two circles are within reach: raise the reach
+	No unused symbols
+	No usable display profile was found: the canvas is drawn in sRGB.
+@msg	no user library folder here (save with a path, or without one to get the data)
+@msg	no variable named `{from}`
+@msg	no variable named `{name}`
+@msg	no variable named `{var}`
+@msg	no variable named `{v}`
+@msg	no view named `{name}`
+@msg	no width profile called {name} (see stroke.widthProfile.list)
+	no window
+	No window
+@msg	no window
+@msg	no window to ask in
+@msg	no window to open the dialog in
+@msg	no window to show Recolor Artwork in
+@msg	no window to show the dialog in
+	No window to show the dialog in.
+@msg	no window to show the {kind} dialog
+@msg	no workspace `{key}`
+@msg	no writer configured
+@msg	node {_1} already has the text variable `{_2}`
+@msg	node {_1} has no content a variable can drive
+@msg	node {_1} is an embedded image, and an image variable drives only a linked image
+@msg	node {_1} is not a graph
+@msg	node {_1} is not an image
+@msg	node {_1} is not type
+@msg	node {_1} is on a locked artboard
+@msg	none of the fonts could be loaded
+@msg	None of these issues are left: check again
+	Noon
+	Norwegian
+@msg	not a closed path
+@msg	not a color table: an .act file is 768 or 772 bytes long and uses 1 to 256 colors
+@msg	not a composite fonts file: no compositeFonts list
+@msg	not a composite fonts file: {e}
+@msg	not a DCS file
+@msg	not a flattener presets file (format `{_1}`)
+@msg	not a flattener presets file: {e}
+@msg	not a gradient mesh or mesh envelope
+@msg	not a graphic style library: {e}
+@msg	not a layer or group
+@msg	not a library file: {e}
+@msg	not a mesh envelope point
+@msg	not a number
+@msg	not a PDF presets file (format `{_1}`)
+@msg	not a PDF presets file: {e}
+@msg	not a perspective grid presets file (format `{_1}`)
+@msg	not a perspective grid presets file: {e}
+@msg	not a PICT file
+@msg	not a plain file
+@msg	not a preferences file (format `{format}`)
+@msg	not a preferences file: no `format`
+@msg	not a preferences file: no `prefs`
+@msg	not a preferences file: no `version`
+@msg	not a preferences file: no JSON object
+@msg	not a preferences file: {e}
+@msg	not a print presets file (format `{_1}`)
+@msg	not a print presets file: {e}
+@msg	not a RegExp object
+@msg	not a regular expression
+@msg	not a save dialog
+@msg	not a stored or deflated central record
+@msg	not a supported palette (.gpl, .ase, or .acb)
+@msg	not a swatch library (.vcswatches or .gpl)
+@msg	not a swatch library (format `{_1}`)
+@msg	not a swatch library: {e}
+@msg	not a tracing presets file: {why}
+@msg	not a valid SVGZ file: {e}
+@msg	not a WebAssembly binary (missing \\0asm header)
+@msg	not a Word document: its compound file has no WordDocument stream
+@msg	not a Word document: its main part is not a WordprocessingML document
+@msg	not a Word document: its package has no main document part
+@msg	not a Word document: its WordDocument stream doesn't start with a file information block
+@msg	not an action set file
+@msg	not an action set file ({e})
+@msg	not an action set: the text doesn't start with /version and a number
+	not an application
+@msg	not an export presets file (format `{_1}`)
+@msg	not an export presets file: {e}
+@msg	not an HP-GL file
+@msg	not an image VectorCraft reads (see document.formats)
+@msg	not area type (text in a frame) outside perspective
+	Not checked
+@msg	not editing an opacity mask
+@msg	Not found
+	Not found: {path}
+	Not in Dictionary:
+@msg	not JSON: {e}
+@msg	not the SVG options
+@msg	not type on a path outside perspective
+	Notes
+	Nothing is selected.
+@msg	nothing prints
+	Nothing selected
+@msg	nothing selected is in a group
+@msg	nothing to bind
+@msg	nothing to change
+@msg	nothing to change: give dx, dy, hScale, vScale or rotation
+@msg	nothing to crop
+@msg	nothing to draw: {why}
+@msg	nothing to enclose
+@msg	nothing to export
+@msg	nothing to export: the document has no visible art
+@msg	nothing to mark
+@msg	nothing to mark: the selection has no bounds
+@msg	nothing to mark: the selection is too small for corner marks
+@msg	nothing to print: every artboard picked is blank
+@msg	nothing to print: the document has no art that prints
+@msg	nothing to repeat
+@msg	Nothing to split at the cursor
+@msg	Nothing was traced: none of the colors the trace found matches keepColors ({_1}).
+@msg	Nothing was traced: the colors that match keepColors produce no paths.
+@msg	numArtBoards must be a whole number from 1 to 100
+	Number of Decimals
+	Number of Tiles:
+	Number of Undos
+	Number to Last Text
+@msg	Number.prototype.{name} was called on a value that is not a number
+	Numbers
+	Numbers in Text
+	Numerals
+	Numerator
+	Oat
+@msg	object budget (more than {MAX_OBJECTS} read-only objects)
+	Object Identification
+@msg	object is not a path
+	Object type
+@msg	object {_1} can't be set as point type
+@msg	object {_1} can't keep its size and reference point as it turns
+@msg	object {_1} can't take the requested size
+@msg	object {_1} has 64 tags, the most an object has
+@msg	object {_1} has lost its file's contents: relink it
+@msg	object {_1} has no bounds to rotate
+@msg	object {_1} has no bounds to size
+@msg	object {_1} has no path
+@msg	object {_1} has no size
+@msg	object {_1} has no tag {tag}
+@msg	object {_1} is a layer or a ruler guide, which has no tags
+@msg	object {_1} is hidden or locked, or on a locked artboard
+@msg	object {_1} is not a closed path or compound path
+@msg	object {_1} is not a placed document
+@msg	object {_1} is not an image
+@msg	object {_1} is not an image or a linked file
+@msg	object {_1} is not an image or a placed document
+@msg	object {_1} is not an Intertwine group
+@msg	object {_1} is not in this Intertwine group
+@msg	object {_1} is the source image of an Image Trace object: trace that object
+@msg	object {_1} needs a 3D effect
+@msg	object {_1} needs a 3D effect at index {index}
+@msg	object {_1}: `surface` must be from 1 to {_2}, the object's surface count
+@msg	object {_1}: surface {surface} has no map: give `symbol`
+@msg	object {_1}: with a depth of 0 the object has one face: map its graphics onto the front
+@msg	object {_1}: {_2}
+@msg	object {_1}: {e}
+@msg	object {_1}: {name} at index {index} has no lighting presets; set its lights with effect.setParams
+@msg	object {id} has anchors 0–{_1} for `corners`, not {past}
+@msg	object {id} has {n} anchors, so no anchor {past}
+@msg	object {k} must be in exactly one layer
+@msg	object {value} fills no area
+@msg	object {value} is not a closed path or compound path
+@msg	object {value} is not a path or compound path
+@msg	object {value} is not the stored path: it changed, or the document is another one
+@msg	object {value} is too complex to measure
+@msg	Object.create's prototype must be an object or null
+@msg	Object.preventExtensions: the proxy did not stop being extensible
+@msg	Object.setPrototypeOf could not set the prototype
+@msg	Object.setPrototypeOf was given undefined or null
+@msg	Object.setPrototypeOf's prototype must be an object or null
+@msg	Object.{function} was given a value that is not an object
+@msg	objectOnly needs ids or id and cannot be combined with defaultsOnly
+	Objects and Transform
+@msg	objects must be none, move or copy
+@msg	objects were left out
+	Objects with Color Effects
+	Objects with Effects
+	Objects with Spot Colors
+	Ochre
+	Odia
+digits	Odia
+	Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents.
+	Offers a gradient type that follows the outline of the painted shape.
+	Offline Image Trace styles, made on this computer
+	Offline styles do not use prompts
+	Offset Objects
+	Offset Objects…
+@msg	offset out of range
+@msg	OK was not filed
+	OKLCH needs sRGB as the working RGB space
+@msg	OKLCH needs sRGB as the working RGB space
+	Olive
+	On a touch screen, switches to the Touch workspace; turning this off, or losing the touch screen, goes back to the workspace it switched from.
+@msg	on must be true or false
+	On the desktop, a save to a file is written in the background while you keep editing; off, you wait until it is written.
+	On the desktop, Copy and Cut also give other apps a PDF of the art.
+	On the desktop, every few minutes saves the document in front to its own .vectorcraft file when it has unsaved changes; documents never saved, in another format, converted from an older version (marked [Converted]) or recovered still need File › Save. A document whose changed-on-disk question was canceled waits until its file changes again.
+	On the desktop, exports to files and packages are written in the background while you keep editing, except 3D exports; off, you wait for them.
+	On the desktop, the folder recovery copies are kept in; leave it blank for VectorCraft's own folder. The web version keeps them in the browser.
+@msg	one circle is inside the other
+	One of the artboards being renamed no longer exists.
+@msg	one of {_1}
+	One or more of the symbols are in use and cannot be deleted until their instances are expanded or deleted.
+	One Pen per Color
+@msg	onLayer must name an editable layer
+@msg	only a filter declares `inputs`
+@msg	only a filter declares `writes`
+@msg	only a filter or a live effect declares `commands`
+@msg	only an exporter or an importer declares `extensions`
+@msg	only an importer declares `outputKinds`
+@msg	only an object of the Global Edit other than the one it started from can be left out
+	Only color mode commands can target the gradient stop popover
+@msg	only groups, layers, type and images have a Contents (Characters) row
+@msg	Only Image Trace can make a tracing
+@msg	only interior mesh lines can be deleted
+@msg	Only linear dimensions are horizontal or vertical
+@msg	only paths and compound paths can be aligned to the pixel grid
+@msg	only solid colours can be added (not gradients or patterns)
+@msg	Only the fill, stroke, opacity and blend of a path, compound path or type selected in a symbol instance can change
+@msg	Only the person at the keyboard can allow a script's file access
+@msg	Only the person at the keyboard can approve installing a plug-in
+@msg	Only the person at the keyboard can print a script's print jobs
+@msg	Only the person at the keyboard can turn off the external script warning
+@msg	only this Affinity file's embedded preview could be read: use File › Open to see it with its warning, or export SVG or PDF from Affinity first
+@msg	only this Affinity file's embedded preview could be read; use File › Open to see it with its warning
+	Only {%n} Placeholder
+@msg	onto, above, below, icon and a column place belong to window.panel.float and window.panel.dock
+@msg	onto, above, below, icon and a column place take no anchor, side, zone or before
+@msg	onto, above, below, icon and a column place take no x, y, width or height
+	Opacity mask thumbnails
+	Opacity Masks
+@msg	opacity must be a number
+@msg	opacity must be from 0 to 100
+shape	Open
+@msg	Open a document before drawing a graph
+	Open a document before drawing a shape
+@msg	Open a document before editing paths.
+@msg	Open a document before using Split Into Grid.
+	Open a document to check it before delivery.
+	Open a document to check it for issues.
+	Open a document to convert lengths.
+	Open a document to draw parametric shapes.
+	Open a document to draw with the Smart Pen.
+	Open a document to edit its anchor points.
+@msg	open a document to look for its linked files
+	Open a document to mark its fold lines.
+	Open a document to preview its folded shape.
+	Open a document to see its properties.
+	Open a drawing to convert its images
+	Open arcs with a slope between 0 and 100, or 0 and −100, leave their ends partly along the line between the ends, so they turn less sharply there and a thick stroke shows less of a hook. When off, each end leaves along its base axis.
+	Open Export As from the drawing you want to export
+@msg	open must be true or false
+	Open the original drawing to continue with Recolor with Preset.
+@msg	open the practice sample of `{id}` first (see learn.openSample)
+	Open {app}
+	Open-source vector illustration in pure Rust.
+	Opening Files
+	Opening the connection…
+	OpenType Features
+@msg	operand too large
+	Optical
+	Optical Effects
+	Optimize to File Size
+@msg	Optimize to File Size: there is no image to measure
+	Optimize to File Size…
+@msg	option: one of {_1}
+@msg	options for {_1} are not available yet
+	Orbit Lines
+@msg	order is a whole number from 0 to {_1}, not `{v}`
+@msg	order is a whole number from 0 to {others}, not `{v}`
+@msg	order must be leftToRight or rightToLeft
+@msg	orientation must be a TextOrientation value
+@msg	orientation must be page or path
+@msg	orientation must be portrait or landscape, not `{o}`
+	Origin:
+	Ornaments
+@msg	Other blanks not shown: {count}
+@msg	other objects
+	Other row height
+@msg	others must be true or false
+	Otherwise they use the selection.
+	Other…
+	Out of fuel
+	Outgoing
+@msg	outlineText {v}: true or false
+@msg	output destinations resolve to the same file
+@msg	output intent profile: {e}
+@msg	output must be pdf, print or screen
+@msg	output size ({what} is {len} bytes, limit {max})
+@msg	output.destination: no RGB or CMYK profile is called “{name}”
+@msg	output.destination: {_1} files are CMYK, and “{name}” is an RGB profile
+@msg	output.inks: no ink is set to print
+@msg	output.outputIntent: no profile is called “{name}”, and a {std} output intent embeds its profile
+@msg	output.outputIntent: no profile is called “{name}”: a {std} output intent embeds a profile, or names a registered printing condition (outputConditionId and registry)
+@msg	output.outputIntent: {std} files print in CMYK, and “{name}” is an RGB profile
+@msg	output.outputIntent: “{name}” is a grey profile, which can't be a {std} output intent
+	Overcast
+	Overcut (mm):
+@msg	overlap: {o} pt is half a tile or more
+@msg	overlapping edits
+@msg	overlapping Shaper paths must be in the same layer or group
+	Overprints
+	Override Per-Document Transparency Grid Settings
+	Package can only save and collect the document where it was opened.
+@plural	Packaged {n} file in {folder}|Packaged {n} files in {folder}
+@plural	Packaged {n} file {note} in {folder}|Packaged {n} files {note} in {folder}
+@plural	Packaged {n} file {note}|Packaged {n} files {note}
+@plural	Packaged {n} file|Packaged {n} files
+	Packs come from a test list: {source}
+	Pad
+@msg	page art conflicts with image data for {key}
+@msg	page art conflicts with pattern {name}
+@msg	page art conflicts with swatch {name}
+@msg	page art is missing image data for {key}
+@msg	page art is missing pattern {name}
+@msg	page art is missing swatch {name}
+	Page Information
+@msg	page must be a whole number from 1
+	Page preview
+@msg	page takes a number
+@msg	page thumbnail: {e}
+@msg	page {page} of the PDF has no objects
+@msg	page {page}: `{file}` has {n} {artboards}
+@msg	page {page}: `{name}` has {n} {pages}
+@msg	pages must be a range such as "2-3" or a page number, not {v}
+	Paint
+	Paint Stops At
+	Paintbrush Click Draws a Dot
+	Pan Without Clicking While Holding Space
+@msg	panel is required
+@msg	panel position must be finite
+	Panels and Tools
+@msg	Panels: {panels}, hinges: {hinges}
+@msg	Panels: {panels}, hinges: {hinges}, errors: {errors}, warnings: {warnings}
+@msg	panicked while loading
+@msg	panicked while loading: {what}
+	Paper Cutouts
+@msg	paper must be a printer driver's paper keyword, such as `Letter` or `CR80`, not {v}
+	Paragraph options
+	Paragraph:
+@msg	parameter `{k}`: {what}
+@msg	parameter `{name}`: {what}
+@msg	parameters must be an object
+@msg	params must be an object
+@msg	params must be an object or null
+@msg	parent must be a layer or group id
+@msg	parts of the drawing nested too deeply, or past the import limits, were left out
+	Party Roles
+	Pass
+@msg	pass `id` or `from`, not both
+@msg	pass newName, registration, exportType, nineSlice, type and/or alignToPixelGrid
+	Passed
+	Passes:
+@msg	passwords can have up to {MAX_PASSWORD} bytes
+	Paste Profile Mismatch
+@msg	Pasting
+@msg	path chunks must share their boundary point
+@msg	path has no open end
+@msg	path is empty
+@msg	path must be a list of child indices
+	Path Only
+@msg	Pathfinder effects are not allowed in returned effects; a piece is one path, with nothing to combine
+@msg	PathPoint.selected = PathPointSelection.NOSELECTION is not available yet on PathItem {_1}: the group or compound path that holds it is selected
+@msg	PathPoint.selected = {s} is not available yet: only anchor points can be selected
+@msg	PathPoints.add takes a path to at most {MAX_POINTS} points
+@msg	paths entry {i} needs path and ids (object ids no other entry has)
+@msg	paths must be strings
+	Paths: {paths}. Cut: {cut} mm. Travel: {travel} mm. About {minutes} min at {speed} mm/s.
+	Pattern fills and strokes transform with the art, unless a transform or the Transform panel's menu chooses otherwise.
+	Pattern Objects
+@msg	pattern transform out of range
+	Patterns
+@msg	PCX files with {bits}-bit pixels in {planes} planes can't be read
+	PDF 1.3 files clip rasterized areas to their regions, and Overprint sets whether overprints are kept.
+@msg	PDF 1.4 has no UserUnit, which a page longer than 14,400 pt (200 in) needs to stay within PDF/A-2's page limit of 14,400 units: the file is written as PDF 1.6
+@msg	PDF 1.5 has no UserUnit, which a page longer than 14,400 pt (200 in) needs to keep its size: the file is written as PDF 1.6
+@msg	PDF content is incomplete or exceeds the reader's limits; no document was imported
+@msg	PDF doesn't take it (see document.formats)
+@msg	PDF flattener: {e}
+@msg	PDF open options require a PDF file
+@msg	PDF options: {e}
+	PDF presets
+@msg	pdfs `single` writes artboards as the pages of one PDF: assets, layers and selection `each` write a PDF each
+@msg	pdfs `{m}`: single or multiple
+	Pearl
+	Pen color
+	Pen Table
+	Pennant Garland
+	Pens:
+@msg	permission `{permission}` needs plug-in API level {PROGRESS_API}: give `api` {PROGRESS_API}
+@msg	permission `{shown}` doesn't apply to a plug-in of kind `{_1}`
+@msg	permission `{shown}` is listed twice
+	Perspective Grid Options…
+file-filter	Perspective grid presets
+	Perspective Plane Options can only change the document where it was opened.
+	Petal
+	Petal Garland
+	Petal Sweep
+	Pewter
+	Pick a graphic above to map it onto the object.
+	Pick an alignment point.
+	Pick Color From
+	Pick from Swatches
+@msg	pickColorFrom is "artwork" or "swatches", not {v}
+	Picked files
+@msg	PICT pictures are at most 32,767 points on a side
+	Pie End Angle
+	Pie Start Angle
+	Pin
+@msg	pins and moved must be non-empty lists of the same length
+@msg	pins must be [[x,y]…]
+@msg	pins must be finite
+	Pivot
+	Pivot:
+	Place By:
+@msg	place is above, below or inside, not `{other}`
+	Place PSD
+	Place:
+@msg	placed art lies outside the canvas
+	Placed Documents
+liquify-kind	placed documents
+@msg	PlacedItem.file is read-only: use relink
+@msg	PlacedItem.file is required
+	Placement
+	Placement Options can only change the document where it was opened.
+	Places dimension lines that show measured lengths.
+@msg	Placing {_1}
+	Plane
+@msg	plane must be left|right|ground
+@msg	plane must be left|right|ground|none
+	Plasma Arc
+	Plastic
+	Platform
+	Platinum
+@msg	plug-in effects are not allowed in returned effects
+@msg	plug-in output: {at}: it reaches more than {MAX_COORD} pt from the origin
+@msg	plug-in parameters must be a JSON object
+@msg	Plug-in “{name}”: {notice}
+@msg	Plug-ins can't be loaded from {path}: {e}
+	Plug-ins loaded on retry: {loaded} of {count}
+	Plug-ins that didn't load: {count}
+	Plug-ins That Didn't Load…
+@msg	plugin.remove: {_1}: {e}: nothing was removed
+@msg	PNG encoding failed: pixel buffer doesn't match the image size
+@msg	PNG encoding failed: the palette image is malformed
+@msg	PNG encoding failed: {e}
+@msg	PNG encoding failed: {width} × {height} pixels is not a valid image size
+@msg	point is outside the mesh
+@msg	point is outside the object
+@msg	point x must be a number
+@msg	point y must be a number
+	Pointer
+@msg	points must be [t, left, right] with non-negative widths
+@msg	points must be [x,y] pairs
+@msg	points must be a non-empty [[x,y,pressure?]…] list
+@msg	points must be a non-empty list of finite [x,y]
+@msg	points must be an array or null
+@msg	points must be finite
+@msg	points must be finite [x,y] pairs
+@msg	points must be finite canvas points
+@msg	points must contain 1–4096 coordinates
+	Points per segment
+anchor	Points:
+@msg	pointType must be a PointType value
+	Poison Tint
+	Polish
+	Polka Dots
+	Pollen
+	Polygonal Lasso
+	Polygonal Lasso Tool
+@msg	position must be normal, superscript or subscript
+@msg	position must be topLeft, topRight, bottomLeft or bottomRight
+@msg	positions must be between 0 and 100000 pt
+@msg	PostScript prints only to a file: set jobOptions.file
+	Potion
+@msg	ppi can't be more than {max} for this image
+@msg	ppi must be a positive number, not {ppi}
+@msg	ppi must be between 1 and 2400
+	Precision
+@msg	precision must be from 0.001 to 10 pt
+file-filter	Preferences
+	Preferences File
+@msg	Preferences imported.
+	Preflight could not complete
+	Preflight Options
+	Preflight updates when the edit finishes.
+	Preparing the image…
+@msg	preserve `{v}` is not transforms|bounds|fileDimensions|fit|fill
+	Preserve Embedded Profiles
+	Preserve Numbers
+	Preserve the color numbers
+@msg	preserveShape must be clippingMask|transparency
+@msg	preserveText writes type layers: it needs layers: true
+@msg	preset `{id}`: mobile or density
+@msg	preset must be standard, diffuse, topLeft or right
+@msg	preset must be the name of a print preset
+@msg	preset {_1} has no name
+@msg	presetCategory needs a preset
+@msg	presetName must be a string
+@msg	presetSettings must be a DocumentPreset
+	Press and hold to view the source image
+	Pressure Sensitive
+	Prev
+	Preview is paused. Return to the document this dialog was opened for.
+	Preview Warichu Settings as Values Change
+	Preview:
+@msg	previewMode must be a DocumentPreviewMode value
+@msg	previewMode must be default, pixel or overprint
+@msg	print settings: {e}
+@msg	print's options must be a PrintOptions object
+@msg	PrintColorManagementOptions.name must name a color profile for CUSTOMPROFILE
+@msg	PrintCoordinateOptions.{name} above {MAX_PRINT_SCALE} is not available yet
+	Printer's Marks Type:
+	Printers are ready. Selected printer: {printer}.
+@msg	Printing to a printer is not available here: set jobOptions.file to print to a file
+@msg	PrintOptions.printerName names no installed printer: {name}
+@msg	PrintPaperOptions.width and height apply only to custom paper, not {name}
+@msg	procedures nest too deeply
+@msg	procedures nested too deeply
+	Production Preflight
+@msg	profile colour space {other} is not RGB, CMYK or Gray
+	Profile Mismatches:
+	Program
+@msg	Promise must be called with new
+@msg	Promise.prototype.finally was called on a value that is not an object
+@msg	Promise.prototype.{name} was called on a value that is not a promise
+@msg	Promise.{_1}: the constructor's resolve is not a function
+@msg	Promise.{name} was called on a value that is not a constructor
+@msg	properties: give the creation properties as an object
+	Proportional Resizing
+@msg	Proxy must be called with new
+@msg	PSD colour profile: {e}
+@msg	PSD encoding failed: the pixel buffer doesn't match the image size
+	PSD Info
+liquify-tool	Pucker
+	Puffy
+	Pulls the outlines of paths in toward the brush.
+	Punjabi
+	Push In First
+	Push Out First
+	Push Out Only
+	Pushes the outlines of paths in the direction you drag.
+	Pushes the outlines of paths out from the brush.
+@msg	QName.prototype.toString needs a QName
+@msg	quality must be a whole number from 0 to 100, not {v}
+@msg	quality {q}: WebP quality is 0–100
+	Quest Marks
+	Quest Outline
+	Quick Pen
+	Quick Pen Tool
+	Quick skill guide
+	Quilted Squares
+@msg	quotes must be {double?, single?}
+@msg	quotes.{k} must be an opening and a closing quote, e.g. "“”"
+	Radial gradient
+	Rain
+@msg	Ran {name}
+	Randomize Fill Colors
+	Randomize Fill Colors…
+	Randomize Opacity
+	Randomize Opacity…
+@msg	range out of order in character class
+@msg	raster effects on object {object}: requested {requested} ppi, achieved {achieved} ppi due to the 64 million pixel cap
+	Raster Settings
+	Raster Settings…
+@msg	rasterEffectsPpi must be 1–2400 (72 screen, 150 medium, 300 high)
+@msg	rasterize needs at least one page item
+@msg	rasterize needs the source art, a page item or a list of them
+@msg	rasterize takes at most {MAX_LISTED} objects
+@msg	rasterResolution must be a DocumentRasterResolution value
+@msg	rating must be a whole number from 0 to {MAX_RATING}
+	Reach:
+	Read and write file
+	Read and write folder
+	Read file
+	Read files you open in its format and make documents from them
+	Read Proof Setup
+	Read the objects it is given
+@msg	read-only field '{field}' changed
+	Reading the file…
+	Reading the installed fonts…
+	Real-Time Drawing and Editing
+	Rearrange
+	Rearrange Artboards can only change the document where it was opened.
+	Rearrange…
+	Recently Added
+	Recheck
+@msg	Recolor Artwork stayed open
+@msg	Recolor completed; {locked} and {hidden} were left unchanged
+@msg	Recolor completed; {objects} was left unchanged
+@msg	Recolor completed; {objects} were left unchanged
+	Record
+	Recording
+	Recovery Folder
+@msg	rect and {k} contradict each other: give the area or the artboards
+@msg	rect applies to raster formats, not {_1}
+@msg	rect is [x, y, width, height] in points
+@msg	rect is [x, y, width, height] in points, with a width and a height above 0
+@msg	rect must be [x, y, width, height]
+@msg	rect must be [x, y, width, height] with a positive width and height
+@msg	rect must be [x, y, width, height]: {e}
+@msg	rect needs finite numbers and a positive width and height
+@msg	redeclaration of '{ident}'
+	Redos
+@msg	redraw needs id
+@msg	redraw within must be a finite distance of 0 or more
+@msg	reduce of an empty array with no initial value
+	Reduction
+	Reference Point:
+@msg	reflect does not support proxy objects
+@msg	reflect needs an object
+@msg	Reflect.apply: the target is not a function
+@msg	Reflect.construct: newTarget is not a constructor
+@msg	Reflect.construct: the target is not a constructor
+@msg	reflect.find: give the member's name, as a string or a number
+@msg	Reflect.setPrototypeOf: the prototype is neither an object nor null
+@msg	Reflect.{function}: the argument list is not an object
+@msg	Reflect.{function}: the target is not an object
+@msg	reflect: the object has more than {MAX_REFLECTED_MEMBERS} members
+	Refresh List
+@msg	RegExp.prototype.{name} was called on a value that is not a RegExp object
+	Registration Marks
+@msg	registration must be 0..8
+@msg	registrationPoint must be a SymbolRegistrationPoint value
+@msg	regular expression flag '{_1}' given twice
+@msg	regular expression too large
+	Regular-Width Tab Titles
+@msg	relativeObject must be a TextRange or a TextFrame
+@msg	relativeObject must be text of the same text frame
+@msg	release a layer or a group
+	Release All Containers
+@msg	Release All Containers: too many objects to release at once
+	Release All Containers…
+	Release In:
+	Relink can only change links in the document where it was opened.
+	Remove Color
+	Remove Color Tool
+	Remove Command
+	Remove Effects
+	Remove Event
+	Remove from Selection
+	Remove from Toolbar
+	Remove Gaps
+	Remove Graphic
+	Remove Language Pack
+	Remove Redundant Points
+	Remove Unused Texts
+	Remove {count} Assets
+@msg	remove: this is not a ScriptUI window or control
+@msg	removeAll deletes at most {_1} layers at once
+	Removed SVG event {event}
+	Rename Button
+	Rename Button…
+	Rename Library Item
+	Rename Profile
+	Render Settings
+	Render Threads
+	Rendered
+	Reopen Apply SVG Filter after reverting the drawing
+	Reopen Convert to Indexed Color after reverting the drawing
+	Reopen Create Object Mosaic after Undo, Redo or a canceled edit.
+	Reopen Document Setup after reverting the drawing.
+	Reopen File Info after reverting the drawing
+	Reopen Placement Options after Undo, Redo or a canceled edit.
+	Reopen Raster Settings after Undo, Redo or a canceled edit.
+	Reopen Rearrange Artboards after reverting the drawing
+	Reopen Symbolism Tools Options after reverting the drawing
+	Reopen the color adjustment after reverting the drawing
+@msg	Reordering a path inside a compound path is not available yet
+	Repeater
+	Repeats
+liquify-kind	repeats
+	Replace Image
+@msg	replace keeps the replaced object's place and transform: drop template, at and rect
+	Replace the saved presets that have these names?
+	Replace the selected 3D objects with the edges of their faces, as stroked paths.
+@msg	replace: select the one object to replace
+@msg	replace: the object to replace was changed or deleted
+	Reset all preferences to their defaults?
+	Reset All Preferences…
+	Reset All Warning Dialogs
+	Reset Profile
+	Reset progress
+	Reset Section
+	Reset Symbol Instance
+	Reset to default: {value}
+	Reset to Inverse
+	Reset to Linear
+	Reshape Type Path
+	Resize Using Percentages
+	Resizes objects from a reference point.
+	Resizing Affects Density
+	Resolution (ppi):
+	Resolution inside resource art or placed documents is not checked.
+@msg	resolution must be a number or screen|medium|high
+@msg	resolution must be between 1 and 2400 ppi
+	resolution unavailable
+	Resource Nodes
+	Restore Frame
+	Result:
+@plural	Result: {n}|Results: {n}
+	Retry All
+	Retry Plug-in
+	Return to the document where this dialog opened.
+	Return to the opening drawing, or reopen this dialog after File Revert.
+	Return to the original drawing to apply Blend Options.
+	Return to the original drawing to apply the effect
+	Return to the original drawing to apply the envelope
+	Return to the original drawing to apply the transform
+	Return to the original drawing to apply these effects
+	Return to the original drawing to apply Vector Halftone
+	Return to the original drawing to change its raster settings.
+	Return to the original drawing to change its symbol set density
+	Return to the original drawing to continue
+	Return to the original drawing to convert its images
+	Return to the original drawing to create the mosaic.
+	Return to the original drawing to create this swatch
+	Return to the original drawing to edit its brush
+	Return to the original drawing to edit its SVG filters
+	Return to the original drawing to edit this swatch
+	Return to the original drawing to expand the artwork
+	Return to the original drawing to export it
+	Return to the original drawing to flatten its transparency
+	Return to the original drawing to make the blend.
+	Return to the original drawing to make the brush
+	Return to the original drawing to place or edit the flare
+	Return to the original drawing to place the file
+	Return to the original drawing to print it
+	Return to the original drawing to replace its punctuation
+	Return to the original drawing to save its library
+@msg	Return to the original drawing to save the PDF or its summary
+	Retype
+@msg	Retype failed: internal error: its thread stopped (please report this bug)
+@msg	Retype finished, but the document or its selection changed meanwhile: run it again
+	Revoke
+	Revoke removes the access kept for every version of the script. A folder's access covers everything in it.
+	Revoke Script File Permissions
+	Revolve
+@msg	Revolve
+@msg	Revolve cap must be a boolean
+@msg	Revolve edge must be left or right
+@msg	Revolve maps graphics onto its side: map them onto the front
+@msg	Revolve on a group renders opaque members in Normal blending only; showing the shaded faces instead
+@msg	Revolve paint is too complex for this surface; reduce Segments or simplify the gradient
+@msg	Revolve profile contains invalid coordinates
+@msg	Revolve profile is too complex
+@msg	Revolve projection is not finite
+@msg	Revolve requires a group holding a shape with a fill or stroke
+@msg	Revolve requires a group holding a shape with at least two anchors
+@msg	Revolve requires a shape with at least two anchors
+@msg	Revolve requires finite profile coordinates within 100 million points
+@msg	Revolve surface is too complex; reduce Segments or simplify the profile
+@msg	Revolve surface is too complex; simplify the profile
+@msg	Revolve visibility cannot split the projected boundary
+@msg	Revolve visibility creates too many fragments
+@msg	Revolve visibility creates too many vector anchors
+@msg	Revolve visibility exceeds its geometry work limit
+@msg	Revolve visibility exceeds its spatial index limit
+@msg	Revolve visibility has too many boundary crossings
+@msg	Revolve visibility has too many input anchors
+@msg	Revolve visibility requires convex cap sectors
+@msg	Revolve visibility requires finite projected faces
+	RGB Images
+	RGB Policy:
+	Ring
+	Roll
+	Rose Layers
+	Rosy
+@msg	Rotate
+	Rotate 180°
+@msg	rotation must be a number of degrees
+@msg	rotation must be finite
+@msg	rotation must be from -360 to 360 degrees
+	Rotation relative to
+	Rough Edges
+	Roughness
+	Round Flow
+	Rounding
+@msg	rows and cols must be 1..50
+@msg	rows and columns must be 1..500
+@msg	rows of objects whose appearances differ can't be reordered together
+@msg	ruler guides can't be isolated
+@msg	rulerPAR must be from 0.1 to 10
+	Run
+	Run on its own when the selection, a document or a layer changes
+	Run Script
+	Run Startup Scripts
+	Run these commands on the document: {ids}
+@msg	run(input, params) returned no output object
+@msg	Running a script
+	Runs the scripts in the Startup Scripts folder when VectorCraft starts and before each script from File › Scripts; not in Safe Mode.
+	Sample Key Color from Brush Preview
+	Sample Text:
+@msg	sampled text would exceed the canvas (coordinates out of range)
+	Sand
+	Sanskrit
+	Saturation Jitter
+	Save As Preset…
+@msg	Save canceled
+	Save Changes
+	Save Changes to File Automatically
+	Save Color Group to Swatches
+	Save Color Table
+	Save Every
+	Save Files Opened by the Host Page Back Under Their Name
+	Save Gradient Preset
+	Save Gradient Preset…
+	Save Proof Setup…
+	Save sends a document the hosting page opened back to the page under the file's name and in its format; a file VectorCraft can't save back still asks. Off, the first Save asks for a name and a format.
+@msg	save the document first: copy puts the file in its folder
+	Save to File Every
+@msg	saveAs options must be IllustratorSaveOptions, EPSSaveOptions or PDFSaveOptions
+	Saved names can only be edited in the document this dialog was opened for.
+	Saved Proof Setups
+@msg	saved proof setups need the preferences folder, which this run doesn't have
+	Saved Selection
+	Saved View
+@msg	Saved {_1}
+@msg	Saved {name}
+	Scale (%):
+@msg	scale `{s}`: a factor such as 2x, a width (100w), a height (100h) or a resolution (72ppi)
+	Scale by Percentage…
+	Scale mode
+@msg	scale must be a number above 0, at most 64
+@msg	scale must be non-zero
+	Scale Presets
+@msg	scale: give one percentage, or the same width and height, while scale.linked is on (linked: false scales them apart)
+	Scale: Maximum
+	Scale: Mode
+@msg	scale: width ({_1}%) and height ({_2}%) must be equal while scale.linked is on
+@msg	scaleTypeValue must be {range} with ExportForScreensScaleType.{how}
+@msg	scaleX and scaleY must not be 0
+liquify-tool	Scallop
+	Scallops
+@msg	scheme tint needs a `swatch`: a global or spot color swatch
+@msg	scope applies to a click: leave out points
+@msg	scope each and paths go together: paths lists entries of ids and path, in place of ids, path and folder
+@msg	scope missingInFolder takes path: the folder of that file is searched for the other missing links
+@msg	scope must be "one", "connected" or "samePaint"
+@msg	scope must be selection or all (got {other})
+@msg	scope {v} is not each|selected|all|missingInFolder
+	Scratches
+preflight-output	Screen
+	Screen:
+	Screening
+@msg	scribble is too long
+	Script Alert
+	Script Console
+	Script File Access
+@msg	Script file access denied
+@msg	Script file access denied: {_1}
+@msg	Script file access denied: {_1} isn't valid text
+@msg	Script file access denied: {path}
+@msg	Script file access is unavailable on the web
+@msg	Script file access revoked
+@msg	Script file access to the app's own folders is not allowed
+@msg	Script file cannot be decoded
+@msg	Script file cannot encode the text
+@msg	Script file could not be read
+@msg	Script file could not be written
+@msg	Script file dialogs need a person to answer them
+@msg	Script file does not exist
+@msg	Script file exceeds 8 MiB
+@msg	Script file hidden setting cannot be changed
+@msg	Script file is not a regular file
+@msg	Script file is not open
+@msg	Script file is not open for writing
+@msg	script file is not UTF-8 text: {value}
+@msg	Script file is open for writing
+@msg	Script file is read-only
+@msg	script file is too large: {specifier}
+@msg	Script file name is already in use
+@msg	Script file name must be a name without a folder
+@msg	Script file open mode must be r, w, e or a
+@msg	Script file path exceeds 32,767 characters
+@msg	Script file path is not valid UTF-8
+@msg	Script file permission can be kept only for a script run from a file
+@msg	Script file permission could not be saved
+@msg	script file read refused: {specifier}
+@msg	Script files cannot be opened in another application
+@msg	Script files cannot make aliases
+@msg	Script folder has more than 2,048 entries
+@msg	Script folder is a file
+@msg	Script folder is not empty
+@msg	Script folder mask takes too many steps to match
+@msg	Script has 256 files open
+	Script Palette Event
+@msg	script source limit reached (32 MiB)
+	Scroll
+	Scroll Sideways with Command + Wheel
+	Scroll Sideways with Ctrl + Wheel
+	Scrollwork
+	Scrunch:
+	Search commands
+	Search Commands
+	Search commands, tools, panels and effects
+	Search images
+	Search menus
+	Search settings
+@msg	seconds must be a whole number from 1 to 60
+	Seed:
+	Segment Angle
+@msg	segment does not exist
+	Segmented color wheel
+	Select a 3D object to map the graphic onto it.
+@msg	select a blend to set easing or color shift
+	Select a character with the Type tool to see its alternates.
+@msg	select a color group in the Swatches panel, or pass group
+@msg	select a compound shape
+@msg	select a crease, partial cut or perforation line that is neither locked nor hidden
+@msg	Select a dimension first
+@msg	select a flare
+@msg	select a graph
+@msg	select a layer
+	Select a parametric shape to edit it. With none selected, these set the next shape.
+@msg	select a path that is neither locked nor hidden: text, images and symbol instances can't have a fold line role
+@msg	select a path, a compound path or an embedded image
+@msg	select a Shaper group
+@msg	select a text object
+	Select Affected Objects
+@msg	select an image with a color mask
+@msg	select an image, or pass id
+@msg	select an object (or pass `id`)
+@msg	select an object with a 3D effect
+@msg	select an object with a 3D effect (or give its ids)
+@msg	select an object with a 3D effect, or give its id in ids
+@msg	select an object with a freeform gradient
+@msg	select an object with an opacity mask
+	Select an SVG filter
+@msg	select an SVG filter
+	Select an unselected path when the Width tool or its Width Point Edit dialog changes its variable-width stroke. Turn this off to keep the previous selection instead.
+@msg	select anchor points or segments first
+	Select and Zoom
+@msg	select another anchor point to align to the key anchor
+@msg	select area type
+@msg	select area type (text in a frame)
+@msg	select area type and closed paths (at least one area type object)
+@msg	select area type whose first line can fit its frame
+	Select Art of Highlighted Rows
+	Select art of {row}
+	Select Artwork on Canvas
+@msg	select artwork to add its colours
+@msg	select artwork to make a group of its colours
+	Select artwork to open a dialog with Map Art
+@msg	select artwork to recolor
+@msg	select artwork to recolour, or give a colour `group`
+	Select at least two objects to blend.
+@msg	select at most 2000 circles to bridge
+@msg	select at most {MAX_SHAPES} objects to nest
+	Select by Color Kind
+	Select by Link Status
+	Select by Link Status…
+@msg	Select dimensions to update
+	Select Embedded
+@msg	select exactly two objects
+@msg	select exactly two path ends to join
+@msg	Select horizontal point or area type whose text fits
+	Select Inside Unfilled Shapes
+@msg	select instances of one symbol
+	Select Linked
+@msg	select members of a compound shape
+	Select Missing
+	Select Modified
+	Select Newly Drawn Objects
+	Select Object on Path
+@msg	select objects or give `color`
+@msg	select objects or give ids
+	Select objects to adjust their colors.
+@msg	select objects to align to the guide
+	Select objects to find the swatches nearest their colors.
+	Select objects, then pick an object type to give them a 3D effect.
+	Select one character with the Type tool first.
+@msg	select one generated art object
+@msg	select one image or an unexpanded Image Trace object
+@msg	select one image or pass id
+@msg	select one Intertwine group
+@msg	select one layer, group or object to rename
+@msg	select one object
+@msg	select one whole path or compound path
+@msg	Select only dimensions
+@msg	select only one path
+@msg	select open paths to close
+@msg	select paths
+	Select Paths Edited with Width Tool
+@msg	select paths or compound paths
+@msg	select plain rectangles, ellipses or regular polygons to convert
+@msg	Select point type
+@msg	select rows or objects to collect
+@msg	select segments, or paths, to add points to
+	Select Shade
+@msg	select something to export
+@msg	select something to export (or turn off selectedOnly)
+	Select Symbol Instance Part
+@msg	select text to redefine the style from
+@msg	select the art and, on top of it, the mask object
+@msg	select the art for the design
+@msg	select the art for the pattern tile
+@msg	select the art to add first
+@msg	select the art to collect (or give its ids)
+@msg	select the art to weed
+@msg	select the banner, or mark every artboard
+@msg	select the content and a path on top
+@msg	select the images to relink, or pass ids
+@msg	select the images, or pass ids
+@msg	select the linked images or placed documents, or pass ids
+@msg	select the object to copy from
+@msg	select the objects (or give their ids)
+@msg	select the objects to attach to the path
+@msg	select the objects to bind
+	Select the original artwork to export it, or reopen Text Export Options.
+	Select the original blends before applying these options.
+	Select the original image to create the mosaic.
+@msg	select two or more circles to bridge
+@msg	select two or more circles to bridge: {why}
+@msg	select two or more objects to intertwine
+@msg	Select two or more objects, or a group
+@msg	Select two or more one-line point type objects on one baseline to combine
+@msg	Select two or more one-line point type objects to join
+@msg	select two or more slices to combine
+@msg	select two or three paths or compound paths
+@msg	select type on a path or area type
+	Select what the drawing and type tools make: shapes, arcs, spirals, flares, Pencil, Paintbrush and Blob Brush strokes, Smart Connector lines, Pen and Curvature paths once you finish them, and type once you stop typing, including from a size dialog. Turn this off to keep the previous selection instead.
+@msg	selected must be a PathPointSelection value
+@msg	selected objects must be in a layer or group without live structural roles
+	Selected: {n}, Total number of files to export: {m}
+@msg	selection `{m}`: one or each
+	Selection Size in Units
+	Selection Tools
+@msg	selection: give an item of this list, its index or null
+	Selects anchor points and path segments to reshape a path.
+	Selects whole objects and groups to move, resize or rotate them.
+@msg	selectTool needs a tool name, as a string
+	Send
+	Send PDF directly (bypass driver)
+	Sending to a cutter is experimental: it has not been tried on a machine yet.
+	Sending to a cutter needs the desktop app: export the cut file instead.
+	Sending: {sent} of {total} bytes.
+	Sent {bytes} bytes to the cutter.
+@msg	Sent “{title}” to {to}
+@msg	Sent “{title}” to {to}. The spooler replied: {note}
+	Separate the words with commas.
+	Serbian: Cyrillic
+	Serbian: Latin
+	Serial Port:
+	Set As Base Color
+	Set Current Color As Base Color
+	Set New Art Appearance
+	Set Panel View
+	Set Saved State
+	Set the current fill or stroke to the selected color
+	Set {n}
+@msg	setBooleanPreference needs true or false
+@msg	setEntirePath needs an array of [x, y] points
+@msg	setEntirePath takes at most {MAX_POINTS} points
+@msg	setIntegerPreference needs a whole number
+@msg	setRealPreference needs a finite number
+	Sets the direction and length of a gradient.
+@msg	setStringPreference needs a string
+	Setting description
+@msg	settings is an object of document.exportForScreens params
+@msg	settings must be an object
+	Several menu items match. Choose one from the list.
+	Shadow Bounds
+@msg	shadow must be true or false
+@msg	shadowPosition must be behind or below
+	Shape widgets
+@msg	Shaper needs 1–64 source paths
+	Shapes past the first 2,048, or more than 16 groups deep, were not compared.
+	Sharp
+antiAlias	Sharp
+	Shield
+	Shield Buff
+	Shift-click: break into paragraphs
+	Short hands-on tutorials for the essential tools, grouped by skill. Choose a skill to see its tutorials.
+	Shortest Crossing
+@msg	show `{show}`: all, missing, modified or embedded
+	Show a Center Handle on Radial Repeats
+	Show a panel of its own in Window › Plug-ins
+	Show Affected Artwork
+	Show all alternates in the Glyphs panel
+	Show All Menu Items
+	Show Artboard Shadows
+	Show brightness and hue on wheel
+	Show Brush Size and Intensity
+	Show Centerline Command
+	Show CMYK and Gray Percents as Whole Numbers
+	Show color bars
+	Show Contour Gradient Type
+	Show Curvature Comb
+	Show DCS Transparency Interactions
+	Show Effect
+	Show External Script Warning
+	Show Fill
+	Show Handles When Multiple Anchors Are Selected
+	Show Hidden Panels at Edge
+	Show its progress, see Cancel and write log lines
+	Show Message
+	Show Missing Links
+@msg	show must be true or false
+	Show Only This Plate
+	Show Pixel Grid Above 600% Zoom
+	Show Plate
+	Show Presets
+	Show Samples on White
+	Show saturation and hue on wheel
+	Show segmented color wheel
+	Show Single Plates in Black
+	Show smooth color wheel
+	Show Stroke
+	Show the Home Screen When No Documents Are Open
+	Show where this tool is
+	Show/hide plate (Alt-click: only this plate; Alt-click again: all plates)
+@msg	show: `answers` has no answer left for this dialog
+@msg	show: a container's orientation must be row, column or stack
+@msg	show: a control appears twice in the dialog
+@msg	show: a dialog can hold at most {MAX_CONTROLS} controls
+@msg	show: a dialog cannot open inside a callback of a built-in function, a getter, a conversion or a file $.evalFile runs; call it from the script's own code
+@msg	show: a dialog's lists hold at most {MAX_ITEMS} items in all
+@msg	show: a session keeps at most {MAX_PALETTES} script palettes; close one first
+@msg	show: a slider's or progress bar's minvalue is larger than its maxvalue
+@msg	show: controls can be nested at most {MAX_DEPTH} deep
+@msg	show: give {what} as an array or an object
+@msg	show: no dialog is showing
+@msg	show: the dialog holds something that is not a control
+@msg	show: the dialog's description {what}
+@msg	show: the next answer in `answers` is for {_1}, not window
+@msg	show: there is no alignment {_1}
+@msg	show: {what} is longer than 16 KiB
+@msg	ShowExternalJSXWarning can be turned off only after the person at the computer agrees, in a run that can show a dialog
+@msg	showOptionsDialog must be true or false
+	Shows a handle at the center of a radial repeat that is the only selected object; drag it to move the circle the instances sit on.
+	Shows a tip when the pointer rests on a button or field that has one.
+	Shows a warning before a script you choose runs.
+	Shows Centerline in the Path Precision Tools menu; automation can still use the command while it is hidden.
+	Shows direction handles when more than one anchor is selected; off, they show only while a single anchor is selected.
+	Shows distances, angles and how far art has moved next to the pointer while you draw or move it.
+	Shows document tab names in the regular semibold interface face instead of the narrower condensed face. Large Tabs are not affected.
+	Shows each slice's number in a box at its top left on the canvas; off, the slice outlines still show.
+	Shows each tool group's name above its tools in the toolbar; off, the groups follow one another with nothing between them.
+	Shows lines where art lines up with an edge or center, and dotted guides where art meets a gridline. With this off, Snap to Glyph does not apply.
+	Shows the artwork changing while you drag; off, outlines follow the drag and the artwork changes when you release. A ruler guide always moves as you drag.
+	Shows the bounding box while you move the selection or draw a shape.
+	Shows the Home screen when no document is open; off, the window stays empty until you click Home.
+	Shows the options for Arabic, Hebrew and Indic type in the Character and Paragraph panels, such as paragraph direction, kashidas and digits.
+	Shows the options for Japanese and other East Asian type in the Character, Paragraph, OpenType and Glyphs panels, and Type › Composite Fonts.
+	Shows the shadows around artboards in normal Preview.
+	Shuffle
+	Shuffle Numbers
+	Side
+	Side 1
+	Side 2
+@msg	side is left or right, not `{other}`
+@msg	side is left or right, not `{s}`
+@msg	side is left or right, not `{v}`
+	Side Length
+	Sides
+	Silver
+	Sindhi
+	Size by Edge Length
+@msg	size must be "small", "medium", "large" or a number of points over 0 up to {_1}
+@msg	size must be from 0.1 to 1296 points
+@msg	sizeMode is {MODES}, not `{other}`
+@msg	sizeMode is {MODES}, not {other}
+	Skill Icons
+	Skills
+	Skip Next
+	Skip Objects with Spot Colors
+	Skip Spaces
+	Slants objects from a reference point.
+	Slate
+	Slice Line Color
+@msg	slice {number} has no finite bounds and can't be written to PSD
+	slowest: {commands}
+	Small to Large
+@msg	smallCaps must be true or false
+	Smart Connector
+	Smart Guide Color
+	Smoke
+	Smooth Bridge
+	Smoothness:
+	Smooths images unless Pixel Preview draws its own pixel raster and uses the setting below. When off, image pixels have hard edges.
+	Smooths images while Pixel Preview draws its own pixel raster; otherwise the setting above applies. When off, image pixels have hard edges.
+	Smooths the edges of artwork on the canvas.
+	Smooth…
+	Snap to Glyph Options…
+	Snap Tolerance
+	Snap Tolerance:
+	Snap When Smart Guides Are Off
+	Snap Where the Arc Continues a Path
+	Snaps moved or resized art to the same gap as between nearby objects, and marks the equal gaps.
+	Snaps the end of a line segment so that it meets a nearby straight segment at a right angle.
+	Snaps the end of a line segment, or a circle drawn from its center, so that it touches a nearby curve.
+	Snow
+	Soft Bloom
+	Soft Blur
+	Soft Stipple
+	Solar Grain
+	Some affected artwork could not be selected. Unlock it or its artboard, or leave isolation mode, then try again.
+@msg	Some islands could not be joined to the area around the art
+@msg	some raster effects were not made into images: they would take more than 1,024 images or 256 megapixels in all
+	Some scripts were not listed
+@msg	some text is hidden or locked, so its font wasn't replaced
+@msg	sort `{x}`: name, kind, status or size
+	Sort By:
+	Sort Objects
+	Sort Objects…
+	Sort Variables
+@msg	source paths are too large for Shaper
+@msg	source text transform is collapsed or unrepresentable
+	Spacing (mm):
+	Spark Trail
+	Sparkles
+	Speed (bits per second):
+	Speed (cm/s):
+	Speed Line
+@msg	speed must be accelerated, step or pause
+	Speed:
+	Spelling and hyphenation
+	spelling dictionary hyphenation language download install remove
+	Spelling Suggestions
+	Spike
+	Spin:
+	Split Into Grid can only change the document where it was opened.
+@msg	split must be a number from 0 to 1
+	Split View
+	Spot Color Objects
+	Spot Ink Names
+@msg	spot, mode and group apply to solid colours only
+@msg	SpotColor.spot must be a Spot
+@msg	SpotColor.spot must be a Spot; a color read from a global process swatch cannot be assigned yet
+	Spotlight
+	Spread
+	Stacking Order
+	Stain:
+@msg	Stale artboard
+@msg	Stale document
+@msg	Stale layer
+@msg	Stale page item
+@msg	Stale path point
+@msg	Stale print options
+@msg	Stale printer
+@msg	Stale story
+@msg	Stale style
+@msg	Stale tag
+@msg	Stale text font
+@msg	Stale text range
+@msg	Stale view
+@msg	Stale {_1}
+	standing alone
+	Star Properties:
+	Stars
+	Start
+@msg	start
+	Static Symbol
+@msg	status `{s}`: linked, embedded, missing or modified
+	Status Bar Show
+	Status Effects
+	Status Pips
+	Stealth Fade
+@msg	step
+	Step and Repeat
+	Step and Repeat…
+	Step to This State
+@msg	step {step} of “{action}” runs the unknown command `{command}`
+	Step:
+	Steps
+@msg	steps must be 1..1000
+@msg	steps must be 1..{MAX_STEPS}
+	Stipple
+	Stone
+@msg	stop editing the opacity mask first
+	Stop Script
+	Stop the script and undo what it did? Then quit again.
+@msg	stop {i}: `plates` must be four numbers from 0 to 1 (C, M, Y, K)
+@msg	stop {i}: {e}
+	Stop: {message}
+	Stopped
+@msg	stopped before the archive was finished
+@msg	stops must be in order of `offset`
+	Straight
+	Straight segment
+@msg	String.prototype.toString was called on a value that is not a string
+@msg	String.prototype[Symbol.iterator] was called on null or undefined
+@msg	stroke cannot be set on a symbol instance
+	Stroke Weight Down
+	Stroke Weight Up
+	Stroke weights, dashes and effect distances scale with the art, unless the scale chooses otherwise.
+	Stroke weights, dashes and gaps show in this unit, and numbers typed for them are read in it.
+	Stroke: click to edit the gradient, Shift-click for the color mixer
+@msg	strokeCap must be a StrokeCap value
+@msg	strokeDashOffset must be from -1000000 to 1000000 points
+@msg	strokeDashOffset needs strokeDashes first
+@msg	strokeJoin must be a StrokeJoin value
+@msg	strokeMiterLimit must be from 1 to 500
+@msg	strokeMode must be within|along|across, got {m}
+@msg	strokeOptions must be an object of stroke.set options
+	Strokes use one or more of these brushes. Take the brushes off those strokes and delete the brushes?
+	Strokes use this brush. Apply the new art to those strokes, or leave them as they are and add a copy of the brush with the new art?
+@msg	strokeWeight must be from 0 to 1000 points
+@msg	strokeWidth must be a positive number of pixels
+@msg	strokeWidth must be from 0 to 1000 points
+	Strong
+	Stun Pulse
+@msg	style `{style}` of `{family}` is not available
+@msg	style must be "pencil" or "brush"
+@msg	style must be a string
+	Stylus Wheel
+@msg	subpath {si} is not an open subpath
+@msg	subpaths required when joining the same path
+	Subscript Position:
+	Subscript Size:
+	substituted: shown in {family} {style} ({detail})
+	Suggested settings
+	Suggestions:
+	Sun
+	Sunflower Sheet
+@msg	super() needs new.target
+@msg	super() was already called
+	Superscript Position:
+	Superscript Size:
+	Surface
+	SVG Filter
+@msg	SVG is not UTF-8, UTF-16 or ISO 8859-1
+@msg	SVG options: {e}
+	SVG Source
+	Swatch
+@msg	swatch exchange version {major}.{minor} isn't supported (only 1.x)
+	Swatch libraries
+	Swatch Strip
+	Swatch:
+@msg	swatchConflict must be "merge" or "add", not {v}
+	Swedish
+@msg	switch back to the document where this style was opened
+	Switch back to the document where you clicked to draw the shape
+	Switch Selection Tools
+	Switch Selection Tools Keeps the Drawing Tool During a Cmd/Ctrl Hold
+	Switch Selection Tools Keeps the Drawing Tool During a Command Hold
+	Switch Selection Tools Keeps the Drawing Tool During a Ctrl Hold
+	Sword
+	Symbol Instance Appearance
+	Symbol Instances
+	Symbol Set Density
+	Symbol Type:
+@msg	Symbol.keyFor was given a value that is not a Symbol
+@msg	Symbol.prototype.{name} was called on a value that is not a Symbol
+liquify-kind	symbols
+@msg	symbols.add needs the source art
+	System Title Bar takes precedence over this option while it is on.
+	Tab Group
+@msg	Tab has hidden the toolbars: press Tab to show them
+@msg	table budget (the module defines {count} tables, the largest with {largest} elements; limit {MAX_TABLES} tables of {MAX_TABLE_ELEMENTS} elements)
+@msg	table must be true or false
+	Tamil
+digits	Tamil
+	Tangent Circle
+	Tangent Circle Tool
+	Tangent Circle…
+	Tangents
+	Tangents:
+	Tap a key to run its usual shortcut. Hold it past the delay to run the action assigned in Edit › Keyboard Shortcuts once. A Hold assignment takes priority over temporarily switching tools.
+	Tap a tool shortcut to choose the tool. Hold it to use the tool until release, then return to the previous tool. Timed Hold assignments in Edit › Keyboard Shortcuts take priority.
+	Tapered Hatching
+@msg	Targa depth {_1}: 16, 24 or 32 bits per pixel
+@msg	Targa encoding failed: the pixel buffer doesn't match the image size
+arrowhead	Target
+	Target appearance: not targeted, additional appearance or transparency
+	Target appearance: not targeted, basic appearance
+	Target appearance: targeted, additional appearance or transparency
+	Target appearance: targeted, basic appearance
+@msg	target text transform is collapsed or unrepresentable
+	Target {row}
+	Targets:
+	Tate-chu-yoko Settings
+	Tate-chu-yoko Settings can only change the document where it was opened.
+	Tate-chu-yoko Settings…
+	Taupe
+	Teardrop
+	Tech Circuit
+	Telugu
+digits	Telugu
+@msg	template too long
+	Terminal Nodes
+	Terracotta
+	Text and Path
+	Text files
+	Text Flow
+	Text Highlights
+@msg	text must be {characterSet?, platform?, removeLineReturns?, removeParagraphReturns?, replaceSpaces?}
+	Text Objects
+	Text Only
+@msg	Text options: {e}
+	Text past the frame will be left out
+@msg	text transform is collapsed or unrepresentable
+	Text Tweaker
+	Text Tweaker…
+@msg	text.replaceSpaces must be a whole number from 2 to 100
+@msg	text.{key} `{v}`: use "{_1}" or "{_2}"
+@msg	textAs is not a text choice
+@msg	textFont must be a TextFont
+@msg	TextFrames: path positions are not available yet
+@msg	textPath must be a PathItem
+@msg	texture too large
+@msg	textureImage: give {path} or {name, dataBase64} of an image file, or a texture as effect.list gives it
+	Textures
+@msg	that anchor can't slide: an end of an open path has nowhere to go
+	That history state is no longer available.
+@msg	that makes more than {MAX_PIECES} slices
+@msg	that makes too many bridges (at most 8000): lower the reach
+@msg	that makes too many pieces (at most 100000) or dash steps: simplify the dash pattern or make the dashes longer
+@msg	that object is not in the overlap
+@msg	that plug-in isn't disabled (see plugin.safeMode)
+@msg	the .pcraft document has no full-size image or preview, and its layers can't be combined: {reason}
+@msg	the .pcraft document's canvas of {w} × {h} pixels is empty
+@msg	the .pcraft document's full-size image is {_1} × {_2} pixels, not {w} × {h} as its canvas
+@msg	the .pcraft document's preview isn't a PNG image
+@msg	the .pcraft document's {what} isn't a PNG image
+@msg	the 3D dialog is gone
+@msg	The 3D object is too complex to export
+@msg	The 3D object's mesh is incomplete or holds a value that is not a number
+@msg	The 3D projection is not finite
+@msg	The 3D render is too large; showing the shaded faces instead
+@msg	The 3D render shows solid colors only; showing the shaded faces instead
+@msg	The 3D shadow is too complex; turn Shadows off or simplify the art
+@msg	the <filter> element needs an id, the filter's name
+@msg	the action already has 10,000 steps
+@msg	the action has no included steps
+@msg	The action library changed. Reopen Options to edit it.
+@msg	the action set file can't be read in full
+@msg	the action set file holds more than 1,000 actions
+@msg	the action set file is larger than 8 MiB
+@msg	the action set file needs a later version of VectorCraft
+@msg	the action set names are not a list
+@msg	the action set would be larger than 8 MiB
+@msg	the action sets changed; nothing was deleted
+@msg	the action stopped playing: its document is no longer active
+@msg	the action “{_1}” has no included steps
+	The active document changed while the Color Picker was open
+@msg	The active document changed while the Color Picker was open
+@msg	the active document changed while the question was open; nothing was deleted
+	The active document changed. Review the export selection and try again.
+@msg	the active fill or stroke has no color: give `color`
+@msg	the active fill or stroke is drawn through an opacity mask: give `color`
+@msg	the active fill or stroke is hidden: give `color`
+@msg	the active paint is not a gradient
+@msg	The add-on settings apply only to the drawing where the dialog opened.
+@msg	the Affinity document has no page with a size
+	The agent settings were changed while automation used this window, so they were put back: only the person at the keyboard can change them. Close Preferences and open it again to change them.
+	The angle of the axes that arrow keys move along and that Shift holds drawing and moving to.
+@msg	the argument list is not an object
+@msg	the array buffer is too large
+@msg	the array's length is read-only
+@msg	the art behind the selection is not one color where it is read, and the color blends with it: give `against`
+@msg	The art is too large to copy as a picture: other apps get no PNG of it
+@msg	the art of a graph design in a graph series is drawn again from the design: edit the design to change it
+@msg	The artboard no longer exists.
+@msg	the artboard was not made
+	The artboards being renamed could not be found.
+@msg	the artboards don't fit on the canvas: fewer artboards, less spacing or a smaller size
+@msg	the artwork is too large for EPS: what follows 256 MB of PostScript was left out
+	The background is read at the center of the selection.
+@msg	the banner has no width or height
+@msg	the bitmap's inks couldn't be stored
+@msg	the bitmap's pixels don't match its size
+@msg	the bitmap's transparency doesn't match its size
+	The bounding box and the Transform panel measure point type by the ink of its glyphs instead of its em box.
+@msg	the bridged circles are too complex to unite
+@msg	the buffer's length must be a multiple of {size}
+@msg	the built version is empty
+@msg	the built version was already selected
+@msg	the byte offset is past the end of the buffer
+@msg	the byte offset of a {_1} must be a multiple of {size}
+	The canvas is drawn in sRGB.
+@msg	the character at byte {start} is not drawn: it falls before its path's start
+@msg	the character's size can't be measured
+@msg	the characters of threaded type can't be changed
+@msg	the characters of type with ruby can't be changed
+@msg	the circle is too small to draw at these coordinates
+@msg	the circle that matches the path there would reach past the canvas
+@msg	the circles are too far apart for this gap
+@msg	the circles are too far apart for this gap: raise the gap
+@msg	the circles are too far apart for this radius
+@msg	the circles are too far apart for this radius: raise the radius
+@msg	the clipping path stays at the bottom of its clip group; release the clipping mask first
+	The closest color that passes {level}: click to apply it.
+@msg	the CMYK image couldn't be written
+@msg	the code runs past its last instruction
+@msg	the color book holds more than {ASE_MAX_ENTRIES} colors
+@msg	the color book is cut short
+@msg	the color book's names take more than {_1} MB
+@msg	the color mask's settings are out of range
+	The color of controls that are on, chosen or focused; the menu is dimmed while the Color Scheme has an accent of its own.
+	The color of Smart Guide lines and labels.
+	The color of the grid; the lines between major gridlines are drawn in a fainter shade of it.
+	The color of the tile edge and the dashed swatch bounds shown while you edit a pattern.
+	The color of user and object slice outlines and their number boxes; auto slices use a dimmer shade of it.
+	The color settings changed. Reopen this dialog to continue.
+@msg	the combined layers don't fit the canvas
+@msg	the command gave no name
+@msg	the command made no object
+@msg	the composite fonts in the placed art and document cannot stand together
+@msg	the composite fonts make a file larger than 4 MB, which Import can't read; export fewer of them
+@msg	the compound path is hidden or locked
+@msg	the compound shape is too complex to expand
+@msg	the constructor did not return a typed array
+@msg	the constructor {name} did not give an object
+@msg	the container of the listed objects is gone
+@msg	the control {_1} cannot be clicked
+@msg	the control {_1} cannot take that change
+@msg	the control {_1} is disabled or hidden
+@msg	the copied bitmap is cut short
+@msg	the copies would hold more than {MAX_COPIED_OBJECTS} objects
+@msg	the copy `{user_id}` can't be read as a library
+@msg	the copy was not made
+@msg	the copy would leave the canvas
+@msg	the current fill is None: pick a fill or give `color`
+	The Curvature tool previews the curve to the pointer before you place the next point.
+@msg	the curve tolerance must be from 0.01 to 10 points
+@msg	the custom dictionary couldn't be saved to {_1}: {e}
+@msg	the custom dictionary {_1} can't be read ({why}), so it is left as it is
+@msg	the cut cannot be made on this art: {e}
+@msg	The cut lines do not enclose an area.
+	The cutter may have received part of the job before the send failed and may still cut what it received.
+@msg	the data isn't an EMF or WMF picture
+@msg	the data isn't an EPS or PostScript picture
+@msg	the data set is in another document
+@msg	the data set was not made
+@msg	the decoded samples don't fit the image
+@msg	the default printer
+	The defaults are applied when you click OK in Preferences. Cancel there keeps your current preferences.
+@msg	the deferred paste is no longer available
+@msg	the design is too big to draw at every data point of this graph
+@msg	the design is too big to draw in every column of this graph
+@msg	the destination layer holds a clipping mask
+@msg	the dialog has no control named {_1}
+@msg	the dialog has no control {id}
+@msg	the dialog has no fields
+@msg	the dialog has no Reset
+@msg	the dialog host isn't available
+@msg	the dialog is closed
+@msg	the dialog is gone
+@msg	the dialog is not open
+@msg	the dialog refuses OK while a dialog open over it waits for its answer
+	The dictionary must be UTF-8 text
+@msg	the dictionary stack overflowed
+	The dictionary text is too large
+	The distance between major gridlines, in every open document and in new ones; a VectorCraft document opens with the grid it was saved with.
+@msg	the document already has an SVG filter named {name}
+@msg	the document has another SVG filter named {name}: use svgFilter.apply, or svgFilter.define with `replace` to edit it
+@msg	the document has never been saved: give `folder`
+	The document has no artboards
+@msg	the document has no brushes to save
+@msg	the document has no color swatches
+@msg	the document has no Kinsoku set named '{shown}'
+@msg	the document has no layer
+@msg	the document has no pattern {pattern}
+@msg	the document has no SVG filter named {name}
+@msg	the document has no SVG filter named {r}
+@msg	the document has no swatch {n}
+@msg	the document has no symbols to save
+@msg	the document has no tag ids left
+@msg	the document has no visible art to capture
+@msg	the document has unsaved changes and no file to save them to: save it with saveAs first, or close with SaveOptions.DONOTSAVECHANGES
+@msg	the document has unsaved changes: save them first, or close with SaveOptions.SAVECHANGES or SaveOptions.DONOTSAVECHANGES
+@msg	the document has {count} slices, more than the {MAX_SLICES} a PSD file holds
+@msg	the document it was dropped on was closed
+@msg	the document it was dropped on was reverted
+@msg	the document it was placed in is not the active document
+@msg	the document it was placed in was closed
+@msg	the document it was placed in was reverted
+@msg	the document it was prepared for is no longer active
+@msg	the document sets a bleed that this PDF/X file leaves out: turn on Use document bleed settings
+@msg	the document the symbol came from is no longer open
+	The document was reverted. Reopen the dialog to edit saved names.
+	The document was reverted. Reopen the dialog to rename artboards.
+	The document was reverted. Reopen this dialog to continue.
+@msg	The document was reverted. Reopen this dialog to continue.
+	The document was reverted. Reopen Width Point Edit.
+@msg	the document was switched or reverted
+@msg	the document where this style was opened has closed
+	The document where you clicked to draw the shape has closed
+@msg	the document's color mode is {_1}, not RGB
+@msg	the document's swatches hold {_1} colors; the document reduction takes at most 255
+@msg	the DocumentPreset settings would hold more than {_1} bytes
+	The drawing dragged from was reverted.
+@msg	the drawing stopped being converted (please report this bug)
+	The drawing was closed while its export options were open
+	The drawing was reverted while its export options were open
+	The drawing was reverted while its file dialog was open
+@msg	the editing data's hash has no place
+	The Effect Gallery is closed
+@msg	the effective raster scale must be between 0.01 and 64 pixels per point
+@msg	the end is not a straight line or a circular arc
+@msg	the entities the document declares expand to too much text
+@msg	the envelope dialog is gone
+@msg	the envelope's content has no bounds
+@msg	the envelope's mesh is malformed
+@msg	the event's target is not a ScriptUI window or control
+@msg	The export returned no file contents
+@msg	The file chooser can only save “{_1}”: confirm “{name}” to save it
+@msg	the file has {_1} slices, more than the {MAX_SLICES} read
+@msg	the file has {count} slices, more than the {MAX_SLICES} read
+@msg	the file holds more than {COMPOSITE_FONTS_MAX} composite fonts
+@msg	the file holds no composite fonts
+@msg	the file holds no preferences
+@msg	the file holds two composite fonts named `{_1}`
+@msg	the file holds two presets named `{name}`
+@msg	the file holds {_1} presets, more than {TRACE_PRESET_MAX_COUNT}
+@msg	the file is larger than 1 MB
+@msg	the file is larger than 4 MB
+	The file is larger than 4 MiB, the most a plug-in panel is given.
+@msg	the file is larger than the {MAX_INPUT_BYTES} bytes an importer reads
+@msg	the file is larger than {_1} MB
+@msg	the file is larger than {_1} MiB
+@msg	the file is no longer in the plug-in store
+@msg	The file is not an image
+@msg	the file is not an image
+@msg	the file is not an XMP metadata template
+@msg	the file is too large
+@msg	the file isn't valid SVG: {e}
+@msg	the file names no plate
+@msg	the file was saved by a newer version of VectorCraft (version {v})
+@msg	the file was updated or encrypted already
+@msg	the file would be larger than {_1} MiB: export fewer with `names`
+@msg	the file's variable bindings weren't all read (bindings skipped: {_1}): those objects aren't bound to their variables
+@msg	the file's variable library couldn't be read: the Variables panel doesn't list it
+@msg	the file's variable library was partly read (entries skipped: {_1}): the Variables panel lists the rest
+@msg	the file's version {v} is newer than this version of VectorCraft reads ({TRACE_PRESET_VERSION})
+@msg	the file's {added} new presets would make more than {TRACE_PRESET_MAX_COUNT} saved tracing presets: delete some first
+@msg	the Find text is empty
+@msg	the first argument of DataView must be an ArrayBuffer
+@msg	the first character of a line has no character before it to kern: it moves only up and down (dy)
+	The first scratch disk choice: Startup, None or a folder path; VectorCraft stores it but does not use scratch disks yet.
+	The first transparency grid color. Set both colors the same for a solid background.
+@msg	the Flare Tool Options dialog is gone
+@msg	the Flatten Transparency dialog is closed
+@msg	The fold lines are too complex to check.
+@msg	the font {_1} is not available
+@msg	the format has no file extension
+@msg	the function's prototype is not an object
+@msg	the generator is already running
+@msg	the generator returned no objects
+@msg	the generator's art is larger than the {MAX_ART_BYTES} bytes a generated art object keeps
+	The gradient changed while the Color Picker was open. Reopen this dialog to continue.
+	The gradient stop popover target has changed
+@msg	the graphic can't be read: {e}
+@msg	the graphic is empty
+@msg	the graphic style target is missing
+@msg	the graphic's data is damaged
+@msg	the graphic's document has no artboard
+@msg	The graphics are too complex for this surface: simplify the symbols' art or reduce Segments
+@msg	The graphics are too complex: simplify the symbols' art
+@msg	the graphics could not be drawn
+@msg	the graphics need more than {MAX_TEXTURE_PIXELS} pixels of textures: lower textureSize (now {size})
+@msg	the grommet inset is too large for the banner
+@msg	the guide is hidden or locked
+@msg	the guide would reach past the edge of the canvas
+@msg	the header `{cell}` for `{name}` would read back as the variable `{other}`: rename one of them
+@msg	the header `{header}` for `{name}` would read back as the variable `{other}`: rename one of them
+@msg	the HEIC or HEIF file can't be read
+@msg	the HEIC or HEIF file holds a kind of image that can't be read
+@msg	the hem is too deep for the banner
+@msg	the host class {_1} describes the member {name} twice
+@msg	the host class {_1} describes {name}, which is not one of its members
+@msg	the host class {_1} is defined twice
+@msg	the host class {_1} names a member constructor, which is the name of its constructor
+@msg	the host class {_1} names the member {name} twice
+@msg	the host class {p} is not defined
+@msg	the image `{path}` isn't followed: {r}
+@msg	the image has no area to transform
+@msg	the image has no embedded pixels
+@msg	the image is distorted and has no matrix
+@msg	the image is distorted, so the results would not go beside it
+@msg	the image is empty
+@msg	the image is fully transparent
+@msg	the image is locked or hidden
+@msg	the image is not on an artboard; pass rect
+@msg	the image is on a layer with a clipping mask, which would hide the results
+@msg	the image is on a layer with an opacity mask, which would hide the results
+@msg	the image is on a layer with effects of its own, which would apply to the results
+@msg	the image is on a layer with fills or strokes of its own, which would apply to the results
+@msg	The image is the source art of a tracing
+@msg	the image is too large to change
+@msg	the image is too large to draw
+@msg	the image is {iw} × {ih} pixels and the artboard at that width is {rw} × {rh} pixels: their proportions differ
+@msg	the image or a group around it has effects that move or reshape it, so the results would not go beside it
+@msg	the image was not made
+@msg	the image would be {w} × {h} pixels; images are limited to 64 megapixels and {side} pixels a side: lower the resolution or the bounds
+@msg	the image would be {w} × {h} pixels; raster exports are limited to {MAX_RASTER_SIDE} pixels per side and {_1} megapixels: lower the scale or resolution
+@msg	the image's header does not describe its color space
+@msg	the image's header does not describe its pixels
+@msg	the image's pixels are missing
+@msg	the image's pixels are not in the document
+@msg	the image's pixels aren't in the document
+@msg	the image's pixels can't be read: {e}
+@msg	the image's proportions leave no size with both sides between 0.1 and 1000000 pt
+@msg	the image's size can't be read
+@msg	the image's transparency doesn't fit it
+@msg	the images hold more than {MAX_PIXEL_BYTES} bytes of pixels
+@msg	the import did not answer
+@msg	the import walked more layer lists than the test allows
+@msg	the importer returned no objects
+@msg	the Indexed Color dialog is gone
+@msg	the inset leaves artboard {i} ({_1}) no width or height
+@msg	the instance was not made
+@msg	the iterator has no throw method
+@msg	the iterator is not an object
+@msg	the iterator result is not an object
+@msg	the iterator's return gave something that is not an object
+@msg	the iterator's return is not a function
+@msg	the iterator's {name} is not a function
+@msg	the Japanese layout rules of legacy type were left out
+@msg	the job would print more than {_1} pages
+@msg	the job would print more than {MAX_PAGES} pages
+@msg	the JPEG 2000 file can't be read
+@msg	the JPEG 2000 file has an unsupported color space or JPX content
+@msg	the JPEG XL container is too large to read
+@msg	the JPEG XL file can't be read: {e}
+@msg	the JPEG XL file is cut short
+@msg	the key store can't read or keep the key
+@msg	the key store failed ({e})
+@msg	the key store is locked or can't be reached ({e})
+@msg	the knockout of 1 layer wasn't applied
+@msg	the knockout of {n} layers wasn't applied
+	The language of the interface; Auto uses the system's language. The dialog switches language as soon as you choose one.
+	The larger budget raises each object filter run's base instructions fivefold and keeps the same allowance per input byte; heavy filters, live effects, exporters and importers keep their own limits.
+	The last launch of VectorCraft stopped while the plug-in {name} was loading. It may not be what stopped it.
+	The last launch of VectorCraft stopped while these plug-ins were loading. Any one of them, or none, may be what stopped it.
+@msg	The last session of VectorCraft stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report
+@msg	the layer effects of 1 layer weren't drawn
+@msg	the layer effects of {n} layers weren't drawn
+	The layer holds a clipping mask.
+@msg	the layer is hidden or locked
+@msg	the layer is in another document
+@msg	the layer or group is hidden or locked
+@msg	the layer was not made
+@msg	the layers can't be read ({e}): the file opened as its merged image
+@msg	the layers can't be read ({e}): the file was placed as its merged image
+@msg	the layers hold no art to mask
+@msg	the Layers panel is not shown
+@msg	the layout moved
+@msg	the length cannot be redefined
+@msg	the library has a group `{name}` already
+@msg	the library has another item of that kind named `{name}`
+@msg	the library has no group `{name}`
+@msg	the library has no item `{item}`
+@msg	the library has no item `{other}`
+@msg	the library holds {MAX_GROUPS} groups already
+@msg	the library holds {MAX_ITEMS} items of this kind already
+@msg	the library item is damaged
+@msg	the library's file is outside the read roots
+@msg	the Line Breaking setting of legacy type was left out
+@msg	the line is too long, or the paths it passes too many, to check
+@msg	the lines and labels in graph group {_1} have different appearance rows: pass `aligned: true` or their ids
+@msg	The link is inside a symbol, graph design, pattern or opacity mask and has no place on the canvas
+@msg	the linked image shows its preview: embed or relink it first
+@msg	the list of Language packs hasn't been fetched
+	The list of Language packs hasn't been fetched yet: Refresh List gets it.
+@msg	the list {_1} has no item {k}
+@msg	the main script engine is new for each run and is never kept, so it cannot be dropped
+@msg	the manifest in the `{MANIFEST_SECTION}` custom section must give `abi` as {ABI_VERSION}, the ABI version this host implements
+@msg	the margin leaves no room on the sheet
+@msg	the margin, gap and columns leave no room for a font on the artboard
+@msg	the marks would go outside the isolated art: exit isolation mode first
+@msg	the marks would reach past the edge of the canvas (±{MAX_COORD} pt)
+@msg	the mask would hide every pixel
+@msg	the matrix cannot be applied exactly to this image
+@msg	the matrix gives the image no area
+@msg	the matrix has a value too large for a number
+@msg	the matrix is singular and cannot be inverted
+@msg	the matrix puts the image outside the canvas
+@msg	the memory for the array buffer could not be allocated
+@msg	the menu command is too long
+@msg	the metadata template contains no data
+	The metadata template is larger than 8 MB.
+@msg	the method needs an XML value
+@msg	the module doesn't have the SHA-256 `hash` gives: nothing was installed
+@msg	the module has more than one `{MANIFEST_SECTION}` custom section
+@msg	the module imports `env.{name}` with another type than the host's: it is {signature}
+@msg	the module imports `env.{name}`, which a plug-in may use only at plug-in API level {PROGRESS_API} (`api` {PROGRESS_API}) and with the permission `{permission}`
+@msg	the module lists `events`, so it must export `vc_event` with the type (param i32 i32) (result i32)
+@msg	the module must export `{name}` with the type {signature}
+@msg	the module must export its linear memory as `memory`
+@msg	the module reacts to no events
+@msg	the module's table section could not be read
+	The most undo steps each document keeps; lowering it drops the oldest steps when you click OK. Steps can also go sooner when they use too much memory.
+	The mouse wheel with Cmd/Ctrl held scrolls the canvas sideways.
+	The mouse wheel zooms the canvas instead of scrolling it.
+@msg	the name `{name}` isn't UTF-8 and was read as {label}: if it looks wrong, open the file with another legacyNameEncoding
+@msg	the name `{name}` isn't UTF-8, and parts of it aren't valid {label} either: open the file with another legacyNameEncoding
+@msg	the name is empty
+@msg	the name is too long
+@msg	the New Document profile {profile} could not be read: {reason}
+@msg	the note is empty
+@msg	the note is longer than 1,024 bytes
+@msg	the note is too long
+@msg	the object cannot be {what}: it did not stop being extensible
+@msg	the object has no bounds
+@msg	the object has no content a variable can drive
+@msg	the object has no fill, stroke or effect
+@msg	the object has no graphic style (pass `name`)
+@msg	the object has no {what} to scale
+@msg	the object is hidden or locked
+@msg	the object is not an editable parametric shape
+@msg	the object is not extensible
+@msg	the object is outside the isolated group
+@msg	the object was not made
+@msg	the objects don't match the plan
+@msg	the objects to change are no longer in the document
+	The objects were changed, deleted or locked. Reopen Raster Settings to continue.
+@msg	the offset is outside the bounds of the DataView
+@msg	the offset must not be negative
+@msg	the open and permissions passwords must differ
+@msg	the open dialog has no Reset
+@msg	the open edit could not be settled
+@msg	the operand stack overflowed
+@msg	the optimised image can't be read back: {e}
+@msg	the options must be a {class} object
+@msg	the options must be an object
+@msg	the options must be an {_1} object
+@msg	the output
+@msg	the output holds `{kind}`, which the importer's `outputKinds` doesn't list
+@msg	the page has no area
+@msg	the page of artboard {n} is {size}, longer than PDF's page limit of 14,400 pt (200 in): it is written with a UserUnit of {unit}, so apps that ignore UserUnit show it that many times smaller
+@msg	the page of artboard {n} is {size}, longer than PDF's page limit of 14,400 pt (200 in): {label} pages are written without a UserUnit, in points, and apps that keep to the limit cut the page to 200 in
+@msg	the page of artboard {n} is {size}, too long and narrow for PDF's page sides of 3 to 14,400 units: it is written with a UserUnit of {unit}, which keeps the short side at 3 units or more, and apps that keep to the limit cut the long side to 14,400 units
+@msg	the page's type in an unread object's box isn't in its page art
+@msg	the palette has no control named {_1}
+@msg	the panels are not hidden
+@msg	the parameters are larger than the {MAX_PARAMS_BYTES} bytes a generated art object keeps
+@msg	the parameters or body do not form one function
+@msg	the params must be an object, not {got}
+@msg	the parent must be a layer or sublayer
+	The pasted colors come from a document whose {model} profile is “{from}”; this document's is “{to}”.
+@msg	the pasted SVG filter {name} draws differently from the document's filter of that name, and no free name fits it
+@msg	the path can't be extended
+@msg	the path can't be inside one of the objects to attach
+	The path dialog is closed.
+@msg	the path has a corner there, so it has no single curvature
+@msg	the path has a cusp there, so it has no single curvature
+@msg	the path has no anchor points
+@msg	the path has no open subpath
+@msg	the path has no segments to measure
+@msg	the path has no {key} to overprint
+@msg	the path is empty
+@msg	the path is hidden or locked, or cannot be selected here
+@msg	the path is locked or hidden
+@msg	the path is straight there, so no circle matches its curvature
+@msg	the path is too long
+@msg	the path is too short to remove a point from
+@msg	the path is too short to shorten that much
+@msg	the path of object {id} would not be finite
+@msg	the path was not made
+@msg	the paths are too many or too tangled to find where they cross
+@msg	the paths are too many or too tangled to find where they cross (at most 10000 segments)
+@msg	the paths have nothing to merge there
+@msg	the paths have too many anchors to edit at once
+@msg	the PCX file is cut short
+@msg	the PCX file's header is damaged
+@msg	the PDF part couldn't be read ({_1}): the file opened from its editing data
+@msg	the PDF security settings were saved without their passwords: give openPassword or permissionsPassword again, or security without passwordRequired to export unprotected
+@msg	the pen table holds more than 255 pens
+	The Pen tool previews the next segment from the last anchor to the pointer before you click.
+@msg	the perspective grid is hidden
+	The perspective plane is missing
+@msg	the picked object is not found
+@msg	the PICT file is damaged
+@msg	the picture has no objects
+	The pictures the tools are shown with: Classic, the tool icons of version 0.24, or Current.
+@msg	The pieces of a hinge are not on one straight line.
+@msg	the Pixar file is cut short
+@msg	the Pixar file's header is damaged
+@msg	the Pixar file's image data is damaged
+@msg	the pixel buffer doesn't match the image size
+@msg	the place cursor that asked for these import options is no longer loaded
+@msg	the Placement Options target is missing
+@msg	the plates can't be kept
+	The plug-in is computing…
+@msg	the plug-in store can't be locked
+@msg	the plug-in's grant can't be removed from the plug-in store
+@msg	the point in `points` is on `center`
+@msg	the point to transform about must be a Transformation value
+@msg	The point type has no transform to reset
+@msg	The point type is aligned that way already
+@msg	the position table does not match the instructions
+@msg	the preferences are not readable
+@msg	The preferences file is larger than 1 MB
+@msg	The preferences file is not valid UTF-8
+@msg	the preset editor gave no name
+@msg	the preset {_1} is not a grid of that type
+@msg	the preset's name is too long
+	The preview leaves out part of this style
+@msg	the preview: {e}
+@msg	The print service cannot apply a paper keyword for this job.
+	The Print Tiling tool placed the pages (uncheck to place them with the placement again)
+@msg	The printer {_1} is no longer installed: the script's print jobs were not sent
+@msg	The printer's paper sizes are still loading; try Print again in a moment.
+@msg	the profile question changed since it was asked: answer the question it asks now
+	The profile's file is a link or a folder, so new documents get the default settings
+@msg	the program runs too long
+@msg	the program uses too much memory
+@msg	the Promise executor is not a function
+@msg	the prompt's text is longer than {MAX_PROMPT_BYTES} bytes
+@msg	the property cannot be redefined
+@msg	the prototype of the class's superclass is not an object or null
+@msg	the provider stopped with an internal error: {0}
+@msg	the provider's results do not match the request or are malformed
+@msg	the proxy did not set it
+@msg	the proxy handler's {name} is not a function
+@msg	the proxy has been revoked
+@msg	the proxy's defineProperty trap returned false
+@msg	the proxy's ownKeys trap returned too many names
+@msg	the proxy's {trap} trap {why}
+@msg	the PSD file's layer data uses an unknown compression ({m})
+@msg	the PSD file's layer groups are nested too deeply
+@msg	the PSD file's layer records are damaged
+@msg	the PSD file's layers take more memory to read than allowed
+@msg	the radix must be between 2 and 36
+	The Recolor Artwork rows changed while the Color Picker was open
+@msg	the Recolor with Preset target is missing
+@msg	the rectangle must have a width and a height
+@msg	the rectangle needs a size and must lie on the canvas
+@msg	the rectangle or line reaches too many paths to check
+@msg	the relative object must be a page item or a layer
+@msg	the replacement font is not available
+@msg	the results would have more than {0} anchor points: lower Detail or choose fewer styles
+@msg	the revolved object has no fill or stroke
+@msg	the RGB policy can't be {_1}
+@msg	the right side of 'in' is not an object
+@msg	the right side of 'instanceof' is not a function
+@msg	the RTF file has too many paragraphs or formatting changes to place as type (at most {MAX_PARAGRAPHS} paragraphs and {MAX_RUNS} runs)
+@msg	the RTF file is too large to place as type (at most {_1} MB)
+@msg	the runtime panicked
+@msg	the Save PDF dialog is not open
+@msg	the save would keep only some of its artboards: save it with saveAs first, or close with SaveOptions.DONOTSAVECHANGES
+@msg	the script added more objects and data to the documents than one run may add
+	The script asks to print these jobs. Its changes to the documents are kept whether or not you print.
+	The script asks to read a file you choose.
+	The script asks to read and write a file you choose.
+	The script asks to read and write a folder you choose, with everything in it.
+@msg	The script changed after its warning opened: check the warning again
+@msg	The script file access was already revoked
+@msg	the script file permissions could not be read: {e}
+@msg	the script file permissions could not be saved: {e}
+@msg	the script is no longer in the Scripts folder
+@msg	the script is not UTF-8 text
+@msg	the script is too large to run
+@msg	the script left a document that cannot be kept
+@msg	the script made more host calls than one run may make
+@msg	the script opened more file data than one run may open (32 MiB)
+@msg	the script palette event was dropped without a run: its palette or control can no longer take it
+@msg	the script palette {id} is hidden
+@msg	the script passed more data to and from commands than one run may pass
+	The script reports an error.
+@msg	The script was stopped and its changes were undone
+@msg	the script wrote more file data than one run may write (32 MiB)
+@msg	The script's print jobs were not sent
+@msg	the script's run is no longer available
+	The Scripts folder cannot be read
+	The Scripts folder is still being read
+@msg	The scripts waiting to run were not run
+	The second scratch disk choice: Startup, None or a folder path; VectorCraft stores it but does not use scratch disks yet.
+	The second transparency grid color. Set both colors the same for a solid background.
+@msg	the segment can't be bent that far
+@msg	The selected art has no islands to bridge
+@msg	the selected art has no width
+@msg	the selected art is nested more than {MAX_DEPTH} levels deep
+@msg	the selected art is too large to measure
+	The selected artwork changed. Restore the selection to continue.
+	The selected character's font is not available.
+	The selected objects have different graphics.
+@msg	the selected objects' colors differ: give `color`
+@msg	the selected objects' colors differ: give `opacity` or `color`
+	The selected text changed. Restore the selection to continue.
+	The selection changed. Run Export Selection again.
+@msg	the selection does not fit the sheet
+@msg	the selection draws nothing
+@msg	the selection has more than {MAX_LISTED} objects
+@msg	the selection has no area
+@msg	the selection has no area to repeat
+@msg	the selection has no art to export
+@msg	the selection has no bounds
+@msg	the selection has no gradient fill
+@msg	the selection has no gradient stroke
+@msg	the selection has no graphic style
+	The selection has no key object.
+@msg	the selection has no outlines to weed around
+@msg	the selection has no pattern fill
+@msg	the selection has no pattern stroke
+@msg	the selection has nothing to nest
+@msg	the session is gone
+	The set of colors the interface is drawn in.
+@msg	the set “{_1}” has more than one action “{_2}”
+@msg	the set “{_1}” has no action “{_2}”
+@msg	the sets must be a list of Kinsoku sets
+	The shape click document is missing
+	The shape click position is missing
+@msg	The shape contains invalid coordinates
+@msg	the shape would have no size
+@msg	the shape would reach past the edge of the canvas
+@msg	the shape's numbers are out of range
+@msg	the shapes are too complex: at most 2000 segments in all
+@msg	the shapes are too degenerate to combine
+@msg	the shapes cross themselves and each other too often to combine
+	The size of anchor points and direction handle ends on the canvas; larger anchors can also be picked from farther away.
+	The size of each transparency grid square on screen.
+	The slice selection changed while the dialog was open.
+@msg	the slice would leave the canvas
+@msg	the slices are stored in version {v}, which isn't read
+@msg	the slices are too large for PSD (at most 4 GB)
+@msg	the slices can't be read ({e}) and were left out
+@msg	the slices' descriptor has a reference of an unknown kind ({_1})
+@msg	the slices' descriptor has a value of an unknown type ({_1})
+@msg	the slices' descriptor has a version other than 16
+@msg	the slices' descriptor has no list of slices
+@msg	the slices' descriptor holds too many values
+@msg	the slices' descriptor lists something other than a slice
+@msg	the slices' descriptor nests too deep
+@msg	The source art must be in this document
+@msg	the source does not fit in the typed array at that offset
+@msg	the source image has no single resolution
+@msg	the source object has no height
+@msg	the source object has no width
+@msg	the source object has no width or no height
+@msg	the spacing makes more than {MAX_GROMMETS} grommets
+	The Split Into Grid dialog is closed.
+@msg	the startup preset's name is too long
+	The step for baseline shift: in horizontal type, Alt and Shift with the Up or Down Arrow move the baseline by one step, or five with Cmd/Ctrl.
+	The step for tracking and kerning, in thousandths of an em: in horizontal type, Alt with the Left or Right Arrow changes the kerning at the caret or the tracking of the selected text by one step, or five with Cmd/Ctrl.
+	The step for type size and leading: Cmd/Ctrl+Shift+. and Cmd/Ctrl+Shift+, change the size by one step, or five with Alt too; in horizontal type, Alt with the Up or Down Arrow changes the leading by one step, or five with Cmd/Ctrl.
+	The stop was changed by another edit. No stop is selected.
+	The stroke's brush keeps its own size, so a width profile does not change it. Remove the brush to use a profile.
+@msg	The stroke's brush keeps its own size, so a width profile does not change it. Remove the brush to use a profile.
+@msg	the styles of a text range cannot be added or removed
+@msg	the subpath has no ends to extend (it is closed or a single point)
+@msg	the subpath is closed
+@msg	the subpath is closed or too short to close
+@msg	the superclass is not a constructor
+@msg	the surface has no map
+@msg	the SVG expands to more than {0} nested SVG images
+@msg	the SVG expands to more than {0} objects
+@msg	the SVG expands to more than {0} objects, more than the {1} MB of memory available has room for
+@msg	The SVG file is larger than 16 MB
+@msg	the SVG file is larger than {MAX_IMPORT_BYTES} bytes
+@msg	the SVG filter can't be drawn: check its primitives and their inputs
+@msg	the SVG Filter dialog is gone
+@msg	the SVG filter has no primitives
+@msg	the SVG filter is too large once its attributes are written out
+@msg	the SVG filter isn't valid XML: {e}
+@msg	the SVG has no drawable objects
+@msg	the SVG's style sheets take too long to match
+@msg	the SVG's styles expand to more than {0} MB
+@msg	the SVGZ file unpacks to more than {_1} MB
+	The swatch could not be kept because another swatch has its name and color.
+@msg	the swatch exchange file holds more than {ASE_MAX_ENTRIES} colors and groups
+@msg	the swatch exchange file is cut short
+	The swatch no longer exists.
+@msg	the Swatch Options dialog is gone
+@msg	the symbols are nested too deeply to expand their instances
+	The system matches the window to the display's colors.
+@msg	the tab stops were not set
+@msg	the tag was not added
+	The target must be gradientStop
+@msg	the template name can't be empty
+@msg	the template name isn't usable as a file name
+@msg	the text file is too large to place as type (at most {_1} MB)
+@msg	the text frame is not {_1} type
+@msg	the text is empty
+@msg	the text is in another document than the style
+@msg	the text is longer than 16 KiB
+@msg	the text is over {_1} MB
+	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.
+@msg	the text of type given as `truncated` can't be changed
+@msg	the text's transform cannot be measured
+@msg	the texture's opacity could not be drawn
+@msg	the title is too long
+@msg	the tool name is too long
+@msg	the toolbar `{_1}` has no button for `{id}`
+@msg	the toolbar `{toolbar}` is in another workspace
+@msg	the top object must be a path
+@msg	the tracing has no recorded options
+@msg	the tracing's options are damaged
+@msg	the trailer has no size
+@msg	the Transform dialog is closed
+@msg	the Transform dialog was replaced
+@msg	the Transform Each dialog is closed
+@msg	the transformation has a value too large for a number
+@msg	the transformation is singular and would flatten the object
+@msg	the transformation would take the object past the canvas
+@msg	the two frames are already in one story: the link would make a loop or reorder it
+@msg	the type holds more than {MAX_TEXT_TOTAL} bytes of text
+@msg	the type object is flattened to nothing
+@msg	the typed array does not fit in the buffer
+	The unit for new documents from built-in sizes other than pixel sizes and for opened files that record no unit; choosing one here and clicking OK also sets the active document's units.
+@msg	the value bind was called on is not a function
+@msg	the value is a primitive
+@msg	the value is not a constructor
+@msg	the value is not a function
+@msg	the value is not a generator object
+@msg	the value is not a valid XML name
+@msg	the value is not an XML attribute name
+@msg	the value is not iterable
+@msg	the value of axis `{tag}` must be a number or null
+@msg	the variable is bound to more than {MAX_LISTED} objects
+@msg	the variable is in another document
+@msg	the variable library declares more than {MAX_LIBRARY_DATASETS} data sets
+@msg	the variable library declares more than {MAX_LIBRARY_ENTITIES} entities
+@msg	the variable library declares more than {MAX_LIBRARY_VARIABLES} variables
+@msg	the variable library is larger than {MAX_LIBRARY_BYTES} bytes
+@msg	the variable library's document type declaration holds something other than entities of plain text
+@msg	the vector masks of 1 layer weren't applied
+@msg	the vector masks of {n} layers weren't applied
+	The VECTORCRAFT_TITLEBAR environment variable chooses the title bar while it is set.
+@msg	the view does not fit in the buffer
+@msg	the weeding lines cross the art's outlines too many times to measure; use fewer lines
+@msg	the weeding lines pass too close to too many outline segments to measure; use fewer lines or a smaller gap
+@msg	the weeding lines would be more than {max_pieces} pieces
+@msg	the window has no dock
+@msg	the window has not drawn a frame
+@msg	the window launch identity was already selected
+@msg	the wireframe has more than {MAX_WIRE_EDGES} edges
+@msg	the Word document has more than {_1} MB of formatting properties, too many to place
+@msg	the Word document has more than {MAX_PAGES} pages of properties, too many to place
+@msg	the Word document has more than {MAX_RUNS} runs of character or paragraph properties, too many to place
+@msg	the Word document has too much text or formatting to place as type (at most {MAX_PARAGRAPHS} paragraphs, {MAX_RUNS} runs and {_1} MB of text)
+@msg	the Word document has too much text to place as type (at most {_1} MB)
+@msg	the Word document is encrypted or protected with a password; save it without one to place it
+@msg	the Word document is too large to place (its {name} stream holds more than {_1} MB)
+@msg	the Word document was saved by Word 6.0 or Word 95, which VectorCraft doesn't read; save it as a Word 97-2003 document
+@msg	the Word document's text is made of more than {MAX_PIECES} pieces, too many to place
+	The workspace file has no name
+@msg	the written PDF has no catalog
+@msg	the written PDF has no cross-reference table
+@msg	the written PDF's metadata can't be edited
+@msg	the {_1} file holds no records
+@msg	the {_1} header is damaged
+@msg	the {_1} plate can't be read: {e}
+@msg	the {_1} plate lies outside the file
+@msg	the {_1} slider has no field `{field}`
+@msg	the {kind} tool has no options
+@msg	the {kind} tool has no size dialog
+	The {language} Language pack is installed.
+	The {language} Language pack is removed.
+@msg	the {locale} pack is still installing
+@msg	the {name} profile can't be read: {e}
+@msg	The {name} profile could not be read, so the new document has the default settings: {reason}
+@msg	the {name} profile's [Normal Character Style] has attributes charStyle.new does not take
+@msg	the {tab} tab has no button for `action` {action}
+@msg	the {what} is too long
+	Theme colors
+@msg	there are no colour swatches to draw
+@msg	there is already a design named `{name}`
+@msg	there is already a design named `{to}`
+@msg	there is already a toolbar named `{name}`
+@msg	there is already a toolbar named `{to}`
+@msg	there is no action set “{_1}”
+@msg	there is no artboard for the sheet
+@msg	there is no artboard {i}
+@msg	there is no banner to mark
+@msg	there is no clock here
+@msg	there is no clock here: give `time` (Unix seconds)
+	There is no current fill.
+@msg	There is no default printer: set PrintOptions.printerName
+@msg	there is no key store
+	There is no Language pack for {language} yet.
+@msg	there is no Language pack for {locale}
+@msg	there is no library: create one first
+@msg	there is no room for the results to the right of the image
+@msg	there is no script engine named {name}
+@msg	there is no script palette {id}
+@msg	there is no window to ask in
+	There is no window to show New Document in.
+	There is no window to show Proof Setup in.
+	There is no window to show the dialog in
+@msg	There is no window to show the dialog in.
+	These changes belong to the document this dialog was opened for.
+	These checks do not certify an exported file.
+	These machine settings have not been checked on the machine itself.
+@msg	these paths are too degenerate for Shaper
+	These settings aren't available yet.
+	These settings can't be applied yet.
+	These settings can't be applied: {error}
+@msg	these shapes are too small to measure
+@msg	these shapes take too long to search
+	Thicken
+@msg	thickness must be from 0.01 to 5000 pt
+	Thin
+	Third Point Sets Direction
+@msg	this `ratio` changes the star's anchors, so it can't be set with `radius` or `kind`: set the corners in a call of their own
+	This adjustment can only apply to the document where it was opened.
+	This artboard was removed.
+@msg	this binary DXF file is damaged or cut short
+@msg	this build doesn't read display profiles
+@msg	this built-in cannot be subclassed
+@msg	this CDR drawing can't be read ({why})
+@msg	this CMX file can't be read ({why})
+	This desktop draws the window's title bar with this option on or off while VectorCraft Title Bar on Every Desktop is off.
+	This dialog was opened in a different document.
+@msg	This effect
+@msg	this export dialog is no longer open
+	This file is not the plug-in installed before with this ID. It gets the settings and cache kept for that ID.
+@msg	this function's script run has ended
+	This graph design belongs to the document that opened the dialog.
+	This graphic style belongs to the document that opened the dialog.
+@msg	this host takes no effects here
+@msg	this is a compiled script, which cannot be run; use its source text
+@msg	this is not a CharacterStyles
+@msg	this is not a collection of text
+@msg	this is not a DocumentPreset
+@msg	this is not a page item
+@msg	this is not a PathItem
+@msg	this is not a PathItems
+@msg	this is not a PathPoint
+@msg	this is not a PathPoints
+@msg	this is not a PlacedItem
+@msg	this is not a PluginItem
+@msg	this is not a Preferences object
+@msg	this is not a Printer
+@msg	this is not a Story
+@msg	this is not a SymbolItem
+@msg	this is not a Tag
+@msg	this is not a Tags collection
+@msg	this is not a TextFrame
+@msg	this is not a View
+@msg	this is not a {_1}
+@msg	this is not a {class}
+@msg	this is not a {cls}
+@msg	this is not a {c}
+@msg	this is not a {name}
+@msg	this is not a {what}
+@msg	this is not an HP-GL export
+@msg	this library cannot add items to a drawing
+@msg	This name can't be used.
+	This plug-in is no longer installed.
+@msg	this question has no such choice
+	This script has added a great many objects. Continue, or stop it and undo what it did?
+	This symbol belongs to the document that opened the dialog.
+	This workspace file is too large
+	This workspace is too large to export
+	This workspace name is not available
+@msg	threaded type can't be numbered: its frames share one story
+@msg	three shapes set the radius themselves: leave `radius` out
+	Three-Point Arc
+	Three-Point Arc Tool
+@msg	through applies to scope "connected"
+@msg	through must be an array of at most 4096 edge ids
+@msg	through: {id} is not an edge of {g}, or is given twice
+@msg	thumbnail: no page {v} (the {what} has {count})
+	Thunder
+	Tick a target or a line of text.
+	Tick at least one kind of container.
+	Tick Width or Height.
+	Tide
+	Tide Crest
+@msg	TIFF colour profile: {e}
+@msg	TIFF encoding failed: the pixel buffer doesn't match the image size
+	Tile Spacing:
+@msg	tileRange of {what}: {e}
+	Tiles
+@msg	tiling
+@msg	time budget
+	time unavailable
+@msg	tintReduction must be from 0 to 100 %
+	Tip
+@msg	title can't be empty
+@msg	title must be a string
+@msg	to (the new name) is required
+	To link a script here, enter its URL.
+@msg	to must be fill or stroke
+@msg	to must be smooth or corner
+	To:
+@msg	toExponential() digits must be between 0 and 20
+@msg	toFixed() digits must be between 0 and 20
+@msg	toISOString is not a function
+@msg	tolerance must be 0 or more
+@msg	tolerance must be a number from 0 to 0.05
+	Tone 1
+	Tone 2
+	Tone 3
+	Tone 4
+	Tones
+@msg	too large for a zip archive: package to a folder
+@msg	too many `points` (at most 100000)
+@msg	too many anchor points (limit {MAX_ANCHORS})
+@msg	too many arguments
+@msg	Too many breaks to remove at once
+@msg	too many characters: at most {MAX_CHARS}
+@msg	too many classes
+@msg	too many dots for this size: lower the frequency
+@msg	too many filters over one file
+@msg	too many groups
+@msg	too many layers for PSD (at most 32767)
+@msg	too many numbers or placeholders to replace: at most {MAX_MATCHES}
+@msg	too many objects selected (at most 20000)
+@msg	too many overlapping paths for Shaper
+@msg	Too many pieces to make at once
+@msg	too many promises to combine
+@msg	too many quantifiers
+@msg	Too many Revolve faces for visibility evaluation
+@msg	too many saved clips
+@msg	too many saved graphics states
+@msg	too many Shaper edits
+@msg	too many swatch exchange blocks
+@msg	Too many type objects to change at once
+@msg	too many type objects: at most {MAX_TEXTS}
+	Tool Condition:
+	Tool Icons
+	tool shortcuts must be a single key (optionally with Shift)
+	Tool:
+@msg	toolbar (a toolbar's name) is required: only toolbars made with New Toolbar hold commands
+@msg	toolbar (a toolbar's name) must be a string
+@msg	toolbar name can't be empty
+	Toolbar: Add Command
+	Toolbar: Remove Command
+	Toolbar: Rename Button
+	Toolpaths on the media
+	Top Left Corner
+	Top Right Corner
+@msg	top scope out of range
+@msg	toPrecision() argument must be between 1 and 21
+@msg	toSource: a getter cannot be written as source
+@msg	toSource: a Symbol cannot be written as source
+@msg	toSource: an array with properties besides its elements, a property that is not enumerable or another prototype cannot be written as source
+@msg	toSource: an object with a property that is not enumerable, or whose prototype is not Object.prototype, cannot be written as source
+@msg	toSource: an object with a Symbol property cannot be written as source
+@msg	toSource: the source is too long
+@msg	toSource: the value contains itself
+@msg	toSource: the value has too many entries
+@msg	toSource: the value is nested too deep
+@msg	toString is not a function
+	Total Width
+	Touch
+	Touching
+	Tracing images and comparing fonts…
+	Tracing images…
+	Tracing presets
+	Tracing Settings
+@msg	TracingObject.expandTracing(true) is not implemented
+@msg	TracingOptions requires fills or strokes
+@msg	TracingOptions.loadFromPreset: no built-in or saved preset has that name
+@msg	TracingOptions.palette must be a string
+@msg	TracingOptions.tracingMode has no value for this tracing's mode
+@msg	TracingOptions.tracingMode must be a TracingModeType value
+@msg	TracingOptions.{method} needs a preset name, as a string
+@msg	TracingOptions.{method}: a preset name cannot hold / \\ : or control characters
+@msg	TracingOptions.{method}: a preset name has at most {MAX_PRESET_NAME} bytes
+@msg	TracingOptions.{method}: the preset name is empty
+@msg	TracingOptions.{name} has an invalid value
+@msg	TracingOptions.{name} has no value for the Split view
+@msg	TracingOptions.{name} is out of range: {range}
+@msg	TracingOptions.{name} must be a {kind} value
+	Track cube
+@msg	tracking must be from -1000 to 10000
+	Trailing Zeros
+	Transparency Dither Amount:
+	Transparency Dither:
+	Transparency Grid Preview
+@msg	transparencyDither must be {IDS}, not {v}
+@msg	transparencyDitherAmount must be a whole number from 0 to 100, not {v}
+	Transparent, or overlaps transparent objects: check its separations
+@msg	transparentImages {v}: "flatten" (the default) or "omit"
+	Trap
+@msg	Trap: more than {_1} pairs of objects lie close enough to trap, or too many objects share a horizontal range; trap fewer objects at a time
+@msg	Trap: no edges of different colours meet among the selected objects
+@msg	Trap: select two or more objects filled with solid colours
+	Tree
+	Triangles
+	Trim Inner Stroke Lobes on Tight Curves
+@msg	trim keeps the image's pixels as they are: leave out ppi
+	Trim Mark Weight:
+	Trim Marks
+@msg	Trim View hides the guides and the grid; turn it off first
+@msg	true or false
+	Turkish
+	Turn Off
+	Turn Off Data Recovery for Complex Documents
+	Turn On
+@msg	turn on at least one side
+	Turn the Contour into plain paths
+	Turns objects around a reference point.
+@msg	tutorial `{id}` has no practice sample
+	Twin Curl
+liquify-tool	Twirl
+	Twisted
+	Twists the outlines of paths into swirls.
+@msg	two character sets are named `{name}`
+@msg	two composite fonts are named `{_1}`
+@msg	Two fold lines lie on top of each other.
+@msg	two incoming composite fonts are named `{_1}`
+@msg	two Kinsoku sets are named `{_1}`
+@msg	two Kinsoku sets come from `{f}`
+@msg	Two panels pass through each other.
+@msg	two saved selections would be named `{_1}`
+@msg	two shapes need a `radius`
+	Two Tone
+liquify-kind	type
+@msg	Type a resolution from 1 to 2400 ppi
+	Type a sample text.
+@msg	type dimension cannot be represented with this text transform
+@msg	type dimension must be finite
+	Type is written as glyph outlines, which need no fonts.
+@msg	type must be static or dynamic, not {v}
+@msg	type needs at least one run
+	Type Objects
+@msg	type objects can't be isolated
+@msg	type on a path keeps at least two anchors on its path, within the canvas (object {id})
+	Type Size:
+@msg	type that changes writing direction inside a text object opens in the direction of its first character
+	Type to find a command
+	Type Tools
+@msg	type used as a mask in linked areas, wraparound text or a compound path doesn't clip
+	Type your text to preview
+@msg	TypedArray cannot be called or constructed; use a typed array constructor such as Uint8Array
+@msg	TypedArray.from must be called on a typed array constructor
+@msg	TypedArray.of must be called on a typed array constructor
+@msg	TypedArray.prototype.{name} was called on a value that is not a typed array
+@msg	TypedArray.{name} constructor returned a typed array that is too short
+@msg	TypedArray.{name} must be called on a typed array constructor
+	Typing a list marker such as 1. or * and then a space at the start of a paragraph makes the paragraph a list.
+@msg	typing in progress isn't in what the plug-in was given: nothing was changed
+	UI Badges
+	UI Frames
+@msg	ui.character.set needs value
+@msg	ui.character.{action} needs {name}
+@msg	ui.dock `{operation}` is not available in VectorCraft
+@msg	ui.glyphs.glyphForm needs a form
+@msg	ui.glyphs.show needs a category
+	Umber
+	Undock Panel
+	Undock Panel Group
+	Undos
+@msg	unexpected host trap
+@msg	unexpected resources
+	Ungroup Keeps Clipping Masks
+	Ungroup leaves clipping masks whole. Object › Clipping Mask › Release still removes the mask.
+@msg	Uniform stays first in the Profile list
+	Unit
+	Unit Converter
+	Unit Converter Panel
+	Units & Scale
+@msg	units must be a RulerUnits value
+@msg	units: px, pt, mm, cm or in
+variable-kind	Unknown
+@msg	unknown `by` "{name}": expected one of {_1}
+@msg	unknown agent setting `{unknown}` ({_1})
+@msg	unknown align `{other}`
+@msg	unknown arrowhead {v}
+@msg	unknown artboardLayout key `{k}` (layout, columns, rows, spacing, rightToLeft)
+@msg	unknown attribute `{attribute}`
+@msg	unknown attribute `{key}`
+@msg	unknown attribute `{k}`
+@msg	unknown axis `{other}` (vertical|horizontal|free)
+@msg	unknown blend mode `{b}`
+@msg	unknown blend mode {b}
+@msg	unknown blending mode; `blend` is one of {_1}
+@msg	unknown brush type `{o}`
+@msg	unknown category `{category}`; one of {_1}
+@msg	unknown category `{c}`
+@msg	unknown category `{c}` ({_1})
+@msg	unknown character attribute {key}
+@msg	unknown character option {other}
+@msg	unknown character style number field
+@msg	unknown CMYK profile `{name}`
+@msg	unknown colour profile: {0}
+@msg	unknown command `{0}`; did you mean `{1}`?
+@msg	unknown command `{cmd}`
+@msg	unknown command `{id}`
+@msg	unknown command ui.character.{other}
+@msg	unknown command {FLOOD_FILL}
+@msg	Unknown command {id}
+@msg	unknown command {SET_FOLD_ANGLE}
+@msg	Unknown dimension orientation
+@msg	unknown dither `{d}` (diffusion, pattern, noise or none)
+@msg	unknown docking command `{id}`
+@msg	unknown effect `{effect}`
+@msg	unknown effect `{e}`
+@msg	unknown effect {_1}
+@msg	unknown end {e}
+@msg	unknown field `{field}`
+@msg	unknown field `{key}`
+@msg	unknown flattenerPreset `{name}` (High Resolution, Medium Resolution, Low Resolution or a saved one: see flattener.presets.list)
+	Unknown format
+@msg	unknown format `{f}` (vcswatches, gpl, ase or css)
+@msg	unknown from {f}
+@msg	unknown glyph form `{wanted}`
+@msg	unknown graph type `{t}`
+@msg	unknown graphic style `{n}`
+@msg	unknown grid colours `{name}` (one of {_1})
+@msg	unknown gridType `{t}`
+@msg	unknown highlight `{v}`
+@msg	unknown intent `{intent}`
+@msg	unknown intent `{i}`
+@msg	unknown issue kind {id}
+@msg	unknown issue kind {v}
+@msg	unknown key '{k}'
+@msg	unknown key `{k}`; a font takes name, parts and custom
+@msg	unknown key `{k}`; a set takes {_1}
+@msg	unknown key `{k}`; the keys here are {_1}
+@msg	unknown knockout state {k}
+@msg	unknown language `{language}` (one of {_1})
+@msg	unknown language `{l}` (one of {_1})
+@msg	unknown light setting: use color, intensity, rotation, height, softness or behind
+@msg	unknown method `{m}` ({_1})
+@msg	unknown mode `{other}` (gray, rgb, hsb, lab, cmyk or web)
+@msg	unknown mode `{other}` (mono|cmyk)
+@msg	unknown mode `{other}` (rgb|cmyk|gray|global)
+@msg	unknown mode `{other}` (set, add, subtract)
+@msg	unknown mode `{o}`
+@msg	unknown mode {m}
+@msg	unknown model `{other}`
+@msg	unknown model `{other}` (keep, new or document)
+@msg	unknown op {o}
+@msg	unknown OpenType feature `{t}`
+@msg	unknown OpenType feature `{t}` (liga, calt, dlig, smcp, frac, onum, tnum, ordn, swsh, ss01–ss20, salt, titl, pnum, lnum, sups, subs, numr, dnom, aalt, hkna, ital; prefix - to turn off; swsh, ss01–ss20, salt, titl, pnum, lnum, sups, subs, numr, dnom and aalt take an alternate's number as `tag=N` with N from 0 to {_1}, as `salt=2`)
+@msg	unknown OpenType feature `{t}` in featureChanges (the tags `features` takes)
+@msg	unknown order `{o}`: toggle, front, forward, backward or back
+@msg	unknown overprints `{v}` (preserve, simulate or discard)
+@msg	unknown panel
+@msg	unknown panel `{panel}`
+@msg	unknown paragraph command {id}
+@msg	unknown paragraph option {key}
+@msg	unknown parameter `{key}`
+@msg	unknown parameter `{key}`; `{object}` takes: {keys}
+@msg	unknown parameter `{key}`; the command takes: {_1}
+@msg	unknown parameter `{key}`; the command takes: {only}
+@msg	unknown parameter `{key}`; {why_not}
+@msg	unknown parameter `{path}`; it takes: {keys}
+@msg	unknown parameter `{path}`; the object takes no keys
+@msg	unknown PDF preset `{name}` (presets: {_1})
+@msg	unknown permission `{shown}`
+@msg	unknown pieLegend `{v}` (none, standard or wedges)
+@msg	unknown piePosition `{v}` (even, ratio or stacked)
+@msg	unknown pieSort `{v}` (none, all or first)
+@msg	unknown plate `{n}`
+@msg	unknown preference `{k}`
+@msg	unknown preset `{name}`: not a built-in or saved preset (see imageTrace.presets)
+@msg	unknown profile {id} (see stroke.widthProfile.list)
+@msg	unknown proof target `{target}`
+@msg	unknown proof target `{t}`
+@msg	unknown quotes key `{k}` (double, single)
+@msg	unknown reduction `{reduction}` (selective, perceptual, adaptive, web, gray, blackWhite, uniform or document)
+@msg	unknown resolution `{v}`
+@msg	unknown RGB profile `{name}`
+@msg	unknown role `{id}`: cut, crease, partialCut or perforation
+@msg	unknown role `{id}`: cut, crease, partialCut, perforation or none
+@msg	unknown rule `{rule}` ({_1})
+@msg	unknown rule `{r}` (see color.harmony)
+@msg	unknown setting `{k}`
+@msg	unknown spacing `{o}` (smooth|steps|distance)
+@msg	unknown tileType `{t}` ({_1})
+@msg	unknown tutorial `{id}` (see learn.list)
+	unknown type
+@msg	unknown ui.dock operation `{other}`
+@msg	unknown units
+@msg	unknown units `{u}`
+@msg	unknown value axis `{v}` (left, right or both)
+@msg	unknown variation `{v}` (tintsShades|warmCool|vividMuted)
+@msg	unknown Warp style
+@msg	unknown warp style `{s}`
+@msg	unknown {key} `{v}` (none, short or full)
+@msg	unknown {key} profile `{n}`
+@msg	unknown {k} key `{key}` (size, position)
+	Unlock Selected
+@msg	unmatched ')'
+@msg	unpacked {_1} bytes instead of {len}
+@msg	unreadable object
+@msg	unsafe destination file name
+	Unsupported VectorCraft workspace file version
+@msg	unterminated character class
+@msg	unterminated group
+	Update check is not supported in the web browser.
+@msg	update: this is not a ScriptUI window or container
+	Use at most 255 characters for the layer name.
+	Use Fonts Embedded in Imported PDFs
+	Use Mojikumi Preset Spacing
+@msg	use paths or compound paths
+	Use Profile Defaults
+	Use Ratio
+	Use Standard Sizing When Opening SVG Files
+	Use these colors and size in every document that shows the transparency grid.
+	Use:
+@msg	useArtboards must be true or false, not {v}
+@plural	Used {n} time|Used {n} times
+	Uses 96 SVG pixels per inch. Pixel-sized and unitless artwork opens at 75% of its legacy size when neither root dimension is physical.
+	Uses a PDF's embedded glyphs for imported text when its font is missing; off, it uses the fallback font.
+	Uses enclosed shapes and glyph outlines to find visual centers for Align and Distribute.
+	Uses higher contrast for interface text, keyboard focus indicators, and outlines of selected controls.
+@msg	value for `{var}` must match its variable kind
+	Values
+font-technology	Variable
+@msg	variable `{_1}` is already defined
+@msg	variable `{_1}` starts or ends with white space or holds a control character, which a variable library can't hold
+@msg	variable `{name}` can't be saved in a variable library: rename it to start with a letter or `_`, without spaces or symbols other than `-`, `_` and `.`
+@msg	variable `{name}` is a {_1} variable, and this slot takes a {_2} variable
+@msg	variable `{name}` is already defined
+@msg	variable `{to}` already exists
+	Variable Width Profile: {profile}
+@msg	variablesLocked must be true or false
+	Variations
+	Variations:
+@msg	vc.document{place} is too large for a script
+@msg	vc.log(level, text) takes a level, 0 (error), 1 (warning), 2 (information) or 3 (debug), and a string
+@msg	vc.log: the log of this run is full
+@msg	vc.progress(done, total) takes two numbers
+@msg	vc.run: give a command id, as a string
+@msg	vc.run: takes a command id and an object of parameters
+@msg	vc.run: the parameters must be an object
+@msg	vc.run: the result{place} is too large for a script
+@msg	vc_abi_version returned {v}; this host implements version {ABI_VERSION}
+@msg	vc_alloc returned 0 (out of memory)
+@msg	vc_alloc returned a block outside memory
+@msg	vc_call `{shown}`: the arguments are not a JSON object
+@msg	vc_call `{shown}`: the id or the arguments are not UTF-8
+@msg	vc_call `{shown}`: the id or the arguments lie outside the module's memory
+@msg	vc_call `{shown}`: the manifest's `commandAllowlist` doesn't list it
+@msg	vc_event returned {code}
+@msg	vc_run returned error code {packed}
+	Vector Packs
+	VectorCraft files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.
+	VectorCraft Nightly's updates come from ArtCraft Launcher.
+@msg	VectorCraft reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}
+	VectorCraft stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.
+	VectorCraft Title Bar on Every Desktop
+	VectorCraft Updates
+	VectorCraft Workspace
+	VectorCraft {release} and later (version {n})
+	Vehicle Icons
+	Version: {version}
+	Vertical Gap
+	Vertical Shear
+@msg	videoRulerPixelAspectRatio must be a number from 0.1 to 10
+@msg	view is required
+	View more
+@msg	view must be one of {_1}
+@msg	view.curvatureComb takes no parameters
+@msg	viewed must be true or false
+	Vignette
+variable-kind	Visibility
+	W: {:.1}%\nH: {:.1}%
+	Waiting for the cutter to be ready…
+	Waiting for the cutter to find the registration marks…
+	Warichu Settings
+	Warichu Settings can only change the document where it was opened.
+	Warichu Settings opens with Preview on, so the text shows each change as you make it. When the dialog closes, its Preview box is saved to this setting.
+	Warichu Settings…
+liquify-tool	Warp
+@msg	warpStyle can only edit an applied Warp effect
+	WCAG 2.2 contrast minimums: normal text AA 4.5:1 (1.4.3) and AAA 7:1 (1.4.6), large text AA 3:1 and AAA 4.5:1, graphics and controls AA 3:1 (1.4.11).
+	Weather Icons
+@msg	WebP colour profile: {e}
+@msg	WebP encoding failed: {e}
+	When on, a number typed without a unit into a field in picas is read in points.
+	When Pasting Text
+	When Snap to Grid is on, always use the nearest grid line. Turn this off to snap only within two pixels on screen.
+	When you change the font or font style of text, characters the new font has no glyph for keep the font they had.
+	When you drag a curved segment, both of its handles keep their directions and only change length; a handle pushed through its anchor makes that anchor a corner. Shift-drag overrides this and bends perpendicular to the chord, which can change both handle directions.
+	When you move anchor points, each curve with one moved end keeps its shape relative to its ends.
+	When {app} is closed
+	Where a stroke is wider than a curve is tight, the inside of the stroke stops at the center of the curve, on the canvas, in Outline Stroke and in PDF, EPS and SVG exports.
+	Whether the Selection tool's box selects objects it touches or only those fully inside; Drag Direction selects those inside on a drag to the right. E reverses it mid-drag.
+	Which way the interface is laid out: Language follows the interface language, right to left for Arabic, Hebrew and Persian; Left to Right and Right to Left keep one direction for every language.
+	While Let AI agents use this window and Allow Agent Control are on, AI apps on this computer can use this window through vectorcraft-cli mcp. Agents open and save files only in their agent folders, by default Documents/ArtCraft/Agents/VectorCraft.
+	While you drag a bracket of type on a circle or an ellipse, shows a tick every 5 degrees around it and snaps the bracket to a nearby tick.
+	While you draw, points snap to lines at the chosen Angles through the point the segment or shape starts from.
+	While you hold Cmd/Ctrl with a drawing tool, Switch Selection Tools changes the temporary selection tool. Release Cmd/Ctrl to reset the choice.
+	While you rotate art or guides by dragging, shows a tick every 5° around the pivot and snaps the turn to a tick the pointer comes near.
+	Whole Text
+@msg	width and height must be more than 0 and at most {limit}
+@msg	width and height must be positive
+@msg	width factors must be finite
+@msg	width out of range
+@msg	width/height must be > 0
+	Width: Maximum
+	Width: Mode
+@msg	Window: a palette needs a named engine, which keeps its controls and handlers after the script ends; put a #targetengine line with a name other than main at the top of the script
+	Wireframe
+	With a selection tool, outlines the unselected object under the pointer in its layer color while you are not dragging.
+@msg	with New Art Has Basic Appearance off, new art takes the selected object's appearance: deselect it or turn the option on
+@msg	with no hem and no grommets there is nothing to mark
+	With one symbol instance selected, the Transform panel uses the symbol's registration point as its reference point.
+	With one whole object selected and no key, they use the artboard.
+	With something selected, holding Alt/Option over another object or an artboard shows the distances between it and the selection.
+	With the Selection tool, Cmd/Ctrl-click selects the object under the selected one at the pointer; each further click goes one object deeper.
+	With the Type tool, selecting one character shows a row of its alternate glyphs beside it on the canvas to choose from.
+	Wobble
+	Word Gap
+	Word Spacing
+breakText	Words
+@msg	words of {_1} overlap at byte {a}
+	Work without a window
+	Workspace exported
+	Workspace Options
+	Workspace Options…
+	World Props
+liquify-tool	Wrinkle
+	Write each artboard, or the bounds of all art when off
+	Write pages longer than 200 in at full size in points
+	Write the document as a file in its own format
+	Writes the print-ready PDF to the printer's TCP/IP RAW port, for PCL-only drivers that change the custom page size.
+	Wrote {bytes} bytes to {file}.
+@msg	x and y must be finite numbers
+@msg	x and y must be given together
+@msg	x and y must both be numbers from -1000000 to 1000000
+	X Position
+@msg	x, y, width and height must be finite
+	x-height
+	x-Height
+	XMP metadata templates
+	Y places the cut down from the media's top edge. CAMM-GL III writes Y up from the cut's bottom edge, so Y does not move the cut in the file: the cut starts at the origin set on the machine.
+	Y places the cut down from the media's top edge. HP-GL writes Y up from the media's bottom edge when Media Length is set, else from the cut's bottom edge, so without Media Length Y does not move the cut in the file.
+	Y Position
+	You finished the last tutorial in this skill.
+@msg	You must choose a side pattern.
+	Zigzag
+@msg	zipped 1-bit PSD image data with prediction can't be read
+@msg	zone is tab, center, left, right, top, bottom, above or below, not `{other}`
+@msg	zone needs an anchor: dock beside a panel with anchor, or in a new dock column with side (Start or End)
+	Zoom In and Zoom Out bring the center of the selection to the middle of the view.
+@msg	zoom must be from {min} to {max}
+@msg	zoom must be positive
+	Zoom Presets
+@msg	zOrder needs a ZOrderMethod value
+liquify-list-end	{0}, {1}
+liquify-list-two	{0}, {1}
+variable-list-end	{0}, {1}
+variable-list-two	{0}, {1}
+@msg	{_1} and {_2} must be the same here
+@msg	{_1} bytes of RGBA data for a {width} × {height} image
+@msg	{_1} can't be read, or changed since it was read: relink or update it first
+@msg	{_1} can't build solids from art nested more than {MAX_DEPTH} levels deep
+@msg	{_1} can't build solids from this art: its symbol instances, blends and clipping groups hold too many objects
+@msg	{_1} can't go beside the source object
+@msg	{_1} can't go into {into}
+@msg	{_1} can't limit printing to low resolution: choose PDF 1.4 or later, or allow high-resolution printing
+@msg	{_1} cannot be removed
+@msg	{_1} cannot be renamed
+@msg	{_1} cannot be used on Windows
+@msg	{_1} cannot hold objects
+@msg	{_1} clashes with a built-in profile name
+@msg	{_1} different from {_2} is not available yet
+@msg	{_1} files can't be opened yet
+@msg	{_1} files can't be password-protected: remove the passwords or choose no standard
+@msg	{_1} files can't be {_2}
+@msg	{_1} files can't carry editing data: turn off preserveEditing
+@msg	{_1} files can't have PDF layers: turn off createLayers
+@msg	{_1} files need a creation date, and this platform has no clock to give one
+@msg	{_1} finished, but the document or the plug-in changed meanwhile: run it again
+@msg	{_1} is a Shaper group, whose contents are made from its source art
+@msg	{_1} is a tint of another swatch; change that swatch's color
+@msg	{_1} is listed twice
+@msg	{_1} is not a file
+@msg	{_1} is not a folder: {e}
+@msg	{_1} is not a language tag like nl or pt-br
+@msg	{_1} is not a layer or group
+@msg	{_1} is not a raster effect; a fill or stroke takes raster effects only
+@msg	{_1} is not a solid color
+@msg	{_1} is not a type object
+@msg	{_1} is not the id of an input object
+@msg	{_1} is not type, an image or a symbol instance
+@msg	{_1} is read-only
+@msg	{_1} is reserved by the system
+@msg	{_1} is {_2} bytes (limit {_3})
+@msg	{_1} isn't a path
+@msg	{_1} MB of document, at most {_2} MB
+@msg	{_1} MB of images, at most {_2} MB
+@msg	{_1} must be called with new
+@msg	{_1} objects (limit {MAX_OBJECTS})
+@msg	{_1} options: {e}
+@msg	{_1} paints nothing to rasterize
+@msg	{_1} passwords can have up to {MAX_LEGACY_PASSWORD} ASCII characters (PDF 1.7 and later take any)
+@msg	{_1} stopped: the document or the plug-in changed meanwhile: run it again
+@msg	{_1} takes at most {MAX_MEMBERS} objects
+@msg	{_1} with linked images or an image map writes several files: use document.export
+@msg	{_1} writes one file per artboard here: use document.export, or name one artboard
+@msg	{_1} × {_2} pixels is too large for GIF (at most 65535 pixels a side): lower the resolution
+@msg	{_1} × {_2} pixels is too large for {_3} (at most {max} pixels a side): lower the scale
+@msg	{_1}: no usable transform to/from sRGB
+@msg	{_1}: not a JSON object
+@msg	{_1}: not a plain file
+@msg	{_1}: the clipping path is too complex to cut the art with
+@msg	{_1}: the folder's path is not valid Unicode
+@msg	{_1}: the {_2} data does not give a press model
+@msg	{_1}: they came in as the page's art
+@msg	{_1}: {_2} and {_3} are in the way
+@msg	{at} gives two options the same label
+@msg	{at} has the unknown key `{_1}`
+@msg	{at} is a command.batch inside a command.batch
+@msg	{at} is not a language code such as `de` or `pt-BR`, or repeats one given before it
+@msg	{at} must be 1-{max} printable characters, without direction or line-separator characters
+@msg	{at} must be an object
+@msg	{at} names or translates something the manifest doesn't declare
+@msg	{at}.command must be a command id
+@msg	{at}.params must be an object
+@msg	{at}.params.commands must be a list
+@msg	{at}.step must be a whole number from 1 to 1000000
+@msg	{at}.steps must be a list
+@msg	{at}.{key} is longer than {MAX_NAME_BYTES} bytes
+@msg	{at}.{key} must be a string
+@msg	{at}: the action has more than {MAX_ACTION_STEPS} steps
+@msg	{a}..{b} is not a word of {_1}'s text
+@msg	{BEVEL_NAME} must be a string
+@msg	{BEVEL_PROFILE} must be 2 to {most} [x, y] points, each share between 0 and 1, from [0, 0] (the cap's edge) to [1, 1] (the side wall)
+@msg	{bytes} bytes of text (limit {MAX_INPUT_TEXT})
+@msg	{class} has no option {name}
+@msg	{class}.{key} must be a number
+@msg	{class}.{key} must be from {min} to {max}
+@msg	{class}.{name} is not available yet
+	{count} more
+@msg	{count} presets are more than one file holds ({TRACE_PRESET_MAX_COUNT}): export fewer with `names`
+@msg	{C}: no effect at index {list}
+@msg	{C}: {_1}: {e}: nothing was installed
+@msg	{DEFAULT_PRESET} is protected and stays
+@msg	{DEFAULT_PRESET} is protected: save the settings under another name
+@msg	{doc} has no folder
+@msg	{EXPORT_SELECTION} must be true or false, not {v}
+@msg	{EXTERNAL_SCRIPT_WARNING} is set with setBooleanPreference
+@msg	{e} (these files stay written: {paths})
+@msg	{e}.{m} is not available yet
+@msg	{e}; its editing data couldn't be read either ({why})
+@msg	{field} takes text
+@msg	{file} is not a plug-in that failed to load (see plugin.list's failed)
+@msg	{file} isn't linked
+@msg	{file} names more than one linked JavaScript file
+@msg	{file}: larger than {MAX_FILE} bytes
+	{folders} and {files} searched
+@msg	{folder} is not a package folder
+@msg	{folder}: more than {max} files and folders
+@msg	{folder}: the folder's path is not valid Unicode
+	{glyph} belongs to {base} (U+{base_code}) {place}; your selection is {sel} (U+{code}).
+	{glyph} is a glyph of {font}, not of the font the selected text is set in ({text_font}).
+	{glyph} is not an alternate of {sel} (U+{code}) as it stands in its word.
+@msg	{GRANT_NOT_REMOVED}, and its settings and cache can't be moved back from {_1} to {_2}: {e}
+@msg	{ident} is not defined
+@msg	{ident} is used before it is initialized
+@msg	{id} gave no object
+@msg	{id} is no top-level layer
+@msg	{id} is not a slice
+@msg	{id} is not available
+@msg	{id} is not available now
+@msg	{key} cannot be set on a blend
+@msg	{key} cannot be set on a gradient mesh
+@msg	{key} cannot be set on a guide
+@msg	{key} cannot be set on a placed document
+@msg	{key} cannot be set on a Repeat
+@msg	{key} cannot be set on an envelope
+@msg	{key} cannot be set on an Intertwine group
+@msg	{key} must be 0–{MAX_ADD_AROUND} pt
+@msg	{key} must be [x,y]
+@msg	{key} must be a name
+@msg	{key} must be a number from {min} to {max}
+@msg	{key} must be a number from {min} to {max}, got {v}
+@msg	{key} must be a paint object (color, none, swatch or gradient), got {v}
+@msg	{key} must be a percentage {min}..100
+@msg	{key} must be a positive number, not {n}
+@msg	{key} must be a positive number, not {v}
+@msg	{key} must be a string
+@msg	{key} must be more than 0 and at most 3999856 points
+@msg	{key} must be one of {_1}
+@msg	{key} must be true or false, got {v}
+@msg	{key} must be {_1}, got {s}
+@msg	{key} must name a floating panel
+@msg	{key} must name a panel in another group
+@msg	{key} must name a panel that shows
+@msg	{key} must name a registered panel
+@msg	{key}: `swatch` must be a swatch name
+@msg	{key}: `tint` goes with a global or spot `swatch`
+@msg	{key}: at most {KINSOKU_CATEGORY_MAX} characters
+@msg	{key}: give color, none, swatch or gradient
+@msg	{key}: U+{_1} is a control or space character
+@msg	{key}: unknown setting `{k}` (a paint takes {_1})
+@msg	{kind} files have no transparency, and the file would have {what}: flatten it first (object.flattenTransparency)
+@msg	{kind} images can't be opened (see document.formats)
+@msg	{kind} options: {e}
+@msg	{kind} scale must be a positive number up to {_1}, not {scale}
+@msg	{k} `{v}` is not one of the choices
+@msg	{k} has control characters
+@msg	{k} has control characters or line breaks
+@msg	{k} is too long (at most {MAX_TEXT} characters)
+@msg	{k} must be > 0
+@msg	{k} must be a number (pt) or a length such as "210 mm"
+@msg	{k} must be a number from {min} to {max}
+@msg	{k} must be a number or "auto"
+@msg	{k} must be a string
+@msg	{k} must be text
+@msg	{k} must be true or false
+@msg	{k} must be {{size?, position?}}
+@msg	{k}: a custom arrowhead's path needs an area to fill and at most {most} anchors and {most} subpaths, each anchor within {far} head units of its tip
+@msg	{k}: bad custom arrowhead path: {e}
+@msg	{k}: bad custom arrowhead: {e}
+@msg	{k}: baseline must be {_1} to {_2}%
+@msg	{k}: can't read `{s}` as a length
+@msg	{k}: custom must be a name
+@msg	{k}: give a font
+@msg	{k}: only kana can be scaled at the center
+@msg	{k}: only kana, roman and numerals can be scaled
+@msg	{k}: scale must be {_1} to {_2}%
+@msg	{k}: size must be {_1} to {_2}%
+@msg	{label} can't build a solid from the instance of symbol "{symbol}": the symbol's art isn't available
+@msg	{label} currently requires a path, compound path, type, group, blend or symbol instance. Expand other objects first.
+@msg	{label} draws no faces for this object
+@msg	{label} draws the source art for this object instead of its 3D surface
+@msg	{label} failed: {e}
+@msg	{label} files hold real numbers up to {max}, and the page of artboard {n}, {side} pt long, needs larger ones: choose PDF 1.6 or later without a PDF/X standard, or a smaller artboard
+@msg	{label} must be a number
+@msg	{label} must be a number at most {max}
+@msg	{label} must be a number from -1296 to 1296
+@msg	{label} must be a number from 1 to 10000
+@msg	{label} must be a number from {min} to {max}
+@msg	{label} must be a number of at least 0.1
+@msg	{label} must be a whole number from {min} to {max}
+@msg	{label} must be at most {max} characters
+@msg	{label} must be one character
+@msg	{label} on a group needs paths, compound paths, type, groups, clipping groups, blends and symbol instances: release or expand its {what} first.
+@msg	{label} on a group takes at most {MAX_MEMBERS} objects
+@msg	{LABEL} produced an empty result
+@msg	{label} requires a group holding a shape with at least two anchors
+@msg	{label}: the clipping masks hide the selected art
+@msg	{label}: {e} to cut with the open paths; select fewer paths
+	{language} spelling and hyphenation need a Language pack.
+@msg	{len} bytes is over the {MAX_CATALOG_BYTES}-byte limit
+@msg	{MAX_WAITING} script palette events already wait; this one was not kept
+@msg	{message} (no window to ask in)
+@msg	{method} needs a File
+@msg	{METRICS} is not available now
+@msg	{mode_key} is one of {ERASER_MODES}, not `{id}`
+@msg	{mode_key} is one of {ERASER_MODES}, not {other}
+	{name} (document)
+@msg	{name} already has that name
+@msg	{name} is a default SVG filter, and the document holds no copy of it to delete
+@msg	{name} is built in and can't be deleted
+@msg	{name} is built in and can't be renamed
+@msg	{name} is built in and cannot change
+@msg	{name} is not a CMYK profile
+@msg	{name} is not a function
+@msg	{name} is not an RGB profile
+@msg	{name} Iterator.prototype.next was called on a value that is not a {name} Iterator
+@msg	{name} must be a finite number
+@msg	{name} must be a number
+@msg	{name} must be a TextFrame or null
+@msg	{name} must be called with new
+@msg	{name} must be from -1296 to 1296 points
+@msg	{name} must be from 1 to 10000 percent
+@msg	{name} must be {range} (got {v})
+@msg	{name}.prototype.{method} was called on a value that is not a {name}
+@msg	{name}: `answers` has no answer left for this dialog
+@msg	{name}: a dialog cannot open inside a callback of a built-in function, a getter, a conversion or a file $.evalFile runs; call it from the script's own code
+@msg	{name}: CRC or size mismatch
+@msg	{name}: give a message
+@msg	{name}: give the text the field starts with
+@msg	{name}: larger than {MAX_FILE} bytes
+@msg	{name}: only area type and type on a path can be threaded
+@msg	{name}: only this Affinity file's embedded preview could be read; use File › Open to see it with its warning, or export SVG or PDF from Affinity before placing
+@msg	{name}: the constructor property is not an object
+@msg	{name}: the message is longer than 16 KiB
+@msg	{name}: the next answer in `answers` is for {_1}, not {_2}
+@msg	{name}: the next answer in `answers` is for {_1}, not {name}
+@msg	{name}: the text the field starts with is longer than 16 KiB
+@msg	{name}: the title is longer than 256 bytes
+@msg	{name}: the two frames are in different documents
+@msg	{native}; its embedded preview can't be read either ({e})
+@msg	{none} (give ids, id or item to edit an object's)
+@msg	{noun} {_1} cannot be distorted this way: it is being edited flat in Edit Text
+@msg	{noun} {_1} cannot be distorted this way: its corners would be too close together for a perspective map
+@msg	{noun} {_1} cannot be distorted this way: its corners would cross the warp's horizon
+@msg	{noun} {_1} cannot be distorted this way: its corners would not make a convex shape
+@msg	{n} adjustment layers were not applied
+@plural	{n} column|{n} columns
+@plural	{n} earlier line dropped|{n} earlier lines dropped
+@plural	{n} file in {folder} {note}. Show the package folder?|{n} files in {folder} {note}. Show the package folder?
+@plural	{n} file in {folder}. Show the package folder?|{n} files in {folder}. Show the package folder?
+@plural	{n} file|{n} files
+@msg	{n} fill layers were not drawn (a gradient or pattern fill, a color that can't be read, or a shape that stores no pixels)
+@plural	{n} folder or file couldn't be read|{n} folders or files couldn't be read
+@plural	{n} folder skipped, such as another app's or the system's folder or a hidden one|{n} folders skipped, such as other apps' and the system's folders and hidden ones
+@plural	{n} folder|{n} folders
+@plural	{n} host call|{n} host calls
+@plural	{n} instance|{n} instances
+@msg	{n} layers clipped to fill layers that weren't drawn were left out
+@msg	{n} layers clipped to the layer below came in unclipped: the merge needs more memory than allowed
+@msg	{n} layers in blend modes VectorCraft doesn't have came in as Normal: the merge needs more memory than allowed
+@msg	{n} layers were left out (hidden layers and the layers clipped to them)
+@plural	{n} line cut|{n} lines cut
+@plural	{n} linked file not found|{n} linked files not found
+@plural	{n} linked image changed on disk. Show the new version?|{n} linked images changed on disk. Show the new versions?
+@plural	{n} linked image changed since this document was saved. Show the new version?|{n} linked images changed since this document was saved. Show the new versions?
+	{n} match
+	{n} matches
+	{n} more paths follow.
+@plural	{n} more save waiting|{n} more saves waiting
+	{n} ppi
+@plural	{n} result|{n} results
+@plural	{n} row|{n} rows
+@msg	{n} slices lie outside the canvas or have no size and were left out
+@msg	{n} slices would lie outside the canvas and were left out
+@msg	{n} type layers came in as pixels: the text isn't editable
+@plural	{n} use|{n} uses
+@msg	{paragraphs} paragraphs (limit {MAX_INPUT_RUNS})
+@msg	{path}: copy takes a DCS file only when its plates are inside it; relink to it where its plate files are
+@msg	{path}: could not be read
+@msg	{path}: invalid pixel buffer
+@msg	{path}: larger than {_1} MB
+@msg	{path}: not a PNG, JPEG, WebP, TIFF or BMP image
+@msg	{reason} ({id}, {script} line {line}, column {column})
+	{row} swatch
+@msg	{saving} failed: {e}
+	{setting}: {page} page
+@msg	{source} is not a gradient
+@msg	{std} files are CMYK, and the file would have colours in {_1}
+@msg	{std} files embed their fonts, and the file would have one that isn't
+@msg	{target} is the file this document was read from, and reading it left things out ({what}): writing over it would lose them for good. Write another file instead, or pass acknowledgeLoss: true to replace it anyway
+	{text} - see all results
+@msg	{title}: not saved, so not closed
+	{toolbar}, in the {tool} group
+@msg	{TRACE_PRESET_MAX_COUNT} tracing presets are saved, the most there can be: delete one first
+@msg	{ty} brushes need selected art (or params.{k})
+@msg	{var_key} must be 0 or more
+@msg	{var_key} must be at most {most}
+@msg	{v} is not an asset id
+@msg	{v} names no layer or sublayer
+@msg	{what} can't be exported in 3D: {e}
+@msg	{what} can't be intertwined
+@msg	{what} cannot be empty
+@msg	{what} cannot be NoColor
+@msg	{what} cannot hold control characters
+@msg	{what} doesn't fit the paper with its bleed and marks
+@msg	{what} holds {n}, not an asset id
+@msg	{what} is at most {max}
+@msg	{what} is larger than {_1} MiB
+@msg	{what} is longer than 255 bytes
+@msg	{what} is longer than {MAX_NAME_BYTES} bytes
+@msg	{what} is not a function
+@msg	{what} is not available yet
+@msg	{what} is not iterable
+@msg	{what} is outside the canvas
+@msg	{what} is too long
+@msg	{what} must be 0 or from {MIN_PAPER} to {MAX_PAPER}
+@msg	{what} must be a color object
+@msg	{what} must be a File
+@msg	{what} must be a finite number
+@msg	{what} must be a Matrix
+@msg	{what} must be a number
+@msg	{what} must be a number above 0
+@msg	{what} must be a string
+@msg	{what} must be a string or a number
+@msg	{what} must be a whole number from 0 to {_1}
+@msg	{what} must be a whole number from 1 or a range
+@msg	{what} must be a whole number from {lo} to {hi}
+@msg	{what} must be a whole number from {min} to {max}
+@msg	{what} must be a {c}
+@msg	{what} must be a {enumeration} value
+@msg	{what} must be a {e} value
+@msg	{what} must be an array of asset ids
+@msg	{what} must be an array of four numbers
+@msg	{what} must be an array of lengths
+@msg	{what} must be an array of two numbers
+@msg	{what} must be an integer from 0 to 2^53 - 1
+@msg	{what} must be an object
+@msg	{what} must be an RGBColor
+@msg	{what} must be an RGBColor, CMYKColor, GrayColor or LabColor
+@msg	{what} must be at least 0.0001 and at most 1000
+@msg	{what} must be at least 1 and at most 776.19
+@msg	{what} must be at least 1 point wide and tall
+@msg	{what} must be at most 3999856 points wide and tall
+@msg	{what} must be from 0 to 3999856 points
+@msg	{what} must be from {lo} to {hi}
+@msg	{what} must be more than 0 and at most 3999856 points
+@msg	{what} must be true or false
+@msg	{what} must have its right side right of its left side and its bottom below its top
+@msg	{what} must name a {kind}
+@msg	{what} named {new} already exists
+@msg	{what} names no {kind}: {name}
+@msg	{what} needs a File
+@msg	{what} needs a length that is not 0
+@msg	{what} points outside memory
+@msg	{what} takes at most {MAX_DASHES} lengths
+@msg	{what} would print more than {MAX_COPIES_PER_SHEET} copies on a sheet: scale it up
+@msg	{what} would print on more than {MAX_TILES} tiles: scale it down
+@msg	{what} {i} out of range
+@msg	{what}.next was called on a value that is not an {what}
+@msg	{what}: an invalid UnitValue cannot be converted or calculated with
+@msg	{what}: RasterImageLocation.LINK is not available yet
+@msg	{what}: the array index {index} is out of range
+@msg	{what}: the base must be null or a UnitValue of a length greater than 0
+@msg	{what}: the count must be a finite number, 0 or more
+@msg	{what}: the file cannot be updated
+@msg	{what}: the file is closed
+@msg	{what}: the library {name} is not available
+@msg	{what}: the namespace {uri} is not registered
+@msg	{what}: the object is not a File or a Folder
+@msg	{what}: the object is not a UnitValue
+@msg	{what}: the object is not an {class} object
+@msg	{what}: the path is too long
+@msg	{what}: the result is not a finite number
+@msg	{what}: the text holds a character XML does not allow
+@msg	{what}: the unit is not known
+@msg	{what}: the value must be a finite number
+@msg	{what}: the value {value} is not available yet
+@msg	{what}: the XMP data is too large
+@msg	{what}: the XMP packet is not well-formed XMP
+@msg	{what}: this is not a list
+@msg	{what}: this is not a list item
+@msg	{what}: this is not a ScriptUI window
+@msg	{what}: this is not a ScriptUI window or control
+@msg	{what}: {name} is not a language alternative array
+@msg	{what}: {name} is not a simple property
+@msg	{what}: {name} is not a valid property name
+@msg	{what}: {name} is not an array
+@msg	{why} (the {_1} role's swatch; addon.packaging.setRoleSwatch picks another)
+@msg	{width} × {height} pixels is too large for JPEG (at most 65535 pixels a side): lower the resolution
+@msg	{width} × {height} pixels is too large for Targa (at most 65535 pixels a side): lower the resolution
+@msg	{w} × {h} pixels (limit {MAX_IMAGE_SIDE} pixels a side)
+@msg	{w} × {h} pixels is too large for PSD (at most {MAX_SIDE} pixels a side): lower the resolution
+@msg	{w} × {h} pixels take {rgba} bytes as RGBA
+	{x} × {y} ppi
+@msg	“{_1}” asks for a heavy budget (each run up to {minutes} minutes and {times} times the usual instructions): a person has to approve it in the desktop app, or pass `allowHeavy: true` in a session started with --allow-plugin-grants
+@msg	“{name}” asks for a heavy budget (each run up to {minutes} minutes and {times} times the usual instructions): a person has to approve it in the desktop app, or pass `allowHeavy: true` in a session started with --allow-plugin-grants
+@msg	“{name}” asks for the permissions {asked}: a person has to approve them in the desktop app, or pass `grant` in a session started with --allow-plugin-grants
+@msg	“{name}” is another module than the plug-in with id {_1} and would get the settings and cache kept for it: install it with `replace: true` once the user agrees
+@msg	“{name}” is not a word the custom dictionary takes
+@msg	“{name}” lists `{id}` in `commandAllowlist`, which a plug-in may not call
+@msg	“{name}” wasn't granted `{p}`, which its output needs: nothing was changed
+@msg	“{shown}” opens files but doesn't place them: its manifest doesn't set `place`
+@msg	“{shown}” opens {_1} files, not `{_2}`
+	… {n} more lines
 	 a path, then move and click to place its overall width or height  |  
 	 an object in a group to select it  |  
 	 to add the group it is in  |  

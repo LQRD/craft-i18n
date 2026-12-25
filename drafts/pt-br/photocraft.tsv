@@ -97,109 +97,607 @@ cameraRaw	Developing {name}
 	Export Selected Artboards
 	Exported to {file}
 	Eyedroppers
+	File Extension
 	File Name Prefix
+	File Name Prefix:
+	File Picker
 	File Type
+	File Type:
+	Fill & Stroke
+	Fill background with color
+	Fill composite image
+	Fill Frame Proportionally
 	Fill from History
+	Fill Mode
+	Fill only contiguous pixels
+	Fill scales the image proportionally to cover the layer. Extra pixels may extend beyond its edges.
 	Fill Subpaths…
 	Fill Subpath…
+	Fill the outline, stroke it, or both (Fill & Stroke strokes in the background color)
+	Fill Type
+	Fill with neutral color
+	Fill with the foreground color, or with the average color inside the outline
+	Fills or strokes an outline you draw.
+	Fills pixels of a similar color with the foreground color.
+	Fills with a blend between colors along a line you drag.
 	Filter for embedded smart objects
 	Filter for linked smart objects that are missing
 	Filter for smart objects linked locally
+	Find a match before changing it
+	Find and Replace Text is not available right now
+	Find Edges Layer
+	Find What:
+	Finish the pending editor operation before opening a copy.
+	Finnish
+	First transparency background color
+	Fit each line of text to the width of its box
+	Fit scales the whole image inside the layer without changing its proportions.
+	Flame can't draw on this layer because the layer is locked.
+	Flatten All Layers
 	Flow:
+	Foliage
+	Fractional Widths
 	Frame Rate
+	Frame tool
+	Free Transform is open; apply or cancel it before closing this view.
+	Free Transform is unavailable for an artboard. Select a layer inside it to transform its contents.
+	Free Transform Points
+	Freeform Pen tool
+	Freehand
+	French (Canada)
+	Full Size Brush Tip
+	Gaussian Blur Layer…
+	Generative AI mode
+	Generative AI off
+	Generative AI on
+	Generative AI processing
+	Geometric
 	Geometric Distortion
 	Geometric Distortion Correction
+	Georgian
+	German (Switzerland)
+	German (Switzerland, Traditional Spelling)
+	German (Traditional Spelling)
+	Glossy Paper
+	Glyph alternates
+	Gouache Flat
+	GPS Data
 	Gradient mode
+	Gradient Name
+	Gradient preset
+	Gradient preset: the layer's gradient; click to choose a preset
+	Gradient presets
+	Gradient presets: choose a gradient preset
 	Gradient style
+	Gradient style: how the gradient runs from its start
+	Gradient tool
+	gradient tool
+	Gradients (*.GRD)
 cameraRaw	Grain
+	Grain…
+	Grass
+	Gray, White
+	Green Filter
+	Grid Colors
+	Grid colors is now Custom.
 	Grid Size
+	Gridline Every
+	Group and Contents
 	Group Images by Folder
+	Group Only
+	Grows a selection over similar areas as you paint.
+	Gujarati
+	H:
+	Halftone Dots
+	Hand tool
 	Hard Edge
+	Hard Elliptical
+	Hard Pencil
+	Hard Round
+	Hard Round Fine
+	Hard Round Pressure Opacity
+	Hard Round Pressure Opacity and Flow
+	Hard Round Pressure Size
+	Header
+	healing brush
+	Healing Brush tool
+	Hebrew
+	Height (pixels)
+	Hide Contextual Task Bar
+	Hide count group
+	Hide Group
+	Hide Mesh
+	Hides the cursor during a stroke, which keeps large brushes responsive.
 	High Memory Photoshop Document
+	High Pass Layer…
 cameraRaw	Highlight Clipping Warning (O)
 cameraRaw	Highlight Priority
+	History Brush tool
 	History Options
+	History state
+	Hold to see the image without this layer's latest changes.
+	Horizontal Type Mask tool
+	Horizontal Type tool
+	Hovering a tool in the toolbar shows a card with its name, its shortcut and what it does.
+	How far the Histogram panel may scale a large document down before counting it: higher is faster, lower is more exact. Applies at once.
+	How far to let the erasing spread
+	How hard you press the pen maps to how strongly the brush paints. Drag the points to reshape the curve.
+	How many of the fonts you used last the font menu lists at its top.
+	How many undo steps each document keeps in the History panel. Applies at once.
+	How thick the brush outline is drawn on the canvas.
 	HSL Color
+	Huge Pixel Dimensions
+	Hungarian
+	ICC Profile
+	Icelandic
+	If you can't see the system file picker, you can continue in PhotoCraft. Its file picker shows only folders PhotoCraft already has access to.
+	If you continue, you will change these shortcuts already in use:
+	Ignore Accents
+	Ignore adjustment layers
+	Ignore sidecar XMP files
+	Image Processor settings contain an unescaped ampersand.
+	Image Processor settings must be UTF-8.
+	Image source
 	Image Statistics
+	Image {n} of {m}
 	Images in subfolders will start on a new Contact Sheet
+	Images saved: {written}
+	Images saved: {written} of {count}. Could not be saved: {failed}
+	Import Data Set
+	Import Data Set is not open.
 	Import Gradients
+	Import Gradients…
+	Import Patterns…
+	Imported {profile}. It cannot be selected as a working space in Color Settings.
+	in
+	Inactive Artboard
+	Inactive artboard guide color
+	Inactive artboard guide style
+	Include All sub-folders
+	Include Artboard Name
+	Include Background in Export
 	Include Overlapping Areas
 	Include Subfolders
+	Indonesian
+	Infrared Foliage
+	Ink Pen
+	Ink Wash Sponge
 	Insert Menu Item
 	Insert Stop
+	Interface Options…
+	Interleaved
+	Intersect Mask With Selection
+	Intersect Path with Selection
+	Intersect Selection
+	Intersect Transparency Mask
+	Invalid Image Processor setting: {setting}
+	Invalid numeric entry. A number between {low} and {high} is required. Restored last valid value.
+	Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted.
+	Invalid numeric entry. An integer between {low} and {high} is required. Restored last valid value.
 	Invalid panel layout
 	Invalid Zoom
+	Invert properties
+	Invert selection
+	it is a folder, not a file; drop the files inside it instead
+	It takes a firm press to paint at full strength.
+	it was not opened from a file
+	Its saves are left out of the action being recorded. Record File › Save on each document instead.
+	Japan Color for Newspaper
+	Japan General Purpose 2
+	Japan Magazine Advertisement Color
+	Japan Prepress 2
+	Japan Web/Internet
+	Japanese 78
+	Japanese Expert
+	Japanese Traditional
+	Jitter
+	Justification Alternates
+	Kannada
+	Keep
+	Keep pattern upright
+	Keep the same source offset between strokes
+	Keep the smart filters? Yes applies them to the pixels of the converted layers; No discards them.
+	Keep the smart object's transform on the converted layers?
+	Keep Waiting
+	Keeping existing data sets during import is not supported yet.
+	Kept {name}: it could not be moved to the trash ({error})
+	Keyboard Shortcut
+	Keyboard Shortcuts & Menus…
+	Language: {name}
+	Large List
+	Large Thumbnail
+	Lasso tool
+	Last Channel is Transparency
+	Latvian
+	Layer Cleanup
+	Layer Comps To Files was successful.
 	Layer Effects
+	Layer from Background was cancelled
 	Layer marquee
 	Layer Mask Display Options
 	Layer rollover
+	Layer visibility
+	Layers to Files needs a document with multiple layers.
+	Lens Correction needs a lens profile: Match Best Profile or a profile file
+	Lens Correction needs at least one source file
 	Lens Correction Profile
+	Let Agents Connect
+	Lightens the area you paint over.
+	Lighter
 	Limits
+	Limits all of PhotoCraft to this share of the computer's memory; the per-document limit above still applies to each document's History. At the default 70% with the default limit, PhotoCraft sizes itself to the memory it finds free. Applies at once.
+	Line Color
 	Line preview
+	Line thickness to use for Path display
+	Line tool
 	Lining
 	Linked
+	Liquify belongs to a different document
+	Liquify was canceled before it was applied.
+	Lists
+	Lithuanian
+	Little memory would be left after opening this file. Close other apps first, or PhotoCraft may run out of memory.
+	Load a settings file from disk
+	Load Abstract Profile…
+	Load as selection
+	Load Contact Sheet Settings
+	Load DeviceLink Profile…
+	Load Layers
 	Load Luminosity
+	Load Multiple DICOM Files…
+	Load Preset…
 cameraRaw	Load Settings…
+	Load Tool Presets…
 cameraRaw	Loaded RAW Develop settings from {file}
+	Loaded tool presets from {file}
 	Local Adaptation
+	Lock Group
+	Locked by group
+	Log Errors to File
+	Lookup
 	LZW Compression
+	magic eraser
+	Magic Eraser tool
+	Magic Wand tool
+	Magnetic Lasso tool
+	Make a brush preset instead?
+	Make brush presets from the tool presets that can become one?
+	Make:
+	Makes a selection in the shape of horizontal text.
+	Makes a selection in the shape of vertical text.
+	Malayalam
+	Manage
+	Manage Missing Fonts
+	Mandala Symmetry
 	Manual Refresh
+	Manually Set EV
+	Marathi
+	Mask Color
+	Mask mode
+	Mask properties
+	Mask view
+	Mask…
+	Match Best Profile
+	Match Case
+	Match Font
+	Match Font is not available right now
+	Match Font…
 	Matte Color
+	Matte Paper
+	Max distance from path
 	Maximize Compatibility
+	Maximum Layer…
+	Maximum scale factor
+	May use generative AI
+	Measures distances and angles in the image.
+	Median Layer…
 	Memory Usage Percent
+	Menu For
 	Merge Channels
+	Merge Clipping Mask
+	Merge to HDR Pro is unavailable
+	Merged
+	milliseconds
 	Minimize Panel
+	Minimizes clipping in shadows and highlights, and keeps colors from shifting hue
+	Minimum Layer…
+	Minimum scale factor
+	Minimum: 0%, Maximum: 100%
+	Minimum: 0, Maximum: 100
+	Missing Profiles:
+	Mixer Brush tool
+	Mockup Settings
+	Modify selection
+	Monitor Color
+	More Properties
+	More properties
+	More text options
+	Mosaic Layer…
+	Motion Blur Layer…
+	Move Layer Mask
+	Move selected Scratch Disk down
+	Move selected Scratch Disk up
+	Move tool
+	Moved {files} to the trash
+	Moves a selection and fills the hole it leaves.
+	Multi-Page Document
+	Name a new variable or rename an existing variable. The name links this layer to a value in each data set.
+	Name Options
+	Native (CJK)
+	Needs Japanese text in a font that has this feature
+	Neutral color
+	Neutral color: {color}
+	Never Show Guides
+	New adjustment layer
+	New Artboard
+	New Artboard from Layers
 	New Crop Preset
+	New Filter Layer
+	New Gradient Preset…
 	New Group from Layers
+	New Pattern…
 	New Set
 	New Spot Channel
+	New Tool Preset…
+	New Workflow Preset
+	New Workflow Preset…
 	Next Data Set
+	No active type edit
 	No Adv. Blending
+	No anchor to delete
+	No Break
+	No brushed area to subtract from. Turn off Remove after each stroke to brush one first.
+	No characters are selected
+	No Cursor While Painting
 	no destination document
 	No document is open.
+	no document open
+	No document.
+	No file has been selected
+	No images have been selected
+	No layer comp is selected or applied, so nothing was exported.
 	No Layer Effects
 	No Layer Mask
+	No layers match the filter.
+	No menu item belongs to this chooser.
+	No more found, one replacement made.
+	No more found, {count} replacements made.
+	No options for Invert
+	No options for the Add Anchor Point Tool.
+	No options for the Delete Anchor Point Tool.
+	no path components are selected
+	No path to make a mask from: draw one with the Pen tool or select one in the Paths panel.
+	No path to make a shape from: draw one with the Pen tool or select one in the Paths panel.
+	No pattern to preview
+	No pixels are more than 50% selected. The selection edges will not be visible.
+	No pixels are selected.
+	No recorded step belongs to this editor.
+	No Set
+	No sky was detected
+	No slices are selected. Click a slice in the preview to select it.
+	No step is waiting.
+	No text is being edited
+	No tool presets are defined for the current tool.
+	No Tool Presets Defined for Current Tool.
+	No type styles were loaded: the document already has styles with these names
+	No type styles were loaded: the document has no type layer
+	No type styles were loaded: there are no saved default type styles
 	No Vector Mask
+	No WIA-compatible device was found.
 cameraRaw	Noise Reduction
+	None found, no replacements made.
+	Normal Brush Tip
+	North America General Purpose 2
+	North America Newspaper
+	North America Prepress 2
+	North America Web/Internet
+	Norwegian (Bokmål)
+	Norwegian (Nynorsk)
+	not a Contact Sheet II settings file
 	Not available yet
 	Not Clipped
 	Not Empty
 	Not Linked
 	Not Locked
 	Not Visible
+	Note deleted, but the preference could not be saved: {error}
+	Notifications…
+	Nudge
+	Number Layers
+	Numbered list
+	Numbers the things you click on, to count them.
 	Numerals
+	Object Selection tool
 	Object Subtract
+	Odia
+	Offset between rows
+	Oil Bristle
+	On layers
+	Only 8 bits can be read so far
+	Only presets of the brush tools convert to brush presets.
+	Only Square Pixels is left.
+	Opacity for the out of gamut colored areas
+	Opacity stops
+	Opacity stops: edit the gradient's opacity stops instead of its colour stops
 cameraRaw	Open
+	Open a document or choose a source folder.
+	Open AI Integrations
+	Open an Unsaved History Copy
 	Open as Smart Object…
+	Open Copy
+	Open Other Groups
 	Open Panel in Own Window
+	Open the history copy in the editor.
+	Open This Group
 	Opened Files
 cameraRaw	Opened {name}
 	Opening this document uses more memory and may slow down your computer or other running applications.
 	Opening “{name}” requires an estimated {est} GiB of memory ({avail} GiB available).
 	Opening “{name}” requires an estimated {est} GiB of memory. The available memory could not be measured.
+	Optimize Cache Levels and Tile Size for:
+	Other Cursor
+	Other Cursors
+	Other tools show a crosshair as the pointer.
+	Other tools show their tool icon as the pointer.
+	Other...
+	Outline Fill tool
 	Output Folder
+	Output Medium
+	Overlay Options
+	Overlay options
+	Override Action "Open" Commands
+	Override Action "Save As" Commands
+	paint bucket
+	Paint Bucket tool
+	Paint each outline on a new layer above this one
 cameraRaw	Paint Overlay
 	Painting area diameter
+	Painting Cursor
+	Painting Cursors
+	Painting Mode
 	Painting tolerance
+	Painting tools show a crosshair as the pointer.
+	Painting tools show their tool icon as the pointer.
+	Paints a copy of the image from a source point you pick.
+	Paints a new color over the colors under the brush.
+	Paints a selection on or off with a brush.
+	Paints an adjustment onto part of the image.
+	Paints an earlier state back in with stylized strokes.
+	Paints an earlier state of the image back in.
+	Paints hard-edged strokes with no smoothing.
+	Paints out spots and blemishes from the area around them.
+	Paints over an object to remove it and fill in what was behind.
+	Paints strokes in the foreground color with the current brush.
+	Paints with a pattern.
+	Paints with wet color that blends with the image.
+	Palette
+	Panel Color
+	Panel Menu Command
+	Panel Menus
+	Paper Noise
+	Paragraph Text Size
+	Paste Shape Attributes
+	Paste without Formatting
+	Patch destination from source
+	Patch source from destination
+	Patch tool
 	Path alignment
 	Path arrangement
+	Path Options
+	Path preview: {color}, {width}
+	Path Selection tool
+	Pattern Angle
+	Pattern Name
+	Pattern Options
+	Pattern preview
+	Pattern Preview Tile Bounds
+	Pattern rotate angle
+	Pattern Scale
+	Pattern spacing
+	pattern stamp
+	Pattern Stamp tool
+	Pattern translation along height
+	Pattern translation along width
 	Pause For takes a whole number of seconds
 	pen tool
+	Pen tool
+	pencil
+	Pencil tool
+	Persian
+	Perspective Crop tool
+	PhotoCraft can't import theme files yet.
+	PhotoCraft can't keep an appearance of its own yet: these settings apply to all Craft apps.
+	PhotoCraft can't remove theme files yet.
+	PhotoCraft cannot search for WIA devices yet.
+	PhotoCraft could not confirm the saved file: {error}. Use Save As to choose an unused filename.
+	PhotoCraft could not save your unsaved work for recovery after a graphics error; save it yourself.
+	PhotoCraft doesn't follow Contrast and Motion yet.
+	PhotoCraft sets every type layer with one text engine: it shapes complex scripts and mixes right-to-left with left-to-right text on the same line.
+	PhotoCraft tutorials
+	Pick a source folder
+	Pick an XML file to load
+	Pick an XML file to save
+	Picks a color from the image as the foreground color.
+	Picks and moves single anchor points and segments.
+	Picks and moves whole paths and shapes.
+	Picks, moves and resizes slices.
+	Picture Frame can't draw on this layer because the layer is locked.
+	Pin menu
+	Pins a text note to the image.
+	Pixel Replacement loads the image from the file path stored in each data set.
+	pixels/inch
+	Place
+	Place Along Path
+	Places points whose color values the Info panel shows.
+	Placing is not available for Indexed Color documents.
 	Playhead
+	Please select the lens profile (LCP) to apply.
+	Please specify destination.
+	Please specify the format and location for saving each layer as a file.
+	Please specify the format and location for saving each layer comp as a file.
+	Polish
+	Polygon tool
+	Polygonal Lasso tool
+	Portuguese (Brazil)
+	Portuguese (Portugal)
+	position and transparency are locked; its pixels can still be painted. Unlocking makes it a normal layer.
+	position and transparency are locked; the image is in the channels, so target a channel to edit it. Unlocking makes it a normal layer.
+	position, transparency and pixels are locked. Unlocking makes it a normal layer.
+	Preferences weren't saved: {error}
+	Preparing Free Transform
+	Preserve Artboard
+	Preserve Embedded Profiles
+	Preset options
+	Press F or Escape to return to Standard Screen Mode.
+	Press Tab to show or hide the panels. Move the pointer to a screen edge to reveal a hidden panel.
 	Pressure Curve
+	Preview (Alt+P)
+	Preview off
+	Preview on
 	Previous Data Set
 	Print preview image
+	Print Size Presets
+	Printer Profile
+	Printer Properties needs an open PhotoCraft window.
+	Profile Mismatches:
+	Projection
 	Proof Color
+	Properties: show the layer's settings in the Properties panel
 	Proportional
 	Proportional Lining
+	Proportional Metrics
+	Proportional Metrics is always on
 	Proportional Oldstyle
+	Punjabi
+	Pupil Size:
+	Pushes color around like a finger in wet paint.
 	Quick Mask Options
+	Quick Mask requires channels, and Bitmap documents have none.
+	Quick Selection tool
+	Radial Symmetry
+	Rake
+	Random Fill
+	Range of colors to fill
 	Rasterize Vector Mask
 liquify	Rate
+	RAW color profile unavailable
+	RAW Defaults is set to ignore sidecars. Choose Open to apply your edits.
 	RAW Develop is already open
 cameraRaw	RAW Develop isn't open
+	Raw Options
+	Raw Options is already open
+	Rectangle tool
+	Rectangular Marquee tool
+	red eye removal tool
+	Red Eye tool
+	Red Filter
 	Release Notes
+	Relinked Smart Object
+	Remember to disable the printer's color management in the print settings dialog box.
+	Remember to enable the printer's color management in the print settings dialog box.
 	Remove area after a single stroke
+	Remove background
+	Remove existing scale markers?
 	Remove Ghosts
 	Remove Variable
 	Reposition

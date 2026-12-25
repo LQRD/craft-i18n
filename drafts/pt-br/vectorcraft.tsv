@@ -531,3 +531,143 @@
 @msg	`outputKinds` lists `{shown}` twice
 @msg	`outputKinds` names an unknown kind `{shown}`: use type, image, layer or artboard
 @msg	`outputKinds` needs plug-in API level {OUTPUT_KINDS_API}: give `api` {OUTPUT_KINDS_API}
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	`pageSize` must be one of {_1}
+@msg	`paintOutput` is only for a live effect (`kind` "effect") at `api` 2
+@msg	`paintOutput` may only be true
+@msg	`palette` must be a palette's id, as script.palettes lists it
+@msg	`panel` is swatches, graphicStyles or symbols
+@msg	`params` must be an object
+@msg	`path` is empty
+@msg	`path` is empty: give a file path, or leave it out for `dataBase64`
+@msg	`path` must be a folder
+@msg	`path` must be a path object
+@msg	`path` must name a .js, .mjs or .jsx file
+@msg	`pathfinder` must be an object
+@msg	`pens` must be an array of 1 to 255 #rrggbb colors
+@msg	`picks` must be an array (got {v})
+@msg	`picks` must hold 1 to {MAX_PICKS} picks (got {_1})
+@msg	`pieces` must be a list of at most 10000 pieces
+@msg	`pivot` must be a whole number from 0 to 8
+@msg	`pixelsBase64` must hold 4 × width × height = {want} bytes as base64
+@msg	`pixelSize` must be [width, height]: two whole numbers from 1 to {MAX_IMAGE_SIDE}
+@msg	`place` is only for an importer (`kind` "importer")
+@msg	`plates` requires a stop linked to a spot swatch
+@msg	`points` can't be set with `radius` or `kind`: set the corners in a call of their own
+@msg	`points` must be "x,y x,y …" or [[x, y], …] pairs of numbers from 0 to 255
+@msg	`points` must be a list of [x, y] points
+@msg	`points` must be a list of point indexes
+@msg	`points` must be an array of point indices
+@msg	`points` must be point indexes
+@msg	`points` must be two or three [x, y] pairs of numbers
+@msg	`points` must hold from 2 to 100000 points
+@msg	`port` must be "in" or "out"
+@msg	`position` is above or below
+@msg	`positions` must be a list of position names
+@msg	`positions` names `{w}` twice
+@msg	`prefs.import` runs on its own, not as a batch step
+@msg	`preserve` must be an object
+@msg	`preset` must be a string
+@msg	`preset` must be true or false
+@msg	`radius` must be 0 or more
+@msg	`radius` must be from 0 to 1000000 pt
+@msg	`radius` must be from 0.01 to 1000000 pt
+@msg	`ratio` must be from 0.1 to 0.5
+@msg	`rect` must be [x, y, width, height]
+@msg	`rect` must be [x, y, width, height] with a positive size
+@msg	`rect` must be [x0, y0, x1, y1] (got {r})
+@msg	`reference` must be a whole number
+@msg	`reference` must be a whole number from 0 to 8
+@msg	`reference` must be from 0 to 8
+@msg	`refresh` must be true or false
+@msg	`relation` must be overlap, inside or outside
+@msg	`removeUnused` needs an `end`
+@msg	`render` must be an object holding only mode (shaded, wireframe or rendered), quality (low, medium or high), resolution (null or a number from 1 to 2400), background (transparent or white) and colorModel (document, grayscale or bitmap)
+@msg	`repeats` must be a whole number from 1 to {MAX_REPEATS}
+@msg	`replace` must be a string
+@msg	`reversed` must be true or false
+@msg	`ringSeed` must be below 2^53, not {r}
+@msg	`rotate` must be "none", "columns" or "rows"
+@msg	`rotate` must be a finite number
+@msg	`roundness` must be from 0 to 100%
+@msg	`roundness` must be from 1 to 100%
+@msg	`rule` must be nonZero or evenOdd
+@msg	`runtime` "js" is for an object filter (`kind` "filter"), not `kind` "{kind}"
+@msg	`runtime` "js" needs `script`: the name of the plug-in's .js file, next to the manifest
+@msg	`saved` must be true or false
+@msg	`scale` must be a number from 0.001 to 1000
+@msg	`scale` must be a number in (0, 100]
+@msg	`scheme` must be color, tint or gray
+@msg	`scope.{key}` must be a non-empty array
+@msg	`scope` must be "selection" or "document"
+@msg	`scope` must be "selection" or "document", not {other}
+@msg	`script` must be a string
+@msg	`script` must be the name of a .js file in the manifest's folder: 1-128 bytes, no folder, no `:`, not starting with `.`
+@msg	`seconds` must be a number from {MIN_SECONDS} to {MAX_SECONDS}
+@msg	`segment` must be "straight" or "curved"
+@msg	`segmentEnds` must be true or false
+@msg	`select` must be true or false
+@msg	`seriesIndexes` is a non-empty list of series indexes
+@msg	`seriesIndexes` needs a `type` or a `valueAxis`
+@msg	`sheet.{k}` must be a number
+@msg	`sheet` needs a positive width and height
+@msg	`shift` must be a number of points
+@msg	`showCenter` must be true or false
+@msg	`showFoldLines` must be true or false
+@msg	`showImportOptions` must be true or false
+@msg	`side` must be "left", "right", "top" or "bottom"
+@msg	`side` must be "next" or "previous"
+@msg	`side` must be left, right or null
+@msg	`side` places the artboard: leave out x, y, width and height
+@msg	`single` must be `incoming` or `outgoing`
+@msg	`singleWordJustification` must be "fullJustify", "alignLeft", "alignCenter" or "alignRight"
+@msg	`size` is a percentage of the base text's size, 1 to 100
+@msg	`size` must be small, medium or large
+@msg	`slice` is a slice number from `slice.list`
+@msg	`slice` is a slice number from `slice.list`, with `use: currentSlice`
+@msg	`sliders` must be none, oklch or hsl
+@msg	`slot` must be `visibility` or `content`
+@msg	`smoothness` must be from 0 to 100
+@msg	`source` and `target` are the same object
+@msg	`source` is the only path, line or label that graph group `target` stands for
+@msg	`source` is the script's text, given only in the JSON that plugin.install's dataBase64 takes: a .vcplugin file names its script in `script`
+@msg	`source` must be `folder` or `datasets`
+@msg	`spacing` makes more than {MAX_COUNT} lines across the box
+@msg	`spacing` must be a number
+@msg	`spacing` must be a number of points, 0 or more, or "auto"
+@msg	`spacing` must be more than 0 and at most {MAX_DISTANCE} pt
+@msg	`spread` applies to linear, radial, conic and diamond gradients
+@msg	`spread` must be pad, repeat or reflect
+@msg	`start` must be a finite number
+@msg	`starts` must be an array of anchor indices (or nulls)
+@msg	`startWith` is `current` or `auto`
+@msg	`status` must be linked, embedded, missing or modified, or a list of them
+@msg	`step` must be a step number from 0 to {last}
+@msg	`stop` must be a stop index
+@msg	`story` styles the whole story: give no `start` or `end`
+@msg	`story` takes the whole story: give no `start` or `end`
+@msg	`strokeMode` applies to strokes (stroke: true)
+@msg	`style` must be "pencil" or "brush", not {v}
+@msg	`style` must be a graphic style's name, not {v}
+@msg	`style` must be roman or japanese
+@msg	`styles` must list 1 to 8 different style ids of `{pid}` (see conceptVector.providers)
+@msg	`subpath` and `keep` need `id`
+@msg	`subpaths` must be two integer indices
+@msg	`surface` must be a whole number from 1 to the object's surface count
+@msg	`surface` must be one of {_1}
+@msg	`swatch` goes with scheme tint
+@msg	`swatch` in `colors` must be a swatch name, not {name}
+@msg	`symbol: null` removes the map: leave out `x`, `y`, `scaleX`, `scaleY`, `rotation` and `fit`
+@msg	`symbol` must be a symbol name
+@msg	`symbol`, `x`, `y`, `scaleX`, `scaleY`, `rotation` and `fit` need `surface`
+@msg	`symmetric` places a handle: give `handle`
+@msg	`t` must be a number from -0.98 to 0.98
+@msg	`t` must be from 0 to 1
+@msg	`tag` must be an OpenType feature tag
+@msg	`target` must be "object" or "contents", not {v}
+@msg	`text` holds the character of an inline graphic
+@msg	`text` is {len} bytes (limit {MAX_TYPE_TEXT})
+@msg	`text` must be a hex color (#rgb, #rgba, #rrggbb or #rrggbbaa) or a CSS rgb(), hsl() or oklch() color of at most 48 characters
+@msg	`text` must be a string
+@msg	`text` must be a string of at most 100 characters
+@msg	`text` must be at most {MAX_CHARS} characters

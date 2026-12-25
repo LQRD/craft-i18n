@@ -1,0 +1,510 @@
+# Drafts of locales/pt-br/anicraft.tsv: rows not yet accepted by a Reviewer.
+	Resize the left dock
+	Resize {first} and {second}
+	Rest
+	Reverse Frames
+	Reversed frames {from} to {to} — {undo} to undo
+	Right margin
+	Rotate instances
+	Rough
+	Rough edge
+	Round Taper
+	Round dots spaced along the stroke.
+	Rounded lips: oh, oo and w
+	Row Spacing (Y)
+	Row X Offset
+	Row Y Offset
+	Row number
+	Row offset Every N
+	Rulers, Grid and Guides
+	Run Command…
+	Run a saved command (a .json file)
+	Run it on the selection (one undo step)
+	Run the text along the path the other way, on its other side
+	Run “{name}”
+	Runs each time the viewer changes the field's text, on the timeline the field is on. Scripts hear the same event with addEventListener(Event.CHANGE, …).
+	Sample Colour
+	Save All
+	Save As Command
+	Save As Command…
+	Save Brush
+	Save Ease
+	Save Filter Preset
+	Save Workspace
+	Save Workspace…
+	Save as
+	Save as Preset…
+	Save brush as preset
+@plural	Save changes to {n} document before closing?|Save changes to {n} documents before closing?
+	Save these settings as one of your brushes
+	Save these swatches as a swatch file (.json) for other documents
+	Saved command
+	Saved command name
+	Saved commands
+	Saved commands are kept in a folder on your computer: save them in the desktop app.
+	Saved commands are small JSON files: share one by sending it; Commands › Run Command… runs a file without adding it.
+	Saved ease name
+	Saved ease “{name}”
+	Saved eases
+	Saved the brush “{name}” to your brushes.
+	Saved “{name}”: find it at the end of the Commands menu
+	Saved:
+	Saves the brush in hand as one of yours (one with that name is replaced)
+	Scale of the value
+	Scale, turn and skew it with the Gradient Transform tool (F).
+	Scatter
+	Search the User Guide
+	Seconds into the video to begin at
+	Seconds of video to take. 0 takes it to its end
+	Select a graphic symbol instance on the stage to choose the frame it starts on.
+	Select a line to turn it into a fill. A fill on its own stays as it is
+	Select a tweened span to edit its ease
+	Select one button or movie clip instance on the stage to give it events (a graphic can't have them: set its symbol's Type in Properties). An input text field has a change event.
+	Select one symbol instance on the active layer to make an array.
+	Select one symbol instance to bind to data.
+	Selectable
+	Selected one piece: a fill and its outline, and lines that meet, are separate pieces. Double-click to select the pieces joined to it
+	Selection edges hidden
+	Selection edges shown
+	Set Data Cell
+	Set Data Table
+	Set Ease
+	Set Key Column
+	Set Point Weight
+	Set Transformation Point
+	Set in the colour picker or picked with the Eyedropper. Choose Solid in the picker to fill with a colour again.
+	Shape the curve point by point, save it, copy it to other tweens
+	Shortcut for “{name}”
+	Shortcut…
+	Show Array
+	Show Array Handles
+	Show Panels
+	Show all layers
+	Show all layers as artwork
+	Show all layers as outlines
+	Show border
+	Show grid
+	Show guides
+	Show in File Explorer
+	Show over objects
+	Show the built-in preset {name}
+	Shown in your system's file viewer
+	Shows every row and column (or double-click the table in the list)
+	Shows the folder your own themes are kept in.
+	Shows the points of shapes with bones: a square follows one bone, a triangle several. Click a bone to see the points it moves (filled). Click a point, or drag a box around points, to make them follow only that bone; Shift shares the bone with the ones they follow, Ctrl takes them from it. Turn on Paint Weights in Properties to brush the bone's influence on, off or smooth, shown as a heat map.
+	Side
+	Sides
+	Silence below
+	Silence: the mouth at rest
+	Sine
+	Single frame holds the chosen frame; Loop and Play once play on from it
+	Single line
+	Slide X
+	Slide Y
+	Smaller pictures fit more frames in view
+	Smooth angle above
+	Smooth angle above, degrees
+	Smooth angle below
+	Smooth angle below, degrees
+	Smoothing strength
+	Smooths only the corners in the ranges of angles that are on; the others keep their place and their handles.
+	Smooths the corners at least this open, such as the small bumps along a hand-drawn line.
+	Smooths the corners at least this sharp: a corner's angle is the one between the two lines meeting there, 180° where the outline runs straight through.
+	Snap accuracy
+	Snap to Guides
+	Snap to Pixels
+	Snap to grid
+	Snap to guides
+	Soft Focus
+	Soft Shadow
+	Soften Fill Edges
+	Soften Fill Edges…
+	Some artwork on this frame is left out: it holds more than AniCraft draws at once. Nothing is lost. Look for symbols nested many times over.
+	Sounds
+	Space Evenly Horizontally
+	Space Evenly Vertically
+	Spacing X
+	Spacing Y
+	Spacing ↔
+	Spacing ↕
+	Span Length
+	Spatial Array
+	Speed as pressure
+	Spiral
+	Spiral Offset
+	Split Audio
+	Split Motion
+	Split the motion tween in two at frame {frame} — {undo} to undo
+	Split the sound at frame {frame} — {undo} to undo
+	Spread lips: ee and e, and the hiss of s and t
+	Spring
+	Spring damping
+	Spring strength
+	Springs
+	Square corners.
+	Square corners; a whole, closed oval with no hole.
+	Squash and stretch without growing: scale goes geometrically between keys, and a scale axis without keys follows the other so the area stays
+	Squash and stretch without growing: scale goes geometrically between keys, so keys of one area keep it on every frame
+	Stack With
+	Stack first copy in front
+	Stage · Array preview
+	Stagger
+	Stamp the tip as separate dabs along the stroke
+	Star point size
+	Start X
+	Start Y
+	Start a bone inside a shape, or on a symbol instance and drag to the instance or shape it moves.
+	Start angle
+	Start at
+	Start at (seconds)
+	Start it from the menu like any app, and open .anicraft, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.
+	Static text
+	Static text is drawn as laid out. Scripts set dynamic text while the movie plays; viewers type into input text.
+	Stay on this symbol whatever is selected; a pick then goes to its instance at the playhead
+	Step
+	Steps
+	Stop reading the video. The document stays as it is
+	Stop the export; nothing is written
+	Stop {n}
+	Stop {stop} at
+	Straighten strength
+@plural	Stretched the tween to {n} frame, its keys in proportion — {undo} to undo|Stretched the tween to {n} frames, its keys in proportion — {undo} to undo
+	Stroke colour: click to pick the colour and how clear it is
+	Stroke width: drag all the way down for a hairline
+	Strokes are one colour
+	Superscript and subscript
+	Swap
+	Swap Colours
+	Swap the stroke and fill colours
+	Swatch clicks set the fill: a colour or a gradient
+	Swatch clicks set the stroke colour (gradients still go to the fill)
+	Swatch file
+	Swatch file or GIMP palette
+	Swatch name
+	Swatch options: import, export, defaults
+	Swatch {n}: {name}
+	Swatches Panel
+	Swatches set the
+	Swatches: the web-safe palette, the colours used lately and the document's swatches
+	Sweep
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.
+	Takes the mesh and its pins off the artwork on every keyframe: it shows as drawn again
+	Taper at the end
+	Taper at the start
+	Test the movie ({key}): its trace actions, frame-script logs and anything that couldn't run appear here.
+	Test the movie: its trace actions, frame-script logs and anything that couldn't run appear here.
+	Text Character Style
+	Text Paragraph Style
+	Text Styles
+	Text Type
+	Text link
+	Text on Path
+	Text type
+	Text: at the caret
+@plural	Text: {n} character selected|Text: {n} characters selected
+	That fill is a solid colour. Click its Fill swatch and choose Linear, Radial or Bitmap to give it a gradient.
+	That is a large document. A reference layer shows the same video without keeping its frames.
+	That name belongs to a built-in workspace
+	That name is too long
+	The ArtCraft Launcher's switch decides whether AI agents may use AniCraft (Settings › AI agents).
+	The HTML export carries these characters' outlines in this field's font, so text a script sets looks the same in every browser. Left out, with a note in the export's report, when the font's licence doesn't allow embedding.
+	The Library folder the new symbol goes into
+	The Mac's own graphics.
+	The applications menu belongs to an AppImage on Linux: use the desktop app
+	The applications menu now starts this copy of AniCraft
+	The artwork has a warp mesh. Add more pins, then drag one to bend it around the others.
+	The artwork keeps its place and size: the stage changes around it.
+	The base "{base}" is not one of "dark", "light" or "high-contrast".
+@plural	The bone moves {n} point. {undo} to undo the stroke.|The bone moves {n} points. {undo} to undo the stroke.
+	The bones that move the point, and their shares
+	The brush's radius on the stage ({keys})
+	The characters differ here; it shows the first one's. A change applies to all of them
+	The characters in this text
+	The colour of {role}, {value}, is not written as "#rrggbb" or "#rrggbbaa".
+	The column's number times this
+	The copied picture could not be pasted: {error}
+	The current Array preview cannot be applied.
+	The distance between dabs, as a part of the size
+	The effects apply over the keyframe at the playhead, inside the layer's own; a classic or shape tween carries them to the next keyframe's
+	The effects apply to everything the layer draws, on every frame
+	The export stopped unexpectedly
+	The fewest frames a mouth is held, so it doesn't flicker; lips together are kept however short
+	The file could not be read: {e}
+	The file dialog could not be shown
+	The file has no "anicraft_theme" number, so it is not a theme.
+	The file held more than a table keeps; the rest was left out.
+	The file is larger than {size} KB, so it is not a theme.
+	The file is not valid JSON: {e}
+	The fill grows by the distance; its corners round
+	The fill shrinks by the distance; its corners stay sharp
+	The final stop has no outgoing segment.
+	The first frame of the span the table is played over
+	The frames after these
+	The frames before these
+	The graphics card draws the stage again.
+	The graphics card stopped drawing the stage, so the CPU does for now; AniCraft tries the graphics card again soon. It said: {why}
+	The graphics card stopped drawing the stage, so the CPU does for the rest of this session. It said: {why}
+	The graphics card stopped drawing the stage, so the CPU draws it for the rest of this session.
+	The graphics card stopped drawing the stage, so the CPU draws it now; AniCraft tries the graphics card again in {seconds} s.
+	The graphics driver reported a problem; AniCraft carried on and autosaved your work (the details are in anicraft.log).
+	The hole in the middle, as a share of the oval's radius.
+	The layer stays where it is on screen while the camera moves: for titles and HUDs
+	The layer stays; it no longer shows a video
+	The layer whose object the sound drives: the keys are written on it
+	The layers are now the symbol “{name}” — {undo} to undo
+	The marquee takes objects it touches
+	The mask's brightness reveals: white shows, black hides, greys show partly
+	The mask's fills reveal fully, whatever their colour or opacity
+	The mask's opacity reveals: gradients to transparent and faded shapes give soft edges
+	The menu starts another AppImage: {path}
+	The movie shows what the frame on the stage shows. Deeper layers (Window › Layer Depth) move and zoom less.
+	The name scripts use for the field, as in score_txt.text = "10" (letters, digits and _)
+	The next segment starts as a corner. Click the point again, or press Enter, to finish.
+	The object is not an instance of a graphic symbol
+	The object on the layer that the sound drives
+	The pen's tilt turns the tip: the way it leans adds to the brush's angle
+	The pictures' longest edge. A smaller video is never enlarged; smaller pictures make a smaller document
+	The point whose weights show below (ringed on the stage). Click one with the Bind tool, or type its number
+	The previous AniCraft Nightly session did not finish normally. The start-up log in Preferences › About says what it did last; no report has been sent.
+	The property's curve in the motion tween on the span (one is made for a lone object): the span stays whole, and the Motion Editor shows the curve
+	The property's value on the sound's loudest frame
+	The property's value where nothing sounds (or the sound is under the threshold)
+	The reference video can't be shown: {why}
+	The reference video is relinked — {undo} to undo
+	The selected bitmaps become filled shapes, one for each area of colour. Pixels under half opacity stay empty.
+	The selected layers differ here; it shows the first one's. A change applies to all of them
+	The selected objects turn, scale and skew together, as one arrangement
+	The soft edge is added round the fill
+	The soft edge is taken from the fill, which keeps its size
+	The sound that is read: any sound on this timeline's keyframes
+	The sound's in and out points: set them in Edit Envelope
+	The sound's loudness on each frame keys a property of an object.
+	The source filter sets the number and order of colour stops
+@plural	The span is {n} frame long — {undo} to undo|The span is {n} frames long — {undo} to undo
+	The speech picks a mouth for each frame: a first pass to polish by hand.
+	The stage's height, in pixels
+	The stage's width, in pixels
+	The symbol is now layers, without: {what} — {undo} to undo
+@plural	The symbol is now {n} layer in a folder — {undo} to undo|The symbol is now {n} layers in a folder — {undo} to undo
+	The text follows the shape's outline. {undo} to undo.
+	The text is darker than the panels, but the base is dark. Use "base": "light".
+	The text is lighter than the panels, but the base is light. Use "base": "dark".
+	The theme is in format {theirs}; this AniCraft reads format {ours}. Update AniCraft to use it.
+	The theme “{name}” is not in the themes folder. Showing {palette}.
+	The theme “{name}” is not used: {why} Showing {palette}.
+	The transformation point (the white circle Free Transform shows): what this instance turns, scales and skews about, on the stage, here and in tweens. Drag the circle with Free Transform, or set it here
+	The video could not be imported: this computer would not start another thread.
+	The video could not be read.
+	The video could not be read: this computer would not start another thread.
+@plural	The video is longer than one import takes: only the first {n} picture ({secs} s) comes in. Raise the frame step, lower the size, shorten the length, or use a reference layer.|The video is longer than one import takes: only the first {n} pictures ({secs} s) come in. Raise the frame step, lower the size, shorten the length, or use a reference layer.
+@plural	The video is on a locked guide layer under the layer you are on, for {n} frame. Draw on the layers above it; it is never exported. {undo} to undo.|The video is on a locked guide layer under the layer you are on, for {n} frames. Draw on the layers above it; it is never exported. {undo} to undo.
+	The video was longer than one import takes: the rest was left out.
+	The video was not imported: another document was opened while it was being read. Import it again.
+	The video's frames become bitmaps on a new layer, one keyframe each at the document's frame rate, with its sound. They are saved in the document and export with the movie
+	The video's sound goes on a layer of its own as a stream sound, in time with the frames
+	The viewer changed the field's text
+	The whole selection
+	The whole table, however long it gets
+	Then click a shape on the stage: the text follows its outline (Esc cancels)
+	There are too many workspaces; replace one of yours
+	There is already a workspace of that name
+	There is no colour role named "{role}".
+	There is no data table yet: import one with File › Import › Import Data Table.
+	This copy
+	This copy is portable, but {path} can't be written ({error}), so your user folder is used instead.
+	This copy of AniCraft has no themes folder
+	This file doesn't say how long it is, so it can only come in as frames
+	This file is missing. Relink it to show the video again.
+	This frame is empty on the layer: a keyframe's effects need a keyframe
+	This keyframe
+	This kind of layer can't follow a parent
+	This preview build is managed by ArtCraft Launcher; its updates come from there.
+	This span has no tween: create a classic or motion tween to ease it
+	This symbol has no frames to show.
+	This table has no rows.
+	Three documents are open: click a tab to show it, or press {key}.
+	Throws dabs either side of the stroke, up to this part of the size away, and varies their size: spatter and stipple
+	Tight
+	Timeline Animation
+	Timeline Animation is available for Linear and Radial Arrays only.
+	Timeline Panel
+	Tip
+	To Keyframes…
+@plural	Took {n} point from the bone; it follows {bound} points.|Took {n} points from the bone; it follows {bound} points.
+	Tools Panel
+	Tools panel menu
+	Top corners
+	Top-left corner radius
+	Top-right corner radius
+	Trace Bitmap
+	Trace Bitmap…
+	Transform about
+	Transformation origin: {mode}.
+	Transformation point X
+	Transformation point Y
+	Transformed the fill. {undo} to undo.
+	Try this if the window flickers or goes black with another choice.
+	Turn Off
+	Turn On
+	Turn off to see and pose the armature's keyed poses without the springs' swing; every export plays them on
+	Turn on at least one range of angles to smooth.
+	Turn the selected raw shapes into a drawing object
+	Turn {filter} off (it keeps its settings)
+	Turn {filter} on
+@plural	Turned {n} line into a fill. {undo} to undo.|Turned {n} lines into fills. {undo} to undo.
+	Turns each selected line into a fill of its outline, in the line's colour, and keeps a fill the shape already has
+	Tween on {layer}, frames {a}–{b}
+	Tweens using it keep their curves ({undo} to undo)
+	Type on the stage (or double-click the text); select characters to style them on their own
+	Undo Array edit
+	Unfold Group
+	Unfold this panel group
+	Unfold {filter}
+	Unlock all layers
+	Unmute sounds
+	Unpick Step
+	Unpick every step
+	Untick one to hide it from this menu
+	Untitled {n}
+button state	Up
+@plural	Up to {n} picture of {size} from frame {from}, at most {memory} in memory while you edit.|Up to {n} pictures of {size} from frame {from}, at most {memory} in memory while you edit.
+	Uppercase (A–Z)
+	Use
+	Use This Copy
+	Use {frames} frames
+	User Guide
+	User guide
+	Uses source settings
+	Value at the loudest frame
+	Value in silence
+	Variable
+	Vertical ruler
+	Vertical spacing
+	Very Smooth
+	Very Tight
+	Video Information
+	View Table
+	View only the active layer
+	View only the active layer: hide the other layers' rows here (they stay on the stage). Click again to show every layer
+	Viewers can select the text while the movie plays
+	Wait for the export to finish first.
+	Warp Mesh
+	Warp Mesh Resolution
+	Wears the edge in by up to this part of the size, like chalk. The same every time
+	Weight brush size
+	Weight brush strength
+	Weights
+	What several selected objects are transformed about. Give Modify › Transform › Next Transformation Origin a key in the shortcut editor to change it from the keyboard.
+	What several selected objects are transformed about. {key} moves to the next choice.
+	What the binding gives at the playhead (the instance stays as placed when the table or column is missing or has no number)
+	What the span's first frame shows
+	What the span's last frame shows. Before the first plays the table backwards
+	Where in the sound each play ends
+	Where in the sound each play starts
+	Where the characters link to in SVG and other exports; empty for no link
+	Where the ramp starts, from the centre along the gradient's axis (drag the triangle with the Gradient Transform tool)
+	Where the text sits along the path: its alignment decides whether it starts, is centred or ends there
+	Whether sharp turns in the outlines stay corners or are smoothed
+	Whole Sound
+	Whole layer
+	Wide
+	Window graphics
+	Window grip: drag to dock this window
+	Window › Brush Library: every brush with a preview, and your own
+	Windows' own graphics: try this if the window flickers or goes black with another choice.
+	Without a pen: drawing faster makes the stroke thinner, as a pen pressed lightly would
+	Workspace “{name}” deleted
+	Workspace “{name}” reset
+	Workspace “{name}” saved
+	Workspace “{old}” renamed “{new}”
+	Write
+	Write your filter presets to a file, to use on another computer
+	Writes the look in use to the themes folder as a file to start your own from.
+	Writes what the bindings show as plain keyframes and removes the bindings: every frame looks as it did
+	Writes your brushes to a brush set file, to use on another computer
+	X Offset
+	X offset
+	X translation
+	Y Offset
+	Y offset
+	Y translation
+	You can add AniCraft to the applications menu any time in Preferences › About.
+	Your brush. Right-click to rename, export or delete it.
+	Your brushes
+	Your theme, by {author}, from {file}.
+	Your theme, from {file}.
+	Yours
+	Zoom presets
+	the browser didn't open {url}
+	the native Windows identity did not match the selected nightly channel
+	the sound device stopped working
+	the themes folder is full of exported themes
+	the window launch identity was already selected
+	this page has no window
+	to the end
+	with sound
+	{axis} guide {n} position
+	{column} (missing)
+	{enter} converts · {esc} cancels
+	{file} is not used. {why}
+	{file} isn't a saved command: {why}
+	{filter} (off)
+	{first}–{last} of {total}
+	{frame} is the instance's first frame, from a new keyframe at the playhead.
+	{frame} is the instance's first frame.
+	{frame}: click to make it the instance's first frame
+	{frame}: the instance's first frame
+	{from} s to {to} s
+	{from} to {to}
+	{hex}, a document swatch
+	{name} (imported)
+	{name} (keyframe)
+	{name} (layer)
+	{name} (refused)
+	{name} ({hex}), a document swatch
+	{name} ({number} of {count})
+	{name} brush
+	{name} can lead other layers: drag from their dots to this layer
+	{name} follows {parent}. Drag to another layer to change its parent; click to pick or remove it
+	{name} is in the Library: {rows} × {columns}. Select an instance and choose Modify › Data › Bind to Data.
+	{name} now has {rows} × {columns}; what is bound to it follows.
+	{name}, imported
+	{name}, imported, unsaved changes
+	{name}, unsaved changes
+@plural	{n} character embedded in the HTML export|{n} characters embedded in the HTML export
+@plural	{n} column|{n} columns
+@plural	{n} document is open, the most at once. Close one to open another.|{n} documents are open, the most at once. Close one to open another.
+@plural	{n} ease, in the ease menus|{n} eases, in the ease menus
+@plural	{n} gradient or bitmap fill stayed where it was: a fill follows a distortion only while the frame's opposite sides are parallel. Move it with the Gradient Transform tool.|{n} gradient or bitmap fills stayed where they were: a fill follows a distortion only while the frame's opposite sides are parallel. Move them with the Gradient Transform tool.
+@plural	{n} key from the sound. {undo} to undo.|{n} keys from the sound. {undo} to undo.
+@plural	{n} key on the motion tween's curve|{n} keys on the motion tween's curve
+@plural	{n} key · {by} frames → frame {frame}|{n} keys · {by} frames → frame {frame}
+@plural	{n} keyframe|{n} keyframes
+@plural	{n} layer selected: what you change here is set on it.|{n} layers selected: what you change here is set on all of them.
+@plural	{n} layer selected|{n} layers selected
+@plural	{n} layer|{n} layers
+@plural	{n} more theme file in the folder is not listed.|{n} more theme files in the folder are not listed.
+@plural	{n} mouth keyframe from the speech. {undo} to undo.|{n} mouth keyframes from the speech. {undo} to undo.
+@plural	{n} picture of {size} from frame {from}, about {memory} in memory while you edit.|{n} pictures of {size} from frame {from}, about {memory} in memory while you edit.
+@plural	{n} point now follows only this bone; it moves {bound} points.|{n} points now follow only this bone; it moves {bound} points.
+@plural	{n} point now shares the bone; it moves {bound} points.|{n} points now share the bone; it moves {bound} points.
+@plural	{n} shape was too complex to cut along the selection, so all of it is selected.|{n} shapes were too complex to cut along the selection, so all of each is selected.
+@plural	{n} step picked|{n} steps picked
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:
+@plural	{n} theme read from the themes folder|{n} themes read from the themes folder
+@plural	{n} theme read; {refused} refused (see Preferences › Theme)|{n} themes read; {refused} refused (see Preferences › Theme)
+@plural	{n} video frame is on a new layer from frame {from}, with its sound on the layer below. {undo} to undo.|{n} video frames are on a new layer from frame {from}, with their sound on the layer below. {undo} to undo.
+@plural	{n} video frame is on a new layer from frame {from}. {undo} to undo.|{n} video frames are on a new layer from frame {from}. {undo} to undo.
+	{pair} has a contrast of {ratio}:1; it needs {needs}:1.
+@plural	{pair} has a contrast of {ratio}:1; it needs {needs}:1. {n} more pair is too low.|{pair} has a contrast of {ratio}:1; it needs {needs}:1. {n} more pairs are too low.
+	{panel} (floating)
+	{panel} panel menu
+	{property} curve: Left and Right move the picked keys a frame
+	{property} follows {table} · {column}. Change it under Data in Properties. {undo} to undo.
+	{property} has no keyframes: Keep area moves it against the other scale axis. Click ◇ or drag its value to key it yourself.
+	{role} must be a solid colour ("#rrggbb"): text and surfaces can't be see-through.
+	{row} · {percent} % opacity
+	{seconds} seconds
+	{sound} on {layer}, frame {frame}
+	{tool} tool selected
+	“{name}” is already open.

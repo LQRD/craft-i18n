@@ -486,6 +486,13 @@ mode while painting. Contributor: Stefan Sels (@qvest-ssels) with Claude
 Code, AI-assisted: written from the plain meaning of the English, reusing each catalog's own words
 for add, subtract and hold. **No native speaker has reviewed these rows.**
 
+## encoderCraft: Brazilian Portuguese rows, part 2 of 5 (2026-12-24)
+
+125 rows of `locales/pt-br/encodercraft.tsv`, from `Check Again` to `Exported job settings to {path}`; the
+English was checked against `encoderCraft@51d14bfe`. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 125 are listed in `drafts/pt-br/encodercraft.tsv`.
+
 ## Language data
 
 Every file under `language-data/` ([ADR 0004](docs/adr/0004-third-party-language-data.md),

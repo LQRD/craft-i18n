@@ -136,3 +136,128 @@
 	Center (1:1)	Centro (1:1)
 	Change Output…	Alterar saída…
 	Channels:	Canais:
+	Check Again	Verificar novamente
+	Check for Updates…	Verificar atualizações…
+	Check Now	Verificar agora
+	Checking for updates…	Verificando atualizações…
+	Choose Destination Directory	Escolher pasta de destino
+	Choose Stitched Output File	Escolher arquivo de saída unido
+	Clean-Room Adobe Media Encoder Parity	Paridade clean-room com o Adobe Media Encoder
+	Clear filter	Limpar filtro
+	Clear Finished	Limpar concluídas
+	Clear Finished Jobs	Limpar tarefas concluídas
+	Clear In/Out mark points (Alt+X)	Limpar pontos de entrada/saída (Alt+X)
+	Clear Log	Limpar registro
+	Click to choose preset; double-click for settings	Clique para escolher a predefinição; clique duplo para as configurações
+	Clip	Clipe
+	Clip Level:	Nível de corte:
+	Clips in Sequence Order ({count})	Clipes na ordem da sequência ({count})
+	Closed Captions & Subtitles	Legendas ocultas e subtítulos
+	Codec Providers	Provedores de codecs
+	Command '{command}' failed: {error}	Falha no comando '{command}': {error}
+	Command '{command}' has no engine binding.	O comando '{command}' não tem vínculo com o mecanismo.
+	Command '{command}' returned an invalid job specification: {error}	O comando '{command}' retornou uma especificação de tarefa inválida: {error}
+	Completed and failed batch jobs will appear here.	As tarefas em lote concluídas e com falha aparecerão aqui.
+	Composer / Songwriter (xmpDM:composer):	Compositor / Autor da música (xmpDM:composer):
+	Composition	Composição
+	Configure destination and order for stitched sequence transcode:	Configure o destino e a ordem da transcodificação da sequência unida:
+	Confirm starting with duplicate destinations?	Confirmar o início com destinos duplicados?
+	Consecutive B-Frames:	Quadros B consecutivos:
+	Constant Quality	Qualidade constante
+	Container:	Contêiner:
+	Conversion refused; choice saved for these format pairs.	Conversão recusada; escolha salva para estes pares de formatos.
+	Conversion refused; job was not queued.	Conversão recusada; a tarefa não foi enfileirada.
+	Copy formatted log text to clipboard	Copiar o texto formatado do registro para a área de transferência
+	Copy Output Path	Copiar caminho de saída
+	Copy Report	Copiar relatório
+	Copy Source Path	Copiar caminho de origem
+	Copy to Clipboard	Copiar para a área de transferência
+	Copy width, height, and frame rate directly from the source media	Copiar largura, altura e taxa de quadros diretamente da mídia de origem
+	Copyright Notice (dc:rights):	Aviso de direitos autorais (dc:rights):
+	Could not add watch folder: {error}	Não foi possível adicionar a pasta monitorada: {error}
+	Could not clear log: {error}	Não foi possível limpar o registro: {error}
+	Could not export job settings: {error}	Não foi possível exportar as configurações da tarefa: {error}
+	Could not list presets: {error}	Não foi possível listar as predefinições: {error}
+	Could not load favorites: {error}	Não foi possível carregar os favoritos: {error}
+	Could not load preferences: {error}	Não foi possível carregar as preferências: {error}
+	Could not load the encoding log: {error}	Não foi possível carregar o registro de codificação: {error}
+	Could not load watch folders: {error}	Não foi possível carregar as pastas monitoradas: {error}
+	Could not open {url}: {error}	Não foi possível abrir {url}: {error}
+	Could not prepare stitched job: {error}	Não foi possível preparar a tarefa unida: {error}
+	Could not queue job: {error}	Não foi possível enfileirar a tarefa: {error}
+	Could not save conversion choice: {error}	Não foi possível salvar a escolha de conversão: {error}
+	Could not save favorite folders: {error}	Não foi possível salvar as pastas favoritas: {error}
+	Could not save keyboard shortcuts: {error}	Não foi possível salvar os atalhos de teclado: {error}
+	Could not save preferences: {error}	Não foi possível salvar as preferências: {error}
+	Could not save watch folders: {error}	Não foi possível salvar as pastas monitoradas: {error}
+	Could not save workspaces: {error}	Não foi possível salvar os espaços de trabalho: {error}
+	Could not show the log files: {error}	Não foi possível mostrar os arquivos de registro: {error}
+	Could not update job: {error}	Não foi possível atualizar a tarefa: {error}
+	Couldn't start the update ({error})	Não foi possível iniciar a atualização ({error})
+	CPU threads	Threads da CPU
+	Create a new folder in this directory	Criar uma nova pasta neste diretório
+	Create custom encoding preset	Criar predefinição de codificação personalizada
+	Create New Folder	Criar nova pasta
+	Created	Criado
+	Custom Audio	Áudio personalizado
+	Custom Codec	Codec personalizado
+	Custom Export Settings…	Configurações de exportação personalizadas…
+	Custom Export Settings… (Cmd+E)	Configurações de exportação personalizadas… (Cmd+E)
+	Custom target directory	Diretório de destino personalizado
+	Date Modified	Data de modificação
+	Default Channels:	Canais padrão:
+	Default Output Directory:	Diretório de saída padrão:
+	Default Sample Rate:	Taxa de amostragem padrão:
+	Deinterlace:	Desentrelaçar:
+	Delete Preset	Excluir predefinição
+	Delete Source	Excluir origem
+	Delete source	Excluir origem
+	Delete the selected user preset	Excluir a predefinição do usuário selecionada
+	Delete watch folder	Excluir pasta monitorada
+	Deleted '{name}'	'{name}' excluído
+	Description (dc:description):	Descrição (dc:description):
+	Designed for seamless ArtCraft upstream integration.	Projetado para integração perfeita com o ArtCraft upstream.
+	Desktop	Área de trabalho
+	Destination Collision: {count} output path(s) will overwrite each other!	Conflito de destino: {count} caminho(s) de saída vão sobrescrever uns aos outros!
+	Destination Folder:	Pasta de destino:
+	Destination Output File:	Arquivo de saída de destino:
+	Detected Device: {device}	Dispositivo detectado: {device}
+	Disable	Desativar
+	Disabled: Preset is incompatible with source media stream type	Desativada: a predefinição é incompatível com o tipo de fluxo da mídia de origem
+	Discrete 8-Ch	8 canais discretos
+	Discrete Mono Channels (_Stem_L, _Stem_R.wav)	Canais mono discretos (_Stem_L, _Stem_R.wav)
+	Discrete Mono Tracks	Faixas mono discretas
+	Do Nothing	Não fazer nada
+	Document & Publishing	Documentos e publicação
+	Don't ask again for these exact format pairs	Não perguntar novamente para estes mesmos pares de formatos
+	Drag and drop media files, use File > Add Media Files…, or pick from Presets to begin.	Arraste e solte arquivos de mídia, use Arquivo > Adicionar arquivos de mídia… ou escolha em Predefinições para começar.
+	Drive {name}	Unidade {name}
+	Drives & Volumes	Unidades e volumes
+	Drop compatible provider bundles into ~/.config/encodercraft/providers/ to install.	Coloque pacotes de provedores compatíveis em ~/.config/encodercraft/providers/ para instalar.
+	Drop media onto the workspace to add it to the queue.	Solte mídia no espaço de trabalho para adicioná-la à fila.
+	Duplicate output target	Duplicar destino de saída
+	Duplicate Selected	Duplicar selecionadas
+	Duplicate selected job(s) (Cmd+D)	Duplicar as tarefas selecionadas (Cmd+D)
+	EBU R128 / ITU-R BS.1770 Loudness Normalization	Normalização de loudness EBU R128 / ITU-R BS.1770
+	Effects, Overlays & 3D LUTs	Efeitos, sobreposições e LUTs 3D
+	Elapsed {time}	Tempo decorrido: {time}
+	Enabled Providers ({count}):	Provedores ativados ({count}):
+	encoderCraft has no settings folder here, so it keeps no log files.	O encoderCraft não tem pasta de configurações aqui, portanto não mantém arquivos de registro.
+	encoderCraft on GitHub	encoderCraft no GitHub
+	encoderCraft Preferences	Preferências do encoderCraft
+	Encoding	Codificação
+	Encoding Activity Log	Registro de atividades de codificação
+	Erase all transcode log entries	Apagar todas as entradas do registro de transcodificação
+	Error: {error}	Erro: {error}
+	Est. File Size: {size} MB ({duration} at {bitrate} kbps)	Tamanho estimado do arquivo: {size} MB ({duration} a {bitrate} kbps)
+	ETA	Tempo restante
+	Export Audio	Exportar áudio
+	Export External Sidecar .xmp File	Exportar arquivo sidecar .xmp externo
+	Export Job Settings	Exportar configurações da tarefa
+	Export Preset:	Predefinição de exportação:
+	Export Presets	Exportar predefinições
+	Export Settings	Configurações de exportação
+	Export Settings… (Cmd+E)	Configurações de exportação… (Cmd+E)
+	Export user presets as an encoderCraft preset bundle	Exportar as predefinições do usuário como um pacote de predefinições do encoderCraft
+	Export Video	Exportar vídeo
+	Exported job settings to {path}	Configurações da tarefa exportadas para {path}

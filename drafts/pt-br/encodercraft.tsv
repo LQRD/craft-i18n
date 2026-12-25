@@ -124,3 +124,128 @@
 	Center (1:1)
 	Change Output…
 	Channels:
+	Check Again
+	Check for Updates…
+	Check Now
+	Checking for updates…
+	Choose Destination Directory
+	Choose Stitched Output File
+	Clean-Room Adobe Media Encoder Parity
+	Clear filter
+	Clear Finished
+	Clear Finished Jobs
+	Clear In/Out mark points (Alt+X)
+	Clear Log
+	Click to choose preset; double-click for settings
+	Clip
+	Clip Level:
+	Clips in Sequence Order ({count})
+	Closed Captions & Subtitles
+	Codec Providers
+	Command '{command}' failed: {error}
+	Command '{command}' has no engine binding.
+	Command '{command}' returned an invalid job specification: {error}
+	Completed and failed batch jobs will appear here.
+	Composer / Songwriter (xmpDM:composer):
+	Composition
+	Configure destination and order for stitched sequence transcode:
+	Confirm starting with duplicate destinations?
+	Consecutive B-Frames:
+	Constant Quality
+	Container:
+	Conversion refused; choice saved for these format pairs.
+	Conversion refused; job was not queued.
+	Copy formatted log text to clipboard
+	Copy Output Path
+	Copy Report
+	Copy Source Path
+	Copy to Clipboard
+	Copy width, height, and frame rate directly from the source media
+	Copyright Notice (dc:rights):
+	Could not add watch folder: {error}
+	Could not clear log: {error}
+	Could not export job settings: {error}
+	Could not list presets: {error}
+	Could not load favorites: {error}
+	Could not load preferences: {error}
+	Could not load the encoding log: {error}
+	Could not load watch folders: {error}
+	Could not open {url}: {error}
+	Could not prepare stitched job: {error}
+	Could not queue job: {error}
+	Could not save conversion choice: {error}
+	Could not save favorite folders: {error}
+	Could not save keyboard shortcuts: {error}
+	Could not save preferences: {error}
+	Could not save watch folders: {error}
+	Could not save workspaces: {error}
+	Could not show the log files: {error}
+	Could not update job: {error}
+	Couldn't start the update ({error})
+	CPU threads
+	Create a new folder in this directory
+	Create custom encoding preset
+	Create New Folder
+	Created
+	Custom Audio
+	Custom Codec
+	Custom Export Settings…
+	Custom Export Settings… (Cmd+E)
+	Custom target directory
+	Date Modified
+	Default Channels:
+	Default Output Directory:
+	Default Sample Rate:
+	Deinterlace:
+	Delete Preset
+	Delete Source
+	Delete source
+	Delete the selected user preset
+	Delete watch folder
+	Deleted '{name}'
+	Description (dc:description):
+	Designed for seamless ArtCraft upstream integration.
+	Desktop
+	Destination Collision: {count} output path(s) will overwrite each other!
+	Destination Folder:
+	Destination Output File:
+	Detected Device: {device}
+	Disable
+	Disabled: Preset is incompatible with source media stream type
+	Discrete 8-Ch
+	Discrete Mono Channels (_Stem_L, _Stem_R.wav)
+	Discrete Mono Tracks
+	Do Nothing
+	Document & Publishing
+	Don't ask again for these exact format pairs
+	Drag and drop media files, use File > Add Media Files…, or pick from Presets to begin.
+	Drive {name}
+	Drives & Volumes
+	Drop compatible provider bundles into ~/.config/encodercraft/providers/ to install.
+	Drop media onto the workspace to add it to the queue.
+	Duplicate output target
+	Duplicate Selected
+	Duplicate selected job(s) (Cmd+D)
+	EBU R128 / ITU-R BS.1770 Loudness Normalization
+	Effects, Overlays & 3D LUTs
+	Elapsed {time}
+	Enabled Providers ({count}):
+	encoderCraft has no settings folder here, so it keeps no log files.
+	encoderCraft on GitHub
+	encoderCraft Preferences
+	Encoding
+	Encoding Activity Log
+	Erase all transcode log entries
+	Error: {error}
+	Est. File Size: {size} MB ({duration} at {bitrate} kbps)
+	ETA
+	Export Audio
+	Export External Sidecar .xmp File
+	Export Job Settings
+	Export Preset:
+	Export Presets
+	Export Settings
+	Export Settings… (Cmd+E)
+	Export user presets as an encoderCraft preset bundle
+	Export Video
+	Exported job settings to {path}

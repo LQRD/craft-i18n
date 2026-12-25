@@ -57,6 +57,8 @@
 	Loading…
 	Looking for installed fonts…
 	Make available to all apps
+	Minus Back
+	Minus Front
 	Monospace
 	No fonts match
 	No installed fonts match
@@ -2812,6 +2814,7 @@ liquify-tool	Warp
 @msg	warpStyle can only edit an applied Warp effect
 	WCAG 2.2 contrast minimums: normal text AA 4.5:1 (1.4.3) and AAA 7:1 (1.4.6), large text AA 3:1 and AAA 4.5:1, graphics and controls AA 3:1 (1.4.11).
 	Weather Icons
+	Web Shift
 @msg	WebP colour profile: {e}
 @msg	WebP encoding failed: {e}
 	When on, a number typed without a unit into a field in picas is read in points.

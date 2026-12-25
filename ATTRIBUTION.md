@@ -1620,6 +1620,14 @@ Fabio D'Alessandro (@fabiodalez-dev) wrote 253 new Italian (`it`) rows in `local
 
 Fabio D'Alessandro (@fabiodalez-dev) wrote 114 new Italian (`it`) rows in `locales/it/wordcraft.tsv`, AI-assisted and reviewed row by row by the translator, a native speaker. They cover the interface strings that had no Italian row at WordCraft `8a047c33` and are not already proposed in storytold/craft-i18n#267. Every row was written from the plain meaning of the English, in the terms the catalogs already use (Revisioni, Stampa unione, Tabella Design, Record); no other product's localisation was consulted or copied.
 
+## Brazilian Portuguese rows left in English in six catalogs (2026-12-25)
+
+19 rows whose translation was still the English text: `cadcraft.tsv` (10), `effectcraft.tsv` (1),
+`filmcraft.tsv` (1), `photocraft.tsv` (3), `vectorcraft.tsv` (3), `wordcraft.tsv` (1). Translated with Claude
+Code for Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted, reusing
+the terms of the other `pt-br` catalogs. 2 of them were removed instead, because `common.tsv` already has the
+same translation. No native-speaker review of these rows is recorded. 15 are listed in `drafts/pt-br/`.
+
 ## VectorCraft: Brazilian Portuguese rows, part 29 of 48 (2026-12-24)
 
 139 rows of `locales/pt-br/vectorcraft.tsv`, from

@@ -454,8 +454,8 @@ menu	Draw	Desenho
 	Fill angle	Ângulo de preenchimento
 	Fillet	Concordância
 	Filters	Filtros
-	Find All	Find All
-	Find what:	Find what:
+	Find All	Localizar tudo
+	Find what:	Localizar:
 	Find...	Localizar...
 	First corner	Primeiro canto
 	Fit Points	Pontos de ajuste
@@ -649,7 +649,7 @@ menu	Draw	Desenho
 	Make it a block of this drawing; its layers become NAME$0$LAYER	Torná-lo um bloco deste desenho; suas camadas passam a se chamar NAME$0$LAYER
 	Make Object's Layer Current	Tornar atual a camada do objeto
 	Make...	Criar...
-	Match case	Match case
+	Match case	Diferenciar maiúsculas de minúsculas
 	Match Layer	Igualar camada
 	Match object	Igualar a um objeto
 	Match Properties	Copiar propriedades
@@ -735,7 +735,7 @@ menu	Modify	Modificar
 	Not available yet	Ainda não disponível
 	Not Found	Não encontrado
 	Not loaded	Não carregada
-	Nothing found	Nothing found
+	Nothing found	Nada encontrado
 	Nothing needed autosaving.	Nada precisava ser salvo automaticamente.
 	Numbered list	Lista numerada
 	Object grouping	Agrupamento de objetos
@@ -923,11 +923,10 @@ menu	Modify	Modificar
 	Repeat last command	Repetir o último comando
 	Repeat Placement	Repetir posicionamento
 	Repeat {command}	Repetir {command}
-	Replace	Replace
-	Replace All	Replace All
+	Replace All	Substituir tudo
 	Replace Block...	Substituir bloco...
-	Replace with:	Replace with:
-	Replacement text	Replacement text
+	Replace with:	Substituir por:
+	Replacement text	Texto de substituição
 	Report: {}	Relatório: {}
 	Requires a point (x,y, @dx,dy or @d<a).	Requer um ponto (x,y, @dx,dy ou @d<a).
 	Reset keeps the interface language.	A redefinição mantém o idioma da interface.
@@ -935,7 +934,7 @@ menu	Modify	Modificar
 	Reset Panel Layout	Redefinir layout dos painéis
 	Reset to Defaults	Redefinir para os padrões
 	Restore Layer State	Restaurar estado de camada
-	Results	Results
+	Results	Resultados
 	Reverse zoom direction	Inverter a direção do zoom
 	Revision Cloud	Nuvem de revisão
 	Revolve	Revolver
@@ -1401,7 +1400,7 @@ menu	View	Exibir
 	When no command is active	Quando nenhum comando está ativo
 	While a command runs, a quick click is Enter and a longer click opens the shortcut menu.	Durante um comando, um clique rápido equivale a Enter e um clique mais longo abre o menu de atalho.
 	While a command runs:	Durante um comando:
-	Whole words	Whole words
+	Whole words	Palavras inteiras
 	Width factor	Fator de largura
 	Window <	Janela <
 	Window selection color:	Cor da seleção por janela:

@@ -54,6 +54,8 @@
 	Extended Trim
 	Extra Large Icons
 	Fill angle
+	Find All
+	Find what:
 	Folder or file
 	Graphics error
 	Import and replace
@@ -73,6 +75,7 @@
 	Large Icons
 	Level spacing
 	Longer click duration:
+	Match case
 	Match object
 	Medium Icons
 	milliseconds
@@ -86,6 +89,7 @@
 	No block matches the filter.
 	No drawing needed a new recovery copy.
 	No objects selected and no command running:
+	Nothing found
 	Nothing needed autosaving.
 	Objects selected and no command running:
 	Only the first {n} are shown.
@@ -108,7 +112,11 @@
 	Remove Style Overrides
 	Repeat last command
 	Repeat Placement
+	Replace All
+	Replace with:
+	Replacement text
 	Report: {}
+	Results
 	Right-Click Customization
 	Right-Click Customization...
 	Rotate items
@@ -157,6 +165,7 @@
 	What one paper-space unit is on this layout
 	While a command runs, a quick click is Enter and a longer click opens the shortcut menu.
 	While a command runs:
+	Whole words
 	With no command running, a quick click repeats the last command or runs what was typed.
 	{count} differences
 	{n} more warnings; see the command line.

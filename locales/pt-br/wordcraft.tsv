@@ -1669,6 +1669,7 @@ template	Letter	Carta
 	No items to show.	Nenhum item para exibir.
 	No language matches your search.	Nenhum idioma corresponde à sua pesquisa.
 	No languages to show yet.	Ainda não há idiomas para mostrar.
+	No line	Sem linha
 	No Markup	Sem marcação
 	No model credits were built into this copy.	Nenhum crédito de modelos foi compilado nesta cópia.
 	No new sources in that file	Nenhuma nova fonte bibliográfica nesse arquivo
@@ -1693,6 +1694,7 @@ template	Letter	Carta
 	Nonbreaking Hyphen	Hífen inseparável
 	Nonbreaking Space	Espaço inseparável
 	None	Nenhuma
+	None of the fonts this document is missing can be downloaded free of charge from their publisher.	Nenhuma das fontes ausentes neste documento pode ser baixada gratuitamente da sua editora.
 	Normal  {size} all	Normal  {size} em todas as margens
 	Normal Indent	Recuo normal
 	Normal probability density	Densidade de probabilidade normal
@@ -1710,6 +1712,7 @@ template	Letter	Carta
 	not editing an equation	nenhuma equação está sendo editada
 	Not equal to	Diferente de
 	Not in Dictionary	Não consta no dicionário
+	Not installed — shown as	Não instalada — exibida como
 	Not linked: click a text box	Não vinculado: clique em uma caixa de texto
 	Not now	Agora não
 	Not saved	Não salvo
@@ -1727,7 +1730,9 @@ template	Letter	Carta
 	Num Occurrences	Número de ocorrências
 	Number alignment:	Alinhamento do número:
 	Number format	Formato do número
+	Number of columns	Número de colunas
 	Number of columns:	Número de colunas:
+	Number of rows	Número de linhas
 	Number of rows:	Número de linhas:
 	Number of the page the field sits on	O número da página atual
 	Number of the section the field sits in	O número da seção atual
@@ -1741,6 +1746,7 @@ template	Letter	Carta
 	Numerals:	Numerais:
 	n×n Identity Matrix	Matriz identidade n×n
 	n×n Matrix	Matriz n×n
+	Object frame	Moldura do objeto
 	Odd Banded Columns	Colunas listradas ímpares
 	Odd Banded Rows	Linhas listradas ímpares
 	Odd Page	Página ímpar
@@ -1757,6 +1763,7 @@ template	Letter	Carta
 	Offset: Top	Deslocamento: superior
 	Offset: Top Left	Deslocamento: superior esquerdo
 	Offset: Top Right	Deslocamento: superior direito
+	Old menu keys	Teclas de menu antigas
 	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	Teclas de menu antigas: Alt, {keys}. Continue digitando ou pressione Esc para cancelar.
 	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Ativado: o ponto de inserção desliza até a nova posição quando você digita ou usa as setas, e o piscar é suave. Desativado: ele salta e pisca de forma brusca.
 	On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Ativado: o WordCraft abre em Arquivo › Início, com um documento em branco, os modelos e seus documentos recentes. Desativado: abre um documento em branco.
@@ -1790,7 +1797,11 @@ spacing	Open	Aberto
 	Operators	Operadores
 	Optional Hyphen	Hífen opcional
 	Or	Ou
+	Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart WordCraft.	Ou instale para todos os aplicativos: copie os arquivos de fonte para a pasta .local/share/fonts na sua pasta pessoal e reinicie o WordCraft.
+	Or install it for every app: double-click each font file and choose Install in Font Book, then restart WordCraft.	Ou instale para todos os aplicativos: clique duas vezes em cada arquivo de fonte, escolha Instalar no Font Book e reinicie o WordCraft.
+	Or install it for every app: select the font files, right-click and choose Install, then restart WordCraft.	Ou instale para todos os aplicativos: selecione os arquivos de fonte, clique com o botão direito, escolha Instalar e reinicie o WordCraft.
 	Or save a copy in another format:	Ou salve uma cópia em outro formato:
+	Order	Ordem
 	Ordinals (1st) as superscript	Ordinais (1st) sobrescritos
 	Organizer	Organizador
 	Organizer…	Organizador…
@@ -1816,6 +1827,7 @@ spacing	Open	Aberto
 	Overbrace	Chave superior
 	Overtype	Sobrescrever
 	Overtype (typing replaces the characters after the caret)	Sobrescrever (o que você digita substitui os caracteres após o cursor)
+	Own name and code	Nome nativo e código
 	Page Background	Plano de fundo da página
 	Page Border	Borda da página
 	Page Borders	Bordas da página
@@ -1872,6 +1884,7 @@ spacing	Open	Aberto
 	Password:	Senha:
 	Paste (⌘V)	Colar (⌘V)
 	Paste All	Colar tudo
+	Paste as Nested Table	Colar como tabela aninhada
 	Paste as:	Colar como:
 	Paste Clipboard Item	Colar item da área de transferência
 	Paste Formatting	Colar formatação
@@ -1896,11 +1909,15 @@ spacing	Open	Aberto
 	Pi Over 2	Pi sobre 2
 	Pick a custom group (New Group makes one)	Escolha um grupo personalizado (Novo Grupo cria um)
 	Pick a field from the list	Escolha um campo
+	Pick a template on the desktop app	Escolha um modelo no aplicativo para desktop
+	Pick the font files:	Escolha os arquivos de fonte:
+	Picked objects	Objetos selecionados
 	Picture	Imagem
 	Picture Border	Borda da imagem
 	Picture border	Borda da imagem
 	Picture Content Control	Controle de conteúdo de imagem
 	Picture Format	Formato da imagem
+	Picture source	Origem da imagem
 	Picture Styles	Estilos de imagem
 	Picture transparency	Transparência da imagem
 	Picture watermark	Marca-d'água de imagem
@@ -1921,6 +1938,7 @@ spacing	Open	Aberto
 	Possible spelling mistake	Possível erro de ortografia
 	Postal Code	CEP
 	Power series of (1+x)ⁿ	Série de potências de (1+x)ⁿ
+	Preferred width	Largura preferencial
 	Preferred width:	Largura preferencial:
 	Preserve formatting during updates	Preservar a formatação ao atualizar
 	Preset gradients	Gradientes predefinidos
@@ -1951,6 +1969,7 @@ spacing	Open	Aberto
 	Print\nLayout	Layout de\nimpressão
 	Printer default	Padrão da impressora
 	Printer discovery failed.	Falha ao localizar impressoras.
+	Printing cancelled. Nothing was sent to the printer.	Impressão cancelada. Nada foi enviado para a impressora.
 	Privacy for this document	Privacidade deste documento
 	Privacy Options	Opções de privacidade
 	Privacy Settings	Configurações de privacidade atuais
@@ -1970,10 +1989,12 @@ spacing	Open	Aberto
 	Property names are 1–{max} characters.	Nomes de propriedade têm de 1 a {max} caracteres.
 	Property values are at most {max} bytes.	Valores de propriedade têm no máximo {max} bytes.
 	Protect Document	Proteger documento
+	Provider	Provedor
 	pt	pt
 	Publisher	Editora
 	Puerto Rico	Porto Rico
 	Put the caret in a content control first.	Coloque primeiro o cursor em um controle de conteúdo.
+	Put the caret in a table first.	Coloque o cursor em uma tabela primeiro.
 	Put the default commands back on the Quick Access Toolbar?	Colocar de volta os comandos padrão na Barra de Ferramentas de Acesso Rápido?
 	Qatar	Catar
 	Quadratic Root	Fórmula quadrática
@@ -2006,10 +2027,13 @@ spacing	Open	Aberto
 	Recently used symbols:	Símbolos usados recentemente:
 	Recipient List	Lista de destinatários
 	Recipient lists	Listas de destinatários
+	Recipients	Destinatários
 	Recipients: {count}	Destinatários: {count}
 	Recolor a one-color picture, such as an icon	Mudar a cor de uma imagem de uma só cor, como um ícone
 	Recolor Selected Ink	Mudar a cor da tinta selecionada
+	Record	Registro
 	Record Macro	Gravar macro
+	Records	Registros
 	Record…	Gravar…
 	Recover documents	Recuperar documentos
 	Recover Unsaved Documents	Recuperar documentos não salvos
@@ -2048,6 +2072,7 @@ spacing	Open	Aberto
 	Remove Language Pack	Remover pacote de idiomas
 	Remove Leading Spaces	Remover espaços iniciais
 	Remove Leading Spaces in the Whole Document	Remover espaços iniciais em todo o documento
+	Remove Line Breaks	Remover quebras de linha
 	Remove my name from comments, changes and file properties when saving	Remover meu nome dos comentários, alterações e propriedades do arquivo ao salvar
 	Remove Password	Remover senha
 	Remove Pen	Remover caneta
@@ -2059,11 +2084,15 @@ spacing	Open	Aberto
 	Remove the control once edited	Remover o controle após a edição
 	Remove the space before the punctuation	Remover o espaço antes da pontuação
 	Remove Watermark	Remover marca-d'água
+	Removed {count} documents from the recent list	{count} documentos removidos da lista de recentes
+	Removed {name} from the recent list	{name} removido da lista de recentes
 	Rename Document	Renomear documento
 	Rename Style	Renomear estilo
 	Reopen	Reabrir
+	Reopen this comment to recover its draft.	Reabra este comentário para recuperar o rascunho.
 	Repeat as header row on each page	Repetir como linha de cabeçalho em cada página
 	Repeat Header Rows	Repetir linhas de cabeçalho
+	Repeated word	Palavra repetida
 	Repeating Section Content Control	Controle de conteúdo de seção repetida
 	Replace All	Substituir tudo
 	Replace as you type	Substituir ao digitar
@@ -2135,6 +2164,7 @@ spacing	Open	Aberto
 	Rounded	Arredondado
 	Rounded Rectangle	Retângulo arredondado
 	Row	Linha
+	Row height is	A altura da linha é
 	Row:	Linha:
 	Rows & Columns	Linhas e colunas
 	Ruby text:	Texto ruby:
@@ -2144,6 +2174,7 @@ spacing	Open	Aberto
 	Russia	Rússia
 	Résumé	Currículo
 	SAMPLE	EXEMPLO
+	Sample Text	Texto de amostra
 	Sat:	Sat.:
 	Saturation and recolor	Saturação e recoloração
 	Save a copy in another format. Printing goes through a PDF you can print from any viewer.	Salve uma cópia em outro formato. A impressão passa por um PDF que você pode imprimir em qualquer visualizador.
@@ -2152,6 +2183,7 @@ spacing	Open	Aberto
 	Save the document to turn on AutoSave	Salve o documento para ativar o salvamento automático
 	Save the document to turn on AutoSave (a file you have only opened isn't rewritten until you save it)	Salve o documento para ativar o salvamento automático (um arquivo que você apenas abriu não é regravado até você salvá-lo)
 	Save these pages as PDF…	Salvar estas páginas como PDF…
+	Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept.	Salvo. As edições na exibição formatada exigiram reescrever o Markdown, por isso o layout original dele não foi mantido.
 	Saved. Saved again. Still saved. It's very saved.	Salvo. Salvo de novo. Ainda salvo. Salvíssimo.
 	Saves a .dotx template in your templates folder. It shows up in File › New under Personal.	Salva um modelo .dotx na sua pasta de modelos. Ele aparece em Arquivo › Novo, em Pessoal.
 	Saving {name} was cancelled, so it is still open and nothing was lost.	O salvamento de {name} foi cancelado; ele continua aberto e nada foi perdido.
@@ -2161,6 +2193,8 @@ spacing	Open	Aberto
 	Scale Font Sizes	Dimensionar tamanhos de fonte
 	Scale to paper size	Ajustar ao tamanho do papel
 	Scatter	Dispersão
+	Screen Paper Color	Cor do papel na tela
+	Screen Text Smoothing	Suavização de texto na tela
 	Script	Índice
 	Scroll ribbon left	Rolar a faixa de opções para a esquerda
 	Scroll ribbon right	Rolar a faixa de opções para a direita
@@ -2194,6 +2228,7 @@ spacing	Open	Aberto
 	Select a printer	Selecione uma impressora
 	Select a property to change.	Selecione uma propriedade para alterar.
 	select a shape first	selecione primeiro uma forma
+	Select a shape, text box or drawing canvas to format it.	Selecione uma forma, caixa de texto ou tela de desenho para formatá-la.
 	Select a shape, text box or drawing canvas to format its fill.	Selecione uma forma, caixa de texto ou tela de desenho para formatar o preenchimento.
 	select a SmartArt graphic first	selecione primeiro um elemento gráfico SmartArt
 	select a text box first	selecione primeiro uma caixa de texto
@@ -2254,6 +2289,7 @@ spacing	Open	Aberto
 	Set Paragraph Formatting	Definir formatação de parágrafo
 	Set Proofing Language…	Definir idioma de revisão…
 	Set the colors in the Text Pane to use custom colors.	Defina as cores no painel de texto para usar cores personalizadas.
+	set your name in File › Options	defina seu nome em Arquivo › Opções
 	Setting:	Tipo:
 	Shading	Sombreamento
 	Shadow, glow and soft edges	Sombra, brilho e bordas suaves
@@ -2263,6 +2299,7 @@ spacing	Open	Aberto
 	Shape Format	Formato da forma
 	Shape Outline	Contorno da forma
 	Shape Styles	Estilos de forma
+	Sheets	Planilhas
 	Shift+Enter starts a new line without starting a new paragraph.	Shift+Enter inicia uma nova linha sem iniciar um novo parágrafo.
 	Shift+Tab	Shift+Tab
 	Shipping labels	Etiquetas de envio
@@ -2308,11 +2345,13 @@ spacing	Open	Aberto
 	Show the ribbon	Mostrar a faixa de opções
 	Show the Start screen when WordCraft starts	Mostrar a tela inicial ao abrir o WordCraft
 	Show the tips you asked not to see again.	Mostra de novo as dicas que você pediu para não ver.
+	Show {row}	Mostrar {row}
 	Show/Hide ¶	Mostrar/ocultar ¶
 	Show/Hide ¶ (Ctrl+Shift+8) shows the spaces, tabs and breaks hiding in your text.	Mostrar/Ocultar ¶ (Ctrl+Shift+8) exibe os espaços, tabulações e quebras ocultos no seu texto.
 	Show/Hide ¶ ({key}) shows the spaces, tabs and breaks hiding in your text.	Mostrar/ocultar ¶ ({key}) mostra os espaços, tabulações e quebras escondidos no seu texto.
 	Show\nComments	Mostrar\ncomentários
 	Showing the first {count} items.	Mostrando os primeiros {count} itens.
+	Shown as {fonts} · {publisher}	Exibido como {fonts} · {publisher}
 	Shown in substitute fonts. Click for details.	Exibido em fontes substitutas. Clique para ver detalhes.
 	Shows a tree: each item below the item it belongs to.	Mostra uma árvore: cada item abaixo do item ao qual pertence.
 	Shows items around a central idea: the first item is the centre.	Mostra itens ao redor de uma ideia central: o primeiro item é o centro.
@@ -2373,6 +2412,7 @@ spacing	Open	Aberto
 	Soft Glow	Brilho suave
 	Solid Accent	Destaque sólido
 	Solid fill	Preenchimento sólido
+	Solid line	Linha sólida
 	Sometimes	Às vezes
 	Sort by:	Classificar por:
 	Sort order:	Ordem:
@@ -2390,6 +2430,8 @@ spacing	Open	Aberto
 	Space before/after:	Espaço antes/depois:
 	Space before: {pt} pt	Espaço antes: {pt} pt
 	Spacing (pt):	Espaçamento (pt):
+	Spacing after	Espaçamento depois
+	Spacing before	Espaçamento antes
 	Spain	Espanha
 	Spanish (Latin America)	Espanhol (América Latina)
 	Spanish (Mexico)	Espanhol (México)
@@ -2397,6 +2439,7 @@ spacing	Open	Aberto
 	Spanish (Uruguay)	Espanhol (Uruguai)
 	Sparse Matrices	Matrizes esparsas
 	Special Characters	Caracteres especiais
+	Specify height	Especificar altura
 	Specify height:	Especificar altura:
 	Speech	Fala
 	Spelling & Grammar	Ortografia e gramática
@@ -2428,10 +2471,13 @@ spacing	Open	Aberto
 	Statement   5.50" × 8.50"	Statement   5,50" × 8,50"
 	Status bar	Barra de status
 	Status bar count:	Contagem da barra de status:
+	Status count	Contagem na barra de status
 	Still there? I can hear you thinking.	Ainda está aí? Dá para ouvir você pensando.
+	Stop color	Cor do ponto de gradiente
 	Stop Protection	Parar proteção
 	Stop Reading	Parar leitura
 	Stop Recording	Parar gravação
+	Stop recording first	Pare a gravação primeiro
 	Stopped	Parado
 	Straight Arrow Connector	Conector reto com seta
 	Straight Connector	Conector reto
@@ -2443,9 +2489,11 @@ spacing	Open	Aberto
 	Studio cover	Capa do Studio
 	Studio handbook	Manual do Studio
 	Style based on:	Estilo baseado em:
+	Style Color	Cor do estilo
 	Style Inspector	Inspetor de estilos
 	Style name:	Nome do estilo:
 	Style Set	Conjunto de estilos
+	Style Sets	Conjuntos de estilos
 	Style: APA	Estilo: APA
 	Style: {style}	Estilo: {style}
 	Styles Pane	Painel de estilos
@@ -2484,6 +2532,7 @@ spacing	Open	Aberto
 	Switch\nModes	Alternar\nmodos
 	Switch\nWindows	Alternar\njanelas
 	Switzerland	Suíça
+	Symbol…	Símbolo…
 	Synchronous Scrolling	Rolagem sincronizada
 	Synonyms	Sinônimos
 	Syria	Síria
@@ -2498,8 +2547,10 @@ numerals	System	Sistema
 	Tab stops to be cleared:	Tabulações a remover:
 	Table Column Width	Largura da coluna da tabela
 	Table Design	Design da tabela
+	Table direction	Direção da tabela
 	Table direction:	Direção da tabela:
 	Table Grid	Grade da tabela
+	Table gridlines	Linhas de grade da tabela
 	Table Layout	Layout de tabela
 	Table of Authorities	Índice de autoridades
 	Table of Contents	Sumário
@@ -2513,6 +2564,7 @@ numerals	System	Sistema
 	Table size	Tamanho da tabela
 	Table Style Options	Opções de estilo de tabela
 	Table Styles	Estilos de tabela
+	Table styles are edited from Table Design.	Os estilos de tabela são editados em Design da tabela.
 	Tabloid   11.00" × 17.00"	Tabloide   11,00" × 17,00"
 	Tabs	Tabulações
 	Tabs…	Tabulações…
@@ -2524,20 +2576,26 @@ numerals	System	Sistema
 	Tamil	Tâmil
 	Tangent formula	Fórmula da tangente
 	Tangent Function	Função tangente
+	Task Panes	Painéis de tarefas
 	TC entry fields	Campos de entrada TC
 	Teal	Verde-azulado
 	Technology	Tecnologia
+	Template	Modelo
 	Templates and Add-ins	Modelos e suplementos
 	Templates you save in your templates folder show up here.	Os modelos que você salvar na sua pasta de modelos aparecem aqui.
 	Text Box	Caixa de texto
+	Text box frame	Moldura da caixa de texto
 	Text boxes	Caixas de texto
 	text boxes can't go inside a text box	caixas de texto não podem ficar dentro de uma caixa de texto
+	Text cursor	Cursor de texto
 	Text Direction	Direção do texto
+	Text direction	Direção do texto
 	Text Effects	Efeitos de texto
 	Text Effects and Typography	Efeitos de texto e tipografia
 	Text Fill	Preenchimento do texto
 	Text from File	Texto de arquivo
 	Text Highlight Color	Cor de realce do texto
+	Text in a missing font is shown in another font, so it may not look as it was written. The downloads are free of charge.	O texto em uma fonte ausente é mostrado em outra fonte, portanto talvez não apareça como foi escrito. Os downloads são gratuitos.
 	Text indent at:	Recuo do texto em:
 	Text of the nearest paragraph with a given style (running headers)	Texto do parágrafo mais próximo com um determinado estilo (cabeçalhos dinâmicos)
 	Text Outline	Contorno do texto
@@ -2556,8 +2614,10 @@ numerals	System	Sistema
 	Thai	Tailandês
 	That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on.	Esse formato não preserva tudo, então o documento continua aberto. Salve-o como documento do Word (.docx) para continuar.
 	That password isn't right. Check it (passwords are case-sensitive) and try again.	A senha está incorreta. Verifique-a (as senhas diferenciam maiúsculas de minúsculas) e tente novamente.
+	That place is no longer in the document.	Esse local não está mais no documento.
 	The clipboard is empty.	A área de transferência está vazia.
 	the Clipboard pane is empty	o painel Área de transferência está vazio
+	The comment was removed. Its draft could not be saved.	O comentário foi removido. Não foi possível salvar o rascunho dele.
 	the cursor isn't in a table	o cursor não está em uma tabela
 	The date it is today	A data de hoje
 	The document has no bookmarks yet.	O documento ainda não tem indicadores.
@@ -2576,6 +2636,8 @@ numerals	System	Sistema
 	the paragraph starts with a space	o parágrafo começa com um espaço
 	The password is optional; without it anyone can stop the protection.	A senha é opcional; sem ela, qualquer pessoa pode parar a proteção.
 	The password is removed. Save the document to keep the change.	A senha foi removida. Salve o documento para manter a alteração.
+	The picture on the clipboard couldn't be read: {error}	Não foi possível ler a imagem da área de transferência: {error}
+	The preview could not be drawn	Não foi possível desenhar a pré-visualização
 	The printer, two-sided printing and pages per sheet are chosen in that dialog.	A impressora, a impressão frente e verso e as páginas por folha são escolhidas nessa caixa de diálogo.
 	The recipient-list field that fills each part of an address block and greeting line.	O campo da lista de destinatários que preenche cada parte do bloco de endereço e da linha de saudação.
 	The spelling and grammar check is complete.	A verificação ortográfica e gramatical está concluída.
@@ -2591,6 +2653,7 @@ numerals	System	Sistema
 	Theme Fonts	Fontes do tema
 	Theme List	Lista do tema
 	Themes	Temas
+	Then add it to WordCraft	Depois adicione-a ao WordCraft
 	Then by	Depois por
 	Then insert:	Então inserir:
 	There are no macros yet. Record one to add it here.	Ainda não há macros. Grave um para adicioná-lo aqui.
@@ -2606,7 +2669,9 @@ numerals	System	Sistema
 	Thin	Fina
 	This cannot be undone. Your original file stays unchanged.	Isso não pode ser desfeito. Seu arquivo original permanece inalterado.
 	this chart was made in another program: WordCraft shows it but can't edit it	este gráfico foi criado em outro programa: o WordCraft o exibe, mas não pode editá-lo
+	This comment is resolved. Reopen it to save the draft.	Este comentário está resolvido. Reabra-o para salvar o rascunho.
 	This document	Este documento
+	This document has content Markdown can't hold. Changing the text here removes it; one Undo afterwards brings it back.	Este documento tem conteúdo que o Markdown não comporta. Alterar o texto aqui remove esse conteúdo; um Desfazer logo depois o traz de volta.
 	This document has no custom properties.	Este documento não possui propriedades personalizadas.
 	This document only?	Somente este documento?
 	This field has no options.	Este campo não tem opções.
@@ -2673,6 +2738,7 @@ preview	Title	Título
 	Tue	Ter
 	Turabian	Turabian
 	Turkish	Turco
+	Turning object	Girando objeto
 	Turquoise	Turquesa
 	Two	Duas
 	Two-sided printing	Impressão frente e verso
@@ -2682,6 +2748,7 @@ preview	Title	Título
 	Type a command, e.g. "insert table"	Digite um comando, por exemplo "insert table"
 	Type a New List…	Digitar uma nova lista…
 	Type a page number, or +2 / -1.	Digite um número de página ou +2 / -1.
+	Type a size in any unit, such as 3 cm or 300 px.	Digite um tamanho em qualquer unidade, como 3 cm ou 300 px.
 	Type a size in any unit, such as 5 cm or 300 px. The other side follows, so the picture keeps its proportions.	Digite um tamanho em qualquer unidade, como 5 cm ou 300 px. O outro lado acompanha, e a imagem mantém as proporções.
 	Type at least one recipient.	Digite pelo menos um destinatário.
 	Type Character Code	Digitar código de caractere
@@ -2733,9 +2800,11 @@ preview	Title	Título
 	Update Table of Figures	Atualizar índice de figuras
 	Update to Match	Atualizar para corresponder
 	Update to Match Selection	Atualizar para corresponder à seleção
+	Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it.	As atualizações estão desativadas nesta janela: o WordCraft foi iniciado com as configurações de AppImage de outro programa. Inicie o WordCraft pela própria entrada de menu para atualizá-lo.
 	URGENT	URGENTE
 	URL	URL
 	Uruguay	Uruguai
+	Use a key combination with Ctrl, Alt or a function key.	Use uma combinação de teclas com Ctrl, Alt ou uma tecla de função.
 	Use an Existing List…	Usar uma lista existente…
 	Use system setting	Usar a configuração do sistema
 	Use the browser's full screen (F11)	Use a tela inteira do navegador (F11)
@@ -2751,6 +2820,7 @@ preview	Title	Título
 	Venezuela	Venezuela
 	Version History	Histórico de versões
 	Version {version} ({build})	Versão {version} ({build})
+	Vertical alignment	Alinhamento vertical
 	Vertical alignment:	Alinhamento vertical:
 	Vertical Bars	Barras verticais
 	Vertical Dots	Pontos verticais
@@ -2809,6 +2879,7 @@ preview	Title	Título
 	Word level	Nível de palavra
 	Word Right	Palavra à direita
 	Word sources	Fontes do Word
+	Word template	Modelo do Word
 	Word XML Document (*.xml)	Documento XML do Word (*.xml)
 	WordArt	Texto artístico
 	WordArt Styles	Estilos de WordArt
@@ -2835,16 +2906,20 @@ preview	Title	Título
 	Your system doesn't report an animation setting, so animation effects stay on.	Seu sistema não informa uma configuração de animação, então os efeitos de animação continuam ativados.
 	Your system has animation effects turned off.	Seu sistema está com os efeitos de animação desativados.
 	Your system has animation effects turned on.	Seu sistema está com os efeitos de animação ativados.
+	Zoom to	Zoom para
 	Zotero	Zotero
 	Zotero: cancelled	Zotero: cancelado
 	Zotero: done	Zotero: concluído
 	{added}; {count} couldn't be read: {names}	{added}; {count} não puderam ser lidas: {names}
 	{added}; {n} skipped (limit {max})	{added}; {n} ignoradas (limite de {max})
+	{chars} characters	{chars} caracteres
+	{chars} characters (no spaces)	{chars} caracteres (sem espaços)
 	{cols}×{rows} Table	Tabela {cols}×{rows}
 	{contributors} contributors · {commits} commits	{contributors} colaboradores · {commits} commits
 	{count} items highlighted	{count} itens realçados
 	{count} of {total} pages will print	{count} de {total} páginas serão impressas
 	{count} of {total} recipients will be merged.	{count} de {total} destinatários serão mesclados.
+	{field} must be from {min} to {max}	{field} deve estar entre {min} e {max}
 	{field}, record {n}	{field}, registro {n}
 	{font} isn't installed on this computer, so its text is shown in {shown}. Line breaks and page count can differ from where the document was made. If you have the font file, add it with Add Font… at the end of this list.	{font} não está instalada neste computador, portanto seu texto é exibido em {shown}. As quebras de linha e a contagem de páginas podem ser diferentes de onde o documento foi criado. Se você tiver o arquivo da fonte, adicione-o com Adicionar fonte… no final desta lista.
 	{group} settings	Configurações de {group}
@@ -2880,8 +2955,11 @@ preview	Title	Título
 	{n} MB	{n} MB
 	{n} pt	{n} pt
 	{paper}   {width} × {height}	{paper}   {width} × {height}
+	{selected} of {chars} characters	{selected} de {chars} caracteres
+	{selected} of {chars} characters (no spaces)	{selected} de {chars} caracteres (sem espaços)
 	{selected} of {words} words	Palavras: {words}; seleção: {selected}
 	{size} pt	{size} pt
+	{status} (not compared: {items})	{status} (não comparado: {items})
 	{width} × {height} mm	{width} × {height} mm
 	{width} × {height} pixels	{width} × {height} pixels
 	{words} words	Palavras: {words}

@@ -1333,6 +1333,13 @@ Adds four rows to `locales/ja/designcraft.tsv`: the names of DesignCraft's built
 @con3code with AI assistance from the plain meaning of the English, and reviewed by them as a
 native speaker.
 
+## WordCraft: Brazilian Portuguese rows, part 2 of 2 (2026-12-24)
+
+78 rows of `locales/pt-br/wordcraft.tsv`, from `No line` to `{status} (not compared: {items})`. The English was
+checked against `wordcraft@cc361f18`, and for 4 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 78 are listed in `drafts/pt-br/wordcraft.tsv`.
 
 ## VectorCraft Chinese interface additions (vectorcraft#12810)
 

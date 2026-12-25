@@ -1,0 +1,574 @@
+# Drafts of locales/pt-br/texturecraft.tsv: rows not yet accepted by a Reviewer.
+	(built in)
+	(default)
+	({count} resources, {outdated} outdated)
+	1 differing setting
+	1 map of {set} failed.
+	1 resource changed on disk
+	1 unit =
+	16 bit images
+	2D View
+	2D view
+	3D and 2D views
+	3D Assets
+	3D Distance
+	3D Linear Gradient
+	3D Position
+	3D Position End
+	3D Position Start
+	3D projection settings
+	3D view
+	60-100% Reflective
+	70-100% Reflective
+	8 bit images
+	8 bits + dithering
+	A bake is already running
+	A checker over the UV layout.
+	A copy is being opened
+	A custom OpenColorIO configuration file
+	A gradient across the mesh.
+	A gradient around a point on the mesh.
+	A gradient between two points on the mesh.
+	A gradient in from the UV islands' borders.
+	A mask anchor reads as its mask's gray.
+	A project is already loading
+	A project is loading
+	A project is loading. Drop the files again when it is open.
+	A project save is already running
+	A random value per UV island.
+	About {app}
+	About {option}
+	Across Seams (3D)
+	Add bitmap mask
+	Add color selection
+	Add mask with height combination
+	Add or remove channels
+	Add resources
+	Add smart material
+	Add sub
+	Add swatch
+	Add the location
+	Add to the material library
+	Add/Sub
+	Added {name} to the library
+	Adds fine noise over the view
+	Adjust brush flow and angle
+	Adjust brush size and hardness
+	Affect Alpha Channel
+	Affects
+	Agents can't connect now.
+	AI Agents
+	AI apps on this computer then reach this window through texturecraft-cli mcp, which finds it by itself.
+	Albedo Dark Range Threshold
+	All Axis
+	All channels
+	All files ({count})
+	All libraries
+	All selected texture sets processed
+	alpha
+	Alpha channel
+	Alpha rotation
+	Alpha shape
+	Alpha source
+	Also write <mesh>.usd next to the textures: the whole mesh, with a material per texture set that reads the exported textures
+	ambient occlusion
+	Ambient Occlusion Intensity
+	Ambient occlusion mixing
+	An image turned gray.
+	Anchor
+	Anchor point name
+	Anchor points
+	Angle Jitter
+	Angle steps
+	Anisotropic Kuwahara
+	Anisotropy
+	Anisotropy Angle
+	Answer the project exit prompt before starting another bake
+	anti-aliasing
+	AO Depth
+	AO Intensity
+	AO Radius
+	Applies on restart.
+	Applies only while pen pressure on Size is on
+	Apply blending mode to all channels
+	Apply both to all channels
+	Apply Checked to All Texture Sets
+	Apply Checked to More Texture Sets
+	Apply Checked to More Texture Sets...
+	Apply opacity to all channels
+	Apply to All Texture Sets
+	Apply to all Texture Sets
+	Apply To Alpha
+	Apply to Alpha
+	Apply triangulation
+	Apply {map} Settings to All Texture Sets
+	Apply {map} Settings to More Texture Sets
+	Apply {map} Settings to More Texture Sets...
+	Asset library
+	Assets filter panes
+	Assets panel
+	Assets panes
+	Atlas preview: {file}
+	Attributes
+	Author URL
+	Auto detect color spaces
+	Auto focus
+	Auto GPU memory budget
+	Auto Tonemapping (per UV Tile)
+	Auto-rebake
+	Auto-rebake {map}
+	Auto-unwrap
+	Auto-unwrap options
+	Automatic (Experimental)
+	Automatic recovery may be unavailable for this session: {error}
+	Automatic updates
+	AUTOSAVE
+	Autosave to {path} failed: {error}
+	Autosaved {time}
+	Axis settings
+	Axis X Offset
+	Axis Y Offset
+	Background color
+	Bake ({n})
+	Bake Running
+	Bake Settings
+	Bake this texture set's mesh maps in the background
+	Bake turns this map on in the bake settings first.
+	Bake {map} Only
+	Baked
+	Baked Lighting Environment
+	Baked Lighting Stylized
+	Baked map files
+	Baked {maps} maps in {time}
+	Baked {maps} maps in {time}, {failed} failed.
+	Bakes cast their rays on the graphics card when one is available. Off, they run on the CPU.
+	Baking Log
+	Baking Log Tabs
+	Baking Mode
+	BAKING OPTIONS
+	Baking Process
+	balance
+	Base color can't be removed
+	Base diffuse roughness
+	Base metalness
+	Base Surface
+	Base weight
+	base weight
+	Based on each Texture Set's size
+	Based on output template
+	Basket weave
+	Bell
+	Bends the values through a curve preset.
+	Bent Normal
+	Bent Normal Diffuse Amount
+	Bent Normal Specular Amount
+	Bent normals
+	bevel
+	Bevel Smooth
+	Bevel Wrap
+	Big
+	Bilinear | Sharp
+	Bit depth
+	Bit depth of output {number}
+	Bitmap import color space defaults
+	black and white
+	Blend Color in Linear
+	blend mask
+	Blending mask
+	Blending options
+	Blue channel
+	blue channel
+	blur
+	Blur Intensity
+	Blur Mode
+	Blur Slope
+	Blur Wrap
+	Bottom background
+	Breaks the input into square pixels, a set number across the UV tile.
+	Bright areas bleed light into their surroundings
+	brightness
+	Brings out fine detail
+	brush
+	Brush alpha: {name}
+	Brush preset
+	Brush presets
+	Brush preview
+	Build coverage
+	Built-in assets have no file to export
+	Built-in shape
+	By pattern number
+	Cache directory
+	Cage distances
+	Cage Surface
+	Cage Surface Opacity
+	Cage Wireframe
+	Cage Wireframe Opacity
+	Camera name
+	CAMERA OPTIONS
+	Camera projection: Orthographic view
+	Camera projection: Perspective view
+	Camera rotate
+	Camera rotation
+	Camera snap rotate
+	Camera snap rotate down
+	Camera snap rotate left
+	Camera snap rotate right
+	Camera snap rotate up
+	Camera translate
+	Camera zoom
+	Camouflage
+	Cancel Export
+	Canceled
+	Canceled loading {name}
+	Cannot remove the default library.
+	Capsule
+	Cast shadows
+	Cast shadows settings
+	Cavity Smoothness
+	cells
+	Change the UV tiles of a texture set in Texture Set Settings
+	Changing the mesh or normal format can recalculate texture channels.
+	Channel formats
+	Channel Input
+	Channel menu
+	Channel options
+	Channels mapping
+	Check all
+	Check All Mesh Maps
+	Check All Texture Sets
+	Check for Updates…
+	Check {map} for All Texture Sets
+	Check {map} for More Texture Sets
+	Check {map} for More Texture Sets...
+	Checker Color
+	Checker Color Mode
+	Checker Grid Opacity
+	Checker Grid Tile
+	Checker mask
+	Choose files and assign their roles
+	Choose how the input maps are named in this editor.
+	Choose the data folder
+	Choose the drag axis for the 3D view and the Zoom buttons in both views.
+	Choose the folder
+	Choose the output folder
+	Chroma
+	clamp
+	Clear all
+	Clear All Cage Paint Strokes
+	Clear all overrides
+	Clear All Skew Paint Strokes
+	Clear channel
+	Clear quick mask
+	Clear search
+	Clear selected
+	Clear stencil
+	Clear {map}
+	Clone source
+	Clone with fixed source
+	Clone with relative source
+	Close project
+	Close the window and go back to the settings it opened with
+	Closing the project stops the bake.
+	Coat
+	coat aniso
+	Coat anisotropy
+	Coat color
+	coat color
+	Coat IOR
+	coat spec
+	Coat specular level
+	Coat tangent
+	coat tangent
+	Collecting the exported files
+	Color Correct
+	Color management
+	Color maps only: normal, roughness, metallic and other data maps stay linear
+	Color Match
+	Color Quantity
+	Color settings
+	Color Source Mode
+	Color Variation
+	Color {number}
+	Colors Amount
+	Command + wheel
+	Commands
+	Compiling GPU shaders… {done} of {total}
+	Computation mode
+	Compute tangent space per fragment
+	Compute the tangent space of normal maps per pixel instead of per vertex
+	Configuration
+	Configuration file
+	Constant value
+	Constant {value}
+	Constrained rotation
+	Contents
+	Contents: Reset to defaults
+	Context menu
+	Continue from the previous stroke
+	contrast
+	Contrast Luminosity
+	Controls how strongly transmissive surfaces bend light. When the checkbox below is on, it also controls dielectric reflectance.
+	convert
+	Converted map list
+	Convex Edge Influence
+	Convex edges and cavities.
+	Cooked material maps and packages for MaterialCraft go to its work folder.
+	Cooking MaterialCraft material
+	Copies one side of each UV tile over the other.
+	Copy channel blending
+	Copy channel blending settings
+	Copy hex color
+	Copy mask
+	Copy paint and effects only
+	Copy settings to
+	Copy the active texture set's bake settings to every texture set. Each keeps its Include in Bake choice.
+	Cores that saving, export, import, baking and previews leave free so the window stays responsive.
+	Corner point (Shift+click places one)
+	Corner Type
+	correction
+	Corrects the contrast, luminosity and saturation of the shadows, midtones and highlights.
+	Could not create the session log
+	Could not export the log: {error}
+	Could not import a path that is not UTF-8: {path}
+	Could not look for unsaved work: {error}
+	Could not open the folder: {error}
+	Could not open the log: {error}
+	Could not open {folder}: {error}
+	Could not prepare the sample project: {error}
+	Could not read the autosave copy: {error}
+	Could not read {file} as a picture
+	Could not record the paint stroke: {error}
+	Could not save project: {error}
+	Could not show {folder}: {error}
+	Could not update the session log
+	Could not use a path that is not UTF-8: {path}
+	Coverage Rule
+	CPU compositing
+	CPU is selected for layer compositing in Settings.
+	CPU preparing UV padding
+	CPU render failed: {error}
+	Create instance
+	Create:
+	Created {name}
+	Creating a project stops the bake.
+	Creating {name}
+	Crescent
+	Cropped to Shape
+	Current Channel
+	Current preset:
+	curvature
+	Curvature Intensity
+	Curvature Type
+	curve
+	Curve Offset
+	Curve Shape
+	Custom Color Variation
+	Custom Gradient
+	Custom Grunge
+	Custom image input
+	Custom Input
+	Custom previews need the desktop app
+	Custom unit scale
+	Custom Wear Pattern
+	cut
+	Darkens the corners of the view
+	Decal channel
+	Decrease brush size
+	Default (System Language)
+	Default library
+	Default UV scale for materials
+	Delete copy
+	Delete preset {name}
+	Delete Template
+	Delete the autosave copy of {name}? This cannot be undone.
+	Delete this brush
+	Depth culling
+	desaturate
+	Description of {name}
+	Descriptions
+	detail
+	Detected maps
+	Diamond brocade
+	Dielectric Reflectance
+	Diffuse
+	diffuse
+	Diffuse AO
+	Diffuse Cavity
+	diffuse rough
+	Dilation (pixels)
+	Dilation + diffusion
+	Dilation in pixels
+	Direct3D 12 with the default shader compiler compiles the compositor shader too slowly, so layers composite on the CPU. Set WGPU_DX12_COMPILER=Dxc or TEXTURECRAFT_GPU_COMPOSITE_DX12=1 to use the GPU anyway.
+	direction
+	Directional Distance
+	Directions
+	Dirt Coverage
+	Dirt Definition
+	Disc
+	displace
+	Displacement
+	Displacement & tessellation
+	Display Debug
+	Display Gradient (Debug)
+	Display Material
+	Display Next Channel
+	Display Next Mesh Map
+	Display Previous Channel
+	Display Previous Mesh Map
+	Display settings
+	Display solo view without lighting (unlit)
+	distance
+	Distance Map Multiplier
+	distort
+	Divider
+	Dock
+	Docks
+	Document channels + Normal + AO (With Alpha)
+	Document resolution (px)
+	Documentation
+	Draws a band along the edge of the shapes.
+	Draws a smooth ramp from the edge of the shapes.
+	Draws a trail fading away from the shapes towards an angle.
+	Draws lines where the values change sharply.
+	Drop an input map onto a channel to assign it to that output.
+	Drop files to open or import them
+	drop shadow
+	Dual
+	Duplicate output {number}
+	dynamic
+	Each material keeps its UV tiles in one texture set, and strokes paint across tiles
+	Each UV tile becomes a texture set of its own
+	ease
+	Eases the values between a minimum and a maximum from black to white.
+	edge
+	Edge Falloff
+	Edge settings
+	edges
+	Edges Intensity
+	Edges Smoothness
+	Edit Description
+	Edit Name
+	Edit Quick Mask
+	Edit Shortcuts...
+	Edit vertices
+	Editing {count} texture sets. Showing settings for {set}.
+	Emission
+	Empty
+	Empty (writes black)
+	Empty (writes white)
+	Empty this input
+	Enable anisotropy
+	Enable GPU raytracing
+	Enable live preview baking process
+	Enable override for map {number} ({pattern})
+	Enable override for {setting}
+	Enable Quick Mask
+	Enable specular color
+	Enable transmission
+	Enlarge preview
+	Enlarge transform handles
+	Environment
+	environment
+	Environment Alignment
+	Environment Blur
+	Environment Exposure (EV)
+	Environment Map
+	Environment map color space
+	Environment Opacity
+	Environment Rotation
+	Erase with particles
+	Every few minutes, reads again the images whose files changed since this project imported them. Each update is one undo step.
+	Every high poly file so far loaded.
+	Every map so far baked without a problem.
+	Every part so far has its partner.
+	Export color spaces
+	Export Log
+	Export MaterialX
+	Export Mesh
+	Export parameters
+	Export progress
+	Export resource...
+	Export shader settings
+	Export size
+	Export stopped: another project was opened
+	Export stopped: the planned files for {set} changed
+	Export stopped: {error}
+	Export USD asset
+	Export {row}
+	Exported the log
+	Exported the log to {path}
+	Exporting resources needs the desktop app
+	Exposed Glass Fibers
+	Extends Outside Shape
+	Extract Direction
+	Fades only while Backface culling is on
+	Failures are listed in the Log.
+	Favorite
+	File bit depth
+	File format
+	File name
+	File name of output {number}
+	File name pattern
+	File size
+	File type of output {number}
+	FILES
+	Files and console
+	Files saved
+	Files to export
+	Fill (Match per UV Tile)
+	Fill layers of applied materials are scaled in physical size instead of UV space
+	Film grain
+	filter
+	Filter by path
+	Filter by type
+	Filter by usage
+	Filter effect
+	Filtering
+	Filtering and edges
+	Fine
+	Finished writing this texture set
+	Fix the template edit to save it
+	Flat
+	flat
+	Flatten all instances
+	Flattened layers
+	flip
+	Flip copy
+	Flip mode
+	Flips the green component of a normal map.
+	Flips, scales and raises heights around mid gray.
+	Floating point images
+	flow
+	Flow Axis
+	Flow Jitter
+	Folder contents
+	Follow Path
+	For assets with parameters: an update whose parameters were renamed or removed would change your texturing, so it is skipped. TextureCraft doesn't update assets with parameters from their files yet, so there is nothing to skip.
+	Four maps with opacity in color
+	Free rotation
+	frequency
+	From Island Edges (2D)
+	Front to Back
+	FXAA (Anti-aliasing)
+	Gaussian
+	General Export Parameters
+	General Properties
+	Generate a fresh UV layout even when the mesh already has UVs. Meshes without UVs are always unwrapped.
+	Generate UVs for meshes that have none
+	Generated colors
+	generator
+	Generators
+	Gives the material a ground finish: fine brushed lines in its roughness.
+	Gives the material a hammered finish: round dents in its roughness.
+	Gives the material a raw finish: uneven, cloudy roughness.
+	Gives the material a sanded finish: a fine, even grain in its roughness.
+	Gizmo mode
+	Global Balance
+	Global Blur
+	Global Contrast
+	Global Invert
+	Global offset X
+	Global offset Y
+	Global opacity
+	Global settings
+	glow

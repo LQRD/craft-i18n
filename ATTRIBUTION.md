@@ -961,6 +961,13 @@ the plain meaning of the English (clean-room), AI-assisted. No native-speaker re
 
 50 clean-room Hebrew additions (9 in FilmCraft from `filmcraft@740adb3`, 10 in VectorCraft from `vectorcraft@01c602d` and `vectorcraft@8b0b808`, and 31 in CADCraft from `cadcraft@0d4b100`) contributed by @nocturney (AI-assisted) and integrated in #42 by @hrb9 with gender-neutral and suite-terminology adjustments (`cadcraft.tsv` block-library instructions and `Keyboard Shortcuts...`). Independent native-speaker review pending.
 
+## MaterialCraft: Brazilian Portuguese rows, part 2 of 3 (2026-12-25)
+
+460 rows of `locales/pt-br/materialcraft.tsv`, from `Frame description` to `Quadrant`. The English was checked
+against `materialcraft@90845e4b` and craft-libs. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 460 are listed in `drafts/pt-br/`.
+
 ## VectorCraft: Brazilian Portuguese rows, part 9 of 48 (2026-12-24)
 
 139 rows of `locales/pt-br/vectorcraft.tsv`, from `a style name must be at most {MAX_STYLE_NAME} characters` to

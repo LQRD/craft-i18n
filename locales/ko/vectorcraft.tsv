@@ -290,7 +290,7 @@ swatch	[Registration]	[맞춰찍기]
 	All Affected Objects	영향받는 모든 개체
 	All Artwork Above	위의 모든 아트워크
 	All categories	모든 범주
-	All colours are within the CMYK gamut	모든 색상이 CMYK 색상 범위 안에 있습니다
+@msg	All colors are within the CMYK gamut	모든 색상이 CMYK 색상 범위 안에 있습니다
 	All in One Folder	모두 폴더 하나에
 	All on Active Artboard	활성 아트보드의 모두
 	All on Same Layers	같은 레이어의 모두

@@ -301,7 +301,7 @@ swatch	[Registration]	[Passning]
 	All Affected Objects	Alle berørte objekter
 	All Artwork Above	Al grafik ovenfor
 	All categories	Alle kategorier
-	All colours are within the CMYK gamut	Alle farver er inden for CMYK-farveomfanget
+@msg	All colors are within the CMYK gamut	Alle farver er inden for CMYK-farveomfanget
 	All in One Folder	Alt i én mappe
 	All on Active Artboard	Alt på aktiv tegneflade
 	All on Same Layers	Alt på samme lag

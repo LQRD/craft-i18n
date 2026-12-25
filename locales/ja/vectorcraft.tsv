@@ -266,7 +266,7 @@ swatch	[Registration]	[レジストレーション]
 	All	すべてを選択
 	All Artwork Above	前面のすべてのアートワーク
 	All categories	すべてのカテゴリー
-	All colours are within the CMYK gamut	すべてのカラーが CMYK の色域内です
+@msg	All colors are within the CMYK gamut	すべてのカラーが CMYK の色域内です
 	All in One Folder	すべて 1 つのフォルダーに
 	All on Active Artboard	作業アートボードのすべてを選択
 	All on Same Layers	同じレイヤー上のすべて

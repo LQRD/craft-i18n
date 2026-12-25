@@ -300,7 +300,7 @@
 	All Affected Objects	Az összes érintett objektum
 	All Artwork Above	Az összes fölötte lévő grafika
 	All categories	Összes kategória
-	All colours are within the CMYK gamut	Minden szín a CMYK-színtartományon belül van
+@msg	All colors are within the CMYK gamut	Minden szín a CMYK-színtartományon belül van
 	All in One Folder	Mind egy mappába
 	All on Active Artboard	Az összes az aktív rajztáblán
 	All on Same Layers	Az összes ugyanazokon a rétegeken

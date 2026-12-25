@@ -298,7 +298,7 @@
 	All Affected Objects	Kaikki muuttuvat objektit
 	All Artwork Above	Kaikki yllä oleva kuvitus
 	All categories	Kaikki luokat
-	All colours are within the CMYK gamut	Kaikki värit ovat CMYK-väriavaruuden sisällä
+@msg	All colors are within the CMYK gamut	Kaikki värit ovat CMYK-väriavaruuden sisällä
 	All in One Folder	Kaikki yhteen kansioon
 	All on Active Artboard	Kaikki aktiivisella piirtoalustalla
 	All on Same Layers	Kaikki samoilla tasoilla

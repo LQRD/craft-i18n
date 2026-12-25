@@ -302,7 +302,7 @@ swatch	[Registration]	[Registrasi]
 	All Affected Objects	Semua objek yang terpengaruh
 	All Artwork Above	Semua karya seni di atas
 	All categories	Semua kategori
-	All colours are within the CMYK gamut	Semua warna berada dalam gamut CMYK
+@msg	All colors are within the CMYK gamut	Semua warna berada dalam gamut CMYK
 	All in One Folder	Semua dalam satu folder
 	All on Active Artboard	Semua di artboard aktif
 	All on Same Layers	Semua di lapisan yang sama

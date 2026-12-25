@@ -2032,6 +2032,13 @@ the plain meaning of the English (clean-room), AI-assisted. No native-speaker re
 
 Two AI-assisted refinements of migrated Hebrew values, retaining their original contributor credit. Official DesignCraft 7c24d9ee3d40d0087d606b9fe04f8401c0561eda, crates/engine/src/cmd/transitions.rs (page.transition and page.transitions) and crates/doc/src/page.rs (PageTransition and TransitionKind), define timed visual effects for interactive PDF, not page breaks. The two existing keys are now marked as drafts pending independent Hebrew review; no new catalog keys or other changes. No third-party product localization consulted or copied. Installed RTL review remains pending.
 
+## ToonCraft: Brazilian Portuguese rows, part 2 of 3 (2026-12-25)
+
+413 rows of `locales/pt-br/tooncraft.tsv`, from `Grain texture` to `Press a key…`. The English comes from the
+`de` catalog in this repository; the app source is not public, so it was not checked there. They were translated
+with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room),
+AI-assisted. No native-speaker review of these rows is recorded. 413 are listed in `drafts/pt-br/`.
+
 ## WordCraft: Brazilian Portuguese rows, part 1 of 2 (2026-12-24)
 
 80 rows of `locales/pt-br/wordcraft.tsv`, from `1.5 lines` to `Navigation views`. The English was checked

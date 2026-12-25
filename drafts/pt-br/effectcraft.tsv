@@ -1020,3 +1020,122 @@
 	Line Removal
 	Line Sweep
 	Linear Color Key
+# Drafts of locales/pt-br/effectcraft.tsv: rows not yet accepted by a Reviewer.
+	Linear Wipe
+	Linearize working space
+	Local Copies Folder
+	Local copies: {} files, {} of {} GB; {} queued, {} skipped
+	Localize Network Footage
+	Lock Aspect Ratio
+	Lock To Time
+	Loop (times)
+	Lower Field First
+	Luma Key
+	Luminance Image Wipe
+	Mask Feather Tool
+	Mask Shape
+	Matte Choker
+	Matte color (premultiplied)
+	Maximum Disk Cache Size
+	Maximum Local Copies Size
+	Maximum Project Versions
+	Media Cache
+	Media Duration
+	Median (Legacy)
+	Memory & CPU
+	Menu Bar
+	Minimum Area (pixels)
+	Minutes
+	Mirror on Computer Monitor
+	Modes
+	More Accurate
+	Motion Path
+	Motion Source:
+	Motion Target:
+	Motion Tile
+	Motion Tracker Apply Options
+	Motion Tracker Options
+	Move X
+	Move Y
+	Multiple Compositions
+	My Custom RGB
+	Nested sequences
+	Network Footage
+	Network Footage Locations
+	Network footage: {}
+	New Composition From Footage
+	New Composition from Selection
+	New Placeholder
+	New Project Loads Template
+	Next to Project
+	No More Than (Keyframes)
+	No More Than (Seconds)
+	No Motion Path
+	No VR environments yet. Create one with Composition ▸ VR ▸ Create VR Environment…
+	No effects. Drag one from Effects & Presets.
+	Noise Type:
+	Non-Sequence Footage
+	None (leave them out)
+	Null Settings
+	Number of Recent Fonts to Display
+	OCIO CDL Transform
+	OCIO Color Space Transform
+	OCIO Display Transform
+	OCIO File Transform
+	OCIO Look Transform
+	OMF (.omf, audio)
+	Object Matte
+	Object Matte Tool
+	Object {}
+	Object {} ({})
+	Offer to Open the Latest Auto-Save After a Crash
+	Only one project can be opened per drop; skipped {} more
+	Orbit Around Camera POI Tool
+	Orbit Around Cursor Tool
+	Orbit Around Scene Tool
+	Orient Along Path
+	Orient Towards Camera
+	Orient Towards Point of Interest
+	Original color: click to go back to it
+	Out
+	Out-of-Range Display
+	Output color space
+	Output file name template
+	Output file: {}
+	Overlap
+	Overlays
+	Override Start
+	Page Curl
+	Paint Beads
+	Paint Bucket
+	Palette Map
+	Pan Behind (Anchor Point) Tool
+	Pan Camera POI Tool
+	Pan Under Cursor Tool
+	Panels are always drawn by the GPU (wgpu).
+	Particle Emitter 2D
+	Path Point and Handle Size
+	Path Text
+	Per Layer
+	Perspective Pin
+	Pixel Motion Blur
+	Plastic Shading
+	Play From
+	Play/Stop
+	Point Control
+	Polar Coordinates
+	Position (percent of the composition)
+	Position (pixels)
+	Post-roll
+	Pre-compose…
+	Pre-render
+	Pre-render (ProRes 4444)
+	Pre-roll
+	Precomps
+	Premultiplied
+	Preserve Constant Vertex and Feather Point Count when Editing Masks
+	Preserve RGB
+	Preview Sample Rate
+	Previews
+	Project Settings
+	Project color depth: click to cycle 8/16/32 bpc, Alt-click for Project Settings

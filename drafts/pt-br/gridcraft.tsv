@@ -1,0 +1,573 @@
+# Drafts of locales/pt-br/gridcraft.tsv: rows not yet accepted by a Reviewer.
+	 (password)
+	 (password, unlocked)
+	$ English (United States)
+	'{file}' is protected.
+	(No suggestions)
+	(unnamed)
+	0 or left out: exact match. -1: exact match or the next smaller value. 1: exact match or the next larger value. 2: wildcards *, ? and ~.
+functionDescription	1 for positive, -1 for negative and 0 for zero.
+	1 or left out: first to last. -1: last to first. 2: binary search of ascending values. -2: binary search of descending values.
+	1 or left out: the largest value up to the lookup value (sorted ascending). 0: an exact match. -1: the smallest value from the lookup value up (sorted descending).
+	100% Stacked Area
+	100% Stacked Bar
+	100% Stacked Column
+	100% Stacked Line
+	100% Stacked Line with Markers
+	2-Color Scale
+	3-Color Scale
+	\\@char has non-numeric argument {argument}
+	\\@char with invalid code point {code}
+	\\middle must be within \\left and \\right
+	\\nonumber must appear at the end of the row
+	\\tag must appear at the end of the row after the equation body
+	\\tag requires an argument
+	\\verb assertion failed
+	A % can't be combined with a link in an equation.
+	A calculated field can't use Distinct Count.
+	A condition that is TRUE or FALSE; the first one that is TRUE gives the result.
+	A condition, value or range that is TRUE or FALSE. AND is TRUE when all of them are.
+	A condition, value or range that is TRUE or FALSE. OR is TRUE when any of them is.
+	A CSV file, web page or PDF is a copy: the workbook keeps its own file.
+	A number format as text, such as "0.00", "#,##0" or "yyyy-mm-dd".
+	A number, cell or range among which to find the largest number.
+	A number, cell or range among which to find the smallest number.
+	A number, cell or range to average. Text, logical values and blank cells in ranges are skipped.
+	A number, cell, range or expression to add. Text and logical values in ranges are skipped.
+functionDescription	A random integer between two bounds, inclusive.
+functionDescription	A random number between 0 and 1, recalculated every time.
+	A range or array whose items are multiplied with those of the others at the same position, then added.
+functionDescription	A range or array without its blank outer rows and columns.
+	A range whose cells are tested against the criteria that follows it.
+functionDescription	A reference shifted from a starting point.
+functionDescription	A statistic of the FORECAST.ETS model: 1 alpha, 2 beta, 3 gamma, 4 MASE, 5 SMAPE, 6 MAE, 7 RMSE, 8 step size.
+functionDescription	A subtotal that can skip hidden rows.
+	A text, number or cell to join.
+	A text, number, cell or range to join.
+	A to Z
+functionDescription	A value from a PivotTable report, by value field and items.
+	A value or expression that is TRUE or FALSE, to turn the other way round.
+	A value, cell or range whose non-blank entries are counted.
+	A value, cell or range whose numbers are counted.
+	A value, reference or expression to choose from.
+	About GridCraft
+	About\nGridCraft
+	Above Average
+functionArgument	abs_num
+functionDescription	Absolute value (modulus) of a complex number.
+functionDescription	Absolute value of a number.
+	Account
+	Accounting
+	Accounting Number Format
+functionDescription	Accrued interest of a security paying interest at maturity.
+functionDescription	Accrued interest of a security paying periodic interest.
+functionDescription	Accumulates an array into one value.
+	Action
+	Action Journal
+	Action\nJournal
+functionArgument	actual_range
+Paste Special	Add
+	Add Chart Element
+	Add Chart\nElement
+	Add footer
+	Add header
+	Add Level
+	Add or Remove Selection
+	Add subtotal to (columns, e.g. C,D):
+	Add-in and Automation
+functionDescription	Adds all the numbers in the arguments.
+functionDescription	Adds the cells that meet a condition.
+functionDescription	Adds the cells that meet every condition.
+functionDescription	Adds the numbers in a field of the records that meet the criteria.
+functionDescription	Adds the squares of the numbers.
+	Agent Control
+	Agent\nControl
+	Aggregate duplicates using
+functionArgument	aggregation
+	Align with Page Margins
+	All Charts
+	All except borders
+	All sheets
+	Allow
+	Allow all users of this sheet to:
+	Allow Edit Ranges
+	Allow Edit\nRanges
+functionArgument	alpha
+	Alpha:
+functionDescription	Amount received at maturity for a fully invested security.
+functionDescription	An aggregate that can skip hidden rows and errors.
+	An equation can be at most 4096 bytes long.
+	An equation can have at most 2500 matrix cells (rows times the widest row).
+	Analysis Tools
+	and:
+functionArgument	angle
+	Angle Clockwise
+	Angle Counterclockwise
+functionDescription	Angle of a complex number in radians.
+functionDescription	Angle of the point (x, y) from the x-axis in radians.
+	Animations
+functionDescription	Annual yield of a discounted security.
+functionDescription	Annual yield of a security paying interest at maturity.
+	Anova: Single Factor
+	Any value
+functionDescription	Applies a LAMBDA to each column.
+functionDescription	Applies a LAMBDA to each row.
+functionDescription	Applies a LAMBDA to each value.
+	applies to
+functionDescription	Approximate lookup in a sorted vector or the first row/column of an array.
+functionDescription	Arccosine in radians.
+functionDescription	Arccotangent in radians (0 to pi).
+functionDescription	Arcsine in radians.
+functionDescription	Arctangent in radians.
+functionArgument	area_num
+functionArgument	argument
+functionDescription	Arithmetic mean of the numbers.
+functionArgument	array
+functionArgument	array_x
+functionArgument	array_y
+	Assign Action…
+	At each change in (column letter):
+	Auto Fill Options
+	AutoFit Column Width
+	AutoFit Row Height
+	Automatic Except for Data Tables
+	AutoSum
+functionDescription	Average absolute deviation from the mean.
+functionDescription	Average of the cells that meet a condition.
+functionDescription	Average of the cells that meet every condition.
+functionArgument	average_range
+functionDescription	Averages the numbers in a field of the records that meet the criteria.
+	Back
+	Background Color:
+functionDescription	Base-10 logarithm of a complex number.
+functionDescription	Base-10 logarithm.
+functionDescription	Base-2 logarithm of a complex number.
+functionArgument	basis
+	Before sheet (position, 0 = first):
+	Below Average
+functionDescription	Bessel function of the first kind, J_n(x).
+functionDescription	Bessel function of the second kind, Y_n(x).
+functionDescription	Beta distribution density or probability.
+	between
+functionDescription	Binomial probability.
+functionArgument	bins_array
+functionDescription	Bitwise AND of two non-negative integers.
+functionDescription	Bitwise exclusive OR of two non-negative integers.
+functionDescription	Bitwise OR of two non-negative integers.
+	Blank workbook
+	Blanks
+functionDescription	Bond-equivalent yield of a Treasury bill.
+functionArgument	bottom
+	Bottom Align
+	Bottom Margin
+	Bottom margin (in):
+	Bottom\nAlign
+	Breaks
+functionDescription	Breaks a row or column into columns of the given length.
+functionDescription	Breaks a row or column into rows of the given length.
+functionDescription	Builds a cell address as text from row and column numbers.
+functionDescription	Builds a complex number as text from real and imaginary parts.
+functionDescription	Builds a date serial number from a year, month and day.
+functionDescription	Builds a summary table grouping values by row and column fields.
+functionDescription	Builds a time (a fraction of a day) from hours, minutes and seconds.
+functionDescription	Builds an array from a LAMBDA.
+functionDescription	Builds an array of evenly stepped numbers.
+functionDescription	Builds an array of random numbers in a range.
+	Button
+	By Changing Variable Cells:
+functionArgument	by_array
+functionArgument	by_col
+functionDescription	Byte version of FIND.
+functionDescription	Byte version of LEFT (same as LEFT for single-byte text).
+functionDescription	Byte version of LEN (same as LEN for single-byte text).
+functionDescription	Byte version of MID (same as MID for single-byte text).
+functionDescription	Byte version of REPLACE.
+functionDescription	Byte version of RIGHT (same as RIGHT for single-byte text).
+functionDescription	Byte version of SEARCH.
+functionArgument	calc_method
+	Calculate Now (F9)
+	Calculate Sheet
+	Calculate Sheet (⇧F9)
+functionArgument	calculation
+	Calculation Options
+	Calculation settings are saved with the workbook.
+	Calculation\nOptions
+	Can't use function '{function}' in math mode
+	Can't use function '{function}' in text mode
+	Cannot use both \\tag and \\nonumber in the same row
+functionDescription	Capitalises the first letter of each word and lower-cases the rest.
+functionArgument	caption
+functionArgument	case_sensitivity
+	Cell Color
+	Cell Editor
+	Cell Styles
+	Cell Values
+	Cell\nStyles
+	Center Across Selection
+	Change Chart Type
+	Change File Type
+	Change\nChart Type
+	Chart
+	Chart Design
+	Chart Title
+	Chart\nTitle
+	Check Accessibility
+	Check\nAccessibility
+	Checkbox
+functionDescription	Chi-squared density or left-tailed probability.
+functionDescription	Chi-squared test of independence.
+	Choose a PNG or JPEG no larger than 16 MB.
+	Circle Invalid Data
+	Circular References
+	Circular References: {cell}
+	Clear Comments and Notes
+	Clear Contents
+	Clear Filter
+	Clear Formats
+	Clear Hyperlinks
+	Clear Print Area
+	Clear Rules from Entire Sheet
+	Clear Rules from Selected Cells
+	Clear Validation
+	Click to add data
+	Close the Sort dialog before switching or changing worksheets.
+	Clustered Bar
+functionArgument	coefficients
+functionArgument	col_delimiter
+functionArgument	col_fields
+functionArgument	col_index_num
+functionArgument	col_num
+functionArgument	col_sort_order
+functionArgument	col_total_depth
+	Collapse dialog
+	Color Scales
+functionArgument	cols
+Sort	Column
+	Column chart
+functionDescription	Column number of a reference.
+	Column or Bar
+	Column Width
+	Column width (characters):
+	Column Width…
+	Column {letters}
+functionArgument	column_num
+functionArgument	columns
+	Columns (blank = all, e.g. A,C):
+	Combo
+	Comma
+Text to Columns	Comma
+	Comma Style
+	Command\nPalette
+	Comment:
+	Comments and notes (C)
+	Comments pane
+functionDescription	Compares an expression with a list of values and returns the result paired with the first match.
+functionDescription	Complementary error function, 1 - ERF(x).
+functionDescription	Complex conjugate of a complex number.
+	Conditional formats
+	Conditional Formatting
+	Conditional Formatting Rules Manager
+	Conditional\nFormatting
+	Confidence interval
+functionDescription	Confidence interval half-width using Student's t distribution.
+functionDescription	Confidence interval half-width using the normal distribution.
+	Confidence level (%):
+	Confidence Level (%):
+functionArgument	confidence_level
+functionArgument	connection
+functionArgument	const
+	Constant is Zero
+	Constants
+	Convert Text to Columns
+	Convert the last ink stroke to a shape
+	Convert to Comments
+	Convert to Number
+	Convert to Range
+	Convert\nto Range
+functionDescription	Converts a binary number to decimal.
+functionDescription	Converts a binary number to hexadecimal.
+functionDescription	Converts a binary number to octal.
+functionDescription	Converts a date written as text into a date serial number.
+functionDescription	Converts a decimal number to binary.
+functionDescription	Converts a decimal number to hexadecimal.
+functionDescription	Converts a decimal number to octal.
+functionDescription	Converts a decimal price to fractional notation.
+functionDescription	Converts a fractional price notation to a decimal number.
+functionDescription	Converts a hexadecimal number to binary.
+functionDescription	Converts a hexadecimal number to decimal.
+functionDescription	Converts a hexadecimal number to octal.
+functionDescription	Converts a measurement from one unit to another.
+functionDescription	Converts a number to Roman numerals in one of five styles.
+functionDescription	Converts a time written as text into a fraction of a day.
+functionDescription	Converts a value to a number: numbers stay, TRUE is 1, everything else is 0.
+functionDescription	Converts an array to text, either as a comma list or as a strict array constant.
+functionDescription	Converts an octal number to binary.
+functionDescription	Converts an octal number to decimal.
+functionDescription	Converts an octal number to hexadecimal.
+functionDescription	Converts any value to text, optionally in strict (quoted) form.
+functionDescription	Converts between the euro and the former euro member currencies at the fixed rates.
+functionDescription	Converts degrees to radians.
+functionDescription	Converts full-width characters to half-width (no change for single-byte text).
+functionDescription	Converts half-width characters to full-width (no change in this locale).
+functionDescription	Converts radians to degrees.
+functionDescription	Converts Roman numerals to a number.
+functionDescription	Converts text that looks like a number, date or time into a number.
+functionDescription	Converts text to a number using the given decimal and group separators.
+functionDescription	Converts text to lower case.
+functionDescription	Converts text to upper case.
+	Copy Cells
+	Copy Level
+	Correlation
+functionDescription	Correlation coefficient of two data sets.
+functionDescription	Cosecant of a complex number.
+functionDescription	Cosecant of an angle in radians.
+functionDescription	Cosine of a complex number.
+functionDescription	Cosine of an angle in radians.
+functionArgument	cost
+functionDescription	Cotangent of a complex number.
+functionDescription	Cotangent of an angle in radians.
+	Count
+	CountA
+functionDescription	Counts days between two dates on a 360-day year (US or European method).
+functionDescription	Counts empty cells and empty text in a range.
+functionDescription	Counts how many values fall into each bin, as a vertical array.
+functionDescription	Counts non-blank cells in a field of the matching records (or the matching records).
+functionDescription	Counts numeric cells in a field of the matching records (or the matching records).
+functionDescription	Counts the cells that meet a condition.
+functionDescription	Counts the cells that meet every condition.
+functionDescription	Counts the characters in a text.
+functionDescription	Counts the columns in an array or range.
+functionDescription	Counts the items in a cube set (no cube connections; #N/A).
+functionDescription	Counts the non-empty values.
+functionDescription	Counts the numbers.
+functionDescription	Counts the rows in an array or range.
+functionDescription	Counts whole years, months or days between two dates. unit: Y, M, D, MD, YM or YD.
+functionDescription	Counts working days (Monday to Friday) between two dates, excluding holidays.
+functionDescription	Counts working days between two dates with a custom weekend, excluding holidays.
+functionArgument	coupon
+	Covariance
+	Create a copy
+	Create Forecast Worksheet
+	Create from Selection
+	Create PDF
+	Create Sparklines
+functionDescription	Creates a link; the cell shows the friendly name, or the link itself.
+functionDescription	Creates a reusable custom function.
+functionArgument	criteria
+functionArgument	criteria_range
+	Cube
+functionArgument	cumulative
+	Cumulative %
+functionDescription	Cumulative beta probability.
+functionDescription	Cumulative lognormal probability.
+	Cumulative Percentage
+	Currency
+	Current Date
+	Current region
+	Current\nDate
+	Current\nTime
+	Custom (%):
+	Custom Margins…
+	Custom Sort
+	Custom Sort…
+functionDescription	Cuts off the fractional part of a number at the given digits.
+	Damping factor:
+	dashed
+	Data Analysis
+	Data Bars
+	Data Labels: None
+	Data Labels: Show
+	Data Range:
+	Data Table…
+	Data Validation
+	Data validation
+	Data Validation…
+	Data\nAnalysis
+	Data\nValidation
+functionArgument	data_all
+functionArgument	data_array
+functionArgument	data_completion
+functionArgument	data_field
+functionArgument	data_subset
+	Database
+functionArgument	database
+functionArgument	date
+	Date & Time
+	Date unit
+functionArgument	date_purchased
+functionArgument	date_text
+functionArgument	dates
+	Day
+functionArgument	day
+functionArgument	days
+functionDescription	Days from settlement to the next coupon date.
+functionDescription	Days from the start of the coupon period to settlement.
+functionDescription	Days in the coupon period that contains settlement.
+functionArgument	decimal_dollar
+functionArgument	decimal_separator
+functionArgument	decimals
+functionDescription	Declining-balance depreciation over any span of periods, switching to straight line.
+	Decorative Text
+	Decrease Decimal
+	Decrease Indent
+	Default Width…
+functionArgument	default_or_value
+	Define Name
+	Define Name…
+functionDescription	Defines a set of cube members (no cube connections; #N/A).
+functionArgument	deg_freedom
+	Delete Cells…
+	Delete chart
+	Delete Comment
+	Delete Level
+	Delete rows
+	Delete Sheet
+	Delete Sheet Columns
+	Delete Sheet Rows
+	Delete\nChart
+functionArgument	delimiter
+functionArgument	denominator
+	Description (optional):
+	Descriptive Statistics
+functionDescription	Determinant of a square matrix.
+	Diagram
+functionDescription	Difference of two complex numbers.
+	Different First Page
+	Different Odd & Even Pages
+functionArgument	dimension
+functionArgument	discount
+functionDescription	Discount rate of a security.
+	Display options for this workbook
+	Display:
+	Distinct Count
+	Distributed
+	dotted
+	Double
+	double
+	Double Accounting
+functionDescription	Double factorial of a number.
+	Double subscript
+	Double superscript
+	Double Underline
+functionDescription	Double-declining-balance (or other factor) depreciation for a period.
+	Doughnut
+	Doughnut hole size
+	Down, then over
+	Drag to freeze columns
+	Drag to freeze rows
+	Draw a button that runs a macro or a command
+	Draw a slider that sets a whole number in a linked cell
+	Draw a spin button that steps a whole number in a linked cell
+	Draw with ink
+functionDescription	e raised to the given power.
+	e.g. lookup, average, date
+	Edit chart title
+	Edit Formatting Rule
+	Edit Hyperlink
+	Edit Hyperlink…
+	Edit Name
+	Edit Text
+	Edit the Rule Description
+Options	Editing
+functionArgument	effect_rate
+functionDescription	Effective annual rate from a nominal rate and compounding periods.
+	Enable AutoComplete for cell values
+	Enable iterative calculation
+functionArgument	end_date
+functionArgument	end_period
+	Engineering
+	Entire column
+	Entire row
+	equal to
+	Equation
+	Equations can nest at most 32 levels deep.
+functionDescription	Equivalent interest rate for the growth of an investment.
+	Erase ink strokes
+	Error at character {position}: {message}
+	Error Checking
+	Error checking options
+functionDescription	Error function integrated from 0 to a limit, or between two limits.
+functionDescription	Error function integrated from 0 to x.
+	Error message:
+	Error style
+functionArgument	error_val
+	Errors
+	Evaluate Formula
+	Every command run in this session (replayable)
+functionArgument	exactly_once
+	Excel Workbook (*.xlsx)
+functionDescription	Excess kurtosis of a sample.
+	Expand dialog
+	Expand formula bar
+	Expected & or \\\\ or \\cr or \\end, got '{got}'
+	Expected '{expected}', got '{got}'
+	Expected \\end after environment body
+	Expected \\right after \\left
+	Expected ]
+	Expected argument for {command}
+	Expected argument to \\begin{{name}}
+	Expected color token
+	Expected column alignment character
+	Expected delimiter as argument to '{function}'
+	Expected group after '{symbol}'
+	Expected group as argument to '{function}'
+	Expected l or c or r
+	Expected raw style for \\htmlStyle
+	Expected size for \\raisebox
+	Expected size for \\rule height
+	Expected size for \\rule width
+	Expected URL
+functionArgument	expected_range
+functionDescription	Exponential curve coefficients and optional regression statistics.
+functionDescription	Exponential distribution density or probability.
+functionDescription	Exponential of a complex number.
+functionArgument	expression
+	Extend Selection
+	Extra }
+functionDescription	Extracts data from XML with an XPath (not available; returns #VALUE!).
+functionDescription	Extracts the first match, all matches or the capture groups of a regular expression.
+functionDescription	F distribution density or left-tailed probability.
+	F-Test Two-Sample for Variances
+functionArgument	factor
+functionDescription	Factorial of a number.
+	FALSE finds an exact match. TRUE or left out finds the closest smaller value, which needs the first column sorted ascending.
+	FALSE finds an exact match. TRUE or left out finds the closest smaller value, which needs the first row sorted ascending.
+functionDescription	Fetches data from a web service (not available; returns #VALUE!).
+functionArgument	field
+functionArgument	field_headers
+functionArgument	field_relationship
+	File Path
+	File\nName
+	File\nPath
+Format Cells	Fill
+	Fill Color
+	Fill Days
+	Fill Formatting Only
+	Fill missing points using
+	Fill Months
+	Fill Series
+	Fill Weekdays
+	Fill Without Formatting
+	Fill Years
+	Filter by Selected Cell's Value
+functionArgument	filter_array
+functionArgument	finance_rate
+	Financial
+	Find & Select
+	Find &\nSelect
+	Find All
+	Find what:
+functionArgument	find_text
+functionDescription	Finds a value in the first column of a table and returns the value in the same row of another column.
+functionDescription	Finds a value in the first row of a table and returns the value in the same column of another row.
+functionDescription	Finds the position of one text in another (case-sensitive).
+functionDescription	Finds the position of one text in another, ignoring case and allowing wildcards.
+	First slice angle
+functionArgument	first_coupon
+functionArgument	first_interest
+functionArgument	first_period
+functionDescription	Fisher transformation.
+	Fit selection
+	Fit Sheet on One Page
+	Fits inside the selected cell and moves with its content.
+functionDescription	Fixed-declining-balance depreciation for a period.

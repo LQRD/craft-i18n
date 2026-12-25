@@ -672,6 +672,15 @@ was changed to a schema/scheme word so it no longer repeats the Chart label. In 
 equals Chart ("Diagram") by choice, confirmed by @FredApps, a native speaker, in
 craft-i18n#211. In `da` and `hu` it still equals Chart, pending a native speaker's choice.
 
+## PdfCraft: Brazilian Portuguese rows (2026-12-24)
+
+80 rows of `locales/pt-br/pdfcraft.tsv`, from `A CMap maps a character code to a CID above 65535` to
+`Turn off to keep the page display, such as continuous scrolling, in full screen.`. The English was checked
+against `pdfcraft@63e48483`, and for 2 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 80 are listed in `drafts/pt-br/pdfcraft.tsv`.
+
 ## PhotoCraft: Rotate View Left and Right from photocraft#4931
 
 Photocraft #4931, submitted by @FredApps, carried translations of "Rotate View Left" and

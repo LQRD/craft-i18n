@@ -78,6 +78,13 @@ Rows added from open WordCraft pull requests (the PR branch commit the rows were
 | --- | --- | --- |
 | `ar`, `bg`, `bn`, `bs`, `cs`, `da`, `de`, `el`, `es`, `fi`, `fr`, `hi`, `hu`, `id`, `it`, `ja`, `ka`, `ko`, `nl`, `pl`, `pt-br`, `ru`, `sv`, `uk`, `vi`, `zh-hans`, `zh-hant` | Existing Craft translators credited above for reused, equivalent English-key rows; additional core StencilCraft labels drafted with OpenAI Codex (AI-assisted, no human translator inferred) | Initial partial catalogs from StencilCraft English interface at `66076d33bac03a29d7182c892d9d5ad1698e6682`; reused same-meaning rows in this repository, prioritizing VectorCraft, and English source keys from craft-i18n#552 as an additional inventory. Newly drafted translations and cross-app reuse have not been separately native-reviewed. Missing keys fall back to English. |
 
+## AniCraft: Brazilian Portuguese rows, part 1 of 3 (2026-12-25)
+
+514 rows of `locales/pt-br/anicraft.tsv`, from `px/turn` to `Follows`. The English was checked against
+`anicraft@a34e95a8` and craft-libs. They were translated with Claude Code for Lucas Batista (@batistalucasv)
+from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is
+recorded. 514 are listed in `drafts/pt-br/`.
+
 ## CADCraft: Brazilian Portuguese rows, part 1 of 2 (2026-12-24)
 
 83 rows of `locales/pt-br/cadcraft.tsv`, from `({} times)` to `New style name`; the English was checked against

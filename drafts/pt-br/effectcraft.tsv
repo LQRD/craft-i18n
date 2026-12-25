@@ -1258,3 +1258,123 @@
 	Spatial Path
 	Speed (%)
 	Sphere Wrap
+# Drafts of locales/pt-br/effectcraft.tsv: rows not yet accepted by a Reviewer.
+	Spill Suppressor
+	Split Layers
+	Split and Precompose
+	Square Pixels
+	Star Tool
+	Start (s)
+	Start Capture
+	Start Timecode
+	Start from a ready-made project. Opening a template makes an untitled copy.
+	Startup & Repair
+	Stereo 3D Controls
+	Still Duration
+	Still Duration (seconds)
+	Still Footage
+	Stop Tracking
+	Stored, but not used by EffectCraft yet
+	Straight
+	Strobe Light
+	Stroke Color: Brightness
+	Stroke Color: Hue
+	Stroke Color: Opacity
+	Stroke Color: RGB
+	Stroke Color: Saturation
+	Stroke Over Fill
+	Stroke order
+	Stroke width presets
+	Subscript / Inferior
+	Superscript / Superior
+	Surface Spotlight
+	Swap Colors
+	Switches Affect Nested Comps
+	Synchronize Time of All Related Items
+	Syntax Highlighting
+	Tabular Lining
+	Tabular Oldstyle
+	Template Project
+	Template: {}\n{}
+	Temporal Blend
+	Temporal Graph
+	Temporal Motion Blur
+	Temporal Path
+	Text Animation
+	Text Engine
+	Text direction
+	Texturize
+	These adjacent keyframes cannot interpolate because their stop counts differ.
+	Threshold (%)
+	Time Difference
+	Time Span
+	Time display style
+	Time field (empty: automatic)
+	Title-safe
+	Tolerance (pixels)
+	Tool Creates Mask
+	Tool Creates Shape
+	Total Offset
+	Track
+	Track Mask:
+	Track Matte pick whip: drag onto a layer
+	Track Name
+	Track Type:
+	Tracked Shape Matte
+	Trained models are available in the desktop app; the browser uses the classic engine.
+	Turbulent Noise
+	Twirl (Legacy)
+	Twist Wipe
+	UNC paths (\\\\server\\share)
+	Unable to solve camera
+	Upper Field First
+	Use Current Time
+	Use Dimensions From
+	Use Draft Deformation
+	Use Label Color for Layer Handles and Paths
+	Use Label Color for Related Tabs
+	Use Source File Timecode
+	Use System Color Picker
+	Use the sRGB curve (ignore Gamma)
+	Use this option to place the currently selected layers together into a new intermediate composition.
+	User Presets
+	VR Chromatic Aberrations
+	VR Rotate Sphere
+	Variable Radial Blur
+	Vector Blur
+	Venetian Blinds
+	Vertical ruler
+	Video Device
+	Video Limiter
+	Video Output During Playback
+	Video preview is off (Preview panel): audio only
+	Video preview off: audio only
+	Video rendering and effects
+	Video start (ISO date-time, hh:mm:ss, timecode; empty: file date)
+	Viewer Zoom Quality
+	Viewer controls
+	Vignette
+	Waiting to solve
+	Warn User When Executing Files
+	Warp Dissolve
+	Warp Stabilizer
+	Waveform
+	Window Graphics
+	Window Graphics applies from the next launch. When the graphics driver stops EffectCraft as its window opens, the next launch switches to OpenGL.
+	Word Wrap
+	Working gamma
+	Working space
+	Woven Threads
+	Write-on
+	Writes Final Cut Pro XML (.xml), which Premiere Pro opens with File ▸ Import. Native .prproj files are not written.
+	X and Y
+	X only
+	Y only
+	You can't undo this.
+	channel
+	files
+	per second
+	steps
+	track point
+	used once
+	used {} times

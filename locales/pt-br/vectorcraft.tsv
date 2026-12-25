@@ -3544,59 +3544,127 @@ swatch	Cyan Green	Verde-ciano
 	Drawer menu	Menu da gaveta
 	Drawing : real size — 1:10 labels 1 unit on the page as 10.	Desenho : tamanho real — 1:10 rotula 1 unidade na página como 10.
 	Drawing Mode	Modo de desenho
+	Draws the grid as lines, or as dots along the major gridlines at each subdivision.	Desenha a grade como linhas, ou como pontos ao longo das linhas principais em cada subdivisão.
+	Draws the grid behind the artwork; off, the grid is drawn over it.	Desenha a grade atrás da arte; desativada, a grade é desenhada sobre ela.
 	Driftwood	Madeira flutuante
 	Drop	Gota
 	Drop Artwork	Soltar arte
 	Drop here to take it out of its group	Solte aqui para retirar do grupo
+	Drop Script Engine	Descartar mecanismo de script
 	Dry Brush	Pincel seco
 	Dry Brush…	Pincel seco…
+	Dry Drag	Arrasto seco
 	Dry Media	Técnicas secas
+	Dry Run	Simulação
+	Dry run: {lines} commands, {bytes} bytes. Nothing was sent.	Simulação: {lines} comandos, {bytes} bytes. Nada foi enviado.
 	Dry Scrub	Esfregado seco
+	Duotone	Duotom
 	Duotone Gradients	Gradientes duotônicos
+	Duotone…	Duotom…
 	Duplicate Action or Action Set	Duplicar ação ou conjunto de ações
 	Duplicate Anchors	Pontos de ancoragem duplicados
 	Duplicate and Offset 10 pt	Duplicar e deslocar 10 pt
 	Duplicate Artboard	Duplicar prancheta
 	Duplicate Artboards	Duplicar pranchetas
 	Duplicate Brush	Duplicar pincel
+	Duplicate Brushes	Duplicar pincéis
 	Duplicate Character Style	Duplicar estilo de caractere
 	Duplicate Effect	Duplicar efeito
+	Duplicate Effects	Duplicar efeitos
+@msg	duplicate field `{key}`	campo `{key}` duplicado
+	Duplicate Fill	Duplicar preenchimento
 	Duplicate Graphic Style	Duplicar estilo gráfico
 	Duplicate Item	Duplicar item
+	Duplicate Items	Duplicar itens
 	Duplicate Layer	Duplicar camada
+@msg	duplicate needs a relative object for an insertionLocation	duplicate precisa de um objeto relativo para um insertionLocation
+@msg	duplicate object id {id} in `ids`	id de objeto duplicado {id} em `ids`
 	Duplicate Objects	Objetos duplicados
 	Duplicate Paragraph Style	Duplicar estilo de parágrafo
 	Duplicate Rows	Duplicar linhas
 	Duplicate Selected Item	Duplicar item selecionado
 	Duplicate Selection	Duplicar seleção
+	Duplicate Set	Duplicar conjunto
 	Duplicate Slice	Duplicar fatia
+	Duplicate Stroke	Duplicar traçado
 	Duplicate Swatch	Duplicar amostra
 	Duplicate Symbol	Duplicar símbolo
 	Duplicate Toolbar	Duplicar barra de ferramentas
 	Duplicate {kind} Style	Duplicar estilo de {kind}
+@msg	Duplicating a path inside a compound path is not available yet	Duplicar um caminho dentro de um caminho composto ainda não está disponível
+	Dusk	Anoitecer
 	DWG (use DXF)	DWG (use DXF)
+	DWG Options	Opções de DWG
+@msg	DWG version `{_1}` can't be written: use {_2}	a versão `{_1}` de DWG não pode ser gravada: use {_2}
+@msg	DWG: the file is cut short	DWG: o arquivo está truncado
+@msg	dx and dy give the arrow's direction	dx e dy indicam a direção da seta
+@msg	dx and dy must be finite	dx e dy devem ser finitos
+@msg	dx and dy must be numbers	dx e dy devem ser números
+	DXF and DWG Drawings	Desenhos DXF e DWG
+@msg	DXF doesn't take it (see document.formats)	DXF não o aceita (consulte document.formats)
+@msg	dxf fitTo must be [width, height], positive	fitTo de dxf deve ser [width, height], positivo
 	DXF Import Options	Opções de importação DXF
 	DXF Info	Informações DXF
+@msg	dxf must be an object of DXF import options	dxf deve ser um objeto de opções de importação de DXF
 	DXF Options	Opções DXF
 	DXF Options Dialog	Diálogo de opções DXF
+@msg	dxf scale must be a positive number up to {_1}, not {s}	scale de dxf deve ser um número positivo de até {_1}, não {s}
+@msg	dxf unit `{u}`: a unit such as mm, cm, in or pt	unit de dxf `{u}`: uma unidade como mm, cm, in ou pt
+@msg	dxf xrefPaths: `{name}` must name an external reference and give a file's path	xrefPaths de dxf: `{name}` deve indicar uma referência externa e fornecer o caminho de um arquivo
+@msg	dxf xrefPaths: `{name}` names a reference another entry gives a different file	xrefPaths de dxf: `{name}` indica uma referência para a qual outra entrada fornece um arquivo diferente
+	Dynamic Symbol	Símbolo dinâmico
 	Dynamic Text	Texto dinâmico
 	Dynamic Text Presets	Predefinições de texto dinâmico
 	e.g. 1-3, 5	por exemplo, 1-3, 5
 	Each Channel	Cada canal
+@msg	each dash length must be a number from 0 to {MAX_DASH_LENGTH}	cada comprimento de traço deve ser um número de 0 a {MAX_DASH_LENGTH}
+@msg	each dash length must be from 0 to 1000000 points	cada comprimento de traço deve ser de 0 a 1000000 pontos
+	Each data set saves over the same file, which keeps only the last data set.	Cada conjunto de dados é salvo sobre o mesmo arquivo, que mantém apenas o último conjunto de dados.
+	Each Design Represents	Cada design representa
 	Each Design Represents:	Cada design representa:
 	Each entry of the file is matched to a VectorCraft tool, command or panel. Check the matches and answer what is left.	Cada entrada do arquivo é associada a uma ferramenta, comando ou painel do VectorCraft. Confira as correspondências e resolva o que sobrar.
+@msg	each font needs a name	cada fonte precisa de um nome
+@msg	each format is an object {format, scale?, suffix?}	cada formato é um objeto {format, scale?, suffix?}
+@msg	each item needs an id	cada item precisa de um id
+@msg	each light must be an object	cada luz deve ser um objeto
 	Each Link Separately	Cada vínculo separadamente
+@msg	each match needs `kind`	cada correspondência precisa de `kind`
+@msg	each match needs a `name`	cada correspondência precisa de um `name`
+@msg	each number of `{k}` must be from {min} to {max}	cada número de `{k}` deve ser de {min} a {max}
+@msg	each of `fonts` is {family, style?}; 1 to 1000 of them	cada item de `fonts` é {family, style?}; de 1 a 1000 deles
+@msg	each of `items` is {kind, item}	cada item de `items` é {kind, item}
+@msg	each of `items` is {{id, corners?}} with an object id, not {it}	cada item de `items` é {{id, corners?}} com um id de objeto, não {it}
+@msg	each of `words` takes id, start and end, not `{k}`	cada item de `words` aceita id, start e end, não `{k}`
+@msg	each of `{GRAPHICS}` must be an object	cada item de `{GRAPHICS}` deve ser um objeto
+@msg	each of `{GRAPHICS}` needs `symbol`, the name of a symbol	cada item de `{GRAPHICS}` precisa de `symbol`, o nome de um símbolo
+@msg	each of `{MAP_ART}` must be an object	cada item de `{MAP_ART}` deve ser um objeto
+@msg	each of `{MAP_ART}` needs `surface`, a whole number from 1 to {MAX_MAP_SURFACE}	cada item de `{MAP_ART}` precisa de `surface`, um número inteiro de 1 a {MAX_MAP_SURFACE}
+@msg	each of `{MAP_ART}` needs `symbol`, the name of a symbol	cada item de `{MAP_ART}` precisa de `symbol`, o nome de um símbolo
 	Each page prints as one image, at the document's raster effects resolution.	Cada página imprime como uma imagem, na resolução de efeitos de raster do documento.
+@msg	each path chunk must contain 1 to 4096 points	cada trecho de caminho deve conter de 1 a 4096 pontos
+@msg	each pick is {{at: [x, y]}} or {{rect: [x0, y0, x1, y1]}} (got {v})	cada escolha é {{at: [x, y]}} ou {{rect: [x0, y0, x1, y1]}} (recebido {v})
+@msg	each piece needs a `path`	cada peça precisa de um `path`
+@msg	each row needs `from`	cada linha precisa de `from`
+	Each run may take up to {minutes} minutes and do {times} times the work other plug-ins may. It runs in the background, and you can cancel it.	Cada execução pode levar até {minutes} minutos e fazer {times} vezes o trabalho permitido a outros plug-ins. Ela é executada em segundo plano, e você pode cancelá-la.
+@msg	each set needs a name	cada conjunto precisa de um nome
+	Each Slice	Cada fatia
+@msg	each stop needs a position	cada parada precisa de uma posição
+@msg	each subpath needs an anchors array	cada subcaminho precisa de uma matriz anchors
+@msg	each weight must be a number of 0 or more (got {v})	cada peso deve ser um número igual ou maior que 0 (recebido {v})
 	Earth Tones	Tons de terra
+	Ease Arc Ends Toward the Chord	Aproximar as pontas do arco da corda
 	Ease In	Suavizar entrada
 	Ease In Out	Suavizar entrada e saída
 	Ease Out	Suavizar saída
 	Ease Out In	Suavizar saída e entrada
+@msg	easingType must be easeIn, easeOut, easeInOut or easeOutIn	easingType deve ser easeIn, easeOut, easeInOut ou easeOutIn
 	East Asian Composition Settings	Configurações de composição do Leste Asiático
 	East Asian Type	Tipografia do Leste Asiático
+	Echo	Eco
 	Edge Brightness	Brilho da borda
 	Edge Color	Cor da borda
 	Edge Fidelity	Fidelidade das bordas
+	Edge Length:	Comprimento da borda:
 	Edge Thickness	Espessura das bordas
 	Edge-to-Edge Lines	Linhas de borda a borda
 	Edit Arrowheads	Editar pontas de seta
@@ -3604,6 +3672,7 @@ swatch	Cyan Green	Verde-ciano
 	Edit Artboards	Editar pranchetas
 	Edit Bevels	Editar chanfros
 	Edit Bevels…	Editar chanfros…
+	Edit Character Style	Editar estilo de caractere
 	Edit Clipping Path	Editar caminho de recorte
 	Edit Color Group	Editar grupo de cores
 	Edit Colors	Editar cores
@@ -3612,9 +3681,12 @@ swatch	Cyan Green	Verde-ciano
 	Edit Custom Dictionary…	Editar dicionário personalizado…
 	Edit Data Set	Editar conjunto de dados
 	Edit Data Set…	Editar conjunto de dados…
+	Edit Effect…	Editar efeito…
 	Edit Envelope	Editar envelope
 	Edit Flare	Editar brilho de lente
 	Edit Freeform Point	Editar ponto livre
+	Edit Generated Art	Editar arte gerada
+	Edit Generated Art…	Editar arte gerada…
 	Edit Gradient	Editar gradiente
 	Edit Opacity Mask	Editar máscara de opacidade
 	Edit or Apply Color Group	Editar ou aplicar grupo de cores
@@ -3623,35 +3695,52 @@ swatch	Cyan Green	Verde-ciano
 	Edit Original	Editar original
 	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	Editar original abre um arquivo vinculado no app padrão do sistema para seu tipo; desativado, uma imagem raster vinculada abre no PhotoCraft quando ele está instalado.
 @msg	Edit Original opens image and document files only; “{name}” is not one	Editar original abre apenas arquivos de imagem e de documento; “{name}” não é um deles
+	Edit Original with:	Editar original com:
+	Edit Paragraph Style	Editar estilo de parágrafo
 	Edit Parametric Shape	Editar forma paramétrica
 	Edit Path	Editar caminho
 	Edit Pattern	Editar padrão
 	Edit PDF Preset	Editar predefinido de PDF
 	Edit Perspective Grid	Editar grade de perspectiva
+	Edit Points Only	Editar somente pontos
+	Edit Points Only…	Editar somente pontos…
 	Edit Print Preset	Editar predefinido de impressão
+	Edit Profile	Editar perfil
 	Edit selected paths within:	Editar caminhos selecionados a menos de:
 	Edit Selection	Editar seleção
 	Edit Selection…	Editar seleção…
+	Edit SVG Filter	Editar filtro SVG
 	Edit Symbol	Editar símbolo
 	Edit Text	Editar texto
 	Edit the applied effect, or add another one?	Editar o efeito aplicado, ou adicionar outro?
+	Edit the point	Editar o ponto
 	Edit the selected point's colour in the Color panel	Edite a cor do ponto selecionado no painel Cor
 	Edit the stop	Editar a parada
 	Edit Theme	Editar tema
 	Edit theme	Editar tema
 	Edit Toolbar	Editar barra de ferramentas
+	Edit type set in fonts that aren't available?	Editar o texto em fontes que não estão disponíveis?
 	Edit Views	Editar visualizações
 	Edit Views…	Editar visualizações…
 	Editable	Editável
+	Editable EPS	EPS editável
+	Editable EPS requires the whole document with one artboard	EPS editável exige o documento inteiro com uma prancheta
+@msg	editingData must be true or false	editingData deve ser true ou false
+@msg	editingData must be true, false or "always"	editingData deve ser true, false ou "always"
+@msg	edits overlap	as edições se sobrepõem
+@msg	edits too large	edições grandes demais
 	Effect Gallery	Galeria de efeitos
 	Effect Gallery Dialog	Caixa de diálogo Galeria de efeitos
 	Effect Gallery…	Galeria de efeitos…
 	Effect Options	Opções de efeito
 @msg	effect {k} is `{_1}`, not `{id}`	o efeito {k} é `{_1}`, não `{id}`
 	Effective PPI	PPI efetivo
+@msg	effects of objects whose appearances differ can't be moved together	os efeitos de objetos com aparências diferentes não podem ser movidos juntos
 	Effect…	Efeito…
 	Electric Lime	Lima elétrica
 	Ellipse Properties:	Propriedades da elipse:
+@msg	ellipse with inscribed true is not available yet	ellipse com inscribed true ainda não está disponível
+	Ellipses	Reticências
 	Ellipse…	Elipse…
 	Em Box	Caixa eme
 	Em Box Bottom/Left	Base/esquerda da caixa eme
@@ -3668,14 +3757,24 @@ swatch	Cyan Green	Verde-ciano
 	Embed page thumbnails	Incorporar miniaturas de página
 	Embedded	Incorporado
 	Embedded Image	Imagem incorporada
+	Embedded Images	Imagens incorporadas
+@msg	embedded must be true or false	embedded deve ser true ou false
+	Embedded Profile Mismatch	Incompatibilidade do perfil incorporado
 	Embedded {n} image(s)	{n} imagem(ns) incorporada(s)
 @msg	Embedded {n} image(s)	{n} imagem(ns) incorporada(s)
 	Embedded {n} image(s); {missing} missing: relink them first	{n} imagem(ns) incorporada(s); {missing} ausente(s): revincule-as primeiro
 @msg	Embedded {n} image(s); {missing} missing: relink them first	{n} imagem(ns) incorporada(s); {missing} ausente(s): revincule-as primeiro
+@msg	embeddedFonts must be true or false	embeddedFonts deve ser true ou false
+	embedding allowed	incorporação permitida
+	embedding for editing	incorporação para edição
+	embedding for preview and print	incorporação para visualização e impressão
+	embedding not allowed	incorporação não permitida
+	Ember	Brasa
 swatch	Emerald	Esmeralda
 	Empty Artboards	Pranchetas vazias
 @msg	empty brush stroke	traçado de pincel vazio
 @msg	empty cutter	cortador vazio
+@msg	empty header in column {_1}	cabeçalho vazio na coluna {_1}
 @msg	empty path	caminho vazio
 	Empty Text	Texto vazio
 	Empty Text Paths	Caminhos de texto vazios
@@ -3689,18 +3788,25 @@ swatch	Emerald	Esmeralda
 	Enable copying of text, images and other content	Habilitar cópia de texto, imagens e outro conteúdo
 	Enable Guides for 9-Slice Scaling	Ativar guias para dimensionamento 9-slice
 	Enable in-menu font previews	Habilitar visualizações de fonte no menu
+	Enable In-Menu Font Previews	Habilitar visualizações de fonte no menu
 	Enable Missing Glyph Protection	Habilitar proteção de glifos ausentes
 	Enable on Re-launch	Ativar na próxima inicialização
 	Enable Opacity Mask	Habilitar máscara de opacidade
 	Enable plaintext metadata	Habilitar metadados de texto simples
 	Enable Rubber Band for	Habilitar elástico para
+	Enable Rubber Band For	Habilitar elástico para
 	Enable text access for screen readers	Habilitar acesso a texto para leitores de tela
 	Enable Touch Gestures	Habilitar gestos de toque
 	Enable Touch Workspace	Habilitar espaço de trabalho de toque
+	Enclosing Lasso	Laço envolvente
+	Enclosing Lasso Tool	Ferramenta Laço envolvente
 	Encoding	Codificação
+@msg	encoding `{_1}`: utf8 or utf16	codificação `{_1}`: utf8 ou utf16
 	Encoding and writing the file…	Codificando e gravando o arquivo…
 	Encoding:	Codificação:
 	Encryption: {name} (set by Compatibility)	Criptografia: {name} (definida por Compatibilidade)
+	End	Fim
+@msg	end	fim
 	End arrowhead	Pontas de seta finais
 	End Length	Comprimento final
 	End Percent	Porcentagem final
@@ -3708,13 +3814,21 @@ swatch	Emerald	Esmeralda
 	End Tile	Ladrilho final
 	End Undo Group	Encerrar grupo de desfazer
 	End:	Fim:
+	Ended at a host limit	Encerrado em um limite do host
+	Ended at a limit	Encerrado em um limite
+	Ended by an internal fault	Encerrado por um erro interno
+	Ended with an error	Encerrado com um erro
+@msg	ends must be two of "first" and "last"	ends deve conter dois valores entre "first" e "last"
+	Energy Beams	Feixes de energia
 	English	Inglês
 	English: UK	Inglês: Reino Unido
 	English: USA	Inglês: EUA
+	Engraving	Gravura
 	Enhanced	Aprimorado
 	Enter Isolation Mode	Entrar no modo de isolamento
 	Entire Document	Documento inteiro
 	Entire Font	Fonte inteira
+	Entry:	Entrada:
 	Envelope	Envelope
 	Envelope #10	Envelope #10
 	Envelope Distort	Distorcer envelope
@@ -3722,29 +3836,54 @@ swatch	Emerald	Esmeralda
 	Envelope Mesh	Malha do envelope
 	Envelope Options	Opções do envelope
 	Envelope Options…	Opções do envelope…
+@msg	EPS doesn't take it (see document.formats)	EPS não o aceita (consulte document.formats)
+@msg	EPS flattener: {e}	Achatador de EPS: {e}
+	EPS has no alpha transparency, and Overprints sets whether overprints are kept.	O EPS não tem transparência alfa, e Sobreimpressões define se as sobreimpressões são mantidas.
 	EPS Options	Opções de EPS
 	EPS Options Dialog	Diálogo de opções de EPS
+@msg	EPS Options is no longer open	A caixa de diálogo Opções de EPS não está mais aberta
+@msg	EPS options: {e}	Opções de EPS: {e}
+@msg	EPS Save writes all artwork: use document.export for selected-only EPS	Salvar em EPS grava toda a arte: use document.export para um EPS só com a seleção
+@msg	EPS {field} `{s}`: {allowed}	{field} do EPS `{s}`: {allowed}
 	Equalize Handles	Igualar alças
+@msg	Error.prototype.toString was called on a value that is not an object	Error.prototype.toString foi chamado em um valor que não é um objeto
+@msg	Error: {e}	Erro: {e}
 	Esc	Esc
+	Escape Deselects	Esc desmarca tudo
+	Escape without modifier keys deselects everything when no tool, drag, mode, rotated view or full screen mode is using it.	Esc sem teclas modificadoras desmarca tudo quando nenhuma ferramenta, arraste, modo, visualização girada ou modo tela cheia a está usando.
 swatch	Espresso	Espresso
 	Essentials	Essenciais
 	Essentials Classic	Essenciais (clássico)
+	estimated memory {memory}	memória estimada {memory}
 	Even	Igual
 	Even Fields	Campos pares
 	Even-Numbered Anchors	Pontos de ancoragem pares
+@msg	event size ({len} bytes, limit {max})	tamanho do evento ({len} bytes, limite {max})
 	Event:	Evento:
+	Events	Eventos
 	Every (minutes)	A cada (minutos)
 	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	Todos os apps Craft usam as fontes do repositório de fontes. As fontes do sistema são adicionadas e removidas com as ferramentas de fontes do próprio sistema.
+	Every few minutes, keeps a recovery copy of each document with unsaved changes made since its last copy; off, no timed copies are made.	A cada poucos minutos, mantém uma cópia de recuperação de cada documento com alterações não salvas feitas desde sua última cópia; desativado, nenhuma cópia periódica é feita.
+@msg	every map is in use	todos os mapas estão em uso
 @msg	every numbered name for it is taken in the Fonts folder	todos os nomes numerados para ele já estão em uso na pasta Fontes
+@msg	every numbered name for the copy is taken	todos os nomes numerados para a cópia estão em uso
+@msg	every numbered name for the result is taken	todos os nomes numerados para o resultado já estão em uso
+@msg	every numbered name for {name} is taken in that folder	todos os nomes numerados para {name} já existem nessa pasta
 @msg	every numbered name for {name} is taken in the document's folder	todos os nomes numerados para {name} já existem na pasta do documento
 	Every option is at its default.	Todas as opções estão no padrão.
 	Every option matches {base}.	Todas as opções correspondem a {base}.
+	Every Other Column	Colunas alternadas
+	Every Other Row	Linhas alternadas
+@msg	every pixel matches the background: no image would be left	todos os pixels correspondem ao fundo: nenhuma imagem restaria
 @msg	every search thread stopped on an internal error (please report this bug)	todos os processos de pesquisa pararam por um erro interno (relate este bug)
+	Every Style	Todos os estilos
 	Every-line Composer	Compositor de todas as linhas
 	Exact dash lengths	Comprimentos de tracejado exatos
 	Example: {name}	Exemplo: {name}
+	Exceptions	Exceções
 	Exceptions (comma separated)	Exceções (separadas por vírgula)
 	Exclude	Excluir
+@msg	executeMenuCommand needs a menu command, as a string	executeMenuCommand precisa de um comando de menu, como uma string
 	Exit Isolation Mode	Sair do modo de isolamento
 	Exit Symbol Editing Mode	Sair do modo de edição de símbolo
 	Expand 1 Selected	Expandir 1 selecionado

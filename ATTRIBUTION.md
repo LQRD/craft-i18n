@@ -1007,6 +1007,16 @@ the plain meaning of the English (clean-room), AI-assisted. No native-speaker re
 
 20 existing clean-room Hebrew rows by @nocturney (AI-assisted, ChatGPT; saved in `nocturney/filmcraft@5016dc02`), synced from `filmcraft@71e9bbf8` (base `a3b8b29c`; two incremental syncs), source strings checked at official `filmcraft@7b8e522d` after `filmcraft#2726` merged. Existing translations and contributor provenance preserved. Independent native-speaker and running RTL review pending; no new translation count. This is a scoped incremental contribution, not the final app cutover sync.
 
+## DeckCraft: Brazilian Portuguese rows beyond craft-i18n#816, part 2 of 2 (2026-12-24)
+
+162 rows of `locales/pt-br/deckcraft.tsv`, from `Inspect Presentation` to `◀ Previous`: strings the DeckCraft
+catalog in craft-i18n#816 does not have. The English was checked against `deckcraft@d188f9f8`, and for 3
+shared-widget rows against `craft-libs@38fd6de2`. Lucas Batista (@batistalucasv), a native speaker, wrote and
+reviewed them with AI assistance for craft-i18n#644 to craft-i18n#647, from the plain meaning of the English
+(clean-room). 3 of them were corrected afterwards with Claude Code and have not been reviewed since; they are
+listed in `drafts/pt-br/deckcraft.tsv`. `Pitch` was also corrected afterwards, with
+wording chosen by Lucas Batista.
+
 ## CADCraft: Hebrew current catalog reconciliation (2026-11-27)
 
 84 existing Hebrew draft rows from @hrb9’s CADCraft #3284 (900bac86), checked against CADCraft main a3ed0682; shared prior source coverage also includes @nocturney’s CADCraft #3210 (33e4068f, AI-assisted). 19 imperative labels refined to Hebrew action nouns (plus 3 pre-existing `Bring ...` labels in CADCraft and VectorCraft) reviewed by @hrb9; AI-assisted translations with independent native-speaker and live RTL validation still pending.

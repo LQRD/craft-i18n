@@ -1370,3 +1370,143 @@ antiAlias	Sharp
 @msg	Some islands could not be joined to the area around the art
 @msg	some raster effects were not made into images: they would take more than 1,024 images or 256 megapixels in all
 	Some scripts were not listed
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	some text is hidden or locked, so its font wasn't replaced
+@msg	sort `{x}`: name, kind, status or size
+	Sort By:
+	Sort Objects
+	Sort Objects…
+	Sort Variables
+@msg	source paths are too large for Shaper
+@msg	source text transform is collapsed or unrepresentable
+	Spacing (mm):
+	Spark Trail
+	Sparkles
+	Speed (bits per second):
+	Speed (cm/s):
+	Speed Line
+@msg	speed must be accelerated, step or pause
+	Speed:
+	Spelling and hyphenation
+	spelling dictionary hyphenation language download install remove
+	Spelling Suggestions
+	Spike
+	Spin:
+	Split Into Grid can only change the document where it was opened.
+@msg	split must be a number from 0 to 1
+	Split View
+	Spot Color Objects
+	Spot Ink Names
+@msg	spot, mode and group apply to solid colours only
+@msg	SpotColor.spot must be a Spot
+@msg	SpotColor.spot must be a Spot; a color read from a global process swatch cannot be assigned yet
+	Spotlight
+	Spread
+	Stacking Order
+	Stain:
+@msg	Stale artboard
+@msg	Stale document
+@msg	Stale layer
+@msg	Stale page item
+@msg	Stale path point
+@msg	Stale print options
+@msg	Stale printer
+@msg	Stale story
+@msg	Stale style
+@msg	Stale tag
+@msg	Stale text font
+@msg	Stale text range
+@msg	Stale view
+@msg	Stale {_1}
+	standing alone
+	Star Properties:
+	Stars
+	Start
+@msg	start
+	Static Symbol
+@msg	status `{s}`: linked, embedded, missing or modified
+	Status Bar Show
+	Status Effects
+	Status Pips
+	Stealth Fade
+@msg	step
+	Step and Repeat
+	Step and Repeat…
+	Step to This State
+@msg	step {step} of “{action}” runs the unknown command `{command}`
+	Step:
+	Steps
+@msg	steps must be 1..1000
+@msg	steps must be 1..{MAX_STEPS}
+	Stipple
+	Stone
+@msg	stop editing the opacity mask first
+	Stop Script
+	Stop the script and undo what it did? Then quit again.
+@msg	stop {i}: `plates` must be four numbers from 0 to 1 (C, M, Y, K)
+@msg	stop {i}: {e}
+	Stop: {message}
+	Stopped
+@msg	stopped before the archive was finished
+@msg	stops must be in order of `offset`
+	Straight
+	Straight segment
+@msg	String.prototype.toString was called on a value that is not a string
+@msg	String.prototype[Symbol.iterator] was called on null or undefined
+@msg	stroke cannot be set on a symbol instance
+	Stroke Weight Down
+	Stroke Weight Up
+	Stroke weights, dashes and effect distances scale with the art, unless the scale chooses otherwise.
+	Stroke weights, dashes and gaps show in this unit, and numbers typed for them are read in it.
+	Stroke: click to edit the gradient, Shift-click for the color mixer
+@msg	strokeCap must be a StrokeCap value
+@msg	strokeDashOffset must be from -1000000 to 1000000 points
+@msg	strokeDashOffset needs strokeDashes first
+@msg	strokeJoin must be a StrokeJoin value
+@msg	strokeMiterLimit must be from 1 to 500
+@msg	strokeMode must be within|along|across, got {m}
+@msg	strokeOptions must be an object of stroke.set options
+	Strokes use one or more of these brushes. Take the brushes off those strokes and delete the brushes?
+	Strokes use this brush. Apply the new art to those strokes, or leave them as they are and add a copy of the brush with the new art?
+@msg	strokeWeight must be from 0 to 1000 points
+@msg	strokeWidth must be a positive number of pixels
+@msg	strokeWidth must be from 0 to 1000 points
+	Strong
+	Stun Pulse
+@msg	style `{style}` of `{family}` is not available
+@msg	style must be "pencil" or "brush"
+@msg	style must be a string
+	Stylus Wheel
+@msg	subpath {si} is not an open subpath
+@msg	subpaths required when joining the same path
+	Subscript Position:
+	Subscript Size:
+	substituted: shown in {family} {style} ({detail})
+	Suggested settings
+	Suggestions:
+	Sun
+	Sunflower Sheet
+@msg	super() needs new.target
+@msg	super() was already called
+	Superscript Position:
+	Superscript Size:
+	Surface
+	SVG Filter
+@msg	SVG is not UTF-8, UTF-16 or ISO 8859-1
+@msg	SVG options: {e}
+	SVG Source
+	Swatch
+@msg	swatch exchange version {major}.{minor} isn't supported (only 1.x)
+	Swatch libraries
+	Swatch Strip
+	Swatch:
+@msg	swatchConflict must be "merge" or "add", not {v}
+	Swedish
+@msg	switch back to the document where this style was opened
+	Switch back to the document where you clicked to draw the shape
+	Switch Selection Tools
+	Switch Selection Tools Keeps the Drawing Tool During a Cmd/Ctrl Hold
+	Switch Selection Tools Keeps the Drawing Tool During a Command Hold
+	Switch Selection Tools Keeps the Drawing Tool During a Ctrl Hold
+	Sword
+	Symbol Instance Appearance

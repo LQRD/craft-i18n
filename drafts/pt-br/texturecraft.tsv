@@ -1146,3 +1146,568 @@
 	Save as template
 	Save Layout
 	Save preprocessed scene files
+	Save Preset
+	Save project
+	Save settings
+	Save template
+	Save the current search
+	Save the settings of each shader instance in a JSON file
+	Saved presets
+	Saved search
+	Saved searches
+	Saved texture {file}
+	Saving project
+	Saving templates to files is available in the desktop app
+	Saving texture files
+	scale
+	Scale amount
+	Scale material fills in real-world units
+	Scale random
+	Scale random seed
+	Scale the stencil
+	Scale unit
+	Scale with transform handles
+	Scale X, Y and Z together
+	Scales, turns, moves and flips the content of each UV tile.
+	scratches
+	Seam settings
+	Select a 3D mesh first
+	Select a layer to paint on
+	Select a preview shader
+	Select a UI layout file.
+	Select all visible layer rows
+	Select every texture set, UV tile and output map
+	Select new resource
+	Select next camera
+	Select previous camera
+	Select the layer under the cursor
+	Select the texture set under the cursor
+	Select {map} map
+	Separate coat, sheen and scattering maps
+	Separate R, G and B
+	Set clone source
+	Set custom preview...
+	Set layer color tag
+	Set the size of one unit yourself
+	Set {setting} to {value} to pair parts by name.
+	Shader Instance
+	Shader model
+	Shader of {name}
+	Shader parameters
+	Shader pipeline cache file: {size}
+	shading
+	shadow
+	Shadows opacity
+	Shape crop
+	Share of free memory that saving and imports may use. 0 % uses at least 1 %
+	Sharp
+	sharpen
+	Sharpen Intensity
+	Sheen
+	Shelf
+	shift
+	Shifts the hue and changes the saturation and lightness of the colors.
+	Shortcuts List
+	Show a quick preview after opening or resizing until the detailed CPU tiles or the first GPU composite are ready. Turn off to see the finished result as it arrives.
+	Show All Descriptions
+	Show Entire Mesh/Path
+	Show entire mesh/path
+	Show in
+	Show in Explorer...
+	Show in file manager...
+	Show in Finder...
+	Show in folder
+	Show keyboard helper
+	Show Log
+	Show mesh wireframe
+	Show only rows with an issue
+	Show only the selected texture set
+	Show projection gizmos
+	Show Texture Set
+	Show world axes
+	Show {map} in the Viewport
+	Show/hide high poly and cage
+	Showing files needs the desktop app
+	Shown
+	Shows in red the base colors outside the physically plausible ranges.
+	Shrink transform handles
+	Single channel
+	Six maps with a negative-Y normal
+	Size (cm)
+	Size Jitter
+	Size mode
+	Size of map {number} ({pattern})
+	Size of UV tile {udim}
+	Size of {name}
+	Size random X
+	Size random Y
+	Size Space
+	Size X
+	Size Y
+	Skew Correction applies once a high poly mesh is loaded.
+	Skew Correction is not available while the low poly mesh is used as the high poly mesh.
+	Skew Correction needs a distance-based cage: a custom cage file sets the ray directions itself.
+	Skew Correction needs a distance-based cage: the automatic cage is fitted to the high poly as it is.
+	Skew Correction needs Average Normals turned on in the cage settings.
+	Skip assets when their parameters mismatch
+	Sky
+	Sky Color
+	Sky Intensity
+	Slides the values along and wraps them around.
+	slope
+	Slopes the shapes down to their edge, or raises a slope around them.
+	Slub silk
+	Smaller cache budget
+	smart mask
+	smart material
+	Smears the input along one direction.
+	Smears the values downhill along a noise height field.
+	smooth
+	Smooth (Sobel)
+	Smooth fur
+	Smoothing
+	Smooths stair-stepped edges by blending across them.
+	Smooths the input into painterly strokes that follow its direction.
+	Snap stencil rotation
+	Snooze Autosave
+	Soft billow
+	soften
+	Softens the input: each texel spreads into its neighbours.
+	Software and GL adapters composite layers on the CPU.
+	Source Balance
+	Source Blur
+	Source Channel
+	Source Color
+	Source Color Mode
+	Source Contrast
+	Source histograms
+	Source Mode
+	Source Parameters
+	Source Tiling
+	Source Type
+	Source: none
+	Sources
+	Space
+	SPARSE VIRTUAL TEXTURE
+	spec color
+	spec weight
+	Specific
+	Speck Definition
+	Speck Softness
+	Specular / Glossiness
+	Specular AO
+	Specular Cavity
+	Specular color
+	Specular Glossiness uses the Specular color channel for reflectance.
+	Specular Occlusion Intensity
+	Specular roughness
+	Specular weight
+	Split both directions
+	Split horizontally
+	Split vertically
+	Splits every face with more than three corners into triangles; triangles stay as they are.
+	Spread
+	Spread of both sources
+	Squeezes the values into a narrower range around a position.
+	sss color
+	sss radius
+	Stamp Overlap
+	Stamp preview
+	Standard sRGB color space
+	Start From Black
+	Starter assets
+	Stencil placement
+	Stencils
+	steps
+	Stop Bake and Close
+	Stop Bake and Create
+	Stop Bake and Open
+	Stop Bake and Quit
+	Stop Painting
+	Straight line
+	Streak Reach
+	Streak Softness
+	Strip flooring
+	stroke
+	stylize
+	stylized
+	Subdivision Count
+	Subdivision Mode
+	Subsurface
+	Subsurface color
+	Subsurface radius
+	Subsurface radius scale
+	Subsurface scatter anisotropy
+	Sum coverage
+	Sun
+	Sun Color
+	Sun Horizontal Angle
+	Sun Intensity
+	Sun Vertical Angle
+	Surface Size (cm)
+	Surfaces facing a light.
+	Surfaces facing along the world's axes.
+	swap
+	Swaps one color for another, keeping the shading.
+	Swatch menu
+	Switch to baking mode
+	Switch to edition mode
+	Switch to rendering mode (path traced)
+	Switch transform coordinate space
+	symmetry
+	Symmetry mode
+	Symmetry random
+	Sync All Settings to All Texture Sets
+	Sync All Settings to More Texture Sets
+	Sync All Settings to More Texture Sets...
+	Sync Settings...
+	Synchronize Common Settings
+	Synchronize {map} Settings
+	System fonts
+	Tags
+	Tangent
+	tangent
+	Target Color
+	Target Color Mode
+	Template
+	Template actions
+	Templates set the starting channels, resolution, normal map format and shader settings.
+	Tensor Smoothness
+	Tessellation
+	Text file
+	Text to draw
+	texture
+	Texture axes
+	Texture export complete
+	Texture Opacity
+	Texture outline
+	Texture set
+	Texture Set List
+	Texture set list menu
+	Texture set list settings
+	Texture set overrides
+	Texture set tools
+	Texture set {set}
+	Texture sets to bake
+	Texture sets {first} and {second} both export {file}: add $textureSet to the template's file names or rename a texture set
+	TextureCraft already restarted once after the graphics driver reset the GPU
+	TextureCraft did not close normally. These autosave copies may hold work your saved projects lack.
+	TextureCraft keeps meshes as triangles, so the exported mesh is always triangulated.
+	TextureCraft Nightly could not record session health in its profile; abnormal-exit detection is unavailable.
+	TextureCraft Nightly is updated by ArtCraft Launcher.
+	TextureCraft Nightly keeps its data in its own profile.
+	The active texture set’s shader can affect the available map names.
+	The active view composites no layers.
+	The AI agent settings were not saved: {error}
+	The autosave copy is in use. Try again.
+	The bake was canceled before this file was loaded.
+	The bake was canceled before this map was kept.
+	The cage applies once a high poly mesh is loaded.
+	The cage changed after this bake.
+	The cage is not used while the low poly mesh is used as the high poly mesh.
+	The canceled load is still stopping
+	The color space layers are blended in
+	The color space of material inputs that do not state one
+	The color space of sRGB images and colors
+	The common bake settings changed after this bake.
+	The copy may not be offered for recovery. {error}
+	the copy was written, but it may not be offered for recovery: {error}
+	The generator reads a flat value until this map is baked.
+	The GPU composites over cached material from the CPU.
+	The GPU compositor cannot take this material. See the app log for details.
+	The GPU renderer is unavailable.
+	The graphics card composes the displayed mask.
+	The graphics card composes the material.
+	The graphics driver reset the GPU, and the project could not be saved: {error}. TextureCraft will restart without it.
+	The graphics driver reset the GPU, and the recovery copy could not be saved: {error}. TextureCraft will restart without the project. Check the previous project path at {file}.
+	The graphics driver reset the GPU. TextureCraft will restart.
+	The graphics driver reset the GPU. The project was saved to {file}. TextureCraft will restart and open it.
+	The high poly files changed after this bake.
+	The keyboard helper and selected-material view preferences are saved for future use.
+	The map preview worker stopped
+	The mesh changed after this bake.
+	The mesh file the project is built on. Select... chooses another one, read when you press OK.
+	The mesh file to paint. Create is available once one is selected.
+	The mesh loading worker stopped
+	The name $project stands for in export file names. The project file keeps its own name.
+	The open project changed while loading, so the loaded project was not opened
+	The OpenColorIO configuration that defines the color spaces
+	The parameters are already the defaults
+	The path tracer adds samples while the view stands still. Environment and camera come from Display Settings.
+	The pattern inputs are drawn when the shape type is Custom image input.
+	The previous TextureCraft Nightly session did not finish normally. No diagnostics have been sent.
+	The project changed while the high polys loaded, so they were not added
+	The project loader stopped
+	The project save worker stopped
+	The real-world size of one unit of the mesh
+	The shader settings file was not written: {error}
+	The stroke in progress may be missing.
+	The template file name must be valid text
+	The template path must be valid text
+	The texture set has no covered UV texels.
+	The texture set is missing.
+	The texture size of every texture set. It can be changed later.
+	The viewport and background GPU devices belong to different graphics instances.
+	The {map} preview can't bake: {error}
+	The {map} preview failed: {error}
+	These autosave copies may hold work your saved projects lack.
+	These autosave copies of {name} may hold work its saved file lacks.
+	These settings apply once a high poly mesh is loaded.
+	thickness
+	Thin film
+	thin film
+	Thin film thickness
+	Thin parts of the mesh.
+	Thin-film weight
+	This happens once per material and GPU; the view updates when they are ready.
+	This layer
+	This map's bake settings changed after this bake.
+	This map's own size, which wins over the export size
+	This mask
+	This MaterialCraft package is stored in the project. Its cooked maps are separate image resources.
+	This padding mode does not use a dilation width
+	This painting tool uses CPU compositing.
+	This session uses the graphics driver's allocation limits. Auto frees cached layer inputs and retries when a GPU allocation fails. When the layer cache exceeds the selected budget, TextureCraft frees inputs from other texture sets, least recently used first. The active texture set keeps its inputs even if they exceed the budget. Compatible desktop texture exports use the CPU when their GPU working buffers exceed the selected budget.
+	Thorn
+	Threads that paint, bake and export. Applies on restart.
+	threshold
+	Thumbnail size
+	Tick a texture set to export
+	Tick Use UV Tile workflow first
+	Tile Generator
+	Tile preview
+	Tile Safe Rotation
+	Tiling
+	Tiling mode
+	tint
+	Tints the shadows, midtones and highlights each towards a color.
+	Toggle animation
+	Toggle layer visibility
+	Toggle lazy mouse
+	Toggle path corner
+	Toggle quick mask editing
+	Toggle symmetry
+	Toggle texture set visibility
+	Toggle transform handles
+	Toggle warp editing
+	Tool shelf
+	Top background
+	Top To Bottom
+	Tracer
+	trail
+	transform
+	Transform stencil
+	Transform tool
+	Transform warp
+	transm color
+	Transmission color
+	Transmissive
+	transmissive
+	Triplanar Contrast
+	Truchet arcs
+	Turn off the issues filter to see every row.
+	Turns dark into light and light into dark.
+	Turns the colors into grays.
+	Turns the layer's height into its normal.
+	Turns the values into a sharp or soft cut at a chosen position.
+	Unassigned
+	Unavailable
+	Uncheck all
+	Uncheck All Mesh Maps
+	Uncheck All Texture Sets
+	Undo history steps
+	Undo steps each project keeps; the oldest are dropped beyond them. 0 keeps every step.
+	Unfinished Template Edit
+	Unit scale
+	Unprocessed
+	Up to date
+	Update All
+	Update Assets panel
+	Update every
+	Update resources
+	Update resources used in project
+	Updated {count} resources
+	Updated {count} resources; could not update {failed}
+	Usage
+	Usages
+	Use a separate texture set for each tile
+	Use both on every channel
+	Use IOR for specular reflection
+	Use Micro Details
+	Use simplified thumbnails (improves performance)
+	Use Texture
+	Use the mesh file’s unit scale
+	Use the unit scale stored in the mesh file
+	Use thickness map
+	Use this blend mode on every channel
+	Use this brush (with its size)
+	Use this opacity on every channel
+	Use tool
+	Use UV Tile workflow
+	Use World Units
+	Used on a Mask
+	User fonts
+	User0
+	user0
+	User1
+	user1
+	User10
+	user10
+	User11
+	user11
+	User12
+	user12
+	User13
+	user13
+	User14
+	user14
+	User15
+	user15
+	User16
+	user16
+	User17
+	user17
+	User18
+	user18
+	User19
+	user19
+	User2
+	user2
+	User20
+	user20
+	User21
+	user21
+	User22
+	user22
+	User23
+	user23
+	User24
+	user24
+	User25
+	user25
+	User26
+	user26
+	User27
+	user27
+	User28
+	user28
+	User29
+	user29
+	User3
+	user3
+	User30
+	user30
+	User31
+	user31
+	User4
+	user4
+	User5
+	user5
+	User6
+	user6
+	User7
+	user7
+	User8
+	user8
+	User9
+	user9
+	Uses the index of refraction for dielectric reflectance at normal incidence. Specular level adjusts the surface reflection.
+	UV Border Distance
+	UV Borders Color
+	UV Borders Width
+	UV Checker
+	UV padding
+	UV Random Color
+	UV tile
+	UV tile files
+	UV tile grid
+	UV tile info
+	UV tile layout
+	UV tile {udim}
+	UV Wrap
+	validate
+	Validation Mode
+	Value bounds
+	Vertical Angle
+	Vertical mask
+	Vertical offset
+	Vertical Rotation
+	Very High (128 spp)
+	Very Low (4 spp)
+	View camera
+	View layout
+	View mode
+	View the UV tiles assigned to each texture set
+	Viewers layout: 2D only
+	Viewers layout: 3D only
+	Viewers layout: 3D/2D
+	Viewers layout: Swap 3D/2D
+	Viewport GPU input cache: {usage}
+	Viewport Scaling
+	Vignette
+	Visualization settings
+	Waiting
+	Waiting for the first material update
+	Warning: {message}
+	warp
+	Warp Mode
+	Warp mode
+	Warp projection
+	Wave scales
+	Waves
+	Wear Coverage
+	Wear Definition
+	Wheel
+	Wheel speed
+	Which part of {map}?
+	Wireframe color
+	Wireframe opacity
+	With displacement/tessellation
+	Without displacement/tessellation
+	Working color space
+	World axes
+	World space
+	World space normal
+	World Space Normals
+	Worn fibreglass edges.
+	Worn Metal Edges
+	Worn metal edges, scratched.
+	wrap
+	Write the selected textures, and the extra files ticked in the settings
+	X amount
+	Y amount
+	You can enable or disable UV tiles later in Texture Set Settings.
+	Young bark
+	Your assets
+	Zoom axis
+	Zoom speed
+	Zoom: press and drag down to zoom in, up to zoom out
+	Zoom: press and drag left to zoom in, right to zoom out
+	Zoom: press and drag right to zoom in, left to zoom out
+	{channel} format
+	{channel} formats
+	{count} cores in total
+	{count} differing settings
+	{count} resources changed on disk
+	{layer} / mask / {name}
+	{map} map not baked
+	{map} map out of date
+	{map} Settings
+	{names} and {count} more
+	{name}  +{n} more
+	{name} dial
+	{name} has changed since this list was made
+	{name} now reads {path}
+	{n} files ignored
+	{n} maps of {count} texture sets failed.
+	{n} maps of {set} failed.
+	{n} output maps will be exported
+	{n} textures selected for export
+	{n}x{n} (Texture Set size)
+	{overlay} Color
+	{settings} Sync
+	{setting} override
+	{set}: no high poly part matches {names}
+	{set}: {percent}% of the UV layout overlaps, so those texels bake one place for several
+	{values} · {count} more
+	{width}x{height} (Texture Set size)

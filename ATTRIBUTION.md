@@ -1855,6 +1855,13 @@ in review, AI-assisted. The other 54 were translated with Claude Code for Lucas 
 the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
+## TextureCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-25)
+
+565 rows of `locales/pt-br/texturecraft.tsv`, from `Save Preset` to `{width}x{height} (Texture Set size)`. The
+English was checked against `texturecraft@b7ce09a0` and craft-libs. They were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
+native-speaker review of these rows is recorded. 565 are listed in `drafts/pt-br/`.
+
 ## DesignCraft: Hebrew hyperlink, bookmark and article panels
 
 Migrates seven Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2), four verbatim and three AI-assisted refinements. The official DesignCraft source b5b5019509f6078e40a7c873d24c96151137ebf6, crates/ui-egui/src/panels/interactive.rs, establishes that PDF outline refers to the bookmark tree and articles are created from selected objects. Shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.

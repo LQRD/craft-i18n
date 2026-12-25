@@ -703,7 +703,7 @@ swatch	Chocolate	Chocoladebruin
 @msg	closing needs three anchors	voor sluiten zijn drie ankers nodig
 	Clumped	Klonterig
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK-kleuren drukken af met hun eigen waarden; uitgeschakeld gaan ze ook door de kleurinstellingen.
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK-kleuren drukken af met hun eigen waarden; uitgeschakeld gaan ze ook door de kleurinstellingen.
 	CMYK Equivalents	CMYK-equivalenten
 	CMYK profile in effect	Toegepast CMYK-profiel
 swatch	Coffee	Koffie
@@ -772,7 +772,7 @@ swatch	Coffee	Koffie
 	Complementary 2	Complementair 2
 	Complete	Compleet
 	Complexity:	Complexiteit:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Composietkleuren worden ernaar geconverteerd; separaties worden ermee gescheiden als het een CMYK-profiel is.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Composietkleuren worden ernaar geconverteerd; separaties worden ermee gescheiden als het een CMYK-profiel is.
 	Compound	Samengesteld
 	Compound 2	Samengesteld 2
 	Compound Path	Samengesteld pad
@@ -1688,7 +1688,7 @@ effect	Horizontal	Horizontaal
 	Horizontal Plane	Horizontaal vlak
 	Horizontal Scale %	Horizontale schaal %
 	Horizontal:	Horizontaal:
-	How colours outside the press's gamut are separated.	Hoe kleuren buiten het gamut van de drukpers worden gescheiden.
+	How colors outside the press's gamut are separated.	Hoe kleuren buiten het gamut van de drukpers worden gescheiden.
 	HTML and Images	HTML en afbeeldingen
 	Hyphen Limit:	Afbreeklimiet:
 	Hyphenate	Afbreken

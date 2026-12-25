@@ -973,7 +973,7 @@ swatch	Chocolate	Chocolate
 	Cluster Width	Largura do grupo
 @msg	CMX text, images, rectangles, ellipses, clipping paths and other objects VectorCraft doesn't read yet were left out	textos, imagens, retângulos, elipses, caminhos de recorte e outros objetos do CMX que o VectorCraft ainda não lê foram omitidos
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	Cores CMYK imprimem com seus próprios valores; desativado, elas também passam pelas configurações de cor.
+	CMYK colors print with their own values; off, they go through the color settings too.	Cores CMYK imprimem com seus próprios valores; desativado, elas também passam pelas configurações de cor.
 	CMYK Equivalents	Equivalentes CMYK
 	CMYK profile in effect	Perfil CMYK em vigor
 	Coarse Dots	Pontos grossos
@@ -1076,7 +1076,7 @@ swatch	Coffee	Café
 	Complementary Teal	Verde-azulado complementar
 	Complete	Completa
 	Complexity:	Complexidade:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	As cores compostas são convertidas para ele; as separações separam com ele quando é um perfil CMYK.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	As cores compostas são convertidas para ele; as separações separam com ele quando é um perfil CMYK.
 	Compound	Composta
 	Compound 2	Composta 2
 	Compound Path	Caminho composto
@@ -2340,7 +2340,7 @@ effect	Horizontal	Horizontal
 	Horizontal Scale %	Escala horizontal %
 	Horizontal Stripes	Listras horizontais
 	Horizontal:	Horizontal:
-	How colours outside the press's gamut are separated.	Como as cores fora do gamut da impressora são separadas.
+	How colors outside the press's gamut are separated.	Como as cores fora do gamut da impressora são separadas.
 	How many minutes pass between recovery copies while Automatically Save Recovery Data is on.	Quantos minutos passam entre cópias de recuperação enquanto Salvar dados de recuperação automaticamente está ativado.
 	How many of the fonts used last, from 1 to 15, Type › Recent Fonts and the font lists show, newest first.	Quantas das últimas fontes usadas, de 1 a 15, Texto › Fontes recentes e as listas de fontes mostram, da mais recente para a mais antiga.
 	How many parts each major grid square is divided into; Snap to Grid snaps to these parts, even when the zoom hides their lines.	Em quantas partes cada quadrado principal da grade é dividido; Ajustar à grade ajusta a essas partes, mesmo quando o zoom esconde as linhas delas.

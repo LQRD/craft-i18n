@@ -2180,7 +2180,7 @@ swatch	Chocolate	巧克力色
 @msg	CMX text, images, rectangles, ellipses, clipping paths and other objects VectorCraft doesn't read yet were left out	已略過 VectorCraft 尚無法讀取的 CMX 文字、影像、矩形、橢圓、剪裁路徑和其他物件
 	CMYK	CMYK
 	CMYK and Gray percent fields show and take whole numbers, and a color the Color panel's CMYK sliders convert to CMYK (such as a spectrum pick or a hex value) stores whole percents. When off, they show up to two decimals.	CMYK 和灰階百分比欄位會以整數顯示並接受整數輸入；由「顏色」面板的 CMYK 滑桿轉換為 CMYK 的顏色（如光譜選取值或十六進位值）也會以整數百分比儲存。關閉後，最多顯示兩位小數。
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK 顏色以其本身的數值列印；關閉時，也會經過色彩設定處理。
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK 顏色以其本身的數值列印；關閉時，也會經過色彩設定處理。
 	CMYK Images	CMYK 影像
 @msg	CMYK images whose samples couldn't be read in CMYK were imported in RGB	無法以 CMYK 讀取取樣的 CMYK 影像已以 RGB 匯入
 @msg	CMYK JPEG XL images can't be read	無法讀取 CMYK 模式的 JPEG XL 影像
@@ -2315,7 +2315,7 @@ swatch	Coffee	咖啡色
 	Complementary Teal	藍綠，互補色
 	Complexity:	複雜度：
 @msg	composer must be "singleLine", "everyLine", "standardSingleLine" or "standardEveryLine"	composer 必須是 "singleLine"、"everyLine"、"standardSingleLine" 或 "standardEveryLine"
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	複合顏色會轉換為此描述檔；其為 CMYK 描述檔時，分色也會使用它。
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	複合顏色會轉換為此描述檔；其為 CMYK 描述檔時，分色也會使用它。
 	Composite Fonts	複合字體
 file-filter	Composite fonts	複合字體
 	Composite Fonts…	複合字體…
@@ -4162,7 +4162,7 @@ axis	Horizontal	水平
 	Horizontal Scale %	水平縮放 %
 	Horizontal Stripes	橫條紋
 	Horizontal:	水平：
-	How colours outside the press's gamut are separated.	印刷機色域以外的顏色如何分色。
+	How colors outside the press's gamut are separated.	印刷機色域以外的顏色如何分色。
 	How far an arrow key moves the selection; with Shift, it moves ten times as far.	按一次方向鍵移動選取範圍的距離；按住 Shift 時移動十倍距離。
 	How far right and down Paste moves the copy when it is given no position, as from a script; Paste in the app centers it in the view.	未指定位置時（例如從指令碼貼上），貼上將拷貝向右和向下移動的距離；在應用程式中貼上會把拷貝放在檢視中央。
 	How hold shortcuts work	按住快速鍵的運作方式

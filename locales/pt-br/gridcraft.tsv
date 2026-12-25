@@ -33,5 +33,576 @@
 	Duplicate Values	Valores duplicados
 	Clustered Column	Colunas agrupadas
 	Pie	Pizza
+functionDescription	Raises a number to a power.	Eleva um número a uma potência.
+	Ran macro “{name}” ({steps} step)	Macro “{name}” executada ({steps} passo)
+	Ran macro “{name}” ({steps} steps)	Macro “{name}” executada ({steps} passos)
+functionArgument	range	intervalo
+	Range password:	Senha do intervalo:
+functionArgument	range_lookup	procurar_intervalo
+	Ranges that stay editable when the sheet is protected:	Intervalos que continuam editáveis quando a planilha está protegida:
+functionArgument	rank	posição
+	Rank and Percentile	Ordem e percentil
+functionDescription	Rank of a number within a list.	Retorna a posição de um número em uma lista.
+functionDescription	Rank of a number within a list; ties get the average rank.	Retorna a posição de um número em uma lista; empates recebem a posição média.
+functionDescription	Rank of a number within a list; ties share the top rank.	Retorna a posição de um número em uma lista; empates compartilham a posição mais alta.
+functionArgument	rate	taxa
+functionDescription	Ratio of the factorial of a sum to the product of factorials.	Calcula a razão entre o fatorial de uma soma e o produto dos fatoriais.
+functionDescription	Reads text in a given base as a number.	Lê um texto em uma determinada base como número.
+functionDescription	Real coefficient of a complex number.	Retorna o coeficiente real de um número complexo.
+functionArgument	real_num	núm_real
+	Reapply	Reaplicar
+	Recently Used	Usados recentemente
 	Recommended Charts	Gráficos recomendados
+	Recommended\nCharts	Gráficos\nrecomendados
+	Record Macro	Gravar macro
+	Recording	Gravando
+	Recording stopped	Gravação interrompida
+	Recursion limit exceeded	Limite de recursão excedido
+	Red Border	Borda vermelha
+	Red Text	Texto vermelho
+functionArgument	redemption	resgate
+functionArgument	ref	referência
+functionArgument	ref_text	texto_ref
+functionArgument	reference	referência
+	Reference:	Referência:
+	Refers To	Refere-se a
+	Refers to cells:	Refere-se às células:
+	Refers to:	Refere-se a:
+	Regression	Regressão
+functionArgument	reinvest_rate	taxa_de_reinvestimento
+functionDescription	Relative standing of a value as a fraction of the data set.	Calcula a posição relativa de um valor como fração do conjunto de dados.
+functionDescription	Relative standing of a value from 0 to 1 inclusive.	Calcula a posição relativa de um valor de 0 a 1, inclusive.
+functionDescription	Relative standing of a value strictly between 0 and 1.	Calcula a posição relativa de um valor estritamente entre 0 e 1.
+functionArgument	relative_to	relativo_a
+functionDescription	Remainder of a division, with the sign of the divisor.	Retorna o resto de uma divisão, com o sinal do divisor.
+	Remove Arrows	Remover setas
+	Remove Duplicates	Remover duplicatas
+	Remove Hyperlink	Remover hiperlink
+	Remove Page Break	Remover quebra de página
+	Remove the password (Modify)	Remover a senha (Modificar)
+	Remove\nDuplicates	Remover\nduplicatas
+functionDescription	Removes leading and trailing spaces and collapses runs of spaces to one.	Remove os espaços no início e no fim e reduz sequências de espaços a um só.
+functionDescription	Removes non-printable control characters from text.	Remove do texto os caracteres de controle não imprimíveis.
+functionDescription	Removes rows or columns from the start (or end) of an array.	Remove linhas ou colunas do início (ou do fim) de uma matriz.
+	Rename Sheet	Renomear planilha
+functionDescription	Repeats a text a given number of times.	Repete um texto um determinado número de vezes.
+	Replace All	Substituir tudo
+	Replace with:	Substituir por:
+functionArgument	replacement	substituição
+functionDescription	Replaces matches of a regular expression, all of them or a chosen occurrence.	Substitui as correspondências de uma expressão regular, todas elas ou uma ocorrência escolhida.
+functionDescription	Replaces occurrences of one text with another, optionally only a given occurrence.	Substitui as ocorrências de um texto por outro, opcionalmente apenas uma ocorrência específica.
+functionDescription	Replaces part of a text by position.	Substitui parte de um texto conforme a posição.
+	Replace…	Substituir…
+	Reset All Page Breaks	Redefinir todas as quebras de página
+	Residuals	Resíduos
+	Resize formula bar	Redimensionar a barra de fórmulas
+	Restore Original Values	Restaurar valores originais
+functionArgument	result	resultado
+functionArgument	result_vector	vetor_resultado
+	Return to the original worksheet to sort, or cancel.	Volte à planilha original para classificar ou cancele.
+functionArgument	return_array	matriz_retorno
+functionArgument	return_mode	modo_retorno
+functionArgument	return_type	tipo_retorno
+functionDescription	Returns 1 when a number is at least the step, otherwise 0.	Retorna 1 quando um número é maior ou igual ao passo; caso contrário, 0.
+functionDescription	Returns 1 when two numbers are equal, otherwise 0.	Retorna 1 quando dois números são iguais; caso contrário, 0.
+functionDescription	Returns a code for the kind of value: 1 number, 2 text, 4 logical, 16 error, 64 array.	Retorna um código para o tipo de valor: 1 número, 2 texto, 4 lógico, 16 erro, 64 matriz.
+functionDescription	Returns a fallback when the value is #N/A, otherwise the value.	Retorna um valor alternativo quando o valor é #N/A; caso contrário, o próprio valor.
+functionDescription	Returns a fallback when the value is an error, otherwise the value.	Retorna um valor alternativo quando o valor é um erro; caso contrário, o próprio valor.
+functionDescription	Returns a key performance indicator property from a cube (no cube connections; #N/A).	Retorna uma propriedade de indicador-chave de desempenho de um cubo (sem conexões de cubo; #N/A).
+functionDescription	Returns a member or tuple from a cube (no cube connections; #N/A).	Retorna um membro ou uma tupla de um cubo (sem conexões de cubo; #N/A).
+functionDescription	Returns a property of a cube member (no cube connections; #N/A).	Retorna uma propriedade de um membro de cubo (sem conexões de cubo; #N/A).
+functionDescription	Returns an aggregated value from a cube (no cube connections; #N/A).	Retorna um valor agregado de um cubo (sem conexões de cubo; #N/A).
+functionDescription	Returns characters from the middle of a text.	Retorna caracteres do meio de um texto.
+functionDescription	Returns information about the operating environment.	Retorna informações sobre o ambiente operacional.
+functionDescription	Returns one value when a condition is TRUE and another when it is FALSE.	Retorna um valor quando uma condição é TRUE e outro quando ela é FALSE.
+functionDescription	Returns the #N/A error value.	Retorna o valor de erro #N/A.
+functionDescription	Returns the 1-based position of a value in a row or column.	Retorna a posição, começando em 1, de um valor em uma linha ou coluna.
+functionDescription	Returns the character for a code from the Windows-1252 character set.	Retorna o caractere correspondente a um código do conjunto de caracteres Windows-1252.
+functionDescription	Returns the character for a Unicode code point.	Retorna o caractere correspondente a um ponto de código Unicode.
+functionDescription	Returns the current date and time.	Retorna a data e a hora atuais.
+functionDescription	Returns the current date.	Retorna a data atual.
+functionDescription	Returns the date a number of months before or after a date.	Retorna a data que fica um número de meses antes ou depois de uma data.
+functionDescription	Returns the date a number of working days away with a custom weekend.	Retorna a data a um número de dias úteis de distância, com um fim de semana personalizado.
+functionDescription	Returns the date a number of working days before or after a date.	Retorna a data que fica um número de dias úteis antes ou depois de uma data.
+functionDescription	Returns the day of the month of a date.	Retorna o dia do mês de uma data.
+functionDescription	Returns the day of the week of a date as a number.	Retorna o dia da semana de uma data como número.
+functionDescription	Returns the distinct rows or columns of an array.	Retorna as linhas ou colunas distintas de uma matriz.
+functionDescription	Returns the element, row or column of an array at the given position.	Retorna o elemento, a linha ou a coluna de uma matriz na posição indicada.
+functionDescription	Returns the field value of the single record that meets the criteria.	Retorna o valor do campo do único registro que atende aos critérios.
+functionDescription	Returns the first characters of a text.	Retorna os primeiros caracteres de um texto.
+functionDescription	Returns the fraction of a year between two dates under a day-count basis.	Retorna a fração de um ano entre duas datas segundo uma base de contagem de dias.
+functionDescription	Returns the hour (0-23) of a time.	Retorna a hora (0-23) de um horário.
+functionDescription	Returns the ISO 8601 week number of a date.	Retorna o número da semana ISO 8601 de uma data.
+functionDescription	Returns the last characters of a text.	Retorna os últimos caracteres de um texto.
+functionDescription	Returns the last day of the month a number of months away.	Retorna o último dia do mês que fica a um número de meses de distância.
+functionDescription	Returns the logical value FALSE.	Retorna o valor lógico FALSE.
+functionDescription	Returns the logical value TRUE.	Retorna o valor lógico TRUE.
+functionDescription	Returns the minute (0-59) of a time.	Retorna o minuto (0-59) de um horário.
+functionDescription	Returns the month (1-12) of a date.	Retorna o mês (1-12) de uma data.
+functionDescription	Returns the nth member of a cube set (no cube connections; #N/A).	Retorna o enésimo membro de um conjunto de cubo (sem conexões de cubo; #N/A).
+functionDescription	Returns the number identifying an error value, or #N/A if it is not an error.	Retorna o número que identifica um valor de erro, ou #N/A se não for um erro.
+functionDescription	Returns the number of days between two dates.	Retorna o número de dias entre duas datas.
+functionDescription	Returns the phonetic (furigana) text; here the text itself.	Retorna o texto fonético (furigana); aqui, o próprio texto.
+functionDescription	Returns the position of a value in a row or column with flexible match and search modes.	Retorna a posição de um valor em uma linha ou coluna com modos flexíveis de correspondência e pesquisa.
+functionDescription	Returns the second (0-59) of a time.	Retorna o segundo (0-59) de um horário.
+functionDescription	Returns the text that comes after a delimiter.	Retorna o texto que vem depois de um delimitador.
+functionDescription	Returns the text that comes before a delimiter.	Retorna o texto que vem antes de um delimitador.
+functionDescription	Returns the Unicode code point of the first character of a text.	Retorna o ponto de código Unicode do primeiro caractere de um texto.
+functionDescription	Returns the value if it is text, otherwise empty text.	Retorna o valor se ele for texto; caso contrário, um texto vazio.
+functionDescription	Returns the value paired with the first condition that is TRUE.	Retorna o valor associado à primeira condição que for TRUE.
+functionDescription	Returns the week number of a date within its year.	Retorna o número da semana de uma data dentro do ano.
+functionDescription	Returns the Windows-1252 code of the first character of a text.	Retorna o código Windows-1252 do primeiro caractere de um texto.
+functionDescription	Returns the year of a date.	Retorna o ano de uma data.
+functionDescription	Reverses a logical value.	Inverte um valor lógico.
+	Right Margin	Margem direita
+	Right margin (in):	Margem direita (pol.):
+functionDescription	Right-tailed chi-squared probability.	Calcula a probabilidade qui-quadrado de cauda direita.
+functionDescription	Right-tailed F probability.	Calcula a probabilidade F de cauda direita.
+functionDescription	Right-tailed Student's t probability.	Calcula a probabilidade t de Student de cauda direita.
+	Rotate Text Down	Girar texto para baixo
+	Rotate Text Up	Girar texto para cima
+functionDescription	Rounds a number and formats it as text with fixed decimals and optional thousands separators.	Arredonda um número e o formata como texto com casas decimais fixas e separadores de milhar opcionais.
+functionDescription	Rounds a number away from zero to a given number of digits.	Arredonda um número para longe de zero até uma quantidade determinada de dígitos.
+functionDescription	Rounds a number down to a multiple of significance.	Arredonda um número para baixo até um múltiplo da significância.
+functionDescription	Rounds a number down to the nearest integer or multiple.	Arredonda um número para baixo até o inteiro ou múltiplo mais próximo.
+functionDescription	Rounds a number down to the nearest integer.	Arredonda um número para baixo até o inteiro mais próximo.
+functionDescription	Rounds a number to a given number of digits, halves away from zero.	Arredonda um número para uma quantidade determinada de dígitos, com as metades afastando-se de zero.
+functionDescription	Rounds a number to the nearest multiple.	Arredonda um número para o múltiplo mais próximo.
+functionDescription	Rounds a number toward negative infinity to a multiple.	Arredonda um número em direção ao infinito negativo até um múltiplo.
+functionDescription	Rounds a number toward positive infinity to a multiple.	Arredonda um número em direção ao infinito positivo até um múltiplo.
+functionDescription	Rounds a number toward zero to a given number of digits.	Arredonda um número em direção a zero até uma quantidade determinada de dígitos.
+functionDescription	Rounds a number up to a multiple of significance.	Arredonda um número para cima até um múltiplo da significância.
+functionDescription	Rounds a number up to the nearest integer or multiple.	Arredonda um número para cima até o inteiro ou múltiplo mais próximo.
+functionDescription	Rounds away from zero to the nearest even integer.	Arredonda para longe de zero até o inteiro par mais próximo.
+functionDescription	Rounds away from zero to the nearest odd integer.	Arredonda para longe de zero até o inteiro ímpar mais próximo.
+	Row Height	Altura da linha
+	Row height (pixels):	Altura da linha (pixels):
+	Row Height…	Altura da linha…
+functionDescription	Row number of a reference.	Retorna o número da linha de uma referência.
+functionArgument	row_delimiter	delimitador_linha
+functionArgument	row_fields	campos_linha
+functionArgument	row_index_num	núm_índice_linha
+functionArgument	row_num	núm_linha
+functionArgument	row_sort_order	ordem_classificação_linhas
+functionArgument	row_total_depth	profundidade_total_linhas
+functionArgument	rows	linhas
+	Run\nMacro	Executar\nmacro
+functionDescription	Running accumulation of an array.	Calcula a acumulação sucessiva de uma matriz.
+functionArgument	salvage	valor_residual
+	Sample	Amostra
+functionDescription	Sample covariance of paired values.	Calcula a covariância amostral de valores pareados.
+functionDescription	Sample skewness.	Calcula a assimetria amostral.
+functionDescription	Sample standard deviation counting text as 0 and logicals as 1/0.	Calcula o desvio padrão amostral contando texto como 0 e valores lógicos como 1/0.
+functionDescription	Sample standard deviation of a field over the matching records.	Calcula o desvio padrão amostral de um campo nos registros correspondentes.
+functionDescription	Sample standard deviation.	Calcula o desvio padrão amostral.
+functionDescription	Sample variance counting text as 0 and logicals as 1/0.	Calcula a variância amostral contando texto como 0 e valores lógicos como 1/0.
+functionDescription	Sample variance of a field over the matching records.	Calcula a variância amostral de um campo nos registros correspondentes.
+functionDescription	Sample variance.	Calcula a variância amostral.
+functionArgument	sample_s	sucessos_na_amostra
+Options	Save	Salvar
+	Save .xlsx workbooks automatically after every change	Salvar pastas de trabalho .xlsx automaticamente após cada alteração
+	Save as type	Salvar como tipo
+	Save the sheet as a PDF document that keeps its page layout.	Salva a planilha como um documento PDF que mantém o layout de página.
+	Save the workbook as a web page.	Salva a pasta de trabalho como uma página Web.
+	Save the workbook under another name or in another folder.	Salva a pasta de trabalho com outro nome ou em outra pasta.
+	Saved macro “{name}” ({steps} step)	Macro “{name}” salva ({steps} passo)
+	Saved macro “{name}” ({steps} steps)	Macro “{name}” salva ({steps} passos)
+	Scale with Document	Dimensionar com o documento
+functionArgument	scan_by_column	varrer_por_coluna
 	Scatter	Dispersão
+	Scatter or Bubble	Dispersão ou bolhas
+	Scatter with Lines	Dispersão com linhas
+	Scenario Manager…	Gerenciador de cenários…
+functionArgument	schedule	cronograma
+	Scientific	Científico
+	Scope	Escopo
+	ScreenTip:	Dica de tela:
+	Search and run any command	Pesquisar e executar qualquer comando
+	Search Commands	Pesquisar comandos
+	Search:	Pesquisar:
+functionArgument	search_mode	modo_pesquisa
+functionDescription	Searches a row or column and returns the matching item, row or column from another array.	Pesquisa em uma linha ou coluna e retorna o item, a linha ou a coluna correspondente de outra matriz.
+functionArgument	seasonality	sazonalidade
+functionDescription	Secant of a complex number.	Calcula a secante de um número complexo.
+functionDescription	Secant of an angle in radians.	Calcula a secante de um ângulo em radianos.
+functionArgument	second	segundo
+	Select a chart first.	Selecione um gráfico primeiro.
+	Select a Rule Type	Selecione um tipo de regra
+	Select a Solving Method:	Selecione um método de solução:
+	Select All Sheets	Selecionar todas as planilhas
+	Select and move ink and shapes	Selecionar e mover tinta e formas
+	Select Data	Selecionar dados
+	Select Data Source	Selecionar fonte de dados
+	Select Data…	Selecionar dados…
+	Select destination and press Enter or choose Paste	Selecione o destino e pressione Enter ou escolha Colar
+	Select\nData	Selecionar\ndados
+	Select\nObjects	Selecionar\nobjetos
+	Semicolon	Ponto e vírgula
+functionArgument	serial_number	núm_série
+	Series	Série
+	Series in	Séries em
+	Series{n}	Série{n}
+	Series…	Série…
+functionArgument	set	conjunto
+	Set cell:	Definir célula:
+	Set Objective:	Definir objetivo:
+	Set Print Area	Definir área de impressão
+functionArgument	set_expression	expressão_conjunto
+functionArgument	settlement	liquidação
+	Sheet Name	Nome da planilha
+functionDescription	Sheet number.	Retorna o número da planilha.
+	Sheet Right-to-Left	Planilha da direita para a esquerda
+	Sheet structure is locked: sheets can't be added, moved, renamed or deleted.	A estrutura de planilhas está bloqueada: não é possível adicionar, mover, renomear ou excluir planilhas.
+	Sheet\nName	Nome da\nplanilha
+	Sheet\nRight-to-Left	Planilha da direita\npara a esquerda
+functionArgument	sheet_text	texto_planilha
+	Sheets	Planilhas
+	Sheets: {sheets}	Planilhas: {sheets}
+	Shift cells down	Deslocar células para baixo
+	Shift cells left	Deslocar células para a esquerda
+	Shift cells right	Deslocar células para a direita
+	Shift cells up	Deslocar células para cima
+functionArgument	shift_amount	quantidade_deslocamento
+functionDescription	Shifts the bits of a number left (right for negative shifts).	Desloca os bits de um número para a esquerda (para a direita se o deslocamento for negativo).
+functionDescription	Shifts the bits of a number right (left for negative shifts).	Desloca os bits de um número para a direita (para a esquerda se o deslocamento for negativo).
+	Short Date	Data abreviada
+	Show All Notes	Mostrar todas as notas
+	Show Detail	Mostrar detalhes
+	Show formula bar	Mostrar barra de fórmulas
+	Show Formulas	Mostrar fórmulas
+	Show Formulas (⌃`)	Mostrar fórmulas (⌃`)
+	Show horizontal scroll bar	Mostrar barra de rolagem horizontal
+	Show password	Mostrar senha
+	Show sheet tabs	Mostrar guias de planilhas
+	Show vertical scroll bar	Mostrar barra de rolagem vertical
+	Show/Hide Note	Mostrar/ocultar nota
+	Show\nComments	Mostrar\ncomentários
+	Shrink to fit	Reduzir para caber
+functionArgument	significance	significância
+functionDescription	Sine of a complex number.	Calcula o seno de um número complexo.
+functionDescription	Sine of an angle in radians.	Calcula o seno de um ângulo em radianos.
+	Single	Simples
+	Single Accounting	Contábil simples
+functionArgument	size	tamanho
+	Skip blanks	Ignorar células em branco
+	Slicer	Filtro visual
+	Slider	Controle deslizante
+functionDescription	Slope of the least-squares regression line.	Calcula a inclinação da reta de regressão por mínimos quadrados.
+functionDescription	Smallest number (0 when there are none).	Retorna o menor número (0 quando não há nenhum).
+functionDescription	Smallest number in a field of the matching records.	Retorna o menor número em um campo dos registros correspondentes.
+functionDescription	Smallest success count whose cumulative binomial probability reaches alpha.	Retorna a menor contagem de sucessos cuja probabilidade binomial cumulativa atinge alfa.
+	Smallest to Largest	Do menor para o maior
+functionDescription	Smallest value among cells that meet every condition.	Retorna o menor valor entre as células que atendem a todas as condições.
+functionDescription	Smallest value counting text as 0 and logicals as 1/0.	Retorna o menor valor contando texto como 0 e valores lógicos como 1/0.
+	Solve	Resolver
+	Solver Parameters	Parâmetros do Solver
+	Solver Results	Resultados do Solver
+	Sort & Filter	Classificar e filtrar
+	Sort &\nFilter	Classificar e\nfiltrar
+	Sort Z to A	Classificar de Z a A
+functionArgument	sort_by	classificar_por
+functionArgument	sort_index	índice_classificação
+functionArgument	sort_order	ordem_classificação
+functionDescription	Sorts an array by the values of other arrays of matching size.	Classifica uma matriz pelos valores de outras matrizes de tamanho correspondente.
+functionDescription	Sorts the rows (or columns) of an array by one or more of its columns.	Classifica as linhas (ou colunas) de uma matriz por uma ou mais de suas colunas.
+functionArgument	source	origem
+	Space	Espaço
+	Sparklines	Minigráficos
+	Special…	Especial…
+	Spelling (F7)	Ortografia (F7)
+functionDescription	Spells out a number in Thai words with Baht.	Escreve um número por extenso em tailandês, com Baht.
+	Spin Button	Botão de rotação
+functionDescription	Splits text into a grid of columns and rows at the given delimiters.	Divide um texto em uma grade de colunas e linhas nos delimitadores indicados.
+functionDescription	Square of the correlation coefficient.	Calcula o quadrado do coeficiente de correlação.
+functionDescription	Square root of a complex number.	Calcula a raiz quadrada de um número complexo.
+functionDescription	Square root of the number times pi.	Calcula a raiz quadrada do número vezes pi.
+	Stacked Area	Área empilhada
+	Stacked Bar	Barras empilhadas
+	Stacked Column	Colunas empilhadas
+	Stacked Line	Linhas empilhadas
+functionDescription	Stacks arrays on top of each other.	Empilha matrizes umas sobre as outras.
+	Standard column width (pixels):	Largura padrão da coluna (pixels):
+functionDescription	Standard error of predicted y values in a regression.	Calcula o erro padrão dos valores de y previstos em uma regressão.
+	Standard Errors	Erros padrão
+functionDescription	Standard normal cumulative probability.	Calcula a probabilidade cumulativa da normal padrão.
+functionDescription	Standard normal density or cumulative probability.	Calcula a densidade ou a probabilidade cumulativa da normal padrão.
+functionDescription	Standard normal density.	Calcula a densidade da normal padrão.
+	Standard Width	Largura padrão
+functionArgument	standard_dev	desvio_padrão
+	Standardized Residuals	Resíduos padronizados
+functionArgument	start	início
+	Start a conversation:	Inicie uma conversa:
+	Start a new workbook	Iniciar uma nova pasta de trabalho
+functionArgument	start_date	data_inicial
+functionArgument	start_num	núm_inicial
+functionArgument	start_period	período_inicial
+	Statistic	Estatística
+functionArgument	statistic_type	tipo_estatística
+	Statistical	Estatística
+functionArgument	stats	estatísticas
+functionArgument	step	passo
+	Step value:	Valor do incremento:
+	Stop Recording	Parar gravação
+	Stop value:	Valor limite:
+functionDescription	Straight-line depreciation for one period.	Calcula a depreciação em linha reta de um período.
+functionDescription	Student's t density or left-tailed probability.	Calcula a densidade ou a probabilidade de cauda esquerda t de Student.
+	Subject to the Constraints:	Sujeito às restrições:
+functionArgument	suffix	sufixo
+	Suggestions:	Sugestões:
+	Sum	Soma
+functionDescription	Sum of a power series.	Calcula a soma de uma série de potências.
+functionDescription	Sum of complex numbers.	Calcula a soma de números complexos.
+functionDescription	Sum of squared deviations from the mean.	Calcula a soma dos quadrados dos desvios em relação à média.
+functionDescription	Sum-of-years'-digits depreciation for a period.	Calcula a depreciação de um período pela soma dos dígitos dos anos.
+functionArgument	sum_range	intervalo_soma
+	Summarize by Distinct Count	Resumir por contagem distinta
+	Summary statistics	Estatísticas resumidas
+functionDescription	Sums the differences of squares of matching elements.	Soma as diferenças dos quadrados dos elementos correspondentes.
+functionDescription	Sums the squared differences of matching elements.	Soma os quadrados das diferenças dos elementos correspondentes.
+functionDescription	Sums the sums of squares of matching elements.	Soma as somas dos quadrados dos elementos correspondentes.
+functionDescription	Swaps the rows and columns of an array.	Troca as linhas e colunas de uma matriz.
+	Switch Row/Column	Alternar linha/coluna
+	Switch\nRow/Column	Alternar\nlinha/coluna
+	t-Test: Two-Sample Assuming Equal Variances	Teste t: duas amostras presumindo variâncias iguais
+	t-Test: Two-Sample Assuming Unequal Variances	Teste t: duas amostras presumindo variâncias diferentes
+	Tab Color	Cor da guia
+	Table Design	Design da tabela
+	Table Styles	Estilos de tabela
+	Table\nStyles	Estilos de\ntabela
+functionArgument	table_array	matriz_tabela
+functionArgument	tails	caudas
+functionDescription	Tangent of a complex number.	Calcula a tangente de um número complexo.
+functionDescription	Tangent of an angle in radians.	Calcula a tangente de um ângulo em radianos.
+functionArgument	target	destino
+functionArgument	target_date	data_alvo
+functionArgument	text	texto
+	Text Box	Caixa de texto
+	Text length	Comprimento do texto
+	Text to Columns	Texto para colunas
+	Text to\nColumns	Texto para\ncolunas
+	Text\nBox	Caixa de\ntexto
+	The cells tested against the criteria.	As células testadas em relação aos critérios.
+	The cells to add.	As células a somar.
+	The cells to add. Left out, the cells of the range are added.	As células a somar. Se omitido, são somadas as células do intervalo.
+	The cells to average.	As células para calcular a média.
+	The cells to average. Left out, the cells of the range are averaged.	As células para calcular a média. Se omitido, é calculada a média das células do intervalo.
+	The cells to count in.	As células onde fazer a contagem.
+	The condition a cell must meet: a number, an expression or text, such as 32, ">32", B4 or "apples".	A condição que uma célula deve atender: um número, uma expressão ou um texto, como 32, ">32", B4 ou "maçãs".
+	The condition to check: any value or expression that is TRUE or FALSE.	A condição a verificar: qualquer valor ou expressão que seja TRUE ou FALSE.
+functionDescription	The constant pi to 15 digits.	Retorna a constante pi com 15 dígitos.
+	The day of the month. Days beyond the month carry into the months after or before.	O dia do mês. Dias além do fim do mês passam para os meses seguintes ou anteriores.
+functionDescription	The formula of a cell as text.	Retorna a fórmula de uma célula como texto.
+functionDescription	The gamma function.	Calcula a função gama.
+functionDescription	The k-th largest number in a data set.	Retorna o k-ésimo maior número de um conjunto de dados.
+functionDescription	The k-th smallest number in a data set.	Retorna o k-ésimo menor número de um conjunto de dados.
+	The month, 1 to 12. Months beyond that carry into the years after or before.	O mês, de 1 a 12. Meses fora desse intervalo passam para os anos seguintes ou anteriores.
+	The number to round away from zero.	O número a arredondar para longe de zero.
+	The number to round toward zero.	O número a arredondar em direção a zero.
+	The number to round.	O número a arredondar.
+	The number, date or time to format.	O número, a data ou o horário a formatar.
+	The output range already holds data. Replace it with the report?	O intervalo de saída já contém dados. Substituí-los pelo relatório?
+	The position of the first character to take; the text starts at 1.	A posição do primeiro caractere a extrair; o texto começa em 1.
+	The range or array to return a value from, as long as the lookup array.	O intervalo ou a matriz de onde retornar um valor, com o mesmo comprimento da matriz de pesquisa.
+	The range or array to take a value from.	O intervalo ou a matriz de onde extrair um valor.
+functionDescription	The reference named by a text string.	Retorna a referência indicada por uma cadeia de texto.
+	The result when the condition before it is the first that is TRUE.	O resultado quando a condição anterior a ele é a primeira que for TRUE.
+	The result when the condition is FALSE. Left out, IF returns FALSE.	O resultado quando a condição é FALSE. Se omitido, IF retorna FALSE.
+	The result when the condition is TRUE.	O resultado quando a condição é TRUE.
+	The result when the value is #N/A.	O resultado quando o valor é #N/A.
+	The result when the value is an error, such as #N/A, #VALUE! or #DIV/0!.	O resultado quando o valor é um erro, como #N/A, #VALUE! ou #DIV/0!.
+	The row, column or array to search.	A linha, a coluna ou a matriz onde pesquisar.
+	The single row or column to search.	A única linha ou coluna onde pesquisar.
+	The spelling check is complete for the entire sheet.	A verificação ortográfica de toda a planilha foi concluída.
+functionDescription	The sum of a subset as a fraction of the sum of all the values.	Calcula a soma de um subconjunto como fração da soma de todos os valores.
+	The table to search, with the values looked up in its first column.	A tabela onde pesquisar, com os valores procurados na primeira coluna.
+	The table to search, with the values looked up in its first row.	A tabela onde pesquisar, com os valores procurados na primeira linha.
+	The text put between the joined values; it may be empty.	O texto colocado entre os valores unidos; pode estar vazio.
+	The text to remove extra spaces from.	O texto do qual remover os espaços extras.
+	The text to take characters from.	O texto do qual extrair caracteres.
+	The text whose characters are counted.	O texto cujos caracteres são contados.
+	The value to find in the first column of the table.	O valor a localizar na primeira coluna da tabela.
+	The value to find in the first row of the table.	O valor a localizar na primeira linha da tabela.
+	The value to find.	O valor a localizar.
+	The value to search for.	O valor a pesquisar.
+	The value, reference or expression to check for #N/A.	O valor, a referência ou a expressão a verificar quanto a #N/A.
+	The value, reference or expression to check for an error.	O valor, a referência ou a expressão a verificar quanto a um erro.
+	The year. A year from 0 to 1899 is counted from 1900.	O ano. Um ano de 0 a 1899 é contado a partir de 1900.
+	Themes	Temas
+	Then by	Depois por
+	There are no conditional formatting rules on this sheet.	Não há regras de formatação condicional nesta planilha.
+	thick	grossa
+	thin	fina
+	This equation could not be laid out.	Não foi possível montar o layout desta equação.
+	This equation is too large to draw.	Esta equação é grande demais para ser desenhada.
+	This month	Este mês
+	This rule type isn't available yet.	Este tipo de regra ainda não está disponível.
+	This week	Esta semana
+	This workbook	Esta pasta de trabalho
+	This workbook has a PivotTable with a Distinct Count value field. In the .xlsx file it is stored as a plain Count plus a marker that only GridCraft reads, so Excel's Refresh turns it into a plain count.	Esta pasta de trabalho tem uma tabela dinâmica com um campo de valor de contagem distinta. No arquivo .xlsx, ele é armazenado como uma contagem simples mais um marcador que só o GridCraft lê; por isso, a atualização no Excel o transforma em uma contagem simples.
+	This workbook has no scripts or macros.	Esta pasta de trabalho não tem scripts nem macros.
+	Threaded Comments	Comentários encadeados
+functionArgument	time_text	texto_hora
+functionArgument	timeline	linha_do_tempo
+	Timeline range (blank: first column of the selection):	Intervalo da linha do tempo (em branco: primeira coluna da seleção):
+	Title:	Título:
+	To value:	Até o valor:
+	To:	Até:
+functionArgument	to_unit	para_unidade
+	Today	Hoje
+	Tomorrow	Amanhã
+	Too many expansions: infinite loop or need to increase maxExpand setting	Expansões demais: loop infinito ou é preciso aumentar a configuração maxExpand
+	Too many math in a row: expected {expected}, but got {got}	Matemática demais em uma linha: esperado {expected}, mas foram obtidos {got}
+	Too many tab characters: &	Caracteres de tabulação demais: &
+functionArgument	top	superior
+	Top Align	Alinhar em cima
+	Top Margin	Margem superior
+	Top margin (in):	Margem superior (pol.):
+	Top\nAlign	Alinhar\nem cima
+functionDescription	Total interest paid between two periods.	Calcula o total de juros pagos entre dois períodos.
+functionDescription	Total principal repaid between two periods.	Calcula o total do principal amortizado entre dois períodos.
+functionArgument	total_depth	profundidade_total
+	Trace Dependents	Rastrear dependentes
+	Trace Error	Rastrear erro
+	Trace Precedents	Rastrear precedentes
+	Transpose	Transpor
+	Transpose (E)	Transpor (E)
+	Treat consecutive delimiters as one	Tratar delimitadores consecutivos como um só
+functionArgument	trials	tentativas
+functionArgument	triangulation_precision	precisão_triangulação
+functionArgument	trim_cols	cortar_colunas
+functionArgument	trim_rows	cortar_linhas
+functionDescription	TRUE for references.	Retorna TRUE para referências.
+	TRUE leaves empty cells out; FALSE joins them too.	TRUE ignora as células vazias; FALSE também as une.
+functionDescription	TRUE when a LAMBDA argument was left out.	Retorna TRUE quando um argumento de LAMBDA foi omitido.
+functionDescription	TRUE when a regular expression matches somewhere in the text.	Retorna TRUE quando uma expressão regular encontra correspondência em alguma parte do texto.
+functionDescription	TRUE when an odd number of arguments are TRUE.	Retorna TRUE quando um número ímpar de argumentos é TRUE.
+functionDescription	TRUE when at least one argument is TRUE.	Retorna TRUE quando pelo menos um argumento é TRUE.
+functionDescription	TRUE when every argument is TRUE.	Retorna TRUE quando todos os argumentos são TRUE.
+functionDescription	TRUE when the cell has a formula.	Retorna TRUE quando a célula tem uma fórmula.
+functionDescription	TRUE when the integer part of a number is even.	Retorna TRUE quando a parte inteira de um número é par.
+functionDescription	TRUE when the integer part of a number is odd.	Retorna TRUE quando a parte inteira de um número é ímpar.
+functionDescription	TRUE when the value is a number.	Retorna TRUE quando o valor é um número.
+functionDescription	TRUE when the value is any error other than #N/A.	Retorna TRUE quando o valor é qualquer erro diferente de #N/A.
+functionDescription	TRUE when the value is any error.	Retorna TRUE quando o valor é qualquer erro.
+functionDescription	TRUE when the value is anything other than text.	Retorna TRUE quando o valor é qualquer coisa que não seja texto.
+functionDescription	TRUE when the value is text.	Retorna TRUE quando o valor é texto.
+functionDescription	TRUE when the value is the #N/A error.	Retorna TRUE quando o valor é o erro #N/A.
+functionDescription	TRUE when the value is TRUE or FALSE.	Retorna TRUE quando o valor é TRUE ou FALSE.
+functionDescription	TRUE when the value refers to an empty cell.	Retorna TRUE quando o valor se refere a uma célula vazia.
+functionDescription	TRUE when two texts are identical, including case.	Retorna TRUE quando dois textos são idênticos, inclusive quanto a maiúsculas e minúsculas.
+functionDescription	Two-tailed inverse of Student's t distribution.	Calcula o inverso bicaudal da distribuição t de Student.
+functionDescription	Two-tailed probability that two variances do not differ.	Calcula a probabilidade bicaudal de que duas variâncias não sejam diferentes.
+functionDescription	Two-tailed Student's t probability.	Calcula a probabilidade bicaudal t de Student.
+functionArgument	type	tipo
+	Type (custom format code):	Tipo (código de formato personalizado):
+	Type a command, e.g. freeze, chart, bold…	Digite um comando, por exemplo: congelar, gráfico, negrito…
+functionArgument	type_text	texto_tipo
+	Undefined control sequence: {name}	Sequência de controle indefinida: {name}
+	Unexpected end of CD row after @	Fim inesperado de linha CD após @
+	Unexpected end of input in a macro argument	Fim inesperado da entrada em um argumento de macro
+	Unfreeze Panes	Descongelar painéis
+	Unhide	Reexibir
+	Unhide Columns	Reexibir colunas
+	Unhide Rows	Reexibir linhas
+	Unhide sheet:	Reexibir planilha:
+	Unhide Sheet…	Reexibir planilha…
+	Unhide…	Reexibir…
+functionArgument	unit	unidade
+	Unknown CD directive: @{directive}	Diretiva CD desconhecida: @{directive}
+	Unknown column alignment: {alignment}	Alinhamento de coluna desconhecido: {alignment}
+	Unlock with password	Desbloquear com senha
+	Unmerge Cells	Desfazer mesclagem de células
+	Unprotect Sheet	Desproteger planilha
+	Unprotect Sheet…	Desproteger planilha…
+	Unprotect Workbook	Desproteger pasta de trabalho
+	Unprotect\nSheet	Desproteger\nplanilha
+functionArgument	upper_limit	limite_superior
+	Use a formula to determine which cells to format	Usar uma fórmula para determinar quais células formatar
+	Use AutoFilter	Usar filtro automático
+	Use function	Usar função
+	Use in Formula	Usar na fórmula
+	Use Relative References	Usar referências relativas
+	Validation	Validação
+functionArgument	value	valor
+	Value Of:	Valor de:
+functionArgument	value_if_error	valor_se_erro
+functionArgument	value_if_false	valor_se_falso
+functionArgument	value_if_na	valor_se_nd
+functionArgument	value_if_true	valor_se_verdadeiro
+functionArgument	values	valores
+	Values (V)	Valores (V)
+functionDescription	Values along a fitted exponential growth curve.	Calcula valores ao longo de uma curva ajustada de crescimento exponencial.
+functionDescription	Values along a least-squares linear fit.	Calcula valores ao longo de um ajuste linear por mínimos quadrados.
+	Values and number formats	Valores e formatos de número
+	Values range (blank: second column of the selection):	Intervalo de valores (em branco: segunda coluna da seleção):
+	Variable 1 Range:	Intervalo da variável 1:
+	Variable 2 Range:	Intervalo da variável 2:
+functionArgument	vector	vetor
+	Version, contributors and the AI models that helped	Versão, colaboradores e os modelos de IA que ajudaram
+functionDescription	Vertical array of all the most frequent numbers.	Retorna uma matriz vertical com todos os números mais frequentes.
+	Vertical axis title:	Título do eixo vertical:
+	Vertical Text	Texto vertical
+Sheet Options	View	Exibir
+	Visible cells only	Somente células visíveis
+	Watch Window	Janela de inspeção
+	Watch\nWindow	Janela de\ninspeção
+	Waterfall	Cascata
+	Web Page (*.html)	Página Web (*.html)
+	Web Page (.html)	Página Web (.html)
+functionArgument	weekend	fim_de_semana
+functionDescription	Weibull density or probability.	Calcula a densidade ou a probabilidade de Weibull.
+	What to return when nothing matches. Left out, the result is #N/A.	O que retornar quando nada corresponder. Se omitido, o resultado é #N/A.
+	What-If\nAnalysis	Análise de\nHipóteses
+	Which column of the table to return a value from; its first column is 1.	De qual coluna da tabela retornar um valor; a primeira coluna é a 1.
+	Which column to return, counting from 1; 0 returns the whole row.	Qual coluna retornar, contando a partir de 1; 0 retorna a linha inteira.
+	Which row of the table to return a value from; its first row is 1.	De qual linha da tabela retornar um valor; a primeira linha é a 1.
+	Which row to return, counting from 1; 0 returns the whole column.	Qual linha retornar, contando a partir de 1; 0 retorna a coluna inteira.
+	Which value to return, counting from 1.	Qual valor retornar, contando a partir de 1.
+	Whole number	Número inteiro
+functionArgument	whole_number	número_inteiro
+	Wide	Larga
+functionArgument	width	largura
+	Width: {chars} ({pixels} pixels)	Largura: {chars} ({pixels} pixels)
+	with	por
+	Within workbook	Dentro da pasta de trabalho
+functionArgument	within_text	dentro_texto
+	without {key}: another macro took it while recording	sem {key}: outra macro ficou com o atalho durante a gravação
+	Workbook	Pasta de trabalho
+	Workbook calculation	Cálculo da pasta de trabalho
+	Workbook Statistics	Estatísticas da pasta de trabalho
+	Workbook\nStatistics	Estatísticas da\npasta de trabalho
+	Wrap Text	Quebrar texto
+	Wrap text	Quebrar texto
+functionArgument	wrap_count	contagem_quebra
+functionDescription	Writes a number in another base, padded with zeros.	Escreve um número em outra base, preenchido com zeros.
+functionArgument	x_num	núm_x
+functionArgument	x_range	intervalo_x
+functionDescription	Y-intercept of the least-squares regression line.	Retorna o intercepto em y da reta de regressão por mínimos quadrados.
+functionArgument	y_num	núm_y
+	Year	Ano
+functionArgument	year	ano
+	Yellow Fill with Dark Yellow Text	Preenchimento amarelo com texto amarelo-escuro
+	Yesterday	Ontem
+functionDescription	Yield of a security paying periodic interest.	Calcula o rendimento de um título que paga juros periódicos.
+functionDescription	Yield of a security with an odd first period.	Calcula o rendimento de um título com primeiro período irregular.
+functionDescription	Yield of a security with an odd last period.	Calcula o rendimento de um título com último período irregular.
+functionDescription	Yield of a Treasury bill.	Calcula o rendimento de uma letra do Tesouro.
+functionArgument	yld	rendimento
+	Z to A	Z a A
+functionDescription	Z-score of a value.	Calcula o escore z de um valor.
+	Zoom to 100%	Zoom em 100%
+	Zoom to Selection	Zoom na seleção
+	Zoom to\nSelection	Zoom na\nseleção
+	{command} needs {count} premise(s), but only {available} available	{command} precisa de {count} premissa(s), mas há apenas {available} disponível(is)
+	{command} valid only as a supported bussproofs command within prooftree	{command} só é válido como comando bussproofs compatível dentro de prooftree
+	{command} valid only within array environment	{command} só é válido dentro do ambiente array
+	{n} days ago	há {n} dias
+	{n} months ago	há {n} meses
+	{n} weeks ago	há {n} semanas
+	{n} years ago	há {n} anos
+	{subarray} can contain only one column	{subarray} pode conter apenas uma coluna
+	£ English (United Kingdom)	£ Inglês (Reino Unido)
+	¥ Japanese	¥ Japonês
+	— 1 step	— 1 passo
+	— VBA project (preserved, not run)	— Projeto VBA (preservado, não executado)
+	— {steps} steps	— {steps} passos

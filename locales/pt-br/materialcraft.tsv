@@ -1,0 +1,463 @@
+# Português (Brasil) (pt-br) interface catalog for MaterialCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	(checker)	(xadrez)
+	1-click	1 clique
+	16 bit floating point	ponto flutuante de 16 bits
+	16 bits per channel	16 bits por canal
+	16 bits per channel float (HDR)	16 bits por canal em ponto flutuante (HDR)
+	2D View	Vista 2D
+	2D view	Vista 2D
+	2D view display	Exibição da vista 2D
+	2D view tools	Ferramentas da vista 2D
+	32 bit floating point	ponto flutuante de 32 bits
+	32 bits float	32 bits em ponto flutuante
+	32 bits per channel float (HDR)	32 bits por canal em ponto flutuante (HDR)
+	3D pan limit (mesh radii)	Limite de deslocamento 3D (raios da malha)
+	3D pan speed	Velocidade de deslocamento 3D
+	3D View	Vista 3D
+	3D view	Vista 3D
+	3D view display	Exibição da vista 3D
+	3D view menu	Menu da vista 3D
+	3D view state	Estado da vista 3D
+	3D view tools	Ferramentas da vista 3D
+	3D view/HDRI environments	Vista 3D/Ambientes HDRI
+	3D view/HDRI tools	Vista 3D/Ferramentas HDRI
+	8 bits per channel	8 bits por canal
+	A bitmap resource of the package, resampled to the node size.	Um recurso bitmap do pacote, reamostrado para o tamanho do nó.
+	A color image input of the graph.	Uma entrada de imagem colorida do grafo.
+	a dialog	uma caixa de diálogo
+	a file dialog	uma caixa de diálogo de arquivos
+	A grayscale image input of the graph.	Uma entrada de imagem em escala de cinza do grafo.
+	A reroute point for wires.	Um ponto de redirecionamento para conexões.
+	A saved default is in use	Um padrão salvo está em uso
+	A single color or gray value.	Um único valor de cor ou de cinza.
+	A small graph of atomic nodes working together	Um pequeno grafo de nós atômicos que trabalham juntos
+	A typed value input of the graph.	Uma entrada de valor tipado do grafo.
+	Abbe number	Número de Abbe
+	About MaterialCraft...	Sobre o MaterialCraft...
+	Absorption color	Cor de absorção
+	Absorption distance	Distância de absorção
+	Accent color	Cor de destaque
+	ACTIONS	AÇÕES
+	Actual pixels	Pixels reais
+	Add (Linear dodge)	Adição (subexposição linear)
+	Add a filter to this folder to show entries here	Adicione um filtro a esta pasta para mostrar itens aqui
+	Add a new filter	Adicionar um novo filtro
+	Add annotation	Adicionar anotação
+	Add Comment	Adicionar comentário
+	Add comment	Adicionar comentário
+	Add Dot node	Adicionar nó de ponto
+	Add Filter	Adicionar filtro
+	Add folder	Adicionar pasta
+	Add Frame	Adicionar moldura
+	Add frame around the selection	Adicionar moldura ao redor da seleção
+	Add group	Adicionar grupo
+	Add item	Adicionar item
+	Add layer	Adicionar camada
+	Add layers from graph selection	Adicionar camadas a partir da seleção do grafo
+	Add metadata	Adicionar metadados
+	Add Navigation pin	Adicionar marcador de navegação
+	Add navigation pin	Adicionar marcador de navegação
+	Add node	Adicionar nó
+	Add nodes at the pointer. You can reuse the same shortcut in each graph type.	Adiciona nós na posição do ponteiro. Você pode reutilizar o mesmo atalho em cada tipo de grafo.
+	Add option	Adicionar opção
+	Add rule	Adicionar regra
+	Add shortcut for {label}	Adicionar atalho para {label}
+	Add Sub	Adicionar Sub
+	Add to Favorites	Adicionar aos favoritos
+	Add To Favorites	Adicionar aos favoritos
+	Add to graph	Adicionar ao grafo
+	Add value input	Adicionar entrada de valor
+	Adjust hue, saturation and lightness around the midpoint of each slider.	Ajusta o matiz, a saturação e a claridade em torno do ponto médio de cada controle deslizante.
+	Agent access changed before the mesh was ready	O acesso de agentes mudou antes de a malha ficar pronta
+	Agents can connect on 127.0.0.1:{port}.	Agentes podem se conectar em 127.0.0.1:{port}.
+	Agents can't connect: Allow Agent Control is off.	Os agentes não conseguem se conectar: Permitir controle por agentes está desativado.
+	AI Agents	Agentes de IA
+	Align bottom	Alinhar abaixo
+	Align in a column	Alinhar em coluna
+	Align in a row	Alinhar em linha
+	Align middle	Alinhar ao meio
+	Align top	Alinhar acima
+	All Craft apps	Todos os apps Craft
+	All Craft apps...	Todos os apps Craft...
+	All formats (*.sbs *.mcraft *.mcmat)	Todos os formatos (*.sbs *.mcraft *.mcmat)
+	All templates	Todos os modelos
+	Allow GPU filters	Permitir filtros na GPU
+	Alpha (swatch only)	Alfa (apenas amostra)
+	Alpha blend	Mesclagem alfa
+	Alpha blending	Mesclagem alfa
+	Alpha channel	Canal alfa
+	Alpha interpretation	Interpretação do alfa
+	Alpha is saved with the swatch only. It does not affect the render.	O alfa é salvo apenas com a amostra. Ele não afeta a renderização.
+	Alpha weight	Peso do alfa
+	Amber	Âmbar
+	Ambient	Ambiente
+	Ambient Light	Luz ambiente
+	Ambient occlusion	Oclusão de ambiente
+	Ambient occlusion opacity	Opacidade da oclusão de ambiente
+	Ambient occlusion rays	Raios da oclusão de ambiente
+	An AI agent can't do this	Um agente de IA não pode fazer isso
+	An AI agent can't export from this window: it writes outside the agent folders	Um agente de IA não pode exportar desta janela: ela grava fora das pastas do agente
+	an AI agent is using the window; press the button again once it has finished	um agente de IA está usando a janela; pressione o botão novamente quando ele terminar
+	An AI agent opened	Um agente de IA abriu
+	An AI agent saved	Um agente de IA salvou
+	An empty function graph: a value computed from function nodes	Um grafo de função vazio: um valor calculado a partir de nós de função
+	An empty material graph	Um grafo de material vazio
+	An export is running	Uma exportação está em andamento
+	An input already uses this identifier.	Uma entrada já usa este identificador.
+	An open-source Crafting App by the ArtCraft team and community.	Um app de criação de código aberto da equipe e da comunidade ArtCraft.
+	An output of the graph: a material channel (usage) or any image.	Uma saída do grafo: um canal de material (uso) ou qualquer imagem.
+	an update window	uma janela de atualização
+	And	E
+	Angle (degrees)	Ângulo (graus)
+	Anisotropy	Anisotropia
+	Anisotropy angle	Ângulo de anisotropia
+	Anisotropy level	Nível de anisotropia
+	Application shortcuts	Atalhos do aplicativo
+	Apply angle	Aplicar ângulo
+	Apply height	Aplicar altura
+	Apply width	Aplicar largura
+	Arc tangent 2	Arco tangente 2
+	ArtCraft website...	Site do ArtCraft...
+	As JSON	Como JSON
+	Assign an image with View in 3D view, or connect Output nodes with material usages	Atribua uma imagem com Ver na vista 3D ou conecte nós de saída com usos de material
+	Assigned only	Apenas atribuídos
+	Atomic Node	Nó atômico
+	Atomic nodes	Nós atômicos
+	Atomic sample	Exemplo atômico
+	Attributes	Atributos
+	Author URL	URL do autor
+	Auto backup	Backup automático
+	Automatic (16-bit data, 8-bit color)	Automático (dados em 16 bits, cor em 8 bits)
+	Automatic Clip Planes	Planos de recorte automáticos
+	Automatic export when outputs change	Exportar automaticamente quando as saídas mudarem
+	Automation documentation...	Documentação de automação...
+	Autosave every (minutes, 0 = off)	Salvar automaticamente a cada (minutos, 0 = desativado)
+	Available CPU threads	Threads de CPU disponíveis
+	Awaiting result	Aguardando resultado
+	Axis	Eixo
+	Back	Voltar
+	Backface culling	Descarte de faces traseiras
+	Background color	Cor de fundo
+	Background Image	Imagem de fundo
+	Background image tools	Ferramentas da imagem de fundo
+	Background Type	Tipo de fundo
+	Bad function	Função inválida
+	Base color	Cor base
+	Base color, normal, roughness, metallic, height and ambient occlusion outputs with inputs already connected	Saídas de cor base, normal, rugosidade, metálico, altura e oclusão de ambiente com entradas já conectadas
+	Base Name	Nome base
+	Base parameters	Parâmetros base
+	Batch textures	Texturas em lote
+	Bell	Sino
+	Bilinear with mipmaps	Bilinear com mipmaps
+	Bind to input	Vincular à entrada
+	Bit depth	Profundidade de bits
+	Bitmap resource	Recurso bitmap
+	Blend	Mesclar
+	Blending	Mesclagem
+	Blending mask	Máscara de mesclagem
+	Blending mode	Modo de mesclagem
+	Blends a foreground over a background with a blending mode, weighted by opacity and an optional mask.	Mescla um primeiro plano sobre um fundo com um modo de mesclagem, ponderado pela opacidade e por uma máscara opcional.
+	Blue weight	Peso do azul
+	Blurs	Desfoques
+	Blurs along one direction.	Desfoca ao longo de uma direção.
+	Boolean	Booleano
+	Bottom left	Inferior esquerdo
+	Bottom right	Inferior direito
+	Bounding box	Caixa delimitadora
+	Bounding box size	Tamanho da caixa delimitadora
+	Box blur with fractional pixel coverage.	Desfoque de caixa com cobertura fracionária de pixels.
+	Branch a link from an input	Ramificar uma conexão a partir de uma entrada
+	Branch offset	Deslocamento dos ramos
+	Breadcrumb actions	Ações da trilha de navegação
+	Brick wall	Parede de tijolos
+	Bricks	Tijolos
+	Browse...	Procurar...
+	Build tileable materials from noises, patterns and filters, see them live in 2D and 3D, and export the maps for any engine.	Crie materiais com repetição contínua a partir de ruídos, padrões e filtros, veja-os ao vivo em 2D e 3D e exporte os mapas para qualquer engine.
+	Builds a color image from any channels of two inputs.	Cria uma imagem colorida a partir de quaisquer canais de duas entradas.
+	Built-in stroke font (MaterialCraft only)	Fonte de traços embutida (apenas MaterialCraft)
+	Bump	Relevo
+	Camera	Câmera
+	Camera Component	Componente da câmera
+	Camera tool	Ferramenta de câmera
+	Camera: drag to orbit, pan and zoom	Câmera: arraste para orbitar, deslocar e aplicar zoom
+	Cancel rendering	Cancelar renderização
+	Capsule	Cápsula
+	Cartesian	Cartesiano
+	Cast	Conversão de tipo
+	CATEGORY	CATEGORIA
+	Ceil	Teto
+	Changes take effect when the graph input is created.	As alterações passam a valer quando a entrada do grafo é criada.
+	Channels shown	Canais exibidos
+	Channels shown: {channel}	Canais exibidos: {channel}
+	Channels shuffle	Reorganização de canais
+	Check at least one output to export	Marque pelo menos uma saída para exportar
+	Check for updates...	Verificar atualizações...
+	Check for Updates…	Verificar atualizações…
+	Child	Filho
+	Child graphs of	Grafos filhos de
+	Choose a folder to export to	Escolha uma pasta para a exportação
+	Choose a package	Escolha um pacote
+	Choose a root graph	Escolha um grafo raiz
+	Choose an export destination	Escolha um destino para a exportação
+	Choose an output of the expected type and connect it to a value source, such as a constant or variable input	Escolha uma saída do tipo esperado e conecte-a a uma fonte de valor, como uma entrada constante ou variável
+	Choose...	Escolher...
+	Clamp	Limitar
+	Clamp intermediate values	Limitar valores intermediários
+	Clean	Limpar
+	Clean graph(s)	Limpar grafo(s)
+	Clear breadcrumb	Limpar trilha de navegação
+	Clear cache	Limpar cache
+	Clear material assignments	Limpar atribuições de material
+	Clear recent packages	Limpar pacotes recentes
+	Click a node to show it here	Clique em um nó para mostrá-lo aqui
+	Close all	Fechar tudo
+	Close editor	Fechar editor
+	Close package	Fechar pacote
+	Close package(s)	Fechar pacote(s)
+	Cloth	Tecido
+	Coat	Verniz
+	Coat color	Cor do verniz
+	Coat index of refraction	Índice de refração do verniz
+	Coat normal	Normal do verniz
+	Coat opacity	Opacidade do verniz
+	Coat roughness	Rugosidade do verniz
+	Coat specular level	Nível especular do verniz
+	Color / luminosity	Cor / luminosidade
+	Color burn	Superexposição de cor
+	Color dodge	Subexposição de cor
+	Color Editor	Editor de cores
+	Color output	Saída de cor
+	Color preview	Pré-visualização da cor
+	Color sampler tool	Ferramenta Amostrador de cores
+	color space	espaço de cor
+	Color space	Espaço de cor
+	Comment description	Descrição do comentário
+	Common	Comum
+	Community (Discord)	Comunidade (Discord)
+	Community (Discord)...	Comunidade (Discord)...
+	Compact material	Material compacto
+	Component Usage	Uso do componente
+	Components	Componentes
+	Compositing	Composição
+	Compositing graph	Grafo de composição
+	Compute graph	Grafo de computação
+	Compute nodes thumbnails	Calcular miniaturas dos nós
+	Compute Outputs	Calcular saídas
+	Computed {count} graph(s) in {ms} ms	{count} grafo(s) calculado(s) em {ms} ms
+	Computes a typed value with a function graph.	Calcula um valor tipado com um grafo de função.
+	Computes every pixel with a function graph ($pos, $size; sample the inputs).	Calcula cada pixel com um grafo de função ($pos, $size; amostre as entradas).
+	Computing {width} × {height} · {done}/{total} nodes · {gpu} GPU operations	Calculando {width} × {height} · {done}/{total} nós · {gpu} operações na GPU
+	Computing...	Calculando...
+	Concrete	Concreto
+	Condition	Condição
+	Conditions	Condições
+	Connect an input to see its histogram	Conecte uma entrada para ver o histograma dela
+	Consider image in sRGB color space.	Considerar a imagem no espaço de cor sRGB.
+	Consider image is alpha premultiplied.	Considerar que a imagem tem alfa pré-multiplicado.
+	Constant	Constante
+	Constant value	Valor constante
+	Control	Controle
+	Conversion	Conversão
+	Converts a height map to a tangent-space normal map.	Converte um mapa de altura em um mapa de normais em espaço tangente.
+	Cook cache limit (MiB, 0 = off)	Limite do cache de cálculo (MiB, 0 = desativado)
+	Cooker	Calculador
+	Copper	Cobre
+	Copy color	Copiar cor
+	Copy Image to Clipboard	Copiar imagem para a área de transferência
+	Copy info to clipboard	Copiar informações para a área de transferência
+	Copy Render to Clipboard	Copiar renderização para a área de transferência
+	Copy selection	Copiar seleção
+	Cosine	Cosseno
+	Could not copy the color	Não foi possível copiar a cor
+	Could not show the package file	Não foi possível mostrar o arquivo do pacote
+	Couldn't export	Não foi possível exportar
+	Couldn't export the graph view	Não foi possível exportar a vista do grafo
+	Couldn't load	Não foi possível carregar
+	Couldn't open	Não foi possível abrir
+	Couldn't save	Não foi possível salvar
+	CPU ray tracer	Traçador de raios na CPU
+	CPU ray tracer (automatic)	Traçador de raios na CPU (automático)
+	Create graph from selection	Criar grafo a partir da seleção
+	Create graph from texture inputs	Criar grafo a partir de entradas de textura
+	Create graph in	Criar grafo em
+	Create nodes by dropping a wire on empty canvas	Criar nós soltando uma conexão na área vazia da tela
+	Created	Criado
+	Created 3D resource	Recurso 3D criado
+	Crescent	Crescente
+	Cube	Cubo
+	Cull outside	Descartar o que está fora
+	Current setup	Configuração atual
+	Curve channel	Canal da curva
+	Cut selection	Recortar seleção
+	Cylinder	Cilindro
+	Darkening	Escurecimento
+	Date modified	Data de modificação
+	Default (overridden)	Padrão (substituído)
+	Default 3D view	Vista 3D padrão
+	Default color	Cor padrão
+	Default environment	Ambiente padrão
+	Default lighting state	Estado de iluminação padrão
+	Default value	Valor padrão
+	Degrees	Graus
+	Delete and relink	Excluir e reconectar
+	Delete input	Excluir entrada
+	Delete link	Excluir conexão
+	Delete preset	Excluir predefinição
+	Delete selected links	Excluir conexões selecionadas
+	Delete selection	Excluir seleção
+	Dependencies	Dependências
+	Dependency Manager	Gerenciador de dependências
+	Diagnostic mode	Modo de diagnóstico
+	Diffuse	Difuso
+	Diffuse roughness	Rugosidade difusa
+	Directional blur	Desfoque direcional
+	Directional warp	Deformar direcional
+	Disable selection	Desativar seleção
+	Disc	Disco
+	Disconnect a port	Desconectar uma porta
+	Disk limit (MiB, 0 = off)	Limite em disco (MiB, 0 = desativado)
+	Dispersion scale	Escala de dispersão
+	Displacement	Deslocamento
+	Displacement scale	Escala de deslocamento
+	Display connector name	Exibir nome do conector
+	Display Histogram	Exibir histograma
+	Display node badges	Exibir selos dos nós
+	Display node format	Exibir formato dos nós
+	Display timings	Exibir tempos de cálculo
+	Display UVs in 2D View	Exibir UVs na vista 2D
+	Distance metric	Métrica de distância
+	Distorts the input along the slopes of a gradient map.	Distorce a entrada ao longo das inclinações de um mapa de gradiente.
+	Distribute horizontally	Distribuir horizontalmente
+	Distribute vertically	Distribuir verticalmente
+	Division	Divisão
+	Dock at end of row	Encaixar no fim da linha
+	Dock at start of row	Encaixar no início da linha
+	Documentation	Documentação
+	Documentation...	Documentação...
+	Does not contain	Não contém
+	Dot Node	Nó de ponto
+	Dot node	Nó de ponto
+	Dot product	Produto escalar
+	Downloaded	Baixado
+	Downloads the SBS and resources together in a ZIP.	Baixa o SBS e os recursos juntos em um ZIP.
+	Drop an HDR environment here or onto the 3D view	Solte um ambiente HDR aqui ou na vista 3D
+	Drop down list	Lista suspensa
+	Drop files to open	Solte arquivos para abrir
+	Drop to apply graph outputs	Solte para aplicar as saídas do grafo
+	Drop to set the environment	Solte para definir o ambiente
+	Duplicate selection	Duplicar seleção
+	Duplicate selection without link	Duplicar seleção sem conexão
+	Easings	Suavizações
+	Edit exposed input	Editar entrada exposta
+	Edit function	Editar função
+	Edit function graph...	Editar grafo de função...
+	Edit graph	Editar grafo
+	Edit item	Editar item
+	Edit matrix values	Editar valores da matriz
+	Edit node graph	Editar grafo de nós
+	Edit node graph shortcut opens linked graphs	O atalho de editar grafo de nós abre grafos vinculados
+	Edit properties	Editar propriedades
+	Edit settings	Editar configurações
+	Edit the Renderer properties	Editar as propriedades do renderizador
+	Eligible filters can use the GPU. Other filters run on the CPU.	Os filtros compatíveis podem usar a GPU. Os demais são executados na CPU.
+	Else	Senão
+	Emission	Emissão
+	Emissive	Emissivo
+	Empty	Vazio
+	Empty function	Função vazia
+	Empty package	Pacote vazio
+	Enable backface culling	Ativar descarte de faces traseiras
+	Enable displacement	Ativar deslocamento
+	Enable ground plane	Ativar plano do solo
+	Enable node image cache	Ativar cache de imagens dos nós
+	Enable path tracer	Ativar path tracer
+	Enable physical size from graph	Ativar tamanho físico a partir do grafo
+	Enable reflections	Ativar reflexos
+	Enable shadows	Ativar sombras
+	Enable SSS	Ativar SSS
+	Enabled	Ativado
+	Engine	Mecanismo
+	Engine suspended: choose Suspend engine in the Tools menu again (Shift+Escape) to resume	Mecanismo suspenso: escolha Suspender mecanismo no menu Ferramentas novamente (Shift+Escape) para retomar
+	Enter a hex RGB or RGBA color	Insira uma cor hexadecimal RGB ou RGBA
+	Enter Material Name	Insira o nome do material
+	Environment	Ambiente
+	Environment shown behind the mesh by default	Ambiente mostrado atrás da malha por padrão
+	Equal	Igual
+	Euclidean	Euclidiana
+	Exit Condition	Condição de parada
+	Expected output	Saída esperada
+	Explorer	Explorador
+	Explorer information	Informações do explorador
+	Explorer tools	Ferramentas do explorador
+	Exponential	Exponencial
+	Export as MaterialX...	Exportar como MaterialX...
+	Export layered PSD...	Exportar PSD em camadas...
+	Export log...	Exportar log...
+	Export material...	Exportar material...
+	Export MaterialX	Exportar MaterialX
+	Export menu	Menu de exportação
+	Export options	Opções de exportação
+	Export outputs	Exportar saídas
+	Export outputs...	Exportar saídas...
+	Export settings saved	Configurações de exportação salvas
+	Export tabs	Abas de exportação
+	Export tessellated mesh...	Exportar malha tesselada...
+	Export the full graph view at 1:1 resolution	Exportar a vista completa do grafo na resolução 1:1
+	Export with dependencies...	Exportar com dependências...
+	Exported	Exportado
+	Exported color space	Espaço de cor exportado
+	Exported without shader connections	Exportado sem conexões de shader
+	Exported {count} files	{count} arquivos exportados
+	Exported {count} files. {error}	{count} arquivos exportados. {error}
+	Exporting graph view	Exportando a vista do grafo
+	Exporting graph view...	Exportando a vista do grafo...
+	Exporting images	Exportando imagens
+	Exporting material	Exportando material
+	Exporting the layered PSD	Exportando o PSD em camadas
+	Exporting...	Exportando...
+	Expose as new graph input	Expor como nova entrada do grafo
+	Expose Parameter	Expor parâmetro
+	Extension	Extensão
+	Fabric	Pano
+	Factor	Fator
+	False	Falso
+	Far Clip Plane	Plano de recorte distante
+	Favorite	Favorito
+	File:	Arquivo:
+	files	arquivos
+	Filter by type...	Filtrar por tipo...
+	Filtering	Filtragem
+	Filters	Filtros
+	Filters/Adjustments	Filtros/Ajustes
+	Filters/Blending	Filtros/Mesclagem
+	Filters/Blurs	Filtros/Desfoques
+	Filters/Channels	Filtros/Canais
+	Filters/Effects	Filtros/Efeitos
+	Filters/Normal map	Filtros/Mapa de normais
+	Filters/Tiling	Filtros/Repetição
+	Filters/Transforms	Filtros/Transformações
+	Find nodes	Localizar nós
+	Finishing the export before closing	Concluindo a exportação antes de fechar
+	Flatten alpha	Achatar alfa
+	Flip normal map Y (DirectX)	Inverter Y do mapa de normais (DirectX)
+	Float	Ponto flutuante
+	Floating	Flutuante
+	Floor	Piso
+	Focal Length (mm)	Distância focal (mm)
+	Focus the view on the selection or on the whole scene if the selection is empty	Focar a vista na seleção ou na cena inteira se a seleção estiver vazia
+	Folder menu	Menu da pasta
+	Foreground	Primeiro plano
+	Frame all	Enquadrar tudo
+	Frame Color	Cor da moldura

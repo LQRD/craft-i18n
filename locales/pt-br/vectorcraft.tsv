@@ -8162,39 +8162,148 @@ variable-kind	Unknown	Desconhecido
 @msg	unknown attribute `{k}`	atributo desconhecido `{k}`
 @msg	unknown axis `{other}` (vertical|horizontal|free)	eixo desconhecido `{other}` (vertical|horizontal|free)
 @msg	unknown blend mode `{b}`	modo de mesclagem desconhecido `{b}`
+@msg	unknown blend mode {b}	modo de mesclagem desconhecido {b}
+@msg	unknown blending mode; `blend` is one of {_1}	modo de mesclagem desconhecido; `blend` é um de {_1}
+@msg	unknown brush type `{o}`	tipo de pincel desconhecido `{o}`
+@msg	unknown category `{category}`; one of {_1}	categoria desconhecida `{category}`; use uma de {_1}
+@msg	unknown category `{c}`	categoria desconhecida `{c}`
+@msg	unknown category `{c}` ({_1})	categoria desconhecida `{c}` ({_1})
+@msg	unknown character attribute {key}	atributo de caractere desconhecido {key}
+@msg	unknown character option {other}	opção de caractere desconhecida {other}
+@msg	unknown character style number field	campo numérico de estilo de caractere desconhecido
+@msg	unknown CMYK profile `{name}`	perfil CMYK desconhecido `{name}`
+@msg	unknown colour profile: {0}	perfil de cor desconhecido: {0}
 @msg	unknown command `{0}`	comando desconhecido `{0}`
+@msg	unknown command `{0}`; did you mean `{1}`?	comando desconhecido `{0}`; você quis dizer `{1}`?
+@msg	unknown command `{cmd}`	comando desconhecido `{cmd}`
+@msg	unknown command `{id}`	comando desconhecido `{id}`
+@msg	unknown command ui.character.{other}	comando desconhecido ui.character.{other}
+@msg	unknown command {FLOOD_FILL}	comando desconhecido {FLOOD_FILL}
+@msg	Unknown command {id}	Comando desconhecido {id}
+@msg	unknown command {SET_FOLD_ANGLE}	comando desconhecido {SET_FOLD_ANGLE}
 @msg	unknown control `{name}`: fillStroke, coloring, drawMode or screenMode	controle desconhecido `{name}`: fillStroke, coloring, drawMode ou screenMode
 @msg	Unknown dimension mode	Modo de cota desconhecido
 @msg	Unknown dimension option {k}	Opção de cota desconhecida {k}
+@msg	Unknown dimension orientation	Orientação de cota desconhecida
 @msg	Unknown dimension style	Estilo de cota desconhecido
 	Unknown directive	Diretiva desconhecida
+@msg	unknown dither `{d}` (diffusion, pattern, noise or none)	dither desconhecido `{d}` (diffusion, pattern, noise ou none)
+@msg	unknown docking command `{id}`	comando de encaixe desconhecido `{id}`
+@msg	unknown effect `{effect}`	efeito desconhecido `{effect}`
+@msg	unknown effect `{e}`	efeito desconhecido `{e}`
 @msg	unknown effect `{id}`	efeito desconhecido `{id}`
+@msg	unknown effect {_1}	efeito desconhecido {_1}
+@msg	unknown end {e}	end desconhecido {e}
+@msg	unknown field `{field}`	campo desconhecido `{field}`
+@msg	unknown field `{key}`	campo desconhecido `{key}`
 @msg	unknown File Info field `{k}`	campo de Informações do arquivo desconhecido `{k}`
+@msg	unknown flattenerPreset `{name}` (High Resolution, Medium Resolution, Low Resolution or a saved one: see flattener.presets.list)	flattenerPreset desconhecido `{name}` (High Resolution, Medium Resolution, Low Resolution ou uma salva: veja flattener.presets.list)
+	Unknown format	Formato desconhecido
 @msg	unknown format	formato desconhecido
 @msg	unknown format `{f}` (Save writes {_1})	formato desconhecido `{f}` (Salvar grava {_1})
+@msg	unknown format `{f}` (vcswatches, gpl, ase or css)	formato desconhecido `{f}` (vcswatches, gpl, ase ou css)
 @msg	unknown freeform mode `{m}` (points, lines)	modo de forma livre desconhecido `{m}` (points, lines)
+@msg	unknown from {f}	from desconhecido {f}
+@msg	unknown glyph form `{wanted}`	forma de glifo desconhecida `{wanted}`
 @msg	unknown gradient kind `{k}` (linear, radial, freeform)	tipo de gradiente desconhecido `{k}` (linear, radial, freeform)
+@msg	unknown graph type `{t}`	tipo de gráfico desconhecido `{t}`
+@msg	unknown graphic style `{n}`	estilo gráfico desconhecido `{n}`
+@msg	unknown grid colours `{name}` (one of {_1})	cores de grade desconhecidas `{name}` (uma de {_1})
+@msg	unknown gridType `{t}`	gridType desconhecido `{t}`
 @msg	unknown highlight `{h}`	destaque desconhecido `{h}`
+@msg	unknown highlight `{v}`	destaque desconhecido `{v}`
+@msg	unknown intent `{intent}`	intenção desconhecida `{intent}`
+@msg	unknown intent `{i}`	intenção desconhecida `{i}`
+@msg	unknown issue kind {id}	tipo de problema desconhecido {id}
+@msg	unknown issue kind {v}	tipo de problema desconhecido {v}
+@msg	unknown key '{k}'	chave desconhecida '{k}'
+@msg	unknown key `{k}`; a font takes name, parts and custom	chave desconhecida `{k}`; uma fonte aceita name, parts e custom
+@msg	unknown key `{k}`; a set takes {_1}	chave desconhecida `{k}`; um conjunto aceita {_1}
+@msg	unknown key `{k}`; the keys here are {_1}	chave desconhecida `{k}`; as chaves aqui são {_1}
+@msg	unknown knockout state {k}	estado de knockout desconhecido {k}
+@msg	unknown language `{language}` (one of {_1})	idioma desconhecido `{language}` (um de {_1})
+@msg	unknown language `{l}` (one of {_1})	idioma desconhecido `{l}` (um de {_1})
+@msg	unknown light setting: use color, intensity, rotation, height, softness or behind	configuração de luz desconhecida: use color, intensity, rotation, height, softness ou behind
 @msg	unknown Live Paint option `{key}`	opção de Pintura dinâmica desconhecida `{key}`
+@msg	unknown method `{m}` ({_1})	método desconhecido `{m}` ({_1})
+@msg	unknown mode `{other}` (gray, rgb, hsb, lab, cmyk or web)	modo desconhecido `{other}` (gray, rgb, hsb, lab, cmyk ou web)
+@msg	unknown mode `{other}` (mono|cmyk)	modo desconhecido `{other}` (mono|cmyk)
+@msg	unknown mode `{other}` (rgb|cmyk|gray|global)	modo desconhecido `{other}` (rgb|cmyk|gray|global)
+@msg	unknown mode `{other}` (set, add, subtract)	modo desconhecido `{other}` (set, add, subtract)
+@msg	unknown mode `{o}`	modo desconhecido `{o}`
+@msg	unknown mode {m}	modo desconhecido {m}
+@msg	unknown model `{other}`	modelo desconhecido `{other}`
+@msg	unknown model `{other}` (keep, new or document)	modelo desconhecido `{other}` (keep, new ou document)
+@msg	unknown op {o}	op desconhecido {o}
+@msg	unknown OpenType feature `{t}`	recurso OpenType desconhecido `{t}`
+@msg	unknown OpenType feature `{t}` (liga, calt, dlig, smcp, frac, onum, tnum, ordn, swsh, ss01–ss20, salt, titl, pnum, lnum, sups, subs, numr, dnom, aalt, hkna, ital; prefix - to turn off; swsh, ss01–ss20, salt, titl, pnum, lnum, sups, subs, numr, dnom and aalt take an alternate's number as `tag=N` with N from 0 to {_1}, as `salt=2`)	recurso OpenType desconhecido `{t}` (liga, calt, dlig, smcp, frac, onum, tnum, ordn, swsh, ss01–ss20, salt, titl, pnum, lnum, sups, subs, numr, dnom, aalt, hkna, ital; prefixe com - para desativar; swsh, ss01–ss20, salt, titl, pnum, lnum, sups, subs, numr, dnom e aalt aceitam o número de uma alternativa como `tag=N` com N de 0 a {_1}, como `salt=2`)
+@msg	unknown OpenType feature `{t}` in featureChanges (the tags `features` takes)	recurso OpenType desconhecido `{t}` em featureChanges (as tags que `features` aceita)
 @msg	unknown option `{path}.{k}`	opção desconhecida `{path}.{k}`
+@msg	unknown order `{o}`: toggle, front, forward, backward or back	order desconhecido `{o}`: toggle, front, forward, backward ou back
 @msg	unknown overprints `{o}` (preserve, simulate or discard)	sobreimpressões desconhecidas `{o}` (preserve, simulate ou discard)
+@msg	unknown overprints `{v}` (preserve, simulate or discard)	sobreimpressões desconhecidas `{v}` (preserve, simulate ou discard)
+@msg	unknown panel	painel desconhecido
+@msg	unknown panel `{panel}`	painel desconhecido `{panel}`
 @msg	unknown panel `{raw}`	painel desconhecido `{raw}`
+@msg	unknown paragraph command {id}	comando de parágrafo desconhecido {id}
+@msg	unknown paragraph option {key}	opção de parágrafo desconhecida {key}
+@msg	unknown parameter `{key}`	parâmetro desconhecido `{key}`
+@msg	unknown parameter `{key}`; `{object}` takes: {keys}	parâmetro desconhecido `{key}`; `{object}` aceita: {keys}
 @msg	unknown parameter `{key}`; did you mean `{near}`?	parâmetro desconhecido `{key}`; você quis dizer `{near}`?
 @msg	unknown parameter `{key}`; the command takes no parameters	parâmetro desconhecido `{key}`; o comando não tem parâmetros
+@msg	unknown parameter `{key}`; the command takes: {_1}	parâmetro desconhecido `{key}`; o comando aceita: {_1}
 @msg	unknown parameter `{key}`; the command takes: {keys}	parâmetro desconhecido `{key}`; o comando aceita: {keys}
+@msg	unknown parameter `{key}`; the command takes: {only}	parâmetro desconhecido `{key}`; o comando aceita: {only}
+@msg	unknown parameter `{key}`; {why_not}	parâmetro desconhecido `{key}`; {why_not}
+@msg	unknown parameter `{path}`; it takes: {keys}	parâmetro desconhecido `{path}`; aceita: {keys}
+@msg	unknown parameter `{path}`; the object takes no keys	parâmetro desconhecido `{path}`; o objeto não aceita chaves
+@msg	unknown PDF preset `{name}` (presets: {_1})	predefinição de PDF desconhecida `{name}` (predefinições: {_1})
+@msg	unknown permission `{shown}`	permissão desconhecida `{shown}`
+@msg	unknown pieLegend `{v}` (none, standard or wedges)	pieLegend desconhecido `{v}` (none, standard ou wedges)
+@msg	unknown piePosition `{v}` (even, ratio or stacked)	piePosition desconhecido `{v}` (even, ratio ou stacked)
+@msg	unknown pieSort `{v}` (none, all or first)	pieSort desconhecido `{v}` (none, all ou first)
+@msg	unknown plate `{n}`	placa desconhecida `{n}`
 @msg	unknown preference `{key}`	preferência desconhecida `{key}`
+@msg	unknown preference `{k}`	preferência desconhecida `{k}`
 @msg	unknown preset (one of {_1})	predefinição desconhecida (uma de {_1})
 @msg	unknown preset `{name}` (high, medium, low or a saved one: see flattener.presets.list)	predefinição desconhecida `{name}` (high, medium, low ou uma salva: veja flattener.presets.list)
 @msg	unknown preset `{name}` (see flattener.presets.list)	predefinição desconhecida `{name}` (veja flattener.presets.list)
 @msg	unknown preset `{name}` (see webExport.presets.list)	predefinição desconhecida `{name}` (veja webExport.presets.list)
+@msg	unknown preset `{name}`: not a built-in or saved preset (see imageTrace.presets)	predefinição desconhecida `{name}`: não é integrada nem salva (veja imageTrace.presets)
+@msg	unknown profile {id} (see stroke.widthProfile.list)	perfil desconhecido {id} (veja stroke.widthProfile.list)
+@msg	unknown proof target `{target}`	destino de prova desconhecido `{target}`
+@msg	unknown proof target `{t}`	destino de prova desconhecido `{t}`
+@msg	unknown quotes key `{k}` (double, single)	chave de quotes desconhecida `{k}` (double, single)
+@msg	unknown reduction `{reduction}` (selective, perceptual, adaptive, web, gray, blackWhite, uniform or document)	redução desconhecida `{reduction}` (selective, perceptual, adaptive, web, gray, blackWhite, uniform ou document)
+@msg	unknown resolution `{v}`	resolução desconhecida `{v}`
+@msg	unknown RGB profile `{name}`	perfil RGB desconhecido `{name}`
+@msg	unknown role `{id}`: cut, crease, partialCut or perforation	tipo de linha desconhecido `{id}`: cut, crease, partialCut ou perforation
+@msg	unknown role `{id}`: cut, crease, partialCut, perforation or none	tipo de linha desconhecido `{id}`: cut, crease, partialCut, perforation ou none
+@msg	unknown rule `{rule}` ({_1})	regra desconhecida `{rule}` ({_1})
+@msg	unknown rule `{r}` (see color.harmony)	regra desconhecida `{r}` (veja color.harmony)
+@msg	unknown setting `{k}`	configuração desconhecida `{k}`
 @msg	unknown Shape Builder option `{key}`	opção do Construtor de formas desconhecida `{key}`
 @msg	unknown side `{other}` (left|right|top|bottom)	lado desconhecido `{other}` (left|right|top|bottom)
 @msg	unknown snap option `{key}` (use {options})	opção de ajuste desconhecida `{key}` (use {options})
+@msg	unknown spacing `{o}` (smooth|steps|distance)	spacing desconhecido `{o}` (smooth|steps|distance)
+@msg	unknown tileType `{t}` ({_1})	tileType desconhecido `{t}` ({_1})
 @msg	unknown tool `{tool}`	ferramenta desconhecida `{tool}`
 @msg	unknown tool `{t}`	ferramenta desconhecida `{t}`
 @msg	unknown tool or command `{key}`	ferramenta ou comando desconhecido `{key}`
+@msg	unknown tutorial `{id}` (see learn.list)	tutorial desconhecido `{id}` (veja learn.list)
+	unknown type	tipo desconhecido
+@msg	unknown ui.dock operation `{other}`	operação ui.dock desconhecida `{other}`
 @msg	Unknown unit	Unidade desconhecida
+@msg	unknown units	unidades desconhecidas
+@msg	unknown units `{u}`	unidades desconhecidas `{u}`
+@msg	unknown value axis `{v}` (left, right or both)	eixo de valores desconhecido `{v}` (left, right ou both)
+@msg	unknown variation `{v}` (tintsShades|warmCool|vividMuted)	variação desconhecida `{v}` (tintsShades|warmCool|vividMuted)
+@msg	unknown Warp style	estilo de Deformação desconhecido
+@msg	unknown warp style `{s}`	estilo de deformação desconhecido `{s}`
 @msg	unknown workspace (one of {_1})	espaço de trabalho desconhecido (um de {_1})
+@msg	unknown {key} `{v}` (none, short or full)	{key} desconhecido `{v}` (none, short ou full)
+@msg	unknown {key} profile `{n}`	perfil de {key} desconhecido `{n}`
+@msg	unknown {k} key `{key}` (size, position)	chave de {k} desconhecida `{key}` (size, position)
 	Unlink harmony colors	Desvincular cores de harmonia
 	Unlink Opacity Mask	Desvincular máscara de opacidade
 	Unlink the mask	Desvincular a máscara
@@ -8203,20 +8312,29 @@ variable-kind	Unknown	Desconhecido
 	Unlock Artboards	Desbloquear pranchetas
 	Unlock Grid	Desbloquear grade
 	Unlock Guides	Desbloquear guias
+	Unlock Selected	Desbloquear selecionadas
 	Unlock Variables	Desbloquear variáveis
+@msg	unmatched ')'	')' sem par
 	Unnamed Objects	Objetos sem nome
+@msg	unpacked {_1} bytes instead of {len}	foram descompactados {_1} bytes em vez de {len}
 	Unpainted Objects	Objetos sem pintura
 	Unprintable margin:	Margem não imprimível:
+@msg	unreadable object	objeto ilegível
+@msg	unsafe destination file name	nome de arquivo de destino não seguro
 	Unselected Artwork	Arte não selecionada
 	Unsharp Mask…	Máscara de nitidez…
 	Unshift	Desfazer mudança de cor
 	Unshift All Colors	Desfazer mudança de todas as cores
 	Unsorted	Sem ordenação
 @msg	unsupported native docking operation	operação de encaixe nativa não suportada
+	Unsupported VectorCraft workspace file version	Versão de arquivo de espaço de trabalho do VectorCraft não compatível
 @msg	unsupported: {0}	não suportado: {0}
+@msg	unterminated character class	classe de caracteres não terminada
+@msg	unterminated group	grupo não terminado
 	Up (right reading)	Para cima (leitura correta)
 	Up/Down:	Para cima/para baixo:
 	Update Changed Links	Atualizar links alterados
+	Update check is not supported in the web browser.	A verificação de atualizações não é compatível com o navegador.
 	Update Data Set	Atualizar conjunto de dados
 	Update Dimensions	Atualizar cotas
 	Update Link	Atualizar link
@@ -8225,6 +8343,7 @@ variable-kind	Unknown	Desconhecido
 	Update Selection	Atualizar seleção
 	Update sources	Atualizar origens
 	Update While Dragging	Atualizar ao arrastar
+@msg	update: this is not a ScriptUI window or container	update: isto não é uma janela nem um contêiner do ScriptUI
 @msg	Updated {_1} image(s)	{_1} imagem(ns) atualizada(s)
 @msg	Updated {_1} linked file(s) changed on disk	{_1} arquivo(s) vinculado(s) alterado(s) no disco atualizado(s)
 	Updated {} image(s)	{} imagem(ns) atualizada(s)
@@ -8233,28 +8352,39 @@ variable-kind	Unknown	Desconhecido
 	URL:	URL:
 	Use 	Use 
 	Use Artboards	Usar pranchetas
+	Use at most 255 characters for the layer name.	Use no máximo 255 caracteres no nome da camada.
 	Use Black Point Compensation	Usar compensação de ponto preto
 	Use Compression	Usar compressão
 	Use Default	Usar padrão
 	Use document bleed settings	Usar configurações de sangria do documento
 	Use Document Raster Effects Resolution	Usar a resolução das configurações de efeitos de raster do documento
 	Use Even-Odd Fill Rule	Usar regra de preenchimento par-ímpar
+	Use Fonts Embedded in Imported PDFs	Usar fontes incorporadas em PDFs importados
 	Use Japanese Crop Marks	Usar marcas de corte japonesas
 	Use Library Item	Usar item da biblioteca
 	Use Low Resolution Proxy for Linked EPS	Usar proxy de baixa resolução para EPS vinculado
+	Use Mojikumi Preset Spacing	Usar espaçamento da predefinição Mojikumi
 	Use Monitor Profile for Canvas	Usar perfil do monitor para a tela
 	Use Non-Zero Winding Fill Rule	Usar regra de preenchimento de enrolamento diferente de zero
 	Use Outside Rectangle As Frame	Usar retângulo externo como moldura
+@msg	use paths or compound paths	use caminhos ou caminhos compostos
 	Use Precise Cursors	Usar cursores precisos
 	Use Pressure Pen	Usar caneta de pressão
 	Use Preview Bounds	Usar limites de visualização
+	Use Profile Defaults	Usar padrões do perfil
+	Use Ratio	Usar proporção
 	Use Registration Point for Symbol	Usar ponto de registro para símbolo
 	Use Square for Previews	Usar quadrado para visualizações
+	Use Standard Sizing When Opening SVG Files	Usar dimensionamento padrão ao abrir arquivos SVG
 	Use System Defaults for Edit Original	Usar padrões do sistema para Editar original
 	Use Text for Previews	Usar texto para visualizações
 	Use the document's swatch: pasted colors take its color.	Usa a amostra do documento: as cores coladas assumem a cor dela.
 	Use the Selected Text's Font	Usar a fonte do texto selecionado
+	Use these colors and size in every document that shows the transparency grid.	Usar estas cores e este tamanho em todos os documentos que mostrarem a grade de transparência.
 	Use Typographer's Quotes	Usar aspas tipográficas
+	Use:	Usar:
+@msg	useArtboards must be true or false, not {v}	useArtboards deve ser true ou false, não {v}
+@plural	Used {n} time|Used {n} times	Usada {n} vez|Usada {n} vezes
 	User Brush Library 1	Biblioteca de pincéis do usuário 1
 	User Brush Library 10	Biblioteca de pincéis do usuário 10
 	User Brush Library 2	Biblioteca de pincéis do usuário 2
@@ -8300,12 +8430,21 @@ variable-kind	Unknown	Desconhecido
 	User Symbol Library 7	Biblioteca de símbolos do usuário 7
 	User Symbol Library 8	Biblioteca de símbolos do usuário 8
 	User Symbol Library 9	Biblioteca de símbolos do usuário 9
+	Uses 96 SVG pixels per inch. Pixel-sized and unitless artwork opens at 75% of its legacy size when neither root dimension is physical.	Usa 96 pixels SVG por polegada. Artes com tamanho em pixels ou sem unidade são abertas a 75% do tamanho legado quando nenhuma das dimensões raiz é física.
+	Uses a PDF's embedded glyphs for imported text when its font is missing; off, it uses the fallback font.	Usa os glifos incorporados de um PDF no texto importado quando a fonte está ausente; desativado, usa a fonte substituta.
+	Uses enclosed shapes and glyph outlines to find visual centers for Align and Distribute.	Usa formas fechadas e contornos de glifos para encontrar os centros visuais em Alinhar e Distribuir.
 	Uses every data set of the open document.	Usa todos os conjuntos de dados do documento aberto.
+	Uses higher contrast for interface text, keyboard focus indicators, and outlines of selected controls.	Usa mais contraste no texto da interface, nos indicadores de foco do teclado e nos contornos dos controles selecionados.
 	UTF-16 (Unicode)	UTF-16 (Unicode)
 	V Spacing:	Espaçamento V:
 	V:	V:
 	Value Axis	Eixo de valores
+@msg	value for `{var}` must match its variable kind	o valor de `{var}` deve corresponder ao tipo da variável
+	Values	Valores
 	Variable	Variável
+font-technology	Variable	Variáveis
+@msg	variable `{_1}` is already defined	a variável `{_1}` já está definida
+@msg	variable `{_1}` starts or ends with white space or holds a control character, which a variable library can't hold	a variável `{_1}` começa ou termina com espaço em branco ou contém um caractere de controle, o que uma biblioteca de variáveis não aceita
 	Variable Font	Fonte variável
 	Variable Options	Opções de variável
 	Variable Options…	Opções de variável…

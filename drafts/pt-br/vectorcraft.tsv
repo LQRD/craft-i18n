@@ -3471,3 +3471,141 @@ digits	Devanagari
 	Draws smooth curves through the points you click.
 	Draws stars.
 	Draws the ends of direction handles as solid dots, hollow dots or larger solid dots.
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+	Hide Corner Widget for Angles Greater Than
+	Hide Curvature Comb
+	Hide Effect
+	Hide Extension Lines
+	Hide Fill
+	Hide Missing Links
+	Hide Plate
+	Hide Presets
+	Hide Stroke
+	Hide Units
+	High Quality
+	Highlight
+@msg	highlight a layer to merge into
+	Highlight Anchors on Mouse Over
+	Highlight Similar Objects
+@msg	highlight two or more rows in one layer or group
+@msg	highlight two or more rows to merge
+	Highlighter
+	Highlights and Labels
+digits	Hindi
+@msg	History Options… is not available
+	Hold Alt to unite a single path
+	Holographic
+	Honey
+	Horizontal Gap
+	How far an arrow key moves the selection; with Shift, it moves ten times as far.
+	How far right and down Paste moves the copy when it is given no position, as from a script; Paste in the app centers it in the view.
+	How light or dark the interface is.
+	How long, in seconds, a key must be held before its hold shortcut runs instead of its usual shortcut.
+	How many minutes pass between automatic saves while Save Changes to File Automatically is on.
+	How many worker threads draw the artwork; with Automatic Render Threads on, the count VECTORCRAFT_RENDER_THREADS gives when it is set, otherwise one for each processor thread VectorCraft may use, at most 64 (none when it may use only one), and with 0, none. The web version always uses none.
+	How near on screen the pointer or a dragged point must come to art for Smart Guides to snap to it; the distance is the same at every zoom.
+	How near, in pixels, the pointer must be to an object, anchor or handle for a click to select it.
+	How tall each row is in the font lists of font fields, such as the Character panel's, and so how large each sample is.
+	HP-GL Options
+@msg	HTML Text applies to object slices of type only
+	Hue Clockwise
+	Hue Counterclockwise
+	Hue Jitter
+	ICF Box
+@msg	icon docks a panel in the icon column: use window.panel.dock
+@msg	id must be a dimension id
+@msg	id {_1} is a layer, not an object
+@msg	id {_1} is clipped differently from id {_2}: the nearest clip group or clipped layer around each object must be the same one, or none for all
+@msg	id {_1} is hidden or in a hidden layer or group
+@msg	id {_1} is listed twice
+@msg	id {_1} is locked, in a locked layer or group, or contains locked art
+@msg	id {_1} is on a locked artboard
+@msg	id {_1} is part of a compound path or another object; give that object's id
+@msg	id {value} is a layer, not an object
+@msg	id {value} is a layer, not an object; move layers with layer.move
+@msg	id {value} is a ruler guide, not an object
+	Ignore Fill Areas
+	Image Brush
+@msg	image has no bounds
+@msg	image is too large to draw
+	Image Resolution
+	Image resolution is below the minimum
+	Image Tools
+@msg	image {_1} is linked already
+@msg	image {_1} is listed twice
+@msg	imageCapture cannot write over a file that has other hard links: {shown}
+@msg	imageCapture cannot write over an open document or a file it links: {shown}
+@msg	imageCapture cannot write to a path that is not valid UTF-8: {path}
+@msg	imageCapture needs a File
+@msg	imageCapture writes a PNG file: give it a name that ends with .png
+@msg	imageMap `{m}`: none, client or server
+liquify-kind	images
+@msg	images too large to read were left out
+	Impact Bursts
+	Import Composite Fonts
+	Import Export Presets
+	Import Metadata Template…
+	Import PDF pages as links
+	Import PDF Text As
+	Import Preset…
+@msg	Import reads a data source file ending in .csv, .tsv, .txt or .xml
+	Import SVG Filter
+	Import SVG Filter…
+@msg	importSlices must be true or false
+@msg	importSlices: a linked PSD file is placed as its flat image; give link: false to embed it with its slices
+	in
+	In paragraphs with Hyphenate on, a listed word breaks only at the hyphens typed in it, or nowhere when it has none, whatever its case; Korean words take no hyphen, and Indian-language words do not break inside a character cluster.
+	in the middle of a word
+	Include an editing copy for other applications. Requires one artboard and the whole document.
+	Include in playback
+	Include PDF
+	Included files not listed: {count}
+@msg	included must be true or false
+	Incoming
+	Increase Arc Size
+	Increments
+@msg	index 0 of an Image Trace object is its source image; use index 1 or more
+@msg	index must be a whole number
+@msg	index out of range
+@msg	indexes may hold at most {MAX_GUIDE_INDEXES} entries
+@msg	indexes must be an array of guide indexes
+@msg	Inflate
+@msg	Inflate maps graphics onto its front and back, not onto a side
+	Ink:
+	Inks
+@msg	inline graphics can't be added, removed, reordered or changed
+@msg	input contains NaN or infinite coordinates
+@msg	input path could not be closed
+	Inseparable Characters
+@msg	inseparable: `{s}` must be {_1} to {_2} characters, none of them control or space characters
+@msg	inseparable: at most {KINSOKU_CATEGORY_MAX} characters in all
+	Insert Concept to Vector Styles
+	Insert Glyph
+@msg	insert needs an index
+	Insert Selected
+	Inserted {base} (U+{code}) instead of a presentation form: the font joins it to its neighbors by position.
+@msg	insertionLocation must be an ElementPlacement value
+@msg	insertionLocation must be PLACEBEFORE, PLACEAFTER, PLACEATBEGINNING or PLACEATEND
+	Inset:
+	Install Language Pack
+	Install “{name}” in place of the plug-in with the same ID?
+	Install “{name}”, which asks for a heavy budget?
+	Install “{name}”, which asks for these permissions?
+	Installing… {percent}%
+@msg	instances must be 1..1000
+@msg	instruction budget
+@msg	instruction out of range
+@msg	instruction {pc} ({op}) pops below the stack
+@msg	instruction {pc} reached with stack depths {seen} and {d}
+	Internal
+	Intersection of Gridlines
+	Intertwine Groups
+@msg	invalid 16-bit pixel buffer
+@msg	invalid 8-bit pixel buffer
+@msg	invalid `color`
+@msg	invalid anchor index {v}: expected a non-negative integer
+@msg	invalid anchor reference {v}: expected [subpath, anchor]
+@msg	invalid angle
+@msg	invalid array length
+@msg	invalid assignment target
+@msg	invalid brush: {e}

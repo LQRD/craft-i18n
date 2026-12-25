@@ -4907,27 +4907,37 @@ digits	Gujarati	Guzerate
 	Hide Code	Ocultar código
 	Hide Corner Widget	Ocultar widget de canto
 	Hide Corner Widget for angles greater than	Ocultar widget de canto para ângulos maiores que
+	Hide Corner Widget for Angles Greater Than	Ocultar widget de canto para ângulos maiores que
+	Hide Curvature Comb	Ocultar pente de curvatura
 	Hide Edges	Ocultar bordas
+	Hide Effect	Ocultar efeito
+	Hide Extension Lines	Ocultar linhas de extensão
+	Hide Fill	Ocultar preenchimento
 	Hide Font Height Options	Ocultar opções de altura da fonte
 	Hide Gradient Annotator	Ocultar anotador de gradiente
 	Hide Grid	Ocultar grade
 	Hide Guides	Ocultar guias
 	Hide Hidden Characters	Ocultar caracteres ocultos
 	Hide Live Paint Gaps	Ocultar lacunas da pintura dinâmica
+	Hide Missing Links	Ocultar vínculos ausentes
 	Hide Note	Ocultar nota
 	Hide Options	Ocultar opções
+	Hide Plate	Ocultar placa
+	Hide Presets	Ocultar predefinições
 	Hide Print Tiling	Ocultar tesselação de impressão
 	Hide Rulers	Ocultar réguas
 	Hide Sample	Ocultar amostra
 	Hide Shape Widgets	Ocultar widgets de forma
 	Hide Slices	Ocultar fatias
 	Hide Snap to Glyph Options	Ocultar opções de ajuste ao glifo
+	Hide Stroke	Ocultar traçado
 	Hide Template	Ocultar modelo
 	Hide Text Threads	Ocultar fios de texto
 	Hide Thumbnail	Ocultar miniatura
 	Hide Thumbnails	Ocultar miniaturas
 	Hide Toolbar	Ocultar barra de ferramentas
 	Hide Transparency Grid	Ocultar grade de transparência
+	Hide Units	Ocultar unidades
 	Hide VectorCraft	Ocultar o VectorCraft
 	Hide Video Rulers	Ocultar réguas de vídeo
 	High (300 ppi)	Alta (300 ppi)
@@ -4937,30 +4947,44 @@ digits	Gujarati	Guzerate
 	High Contrast 3	Alto contraste 3
 	High Fidelity Photo	Foto de alta fidelidade
 	High Performance (discrete)	Alto desempenho (discreto)
+	High Quality	Alta qualidade
 	High Quality Print	Impressão de alta qualidade
 	High Resolution	Alta resolução
+	Highlight	Destaque
+@msg	highlight a layer to merge into	destaque uma camada na qual mesclar
 	Highlight Alternate Glyphs	Realçar glifos alternativos
 	Highlight anchors on mouse over	Realçar pontos de ancoragem ao passar o mouse
+	Highlight Anchors on Mouse Over	Realçar pontos de ancoragem ao passar o mouse
 	Highlight Font Name	Destacar nome da fonte
 	Highlight Font Size	Destacar tamanho da fonte
 	Highlight Intensity	Intensidade do realce
 	Highlight Kerning	Destacar kerning
 	Highlight Rows	Destacar linhas
+	Highlight Similar Objects	Realçar objetos semelhantes
 	Highlight Size	Tamanho do realce
 	Highlight Substituted Fonts	Realçar fontes substituídas
 	Highlight Substituted Glyphs	Realçar glifos substituídos
 	Highlight Tracking	Destacar rastreamento
+@msg	highlight two or more rows in one layer or group	destaque duas ou mais linhas em uma mesma camada ou grupo
+@msg	highlight two or more rows to merge	destaque duas ou mais linhas para mesclar
 	Highlight Variable	Destacar variável
 	Highlight:	Realce:
+	Highlighter	Marca-texto
+	Highlights and Labels	Realces e rótulos
+digits	Hindi	Híndi
 	History Options…	Opções do histórico…
+@msg	History Options… is not available	Opções do histórico… não está disponível
 	History States	Estados do histórico
 	Hold	Manter pressionado
 	Hold a Tool Shortcut to Use the Tool Temporarily	Manter o atalho de uma ferramenta pressionado para usá-la temporariamente
+	Hold Alt to unite a single path	Segure Alt para unir um único caminho
 	Hold Shortcut Delay	Atraso dos atalhos de pressionamento longo
 	Hold Shortcuts	Atalhos de pressionamento longo
 	Holding a key runs the tool or command in its Hold column in Keyboard Shortcuts; a quick press runs its usual shortcut.	Manter uma tecla pressionada executa a ferramenta ou o comando da coluna Manter pressionado em Atalhos de teclado; um toque rápido executa o atalho habitual.
 3d	Hollow	Oco
 	Hollow Circle	Círculo vazado
+	Holographic	Holográficos
+	Honey	Mel
 	Horizon Height:	Altura do horizonte:
 axis	Horizontal	Horizontal
 effect	Horizontal	Horizontal
@@ -4974,6 +4998,7 @@ effect	Horizontal	Horizontal
 	Horizontal Distribute Right	Distribuir horizontalmente pela direita
 	Horizontal Distribute Space	Distribuir espaço horizontalmente
 	Horizontal Dividers:	Divisores horizontais:
+	Horizontal Gap	Intervalo horizontal
 	Horizontal Grid:	Grade horizontal:
 	Horizontal Guide	Guia horizontal
 	Horizontal Plane	Plano horizontal
@@ -4982,14 +5007,28 @@ effect	Horizontal	Horizontal
 	Horizontal Stripes	Listras horizontais
 	Horizontal:	Horizontal:
 	How colours outside the press's gamut are separated.	Como as cores fora do gamut da impressora são separadas.
+	How far an arrow key moves the selection; with Shift, it moves ten times as far.	Quanto uma tecla de seta move a seleção; com Shift, ela move dez vezes mais.
+	How far right and down Paste moves the copy when it is given no position, as from a script; Paste in the app centers it in the view.	Quanto Colar desloca a cópia para a direita e para baixo quando nenhuma posição é dada, como a partir de um script; Colar no aplicativo a centraliza na visualização.
+	How light or dark the interface is.	O quanto a interface é clara ou escura.
+	How long, in seconds, a key must be held before its hold shortcut runs instead of its usual shortcut.	Quantos segundos uma tecla precisa ficar pressionada até que seu atalho de pressionamento longo seja executado no lugar do atalho habitual.
+	How many minutes pass between automatic saves while Save Changes to File Automatically is on.	Quantos minutos se passam entre os salvamentos automáticos enquanto Salvar alterações no arquivo automaticamente está ativado.
 	How many minutes pass between recovery copies while Automatically Save Recovery Data is on.	Quantos minutos passam entre cópias de recuperação enquanto Salvar dados de recuperação automaticamente está ativado.
 	How many of the fonts used last, from 1 to 15, Type › Recent Fonts and the font lists show, newest first.	Quantas das últimas fontes usadas, de 1 a 15, Texto › Fontes recentes e as listas de fontes mostram, da mais recente para a mais antiga.
 	How many parts each major grid square is divided into; Snap to Grid snaps to these parts, even when the zoom hides their lines.	Em quantas partes cada quadrado principal da grade é dividido; Ajustar à grade ajusta a essas partes, mesmo quando o zoom esconde as linhas delas.
+	How many worker threads draw the artwork; with Automatic Render Threads on, the count VECTORCRAFT_RENDER_THREADS gives when it is set, otherwise one for each processor thread VectorCraft may use, at most 64 (none when it may use only one), and with 0, none. The web version always uses none.	Quantas threads de trabalho desenham a arte; com Threads de renderização automáticas ativado, a quantidade que VECTORCRAFT_RENDER_THREADS fornece quando definida; caso contrário, uma para cada thread de processador que o VectorCraft pode usar, no máximo 64 (nenhuma quando pode usar apenas uma), e com 0, nenhuma. A versão web nunca usa nenhuma.
+	How near on screen the pointer or a dragged point must come to art for Smart Guides to snap to it; the distance is the same at every zoom.	Quão perto na tela o ponteiro ou um ponto arrastado precisa chegar da arte para que as guias inteligentes se ajustem a ela; a distância é a mesma em qualquer zoom.
 	How near, in pixels, a point must come to an anchor or ruler guide for Snap to Point to snap it; with Smart Guides on, Smart Guides' Snapping Tolerance applies instead.	Quão perto, em pixels, um ponto precisa chegar de um ponto de ancoragem ou guia de régua para que Ajustar ao ponto o ajuste; com as Guias inteligentes ativadas, vale a Tolerância de ajuste delas.
+	How near, in pixels, the pointer must be to an object, anchor or handle for a click to select it.	Quão perto, em pixels, o ponteiro precisa estar de um objeto, ponto de ancoragem ou alça para que um clique o selecione.
+	How tall each row is in the font lists of font fields, such as the Character panel's, and so how large each sample is.	A altura de cada linha nas listas dos campos de fonte, como o do painel Caractere, e portanto o tamanho de cada amostra.
+	HP-GL Options	Opções HP-GL
 	HP-GL Options Dialog	Diálogo de opções HP-GL
 	HSL Sliders	Controles deslizantes HSL
 	HTML and Images	HTML e imagens
+@msg	HTML Text applies to object slices of type only	Texto HTML se aplica somente a fatias de objeto de texto
 	Hue	Tom
+	Hue Clockwise	Matiz em sentido horário
+	Hue Counterclockwise	Matiz em sentido anti-horário
+	Hue Jitter	Variação do matiz
 	Hue ring	Anel de tom
 	Hue/Saturation	Matiz/saturação
 	Hue/Saturation…	Matiz/saturação…
@@ -5001,23 +5040,43 @@ effect	Horizontal	Horizontal
 	hyphens	hifens
 	ICC Profile	Perfil ICC
 	ICF Bottom/Left	Base/esquerda do ICF
+	ICF Box	Caixa ICF
 	ICF Top/Right	Topo/direita do ICF
+@msg	icon docks a panel in the icon column: use window.panel.dock	icon encaixa um painel na coluna de ícones: use window.panel.dock
 @msg	icon must be true or false	icon deve ser verdadeiro ou falso
 @msg	icon only docks a panel in the icon column, with no anchor	icon apenas encaixa um painel na coluna de ícones, sem âncora
+@msg	id must be a dimension id	id deve ser um id de cota
+@msg	id {_1} is a layer, not an object	o id {_1} é uma camada, não um objeto
+@msg	id {_1} is clipped differently from id {_2}: the nearest clip group or clipped layer around each object must be the same one, or none for all	o id {_1} está recortado de forma diferente do id {_2}: o grupo de recorte ou a camada recortada mais próxima em torno de cada objeto deve ser o mesmo, ou nenhum para todos
+@msg	id {_1} is hidden or in a hidden layer or group	o id {_1} está oculto ou em uma camada ou grupo oculto
+@msg	id {_1} is listed twice	o id {_1} está listado duas vezes
+@msg	id {_1} is locked, in a locked layer or group, or contains locked art	o id {_1} está bloqueado, em uma camada ou grupo bloqueado, ou contém arte bloqueada
+@msg	id {_1} is on a locked artboard	o id {_1} está em uma prancheta bloqueada
+@msg	id {_1} is part of a compound path or another object; give that object's id	o id {_1} faz parte de um caminho composto ou de outro objeto; informe o id desse objeto
+@msg	id {value} is a layer, not an object	o id {value} é uma camada, não um objeto
+@msg	id {value} is a layer, not an object; move layers with layer.move	o id {value} é uma camada, não um objeto; mova camadas com layer.move
+@msg	id {value} is a ruler guide, not an object	o id {value} é de uma guia, não de um objeto
 	Identify Objects By	Identificar objetos por
 @msg	Identify Objects By is XML ID: the name must be a valid XML ID (start with a letter, underscore or colon; no spaces)	Identificar objetos por está em ID XML: o nome deve ser um ID XML válido (começar com letra, sublinhado ou dois-pontos; sem espaços)
 @msg	ids must contain 1–10000 object ids	ids deve conter de 1 a 10000 IDs de objeto
 	If a drawing tablet's pen doesn't draw, choose an X11 (XWayland) option.	Se a caneta de uma mesa digitalizadora não desenhar, escolha uma opção X11 (XWayland).
 	Ignore Artboards (all the art as one page)	Ignorar pranchetas (toda a arte como uma página)
 	Ignore Color	Ignorar cor
+	Ignore Fill Areas	Ignorar áreas de preenchimento
 	Ignore White	Ignorar branco
 @msg	image '{key}' has no pixels and was left out	a imagem '{key}' não tem pixels e foi omitida
+	Image Brush	Pincéis de imagem
 @msg	image data `{_1}` is missing	os dados da imagem `{_1}` estão ausentes
+@msg	image has no bounds	a imagem não tem limites
 	Image Info	Informações da imagem
 @msg	image is empty	a imagem está vazia
+@msg	image is too large to draw	a imagem é grande demais para ser desenhada
 	Image Map:	Mapa da imagem:
 	Image Options	Opções de imagem
+	Image Resolution	Resolução da imagem
+	Image resolution is below the minimum	A resolução da imagem está abaixo do mínimo
 	Image Size	Tamanho da imagem
+	Image Tools	Ferramentas de imagem
 	Image Trace	Traçado de imagem
 	Image Trace (Make and Expand)	Traçado de imagem (criar e expandir)
 @msg	Image Trace failed: internal error: its thread stopped (please report this bug)	O Traçado de imagem falhou: erro interno: a thread dele parou (informe este erro)
@@ -5031,45 +5090,71 @@ effect	Horizontal	Horizontal
 @msg	Image Trace: the traced image is missing	Traçado de imagem: a imagem traçada está ausente
 	Image Tracing	Traçado de imagem
 @msg	image would be too large; lower the resolution	a imagem ficaria grande demais; reduza a resolução
+@msg	image {_1} is linked already	a imagem {_1} já está vinculada
+@msg	image {_1} is listed twice	a imagem {_1} está listada duas vezes
 	Image:	Imagem:
+@msg	imageCapture cannot write over a file that has other hard links: {shown}	imageCapture não pode sobrescrever um arquivo que tem outros links físicos: {shown}
+@msg	imageCapture cannot write over an open document or a file it links: {shown}	imageCapture não pode sobrescrever um documento aberto nem um arquivo que ele vincula: {shown}
+@msg	imageCapture cannot write to a path that is not valid UTF-8: {path}	imageCapture não pode gravar em um caminho que não seja UTF-8 válido: {path}
+@msg	imageCapture needs a File	imageCapture precisa de um File
+@msg	imageCapture writes a PNG file: give it a name that ends with .png	imageCapture grava um arquivo PNG: dê a ele um nome que termine com .png
+@msg	imageMap `{m}`: none, client or server	imageMap `{m}`: none, client ou server
+liquify-kind	images	imagens
 @msg	images in a spot ink whose samples couldn't be read were imported in RGB	as imagens em uma tinta spot cujas amostras não puderam ser lidas foram importadas em RGB
 	Images Only	Somente imagens
+@msg	images too large to read were left out	as imagens grandes demais para ler foram omitidas
 	Images:	Imagens:
 	Images: link to the file instead of only embedding it.	Imagens: vincular ao arquivo em vez de apenas incorporá-lo.
+	Impact Bursts	Explosões de impacto
+	Import Composite Fonts	Importar fontes compostas
 	Import Data Sets…	Importar conjuntos de dados…
 	Import Data…	Importar dados…
+	Import Export Presets	Importar predefinições de exportação
 	Import Hidden Layers	Importar camadas ocultas
 	Import Image Trace Presets	Importar predefinidos de traçado de imagem
 	Import Keyboard Shortcuts…	Importar atalhos de teclado…
 	Import Library	Importar biblioteca
 	Import Library…	Importar biblioteca…
 	Import Matches	Importar correspondências
+	Import Metadata Template…	Importar modelo de metadados…
 	Import Options	Opções de importação
 	Import PDF	Importar PDF
+	Import PDF pages as links	Importar páginas do PDF como links
 	Import PDF Presets	Importar predefinidos de PDF
+	Import PDF Text As	Importar texto de PDF como
 	Import Perspective Grid Presets	Importar predefinidos de grade de perspectiva
 	Import Preferences	Importar preferências
 	Import Preferences…	Importar preferências…
+	Import Preset…	Importar predefinição…
 	Import Print Presets	Importar predefinidos de impressão
+@msg	Import reads a data source file ending in .csv, .tsv, .txt or .xml	"Importar" lê um arquivo de fonte de dados com extensão .csv, .tsv, .txt ou .xml
 	Import Shortcut Set	Importar conjunto de atalhos
 	Import Shortcut Set…	Importar conjunto de atalhos…
 	Import Slices	Importar fatias
+	Import SVG Filter	Importar filtro SVG
 @msg	Import SVG Filter reads SVG files, not SVGZ	Importar filtro SVG lê arquivos SVG, não SVGZ
+	Import SVG Filter…	Importar filtro SVG…
 	Import Transparency Flattener Presets	Importar predefinidos de achatamento de transparência
 @msg	Imported library {name}	Biblioteca {name} importada
 @msg	Imported {what}: {_1}	{what} importado: {_1}
 	Imported {what}: {}	{what} importado: {}
 	Imported. Press OK to keep the imported set.	Importado. Pressione OK para manter o conjunto importado.
+@msg	importSlices must be true or false	importSlices deve ser true ou false
+@msg	importSlices: a linked PSD file is placed as its flat image; give link: false to embed it with its slices	importSlices: um arquivo PSD vinculado é colocado como sua imagem achatada; informe link: false para incorporá-lo com suas fatias
+	in	pol
 	In Merge Mode, Clicking Stroke Splits the Path	No modo de mesclagem, clicar no traçado divide o caminho
+	In paragraphs with Hyphenate on, a listed word breaks only at the hyphens typed in it, or nowhere when it has none, whatever its case; Korean words take no hyphen, and Indian-language words do not break inside a character cluster.	Em parágrafos com Hifenizar ativado, uma palavra da lista é dividida apenas nos hifens digitados nela, ou em nenhum ponto se não tiver nenhum, qualquer que seja o uso de maiúsculas; palavras coreanas não recebem hífen, e palavras em línguas indianas não são divididas dentro de um grupo de caracteres.
 	In Pixel Preview at 600% zoom or more, the active view shows a line at the edge of every document pixel over the artwork.	Na Visualização de pixels com zoom de 600% ou mais, a exibição ativa mostra sobre a arte uma linha na borda de cada pixel do documento.
 	In Pixel Preview, images are drawn smoothed; off, their pixels show with hard edges. Outside Pixel Preview, images are always smoothed.	Em Visualização de pixels, as imagens são desenhadas suavizadas; desativado, seus pixels aparecem com bordas duras. Fora da Visualização de pixels, as imagens são sempre suavizadas.
 	In Tangent Handles	Alças de tangente de entrada
 	In the File	No arquivo
+	in the middle of a word	no meio de uma palavra
 	In the selected objects	Nos objetos selecionados
 	In VectorCraft	No VectorCraft
 	Include Action Steps	Incluir etapas da ação
 	Include all profiles	Incluir todos os perfis
 	Include All Subdirectories	Incluir todos os subdiretórios
+	Include an editing copy for other applications. Requires one artboard and the whole document.	Incluir uma cópia de edição para outros aplicativos. Exige uma única prancheta e o documento inteiro.
 	Include Artboard Fill	Incluir preenchimento da prancheta
 	Include Blacks with CMY:	Incluir pretos com CMY:
 	Include Bleed	Incluir sangria
@@ -5081,25 +5166,39 @@ effect	Horizontal	Horizontal
 	Include Editing Data for Other Apps	Incluir dados de edição para outros aplicativos
 	Include Fill Hatches	Incluir hachuras dos preenchimentos
 	Include Hidden Layers	Incluir camadas ocultas
+	Include in playback	Incluir na reprodução
 	Include Linked Files	Incluir arquivos vinculados
 	Include Metadata	Incluir metadados
 	Include non-printing layers	Incluir camadas de não impressão
 	Include Objects On Canvas	Incluir objetos na tela
+	Include PDF	Incluir PDF
 	Include Placed Images	Incluir imagens inseridas
 	Include SVG Code	Incluir código SVG
 	Include Swatches for Tints	Incluir amostras para tons
 	Include tagged source profiles	Incluir perfis de origem marcados
 	Include Variable Data	Incluir dados de variáveis
+	Included files not listed: {count}	Arquivos incluídos não listados: {count}
+@msg	included must be true or false	included deve ser true ou false
 	Includes	Arquivos incluídos
 	Includes itself	Inclui a si mesmo
+	Incoming	Entrada
+	Increase Arc Size	Aumentar tamanho do arco
 	Increase Font Size	Aumentar tamanho da fonte
 	Increase Font Size by Five Steps	Aumentar tamanho da fonte em cinco incrementos
 	Index address	Endereço do índice
+	Increments	Incrementos
+@msg	index 0 of an Image Trace object is its source image; use index 1 or more	o índice 0 de um objeto de traçado de imagem é a imagem de origem dele; use o índice 1 ou maior
 @msg	index must be a number or first, previous, next or last	index deve ser um número ou first, previous, next ou last
 @msg	index must be a number or first, previous, next or last, not `{other}`	index deve ser um número ou first, previous, next ou last, não `{other}`
+@msg	index must be a whole number	index deve ser um número inteiro
 @msg	index must be ≥ 0	index não pode ser negativo
+@msg	index out of range	índice fora do intervalo
+@msg	indexes may hold at most {MAX_GUIDE_INDEXES} entries	indexes pode conter no máximo {MAX_GUIDE_INDEXES} entradas
+@msg	indexes must be an array of guide indexes	indexes deve ser uma matriz de índices de guias
 swatch	Indigo	Índigo
 	Indigo and Peach	Índigo e pêssego
+@msg	Inflate	Inflar
+@msg	Inflate maps graphics onto its front and back, not onto a side	Inflar mapeia os gráficos na face frontal e no verso, não em uma lateral
 	Inflate…	Inflar…
 	Ink	Tinta
 	Ink and Wash	Nanquim e aguada
@@ -5107,27 +5206,43 @@ swatch	Indigo	Índigo
 	Ink Outlines	Contornos a tinta
 	Ink Outlines…	Contornos a tinta…
 	Ink Wash	Aguada de nanquim
+	Ink:	Tinta:
+	Inks	Tintas
+@msg	inline graphics can't be added, removed, reordered or changed	gráficos em linha não podem ser adicionados, removidos, reordenados nem alterados
 	Inner Corner Tile	Ladrilho de canto interno
 	Inner Glow…	Brilho interno…
 	Inner Light	Luz interna
 	Inner Radius:	Raio interno:
 	Input Black	Preto de entrada
+@msg	input contains NaN or infinite coordinates	a entrada contém coordenadas NaN ou infinitas
+@msg	input path could not be closed	não foi possível fechar o caminho de entrada
 	Input White	Branco de entrada
+	Inseparable Characters	Caracteres inseparáveis
+@msg	inseparable: `{s}` must be {_1} to {_2} characters, none of them control or space characters	inseparable: `{s}` deve ter de {_1} a {_2} caracteres, nenhum deles de controle ou de espaço
+@msg	inseparable: at most {KINSOKU_CATEGORY_MAX} characters in all	inseparable: no máximo {KINSOKU_CATEGORY_MAX} caracteres no total
 	Insert Aki Left	Inserir Aki à esquerda
 	Insert Aki Right	Inserir Aki à direita
 	Insert Break Character	Inserir caractere de quebra
 	Insert Character	Inserir caractere
+	Insert Concept to Vector Styles	Inserir estilos de Conceito para vetor
+	Insert Glyph	Inserir glifo
 	Insert Inline Symbol	Inserir símbolo no texto
 	Insert Kashidas	Inserir kashidas
 	Insert Menu Item	Inserir item de menu
 	Insert Menu Item…	Inserir item de menu…
+@msg	insert needs an index	insert precisa de um índice
 	Insert Select Path	Inserir seleção de caminho
+	Insert Selected	Inserir selecionados
 	Insert Special Character	Inserir caractere especial
 	Insert Stop	Inserir parada
 	Insert Stop…	Inserir parada…
 	Insert Whitespace Character	Inserir caractere de espaço em branco
+	Inserted {base} (U+{code}) instead of a presentation form: the font joins it to its neighbors by position.	{base} (U+{code}) foi inserido no lugar de uma forma de apresentação: a fonte o une aos vizinhos conforme a posição.
 	Inserting, deleting and rotating pages	Inserir, excluir e girar páginas
+@msg	insertionLocation must be an ElementPlacement value	insertionLocation deve ser um valor de ElementPlacement
+@msg	insertionLocation must be PLACEBEFORE, PLACEAFTER, PLACEATBEGINNING or PLACEATEND	insertionLocation deve ser PLACEBEFORE, PLACEAFTER, PLACEATBEGINNING ou PLACEATEND
 	Inset Keyline	Fio interno
+	Inset:	Recuo:
 	Inspect Document	Inspecionar documento
 	Inspect Object	Inspecionar objeto
 	Inspect Plug-in	Inspecionar plug-in
@@ -5141,23 +5256,45 @@ swatch	Indigo	Índigo
 	Installed	Instalada
 	Installed from {source}	Instalada de {source}
 	Installed on this system	Instalada neste sistema
+	Install Language Pack	Instalar pacote de idiomas
+	Install “{name}” in place of the plug-in with the same ID?	Instalar “{name}” no lugar do plug-in com o mesmo ID?
+	Install “{name}”, which asks for a heavy budget?	Instalar “{name}”, que pede um orçamento de processamento grande?
+	Install “{name}”, which asks for these permissions?	Instalar “{name}”, que pede estas permissões?
 @msg	Installed plug-in {_1}	Plug-in {_1} instalado
 	Installed plug-in {}	Plug-in {} instalado
 	Installing	Instalando
 @msg	installing from a path is not available on the web; pass the module as `dataBase64`	instalar a partir de um caminho não está disponível na web; passe o módulo como `dataBase64`
+	Installing… {percent}%	Instalando… {percent}%
+@msg	instances must be 1..1000	instances deve ser 1..1000
+@msg	instruction budget	orçamento de instruções
+@msg	instruction out of range	instrução fora do intervalo
+@msg	instruction {pc} ({op}) pops below the stack	a instrução {pc} ({op}) retira valores abaixo da pilha
+@msg	instruction {pc} reached with stack depths {seen} and {d}	instrução {pc} alcançada com profundidades de pilha {seen} e {d}
 	Intensity:	Intensidade:
 	Intent:	Intenção:
 	Interference Rings	Anéis de interferência
+	Internal	Internas
 	Internal CSS	CSS interno
 @msg	internal error in `{cmd}`: {msg} (the document was left as it was before; please report this bug)	erro interno em `{cmd}`: {msg} (o documento foi mantido como estava; relate este bug)
 @msg	Internal error: {msg} (please report this bug)	Erro interno: {msg} (relate este bug)
 @msg	internal error: {msg} (please report this bug)	erro interno: {msg} (relate este bug)
 	Internet Standard RGB (sRGB)	RGB padrão da internet (sRGB)
 	Interpolate Control Points When Moving Anchors	Interpolar alças de direção ao mover pontos de ancoragem
+	Intersection of Gridlines	Interseção das linhas de grade
 	Intertwine	Entrelaçar
 @msg	invalid color	cor inválida
 @msg	invalid colour {c}	cor inválida {c}
 @msg	invalid delta	delta inválido
+	Intertwine Groups	Grupos entrelaçados
+@msg	invalid 16-bit pixel buffer	buffer de pixels de 16 bits inválido
+@msg	invalid 8-bit pixel buffer	buffer de pixels de 8 bits inválido
+@msg	invalid `color`	`color` inválido
+@msg	invalid anchor index {v}: expected a non-negative integer	índice de ponto de ancoragem inválido {v}: esperado um inteiro não negativo
+@msg	invalid anchor reference {v}: expected [subpath, anchor]	referência de ponto de ancoragem inválida {v}: esperado [subpath, anchor]
+@msg	invalid angle	ângulo inválido
+@msg	invalid array length	comprimento de matriz inválido
+@msg	invalid assignment target	destino de atribuição inválido
+@msg	invalid brush: {e}	pincel inválido: {e}
 @msg	Invalid dimension distance	Distância de cota inválida
 @msg	Invalid dimension font name	Nome de fonte de cota inválido
 @msg	Invalid dimension offset	Deslocamento de cota inválido

@@ -1650,3 +1650,143 @@ digits	Telugu
 @msg	the circle is too small to draw at these coordinates
 @msg	the circle that matches the path there would reach past the canvas
 @msg	the circles are too far apart for this gap
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	the circles are too far apart for this gap: raise the gap
+@msg	the circles are too far apart for this radius
+@msg	the circles are too far apart for this radius: raise the radius
+@msg	the clipping path stays at the bottom of its clip group; release the clipping mask first
+	The closest color that passes {level}: click to apply it.
+@msg	the CMYK image couldn't be written
+@msg	the code runs past its last instruction
+@msg	the color book holds more than {ASE_MAX_ENTRIES} colors
+@msg	the color book is cut short
+@msg	the color book's names take more than {_1} MB
+@msg	the color mask's settings are out of range
+	The color of controls that are on, chosen or focused; the menu is dimmed while the Color Scheme has an accent of its own.
+	The color of Smart Guide lines and labels.
+	The color of the grid; the lines between major gridlines are drawn in a fainter shade of it.
+	The color of the tile edge and the dashed swatch bounds shown while you edit a pattern.
+	The color of user and object slice outlines and their number boxes; auto slices use a dimmer shade of it.
+	The color settings changed. Reopen this dialog to continue.
+@msg	the combined layers don't fit the canvas
+@msg	the command gave no name
+@msg	the command made no object
+@msg	the composite fonts in the placed art and document cannot stand together
+@msg	the composite fonts make a file larger than 4 MB, which Import can't read; export fewer of them
+@msg	the compound path is hidden or locked
+@msg	the compound shape is too complex to expand
+@msg	the constructor did not return a typed array
+@msg	the constructor {name} did not give an object
+@msg	the container of the listed objects is gone
+@msg	the control {_1} cannot be clicked
+@msg	the control {_1} cannot take that change
+@msg	the control {_1} is disabled or hidden
+@msg	the copied bitmap is cut short
+@msg	the copies would hold more than {MAX_COPIED_OBJECTS} objects
+@msg	the copy `{user_id}` can't be read as a library
+@msg	the copy was not made
+@msg	the copy would leave the canvas
+@msg	the current fill is None: pick a fill or give `color`
+	The Curvature tool previews the curve to the pointer before you place the next point.
+@msg	the curve tolerance must be from 0.01 to 10 points
+@msg	the custom dictionary couldn't be saved to {_1}: {e}
+@msg	the custom dictionary {_1} can't be read ({why}), so it is left as it is
+@msg	the cut cannot be made on this art: {e}
+@msg	The cut lines do not enclose an area.
+	The cutter may have received part of the job before the send failed and may still cut what it received.
+@msg	the data isn't an EMF or WMF picture
+@msg	the data isn't an EPS or PostScript picture
+@msg	the data set is in another document
+@msg	the data set was not made
+@msg	the decoded samples don't fit the image
+@msg	the default printer
+	The defaults are applied when you click OK in Preferences. Cancel there keeps your current preferences.
+@msg	the deferred paste is no longer available
+@msg	the design is too big to draw at every data point of this graph
+@msg	the design is too big to draw in every column of this graph
+@msg	the destination layer holds a clipping mask
+@msg	the dialog has no control named {_1}
+@msg	the dialog has no control {id}
+@msg	the dialog has no fields
+@msg	the dialog has no Reset
+@msg	the dialog host isn't available
+@msg	the dialog is closed
+@msg	the dialog is gone
+@msg	the dialog is not open
+@msg	the dialog refuses OK while a dialog open over it waits for its answer
+	The dictionary must be UTF-8 text
+@msg	the dictionary stack overflowed
+	The dictionary text is too large
+	The distance between major gridlines, in every open document and in new ones; a VectorCraft document opens with the grid it was saved with.
+@msg	the document already has an SVG filter named {name}
+@msg	the document has another SVG filter named {name}: use svgFilter.apply, or svgFilter.define with `replace` to edit it
+@msg	the document has never been saved: give `folder`
+	The document has no artboards
+@msg	the document has no brushes to save
+@msg	the document has no color swatches
+@msg	the document has no Kinsoku set named '{shown}'
+@msg	the document has no layer
+@msg	the document has no pattern {pattern}
+@msg	the document has no SVG filter named {name}
+@msg	the document has no SVG filter named {r}
+@msg	the document has no swatch {n}
+@msg	the document has no symbols to save
+@msg	the document has no tag ids left
+@msg	the document has no visible art to capture
+@msg	the document has unsaved changes and no file to save them to: save it with saveAs first, or close with SaveOptions.DONOTSAVECHANGES
+@msg	the document has unsaved changes: save them first, or close with SaveOptions.SAVECHANGES or SaveOptions.DONOTSAVECHANGES
+@msg	the document has {count} slices, more than the {MAX_SLICES} a PSD file holds
+@msg	the document it was dropped on was closed
+@msg	the document it was dropped on was reverted
+@msg	the document it was placed in is not the active document
+@msg	the document it was placed in was closed
+@msg	the document it was placed in was reverted
+@msg	the document it was prepared for is no longer active
+@msg	the document sets a bleed that this PDF/X file leaves out: turn on Use document bleed settings
+@msg	the document the symbol came from is no longer open
+	The document was reverted. Reopen the dialog to edit saved names.
+	The document was reverted. Reopen the dialog to rename artboards.
+	The document was reverted. Reopen this dialog to continue.
+@msg	The document was reverted. Reopen this dialog to continue.
+	The document was reverted. Reopen Width Point Edit.
+@msg	the document was switched or reverted
+@msg	the document where this style was opened has closed
+	The document where you clicked to draw the shape has closed
+@msg	the document's color mode is {_1}, not RGB
+@msg	the document's swatches hold {_1} colors; the document reduction takes at most 255
+@msg	the DocumentPreset settings would hold more than {_1} bytes
+	The drawing dragged from was reverted.
+@msg	the drawing stopped being converted (please report this bug)
+	The drawing was closed while its export options were open
+	The drawing was reverted while its export options were open
+	The drawing was reverted while its file dialog was open
+@msg	the editing data's hash has no place
+	The Effect Gallery is closed
+@msg	the effective raster scale must be between 0.01 and 64 pixels per point
+@msg	the end is not a straight line or a circular arc
+@msg	the entities the document declares expand to too much text
+@msg	the envelope dialog is gone
+@msg	the envelope's content has no bounds
+@msg	the envelope's mesh is malformed
+@msg	the event's target is not a ScriptUI window or control
+@msg	The export returned no file contents
+@msg	The file chooser can only save “{_1}”: confirm “{name}” to save it
+@msg	the file has {_1} slices, more than the {MAX_SLICES} read
+@msg	the file has {count} slices, more than the {MAX_SLICES} read
+@msg	the file holds more than {COMPOSITE_FONTS_MAX} composite fonts
+@msg	the file holds no composite fonts
+@msg	the file holds no preferences
+@msg	the file holds two composite fonts named `{_1}`
+@msg	the file holds two presets named `{name}`
+@msg	the file holds {_1} presets, more than {TRACE_PRESET_MAX_COUNT}
+@msg	the file is larger than 1 MB
+@msg	the file is larger than 4 MB
+	The file is larger than 4 MiB, the most a plug-in panel is given.
+@msg	the file is larger than the {MAX_INPUT_BYTES} bytes an importer reads
+@msg	the file is larger than {_1} MB
+@msg	the file is larger than {_1} MiB
+@msg	the file is no longer in the plug-in store
+@msg	The file is not an image
+@msg	the file is not an image
+@msg	the file is not an XMP metadata template
+@msg	the file is too large

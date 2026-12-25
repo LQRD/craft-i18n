@@ -6838,35 +6838,174 @@ file-filter	Templates	Modelos
 @msg	the circle is too small to draw at these coordinates	o círculo é pequeno demais para ser desenhado nestas coordenadas
 @msg	the circle that matches the path there would reach past the canvas	o círculo que corresponde ao caminho nesse ponto ultrapassaria a tela
 @msg	the circles are too far apart for this gap	os círculos estão muito afastados para esta distância
+@msg	the circles are too far apart for this gap: raise the gap	os círculos estão muito afastados para esta distância: aumente a distância
+@msg	the circles are too far apart for this radius	os círculos estão muito afastados para este raio
+@msg	the circles are too far apart for this radius: raise the radius	os círculos estão muito afastados para este raio: aumente o raio
+@msg	the clipping path stays at the bottom of its clip group; release the clipping mask first	o caminho de recorte fica na base do seu grupo de recorte; libere primeiro a máscara de recorte
+	The closest color that passes {level}: click to apply it.	A cor mais próxima que atende a {level}: clique para aplicá-la.
+@msg	the CMYK image couldn't be written	não foi possível gravar a imagem CMYK
+@msg	the code runs past its last instruction	o código passa da última instrução
+@msg	the color book holds more than {ASE_MAX_ENTRIES} colors	o livro de cores contém mais de {ASE_MAX_ENTRIES} cores
+@msg	the color book is cut short	o livro de cores está incompleto
+@msg	the color book's names take more than {_1} MB	os nomes do livro de cores ocupam mais de {_1} MB
+@msg	the color mask's settings are out of range	as configurações da máscara de cor estão fora do intervalo
+	The color of controls that are on, chosen or focused; the menu is dimmed while the Color Scheme has an accent of its own.	A cor dos controles ativados, escolhidos ou com foco; o menu fica esmaecido enquanto o Esquema de cores tiver uma cor de destaque própria.
 	The color of guides that are not selected; an artboard with a Guide Label draws its own guides in the label's color instead.	A cor das guias não selecionadas; uma prancheta com Rótulo das guias desenha as próprias guias na cor do rótulo.
+	The color of Smart Guide lines and labels.	A cor das linhas e dos rótulos das guias inteligentes.
 	The color of the canvas around the artboards; Match User Interface Brightness takes it from Brightness. Outline view always shows it white.	A cor da tela ao redor das pranchetas; Corresponder ao brilho da interface do usuário a obtém do Brilho. A exibição Contorno sempre a mostra branca.
+	The color of the grid; the lines between major gridlines are drawn in a fainter shade of it.	A cor da grade; as linhas entre as linhas principais são desenhadas em um tom mais claro dessa cor.
+	The color of the tile edge and the dashed swatch bounds shown while you edit a pattern.	A cor da borda do bloco e dos limites tracejados da amostra mostrados enquanto você edita um padrão.
+	The color of user and object slice outlines and their number boxes; auto slices use a dimmer shade of it.	A cor dos contornos das fatias de usuário e de objeto e das caixas com seus números; as fatias automáticas usam um tom mais apagado dessa cor.
 @msg	the Color Picker is not open	o Seletor de cores não está aberto
+	The color settings changed. Reopen this dialog to continue.	As configurações de cor mudaram. Reabra esta caixa de diálogo para continuar.
+@msg	the combined layers don't fit the canvas	as camadas combinadas não cabem na tela
+@msg	the command gave no name	o comando não informou nenhum nome
+@msg	the command made no object	o comando não criou nenhum objeto
+@msg	the composite fonts in the placed art and document cannot stand together	as fontes compostas da arte inserida e as do documento não podem coexistir
+@msg	the composite fonts make a file larger than 4 MB, which Import can't read; export fewer of them	as fontes compostas geram um arquivo maior que 4 MB, que Importar não consegue ler; exporte menos fontes
+@msg	the compound path is hidden or locked	o caminho composto está oculto ou bloqueado
+@msg	the compound shape is too complex to expand	a forma composta é complexa demais para expandir
 @msg	the compressed file unpacks to more than VectorCraft reads ({_1} MB of document, {_2} MB per image)	o arquivo compactado se expande para mais do que o VectorCraft lê ({_1} MB de documento, {_2} MB por imagem)
 @msg	the compressed file unpacks to more than {_1} MB	o arquivo compactado se expande para mais de {_1} MB
+@msg	the constructor did not return a typed array	o construtor não retornou uma matriz tipada
+@msg	the constructor {name} did not give an object	o construtor {name} não forneceu um objeto
+@msg	the container of the listed objects is gone	o contêiner dos objetos listados não existe mais
+@msg	the control {_1} cannot be clicked	não é possível clicar no controle {_1}
+@msg	the control {_1} cannot take that change	o controle {_1} não aceita essa alteração
+@msg	the control {_1} is disabled or hidden	o controle {_1} está desativado ou oculto
+@msg	the copied bitmap is cut short	o bitmap copiado está truncado
+@msg	the copies would hold more than {MAX_COPIED_OBJECTS} objects	as cópias conteriam mais de {MAX_COPIED_OBJECTS} objetos
+@msg	the copy `{user_id}` can't be read as a library	a cópia `{user_id}` não pode ser lida como uma biblioteca
+@msg	the copy was not made	a cópia não foi criada
+@msg	the copy would leave the canvas	a cópia sairia da tela
 	The corner radius the Rounded Rectangle tool draws with; changing the radius while drawing changes this value too.	O raio de canto com que a ferramenta Retângulo arredondado desenha; mudar o raio durante o desenho também muda este valor.
 	The Craft apps only setting couldn't be applied: {error}	Não foi possível aplicar a configuração “apenas nos apps Craft”: {error}
+@msg	the current fill is None: pick a fill or give `color`	o preenchimento atual é Nenhum: escolha um preenchimento ou informe `color`
+	The Curvature tool previews the curve to the pointer before you place the next point.	A ferramenta Curvatura mostra uma prévia da curva até o ponteiro antes de você posicionar o próximo ponto.
+@msg	the curve tolerance must be from 0.01 to 10 points	a tolerância de curva deve estar entre 0.01 e 10 pontos
+@msg	the custom dictionary couldn't be saved to {_1}: {e}	não foi possível salvar o dicionário personalizado em {_1}: {e}
+@msg	the custom dictionary {_1} can't be read ({why}), so it is left as it is	o dicionário personalizado {_1} não pode ser lido ({why}), então fica como está
+@msg	the cut cannot be made on this art: {e}	o corte não pode ser feito nesta arte: {e}
+@msg	The cut lines do not enclose an area.	As linhas de corte não delimitam nenhuma área.
+	The cutter may have received part of the job before the send failed and may still cut what it received.	A plotter de recorte pode ter recebido parte do trabalho antes da falha no envio e ainda pode cortar o que recebeu.
+@msg	the data isn't an EMF or WMF picture	os dados não são uma figura EMF nem WMF
+@msg	the data isn't an EPS or PostScript picture	os dados não são uma figura EPS nem PostScript
+@msg	the data set is in another document	o conjunto de dados está em outro documento
+@msg	the data set was not made	o conjunto de dados não foi criado
+@msg	the decoded samples don't fit the image	as amostras decodificadas não se ajustam à imagem
+@msg	the default printer	a impressora padrão
+	The defaults are applied when you click OK in Preferences. Cancel there keeps your current preferences.	Os padrões são aplicados quando você clica em OK em Preferências. Cancelar ali mantém suas preferências atuais.
+@msg	the deferred paste is no longer available	a colagem adiada não está mais disponível
+@msg	the design is too big to draw at every data point of this graph	o design é grande demais para ser desenhado em cada ponto de dados deste gráfico
+@msg	the design is too big to draw in every column of this graph	o design é grande demais para ser desenhado em cada coluna deste gráfico
+@msg	the destination layer holds a clipping mask	a camada de destino contém uma máscara de recorte
+@msg	the dialog has no control named {_1}	a caixa de diálogo não tem nenhum controle chamado {_1}
+@msg	the dialog has no control {id}	a caixa de diálogo não tem o controle {id}
+@msg	the dialog has no fields	a caixa de diálogo não tem campos
+@msg	the dialog has no Reset	a caixa de diálogo não tem Redefinir
+@msg	the dialog host isn't available	o host de caixas de diálogo não está disponível
+@msg	the dialog is closed	a caixa de diálogo está fechada
+@msg	the dialog is gone	a caixa de diálogo não existe mais
+@msg	the dialog is not open	a caixa de diálogo não está aberta
+@msg	the dialog refuses OK while a dialog open over it waits for its answer	a caixa de diálogo recusa OK enquanto outra aberta sobre ela aguarda resposta
 	The dialog was closed before its file dialog answered	O diálogo foi fechado antes que sua caixa de diálogo de arquivos respondesse
+	The dictionary must be UTF-8 text	O dicionário deve ser um texto UTF-8
+@msg	the dictionary stack overflowed	a pilha de dicionários estourou
+	The dictionary text is too large	O texto do dicionário é grande demais
+	The distance between major gridlines, in every open document and in new ones; a VectorCraft document opens with the grid it was saved with.	A distância entre as linhas principais da grade, em todos os documentos abertos e nos novos; um documento do VectorCraft abre com a grade com que foi salvo.
+@msg	the document already has an SVG filter named {name}	o documento já tem um filtro SVG chamado {name}
+@msg	the document has another SVG filter named {name}: use svgFilter.apply, or svgFilter.define with `replace` to edit it	o documento tem outro filtro SVG chamado {name}: use svgFilter.apply, ou svgFilter.define com `replace` para editá-lo
 @msg	the document has never been saved	o documento nunca foi salvo
+@msg	the document has never been saved: give `folder`	o documento nunca foi salvo: informe `folder`
 @msg	the document has no artboard	o documento não tem prancheta
+	The document has no artboards	O documento não tem pranchetas
 @msg	the document has no artboards	o documento não tem pranchetas
+@msg	the document has no brushes to save	o documento não tem pincéis para salvar
+@msg	the document has no color swatches	o documento não tem amostras de cor
 	The document has no colour swatches.	O documento não tem amostras de cor.
+@msg	the document has no Kinsoku set named '{shown}'	o documento não tem um conjunto Kinsoku chamado '{shown}'
+@msg	the document has no layer	o documento não tem nenhuma camada
+@msg	the document has no pattern {pattern}	o documento não tem o padrão {pattern}
 @msg	the document has no patterns	o documento não tem padrões
 @msg	the document has no slices	o documento não tem fatias
+@msg	the document has no SVG filter named {name}	o documento não tem nenhum filtro SVG chamado {name}
+@msg	the document has no SVG filter named {r}	o documento não tem nenhum filtro SVG chamado {r}
+@msg	the document has no swatch {n}	o documento não tem a amostra {n}
 @msg	the document has no symbols	o documento não tem símbolos
+@msg	the document has no symbols to save	o documento não tem símbolos para salvar
+@msg	the document has no tag ids left	o documento não tem mais ids de tag disponíveis
+@msg	the document has no visible art to capture	o documento não tem arte visível para capturar
+@msg	the document has unsaved changes and no file to save them to: save it with saveAs first, or close with SaveOptions.DONOTSAVECHANGES	o documento tem alterações não salvas e nenhum arquivo em que salvá-las: salve-o primeiro com saveAs ou feche com SaveOptions.DONOTSAVECHANGES
+@msg	the document has unsaved changes: save them first, or close with SaveOptions.SAVECHANGES or SaveOptions.DONOTSAVECHANGES	o documento tem alterações não salvas: salve-as primeiro ou feche com SaveOptions.SAVECHANGES ou SaveOptions.DONOTSAVECHANGES
+@msg	the document has {count} slices, more than the {MAX_SLICES} a PSD file holds	o documento tem {count} fatias, mais que as {MAX_SLICES} que um arquivo PSD comporta
 @msg	the document information the plug-in asks for is too large to hand over: at most {MAX_CONTEXT_ITEMS} artboards, layers and swatches in {MAX_CONTEXT_BYTES} bytes	as informações do documento que o plug-in pede são grandes demais para serem entregues: no máximo {MAX_CONTEXT_ITEMS} pranchetas, camadas e amostras em {MAX_CONTEXT_BYTES} bytes
 @msg	the document is too large to save compressed ({0}): save it with Use Compression off	o documento é grande demais para ser salvo compactado ({0}): salve-o com Usar compressão desativado
+@msg	the document it was dropped on was closed	o documento em que foi solto foi fechado
+@msg	the document it was dropped on was reverted	o documento em que foi solto foi revertido
+@msg	the document it was placed in is not the active document	o documento em que foi inserido não é o documento ativo
+@msg	the document it was placed in was closed	o documento em que foi inserido foi fechado
+@msg	the document it was placed in was reverted	o documento em que foi inserido foi revertido
+@msg	the document it was prepared for is no longer active	o documento para o qual foi preparado não está mais ativo
+@msg	the document sets a bleed that this PDF/X file leaves out: turn on Use document bleed settings	o documento define uma sangria que este arquivo PDF/X omite: ative "Usar configurações de sangria do documento"
+@msg	the document the symbol came from is no longer open	o documento de onde veio o símbolo não está mais aberto
 	The document was closed while its file dialog was open	O documento foi fechado enquanto sua caixa de diálogo de arquivos estava aberta
 	The download setting couldn't be saved: {error}	Não foi possível salvar a configuração de download: {error}
+	The document was reverted. Reopen the dialog to edit saved names.	O documento foi revertido. Reabra a caixa de diálogo para editar os nomes salvos.
+	The document was reverted. Reopen the dialog to rename artboards.	O documento foi revertido. Reabra a caixa de diálogo para renomear as pranchetas.
+	The document was reverted. Reopen this dialog to continue.	O documento foi revertido. Reabra esta caixa de diálogo para continuar.
+@msg	The document was reverted. Reopen this dialog to continue.	O documento foi revertido. Reabra esta caixa de diálogo para continuar.
+	The document was reverted. Reopen Width Point Edit.	O documento foi revertido. Reabra Edição de ponto de largura.
+@msg	the document was switched or reverted	o documento foi trocado ou revertido
+@msg	the document where this style was opened has closed	o documento em que este estilo foi aberto foi fechado
+	The document where you clicked to draw the shape has closed	O documento em que você clicou para desenhar a forma foi fechado
+@msg	the document's color mode is {_1}, not RGB	o modo de cor do documento é {_1}, não RGB
+@msg	the document's swatches hold {_1} colors; the document reduction takes at most 255	as amostras do documento contêm {_1} cores; a redução do documento aceita no máximo 255
+@msg	the DocumentPreset settings would hold more than {_1} bytes	as configurações de DocumentPreset conteriam mais de {_1} bytes
+	The drawing dragged from was reverted.	O desenho de origem do arraste foi revertido.
 @msg	the drawing has no layout `{_1}` (it has {_2})	o desenho não tem o layout `{_1}` (tem {_2})
 @msg	the drawing is no longer loaded	o desenho não está mais carregado
 @msg	the drawing is too large to open	o desenho é grande demais para abrir
+@msg	the drawing stopped being converted (please report this bug)	a conversão do desenho parou (relate este bug)
+	The drawing was closed while its export options were open	O desenho foi fechado enquanto suas opções de exportação estavam abertas
+	The drawing was reverted while its export options were open	O desenho foi revertido enquanto suas opções de exportação estavam abertas
+	The drawing was reverted while its file dialog was open	O desenho foi revertido enquanto sua caixa de diálogo de arquivo estava aberta
 	The edge of the paper the printer can't reach: the art goes inside it, and the preview shows it dashed.	A borda do papel que a impressora não alcança: a arte fica dentro dela, e a visualização a mostra tracejada.
+@msg	the editing data's hash has no place	o hash dos dados de edição não tem lugar
+	The Effect Gallery is closed	A Galeria de efeitos está fechada
+@msg	the effective raster scale must be between 0.01 and 64 pixels per point	a escala de rasterização efetiva deve estar entre 0.01 e 64 pixels por ponto
 @msg	the EMF header is damaged	o cabeçalho EMF está danificado
+@msg	the end is not a straight line or a circular arc	o final não é uma linha reta nem um arco circular
+@msg	the entities the document declares expand to too much text	as entidades que o documento declara se expandem em texto demais
+@msg	the envelope dialog is gone	a caixa de diálogo de envelope não existe mais
+@msg	the envelope's content has no bounds	o conteúdo do envelope não tem limites
+@msg	the envelope's mesh is malformed	a malha do envelope está malformada
+@msg	the event's target is not a ScriptUI window or control	o destino do evento não é uma janela nem um controle ScriptUI
 @msg	the export region is empty	a região de exportação está vazia
 @msg	the export region is not finite	a região de exportação não é finita
+@msg	The export returned no file contents	A exportação não retornou nenhum conteúdo de arquivo
 @msg	the export returned unreadable data	a exportação retornou dados ilegíveis
 @msg	the export wrote no file	a exportação não gravou nenhum arquivo
+@msg	The file chooser can only save “{_1}”: confirm “{name}” to save it	O seletor de arquivos só pode salvar “{_1}”: confirme “{name}” para salvá-lo
+@msg	the file has {_1} slices, more than the {MAX_SLICES} read	o arquivo tem {_1} fatias, mais que as {MAX_SLICES} que são lidas
+@msg	the file has {count} slices, more than the {MAX_SLICES} read	o arquivo tem {count} fatias, mais do que as {MAX_SLICES} lidas
+@msg	the file holds more than {COMPOSITE_FONTS_MAX} composite fonts	o arquivo contém mais de {COMPOSITE_FONTS_MAX} fontes compostas
+@msg	the file holds no composite fonts	o arquivo não contém fontes compostas
+@msg	the file holds no preferences	o arquivo não contém preferências
 @msg	the file holds only a placeholder page, not its art (it was saved without PDF compatibility): save it again with PDF compatibility on, or as PDF or SVG	o arquivo contém apenas uma página de espaço reservado, não a arte (foi salvo sem compatibilidade com PDF): salve-o novamente com a compatibilidade com PDF ativada, ou como PDF ou SVG
+@msg	the file holds two composite fonts named `{_1}`	o arquivo contém duas fontes compostas chamadas `{_1}`
+@msg	the file holds two presets named `{name}`	o arquivo contém duas predefinições chamadas `{name}`
+@msg	the file holds {_1} presets, more than {TRACE_PRESET_MAX_COUNT}	o arquivo contém {_1} predefinições, mais que {TRACE_PRESET_MAX_COUNT}
+@msg	the file is larger than 1 MB	o arquivo tem mais de 1 MB
+@msg	the file is larger than 4 MB	o arquivo tem mais de 4 MB
+	The file is larger than 4 MiB, the most a plug-in panel is given.	O arquivo tem mais de 4 MiB, o máximo que um painel de plug-in recebe.
+@msg	the file is larger than the {MAX_INPUT_BYTES} bytes an importer reads	o arquivo é maior que os {MAX_INPUT_BYTES} bytes que um plug-in de importação lê
+@msg	the file is larger than {_1} MB	o arquivo tem mais de {_1} MB
+@msg	the file is larger than {_1} MiB	o arquivo tem mais de {_1} MiB
+@msg	the file is no longer in the plug-in store	o arquivo não está mais no repositório de plug-ins
+@msg	The file is not an image	O arquivo não é uma imagem
+@msg	the file is not an image	o arquivo não é uma imagem
+@msg	the file is not an XMP metadata template	o arquivo não é um modelo de metadados XMP
+@msg	the file is too large	o arquivo é grande demais
 	The file is too large to read in full, so only its first part is listed.	O arquivo é grande demais para ser lido por inteiro, então só a primeira parte é listada.
 @msg	the file stopped being read (please report this bug)	a leitura do arquivo foi interrompida (informe este erro)
 @msg	the file was read up to an error ({why}): what follows it was left out	o arquivo foi lido até um erro ({why}): o que vem depois foi omitido

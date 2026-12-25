@@ -701,6 +701,13 @@ keys (including he, ro and ur) were left unchanged.
 meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 2 are
 listed in `drafts/pt-br/lightcraft.tsv`.
 
+## GridCraft: Brazilian Portuguese rows, part 2 of 3 (2026-12-25)
+
+569 rows of `locales/pt-br/gridcraft.tsv`, from `Flash Fill` to `Raises a complex number to a power.`. The
+English was checked against `gridcraft@04a1d839` and craft-libs. They were translated with Claude Code for Lucas
+Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
+review of these rows is recorded. 569 are listed in `drafts/pt-br/`.
+
 ## WordCraft descriptive feature names (2026-11-08)
 
 The Diagram and Decorative Text labels and related messages were added in `ar`, `bg`,

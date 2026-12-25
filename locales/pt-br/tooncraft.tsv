@@ -1,0 +1,412 @@
+# Português (Brasil) (pt-br) interface catalog for ToonCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	 fr	 q
+	 frames	 quadros
+	0: four, or more for a long shot	0: quatro, ou mais para uma tomada longa
+	1 Each Side	1 de cada lado
+	1 frame	1 quadro
+	2 Each Side	2 de cada lado
+	2 frames	2 quadros
+	3 Each Side	3 de cada lado
+	3 frames	3 quadros
+	4 frames	4 quadros
+	5 Each Side	5 de cada lado
+	5 frames	5 quadros
+	6 frames	6 quadros
+	7 frames	7 quadros
+	8 frames	8 quadros
+	a command or a key, like Ctrl+Z	um comando ou uma tecla, como Ctrl+Z
+	A copy of the clip starting at the current frame	Uma cópia do clipe começando no quadro atual
+	A layer below for colour that follows this layer's drawings and timing	Uma camada abaixo, para cor, que segue os desenhos e o tempo desta camada
+	a name or a key	um nome ou uma tecla
+	A new layer	Uma nova camada
+	A new peg; with a peg selected, the new one hangs from it	Um novo pino; com um pino selecionado, o novo fica preso a ele
+	A short bouncing-ball shot to try things on	Uma tomada curta de bola quicando para fazer experiências
+	A shot keeps at least one layer	Uma tomada mantém pelo menos uma camada
+	A track per layer and a clip per exposure, for editing and pipeline tools	Uma faixa por camada e um clipe por exposição, para ferramentas de edição e de pipeline
+	A window of its own	Uma janela própria
+	About ToonCraft	Sobre o ToonCraft
+	Actual size	Tamanho real
+	Add a look	Adicionar um visual
+	Add a Peg for This Layer	Adicionar um pino para esta camada
+	Add All to Palette	Adicionar tudo à paleta
+	Add another kind of layer: a reference image or a sound	Adiciona outro tipo de camada: uma imagem de referência ou um som
+	Add Area	Adicionar área
+	Add Colour Layer	Adicionar camada de cor
+	Add Concentric Ruler	Adicionar régua concêntrica
+	Add Current Brush	Adicionar pincel atual
+	Add Current Colour	Adicionar cor atual
+	Add Curve Ruler	Adicionar régua curva
+	Add effect	Adicionar efeito
+	Add Ellipse Ruler	Adicionar régua elíptica
+	Add File to Shot Library	Adicionar arquivo à biblioteca de tomadas
+	Add Frames to Library	Adicionar quadros à biblioteca
+	Add Inbetweens	Adicionar desenhos intermediários
+	Add Layer Above	Adicionar camada acima
+	Add light	Adicionar luz
+	Add Marker	Adicionar marcador
+	Add Marker Here	Adicionar marcador aqui
+	Add One-Point Perspective	Adicionar perspectiva de um ponto
+	Add or remove a marker on this frame	Adiciona ou remove um marcador neste quadro
+	Add or remove this frame from the flip set	Adiciona ou remove este quadro do conjunto de folheio
+	Add Other	Adicionar outro
+	Add Peg	Adicionar pino
+	Add point	Adicionar ponto
+	Add Shake Here	Adicionar tremor aqui
+	Add Sound…	Adicionar som…
+	Add Straight Ruler	Adicionar régua reta
+	Add the effects saved in a .toonfx file to this layer	Adiciona a esta camada os efeitos salvos em um arquivo .toonfx
+	Add Three-Point Perspective	Adicionar perspectiva de três pontos
+	Add to or Remove from Flip Set	Adicionar ou remover do conjunto de folheio
+	Add Two-Point Perspective	Adicionar perspectiva de dois pontos
+	Add {name} to favourites	Adicionar {name} aos favoritos
+	Added {n} effects	{n} efeitos adicionados
+	After	Depois
+	After, step {n}	Depois, passo {n}
+	Airbrush	Aerógrafo
+	Airbrushes	Aerógrafos
+	All visible layers	Todas as camadas visíveis
+	An image under the drawing, locked and faded, shown for the whole shot	Uma imagem sob o desenho, bloqueada e esmaecida, exibida durante toda a tomada
+	and	e
+	Angle jitter	Variação do ângulo
+	Animated GIF	GIF animado
+	Animated GIF…	GIF animado…
+	Animated PNG	PNG animado
+	Animated PNG…	PNG animado…
+	Animated WebP	WebP animado
+	Animated WebP, Lossy	WebP animado, com perdas
+	Animated WebP, Lossy…	WebP animado, com perdas…
+	Animated WebP…	WebP animado…
+	Antialiased edges keep their softness; one undo step	Bordas suavizadas mantêm a suavidade; um único passo de desfazer
+	Any colour	Qualquer cor
+	Apply Box	Aplicar caixa
+	Apply Distort	Aplicar distorção
+	Apply Skew	Aplicar inclinação
+	Around	Ao redor
+	As a GIMP palette (.gpl)	Como paleta do GIMP (.gpl)
+	Audio tracks	Faixas de áudio
+	Autosave every	Salvar automaticamente a cada
+	Back to its first layout	Volta ao primeiro layout
+	Back to the previous colour	Voltar à cor anterior
+	Basics	Básico
+	becomes the current colour	torna-se a cor atual
+	Before	Antes
+	Before, step {n}	Antes, passo {n}
+	Behind	Atrás
+	Beside {panel}	Ao lado de {panel}
+	Bicubic (sharp)	Bicúbica (nítida)
+	Bigger brush	Pincel maior
+	Bilinear (smooth)	Bilinear (suave)
+	blank	em branco
+	Blank frame: drawing here starts a new drawing.	Quadro em branco: desenhar aqui inicia um novo desenho.
+	Blend	Mesclar
+	BoardCraft Board or Animatic…	Storyboard ou animatic do BoardCraft…
+	Breakdown	Passagem
+	Brightness jitter	Variação do brilho
+	Brush	Pincel
+	Brush deleted	Pincel excluído
+	Brush duplicated	Pincel duplicado
+	Brush files	Arquivos de pincel
+	Brush imported	Pincel importado
+	Brush opacity	Opacidade do pincel
+	Brush pen	Caneta pincel
+	Brush preset	Predefinição de pincel
+	Brush preset: {name}	Predefinição de pincel: {name}
+	Brush preview: a stroke drawn with the current settings	Prévia do pincel: um traçado desenhado com as configurações atuais
+	Brush renamed to {name}	Pincel renomeado para {name}
+	Brush saved	Pincel salvo
+	Brush settings reverted	Configurações do pincel revertidas
+	Brush {name} loaded	Pincel {name} carregado
+	Built-in brushes cannot be changed; duplicate one to make your own	Pincéis integrados não podem ser alterados; duplique um para criar o seu
+	Burn in the shot, frame and timecode	Gravar na imagem a tomada, o quadro e o timecode
+	By	Por
+	By drawings	Por desenhos
+	By frames	Por quadros
+	Camera	Câmera
+	Cancel Distort	Cancelar distorção
+	Canvas Size	Tamanho da tela de pintura
+	Canvas Size…	Tamanho da tela de pintura…
+	Canvas weave	Trama de tela
+	Canvas zoom	Zoom da tela de pintura
+	Canvas: {layer}, frame {frame}	Tela de pintura: {layer}, quadro {frame}
+	Centre	Centro
+	Centre X	Centro X
+	Centre Y	Centro Y
+	Chalk	Giz
+	Chalks	Gizes
+	Change every frame	Mudar a cada quadro
+	Change {what}	Alterar {what}
+	Choose a brush tool first	Escolha primeiro uma ferramenta de pincel
+	Choose a brush tool to change its settings.	Escolha uma ferramenta de pincel para alterar suas configurações.
+	Choose a layer	Escolha uma camada
+	Choose Change, then press the new key. Escape cancels.	Escolha Alterar e pressione a nova tecla. Escape cancela.
+	Choose frames to flip first (Ctrl+Alt+Enter on each)	Escolha primeiro os quadros para folhear (Ctrl+Alt+Enter em cada um)
+	Choose keys to ease them	Escolha quadros-chave para aplicar amortecimento
+	Chosen: {name}	Escolhido: {name}
+	Clean ink	Arte-final limpa
+	Clear Drawing	Limpar desenho
+	Clear Flip Set	Limpar conjunto de folheio
+	Clear Frame	Limpar quadro
+	Clear frame	Limpar quadro
+	Clear frame / erase selection	Limpar quadro / apagar seleção
+	Clear In and Out	Limpar entrada e saída
+	Clear Recent Shots	Limpar tomadas recentes
+	Clear {mouth}	Limpar {mouth}
+	Click an area to select the pixels like it	Clique em uma área para selecionar os pixels parecidos
+	Click the canvas to pick a colour (Alt+click with any brush)	Clique na tela de pintura para capturar uma cor (Alt+clique com qualquer pincel)
+	Click the canvas to place text; Enter places it at the keyboard pen	Clique na tela de pintura para posicionar o texto; Enter posiciona na caneta do teclado
+	Click to place points; Enter or double-click finishes	Clique para posicionar pontos; Enter ou clique duplo conclui
+	Click to zoom in, Alt+click to zoom out, drag left or right to zoom smoothly	Clique para ampliar, Alt+clique para reduzir, arraste para a esquerda ou a direita para um zoom suave
+	Clip to Layer Below	Recortar na camada abaixo
+	Clip to the layer below	Recortar na camada abaixo
+	Clip volume here	Volume do clipe aqui
+	Clip {n}: {name}	Clipe {n}: {name}
+	clipped	recortado
+	Close gaps	Fechar lacunas
+	Close gaps by default	Fechar lacunas por padrão
+	Close gaps up to about {n} px	Fechar lacunas de até cerca de {n} px
+	Closed (M B P)	Fechada (M B P)
+	Clouds	Nuvens
+	Colour #{hex}	Cor #{hex}
+	Colour burn	Superexposição de cor
+	Colour dodge	Subexposição de cor
+	Colour fringe	Franja de cor
+	Colour jitter	Variação de cor
+	Colour key	Chave de cor
+	Colour layer added: paint under the lines, it follows their timing	Camada de cor adicionada: pinte sob as linhas, ela segue o tempo delas
+	Colour of the drawings after this one	Cor dos desenhos posteriores a este
+	Colour of the drawings before this one	Cor dos desenhos anteriores a este
+	Colour of {layer}	Cor de {layer}
+	Colour opacity	Opacidade da cor
+	Colour Picker	Seletor de cores
+	Colour picker	Seletor de cores
+	Colour pickup	Captura de cor
+	Colour to replace	Cor a substituir
+	Colours	Cores
+	Colours already premultiplied	Cores já pré-multiplicadas
+	Colours you paint with show up here	As cores com que você pinta aparecem aqui
+	Comic	Quadrinhos
+	Concentric ruler	Régua concêntrica
+	Copied	Copiado
+	Copied {frames} frames from {layers} layers	{frames} quadros de {layers} camadas copiados
+	copy	copiar
+	Copy / cut / paste frames	Copiar / recortar / colar quadros
+	Copy Frames	Copiar quadros
+	Copy look from	Copiar visual de
+	Copy opacity, blend mode, label colour, folder, peg, depth and effects to this layer	Copia opacidade, modo de mesclagem, cor do rótulo, pasta, pino, profundidade e efeitos para esta camada
+	Copy Pixels	Copiar pixels
+	Copy the layer with its drawings, just above it	Copia a camada com seus desenhos, logo acima dela
+	Could not keep the workspace: {error}	Não foi possível manter o espaço de trabalho: {error}
+	Could not make the folder {dir}: {error}	Não foi possível criar a pasta {dir}: {error}
+	Could not open the effects: {error}	Não foi possível abrir os efeitos: {error}
+	Could not open the palette: {error}	Não foi possível abrir a paleta: {error}
+	Could not open {file}: {error}	Não foi possível abrir {file}: {error}
+	Could not save the effects: {error}	Não foi possível salvar os efeitos: {error}
+	Could not save the palette: {error}	Não foi possível salvar a paleta: {error}
+	Could not save: {error}	Não foi possível salvar: {error}
+	Crop to Camera	Cortar para a câmera
+	Crop to the camera frame at the current frame (no rotation)	Cortar para o quadro da câmera no quadro atual (sem rotação)
+	Current colour #{hex}	Cor atual #{hex}
+	Current colour: open the Colour panel	Cor atual: abrir o painel Cor
+	Curve ruler	Régua curva
+	Curve: {source} to {target}	Curva: de {source} para {target}
+	Custom curve	Curva personalizada
+	Cut Frames	Recortar quadros
+	Cut Pixels	Recortar pixels
+	Cut the clip in two at the current frame	Divide o clipe em dois no quadro atual
+	Dabs per step	Carimbos por passo
+	Dark colour	Cor escura
+	Default size	Tamanho padrão
+	Delete Current Layer	Excluir camada atual
+	Delete Frame	Excluir quadro
+	Delete frame	Excluir quadro
+	Delete Frame in All Layers	Excluir quadro em todas as camadas
+	Delete Item	Excluir item
+	Delete Palette	Excluir paleta
+	Delete Peg	Excluir pino
+	Delete Swatch	Excluir amostra
+	Delete the current layer	Exclui a camada atual
+	Delete {name}	Excluir {name}
+	Detect Mouths from Sound	Detectar bocas a partir do som
+	Digits in frame numbers	Dígitos nos números de quadro
+	Distance from the drawing plane for the camera: above 0 is further away, below 0 nearer	Distância do plano do desenho para a câmera: acima de 0 fica mais longe, abaixo de 0, mais perto
+	Don’t Save	Não salvar
+	Drag around an area to fill it	Arraste ao redor de uma área para preenchê-la
+	Drag around the centre to turn the view; double-click puts it upright	Arraste ao redor do centro para girar a vista; o clique duplo a endireita
+	Drag from start to end; inside the selection when there is one	Arraste do início ao fim; dentro da seleção, quando houver uma
+	Drag further from the pivot to scale or turn	Arraste para mais longe do pivô para redimensionar ou girar
+	Drag inside to move, a corner to scale, the top knob to rotate	Arraste dentro para mover, um canto para redimensionar, o botão superior para girar
+	Drag the four corners freely (perspective), then Apply	Arraste os quatro cantos livremente (perspectiva) e depois Aplicar
+	Drag the handles to move, scale or turn the selection	Arraste as alças para mover, redimensionar ou girar a seleção
+	Drag to move this end of the loop range, or use the arrow keys when it has the focus	Arraste para mover esta ponta do intervalo de repetição, ou use as setas quando ela estiver em foco
+	Drag to move, a corner to scale, the knob to turn, the cross to move the pivot	Arraste para mover, um canto para redimensionar, o botão para girar, a cruz para mover o pivô
+	Drag to pan; wheel zooms, Alt+wheel rotates	Arraste para deslocar a vista; a roda aplica zoom, Alt+roda gira
+	Draw the peg's other values faintly, each scaled to fit, to compare their timing	Desenha os outros valores do pino de forma esmaecida, cada um ajustado para caber, para comparar o tempo deles
+	Drawing	Desenho
+	Drawing at frame {n}: {mark}	Desenho no quadro {n}: {mark}
+	Drawing duplicated	Desenho duplicado
+	Drawing files	Arquivos de desenho
+	Drawing Layer	Camada de desenho
+	Drawing Library	Biblioteca de desenhos
+	Drawing names	Nomes dos desenhos
+	Drawing thumbnails in the cells	Miniaturas dos desenhos nas células
+	Drawing {id}	Desenho {id}
+	drawing {id}	desenho {id}
+	Drawing {id}, {name}	Desenho {id}, {name}
+	drawing {id}, {name}	desenho {id}, {name}
+	Drawing {n}	Desenho {n}
+	drawing {n}	desenho {n}
+	Drawing: a big canvas, colour and brushes on the right, the timeline below	Desenho: uma tela de pintura grande, cores e pincel à direita, a linha do tempo embaixo
+	Drawings	Desenhos
+	Drawings are moved, never resampled; paint outside the new canvas is cut (undo brings it back).	Os desenhos são movidos, nunca reamostrados; a pintura fora da nova tela é cortada (desfazer a traz de volta).
+	Drawings no frame shows	Desenhos que nenhum quadro mostra
+	Dream	Sonho
+	Drop shadow	Sombra projetada
+	Drop the text (Escape)	Descartar o texto (Escape)
+	Dry chalk	Giz seco
+	Dry wash	Aguada seca
+	Duplicate Brush	Duplicar pincel
+	Duplicate clip {n} here	Duplicar o clipe {n} aqui
+	Duplicate Current Layer	Duplicar camada atual
+	Duplicate Drawing	Duplicar desenho
+	Duplicate drawing	Duplicar desenho
+	Duplicate Swatch	Duplicar amostra
+	Dynamics for {target}	Dinâmica de {target}
+	Each drawing on {n}s	Cada desenho em {n}s
+	Ease curve	Curva de amortecimento
+	Ease for {n} chosen keys	Amortecimento de {n} quadros-chave escolhidos
+	Ease handles: {a}, {b} and {c}, {d}	Alças de amortecimento: {a}, {b} e {c}, {d}
+	Ease in	Suavizar entrada
+	Ease in and out	Suavizar entrada e saída
+	Ease out	Suavizar saída
+	Ease to next key	Amortecer até o próximo quadro-chave
+	Edit Decisions (OpenTimelineIO)…	Decisões de edição (OpenTimelineIO)…
+	Edit swatch	Editar amostra
+	Edit Swatch…	Editar amostra…
+	Edit the curve of {source}	Editar a curva de {source}
+	Effect stack	Pilha de efeitos
+	Effects on {layer}, frame {frame}	Efeitos em {layer}, quadro {frame}
+	Ellipse ruler	Régua elíptica
+	Ellipse select	Seleção elíptica
+	Empty	Vazia
+	Empty Only	Somente vazios
+	Erase Selection	Apagar seleção
+	Erasers	Borrachas
+	Every drawing of the layer	Todos os desenhos da camada
+	Every panel back in its first place	Todos os painéis de volta ao primeiro lugar
+	Every unlocked layer: paint in the old colour takes the new one	Todas as camadas desbloqueadas: a pintura na cor antiga recebe a nova
+	Export Brush…	Exportar pincel…
+	Export failed: {error}	Falha na exportação: {error}
+	Export Mouth Sheet…	Exportar folha de bocas…
+	Export paper	Exportar papel
+	Export Sound Mix…	Exportar mixagem de som…
+	Export through the camera	Exportar através da câmera
+	Exported {count} files to {folder}	{count} arquivos exportados para {folder}
+	Exported {count} frames to {folder}	{count} quadros exportados para {folder}
+	Exported {file}	{file} exportado
+	Exposure emptied	Exposição esvaziada
+	Exposure sheet	Folha de exposição
+	Exposure sheet: the sheet down the right side, layers as columns	Folha de exposição: a folha no lado direito, camadas como colunas
+	Fade in	Aparecer gradualmente
+	Fade other layers	Esmaecer outras camadas
+	Fade out	Desaparecer gradualmente
+	Fade per step	Esmaecimento por passo
+	Fade to transparent	Esmaecer até a transparência
+	Favourites	Favoritos
+	Field Guide	Guia de campos
+	File {name}	Arquivo {name}
+	Fill Empty Frames	Preencher quadros vazios
+	Fill only empty areas; a click on paint does nothing	Preenche apenas áreas vazias; clicar na pintura não faz nada
+	Fill Selection	Preencher seleção
+	Fill selection	Preencher seleção
+	Fill the area under the click	Preenche a área sob o clique
+	Fill the canvas	Preencher a tela de pintura
+	Filled	Preenchido
+	Film	Filme
+	Find a command	Localizar um comando
+	Find a command by its name or key ({key})	Localize um comando pelo nome ou pela tecla ({key})
+	Find brush	Localizar pincel
+	Find Command	Localizar comando
+	Fine liner	Traço fino
+	Finish the line where the pen lifts	Terminar a linha onde a caneta se levanta
+	Finish the stroke first	Termine primeiro o traçado
+	First / last frame	Primeiro / último quadro
+	First Frame	Primeiro quadro
+	First frame	Primeiro quadro
+	first frame	primeiro quadro
+	Fit / actual size	Ajustar / tamanho real
+	Fit inside the canvas	Ajustar dentro da tela de pintura
+	Fit to Window	Ajustar à janela
+	Flatten Layers	Achatar camadas
+	Flip Drawing Horizontally	Inverter desenho horizontalmente
+	Flip Drawing Vertically	Inverter desenho verticalmente
+	Flip H	Inverter H
+	Flip Horizontally	Inverter horizontalmente
+	Flip horizontally	Inverter horizontalmente
+	Flip to Next Chosen Frame	Folhear para o próximo quadro escolhido
+	Flip to the next chosen frame	Folhear para o próximo quadro escolhido
+	Flip to the previous chosen frame	Folhear para o quadro escolhido anterior
+	Flip V	Inverter V
+	Flip Vertically	Inverter verticalmente
+	Flip vertically	Inverter verticalmente
+	Float	Flutuar
+	Flow	Fluxo
+	Flow jitter	Variação do fluxo
+	Focus Exposure Sheet	Focar a folha de exposição
+	Fold {name}	Recolher {name}
+	Folder for the exposure sheet and drawings	Pasta para a folha de exposição e os desenhos
+	Folder for the JPEG frames	Pasta para os quadros JPEG
+	Folder for the layer sequences	Pasta para as sequências de camadas
+	Folder for the OpenEXR frames	Pasta para os quadros OpenEXR
+	Folder for the PNG frames	Pasta para os quadros PNG
+	Folder for the TGA frames	Pasta para os quadros TGA
+	Folder for the TIFF frames	Pasta para os quadros TIFF
+	Folder {name}	Pasta {name}
+	Folder {n}	Pasta {n}
+	For review copies: a bar along the bottom of every frame	Para cópias de revisão: uma barra na parte inferior de cada quadro
+	Four ways	Quatro direções
+	Four-way	Quatro direções
+	Frame rate	Taxa de quadros
+	Frame ruler	Régua de quadros
+	Frame {frame} / {total}	Quadro {frame} / {total}
+	Frame {n} (between keys)	Quadro {n} (entre quadros-chave)
+	Frame {n} added to the flip set ({count} frames)	Quadro {n} adicionado ao conjunto de folheio ({count} quadros)
+	Frame {n} has no drawing	O quadro {n} não tem desenho
+	Frame {n} taken out of the flip set	Quadro {n} retirado do conjunto de folheio
+	Frame {n}, {tc}: {text}	Quadro {n}, {tc}: {text}
+	Frame {n}: {text}	Quadro {n}: {text}
+	Frames	Quadros
+	Frames down the page, layers as columns	Quadros descendo a página, camadas como colunas
+	Frames either side for Play Around	Quadros de cada lado para Reproduzir ao redor
+	Frames per second	Quadros por segundo
+	Frames per second of the shot	Quadros por segundo da tomada
+	Frames {a}–{b}, {px} px	Quadros {a}–{b}, {px} px
+	Full size	Tamanho total
+	Gaps	Lacunas
+	Ghosts	Fantasmas
+	GIMP palette (.gpl) or Photoshop swatches (.aco)	Paleta do GIMP (.gpl) ou amostras do Photoshop (.aco)
+	Give an area already painted on this layer a new colour	Dá uma nova cor a uma área já pintada nesta camada
+	Give the preset a name	Dê um nome à predefinição
+	Give the workspace a name	Dê um nome ao espaço de trabalho
+	Glow and fringe	Brilho e franja
+	Glow colour	Cor do brilho
+	Go	Ir
+	Go back to just after this step	Voltar ao ponto logo após este passo
+	Go To	Ir para
+	Go To Frame	Ir para o quadro
+	Gradient map	Mapa de degradê
+	Grain from Image…	Grão a partir de imagem…
+	Grain image	Imagem de grão
+	Grain size	Tamanho do grão
+	Grain strength	Intensidade do grão

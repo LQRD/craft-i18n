@@ -1,0 +1,400 @@
+# Drafts of locales/pt-br/tooncraft.tsv: rows not yet accepted by a Reviewer.
+	 fr
+	 frames
+	0: four, or more for a long shot
+	1 Each Side
+	1 frame
+	2 Each Side
+	2 frames
+	3 Each Side
+	3 frames
+	4 frames
+	5 Each Side
+	5 frames
+	6 frames
+	7 frames
+	8 frames
+	a command or a key, like Ctrl+Z
+	A copy of the clip starting at the current frame
+	A layer below for colour that follows this layer's drawings and timing
+	a name or a key
+	A new layer
+	A new peg; with a peg selected, the new one hangs from it
+	A short bouncing-ball shot to try things on
+	A shot keeps at least one layer
+	A track per layer and a clip per exposure, for editing and pipeline tools
+	A window of its own
+	About ToonCraft
+	Actual size
+	Add a look
+	Add a Peg for This Layer
+	Add All to Palette
+	Add another kind of layer: a reference image or a sound
+	Add Area
+	Add Colour Layer
+	Add Concentric Ruler
+	Add Current Brush
+	Add Current Colour
+	Add Curve Ruler
+	Add effect
+	Add Ellipse Ruler
+	Add File to Shot Library
+	Add Frames to Library
+	Add Inbetweens
+	Add Layer Above
+	Add light
+	Add Marker
+	Add Marker Here
+	Add One-Point Perspective
+	Add or remove a marker on this frame
+	Add or remove this frame from the flip set
+	Add Other
+	Add Peg
+	Add point
+	Add Shake Here
+	Add Sound…
+	Add Straight Ruler
+	Add the effects saved in a .toonfx file to this layer
+	Add Three-Point Perspective
+	Add to or Remove from Flip Set
+	Add Two-Point Perspective
+	Add {name} to favourites
+	Added {n} effects
+	After
+	After, step {n}
+	Airbrush
+	Airbrushes
+	All visible layers
+	An image under the drawing, locked and faded, shown for the whole shot
+	and
+	Angle jitter
+	Animated GIF
+	Animated GIF…
+	Animated PNG
+	Animated PNG…
+	Animated WebP
+	Animated WebP, Lossy
+	Animated WebP, Lossy…
+	Animated WebP…
+	Antialiased edges keep their softness; one undo step
+	Any colour
+	Apply Box
+	Apply Distort
+	Apply Skew
+	Around
+	As a GIMP palette (.gpl)
+	Audio tracks
+	Autosave every
+	Back to its first layout
+	Back to the previous colour
+	Basics
+	becomes the current colour
+	Before
+	Before, step {n}
+	Behind
+	Beside {panel}
+	Bicubic (sharp)
+	Bigger brush
+	Bilinear (smooth)
+	blank
+	Blank frame: drawing here starts a new drawing.
+	Blend
+	BoardCraft Board or Animatic…
+	Breakdown
+	Brightness jitter
+	Brush
+	Brush deleted
+	Brush duplicated
+	Brush files
+	Brush imported
+	Brush opacity
+	Brush pen
+	Brush preset
+	Brush preset: {name}
+	Brush preview: a stroke drawn with the current settings
+	Brush renamed to {name}
+	Brush saved
+	Brush settings reverted
+	Brush {name} loaded
+	Built-in brushes cannot be changed; duplicate one to make your own
+	Burn in the shot, frame and timecode
+	By
+	By drawings
+	By frames
+	Camera
+	Cancel Distort
+	Canvas Size
+	Canvas Size…
+	Canvas weave
+	Canvas zoom
+	Canvas: {layer}, frame {frame}
+	Centre
+	Centre X
+	Centre Y
+	Chalk
+	Chalks
+	Change every frame
+	Change {what}
+	Choose a brush tool first
+	Choose a brush tool to change its settings.
+	Choose a layer
+	Choose Change, then press the new key. Escape cancels.
+	Choose frames to flip first (Ctrl+Alt+Enter on each)
+	Choose keys to ease them
+	Chosen: {name}
+	Clean ink
+	Clear Drawing
+	Clear Flip Set
+	Clear Frame
+	Clear frame
+	Clear frame / erase selection
+	Clear In and Out
+	Clear Recent Shots
+	Clear {mouth}
+	Click an area to select the pixels like it
+	Click the canvas to pick a colour (Alt+click with any brush)
+	Click the canvas to place text; Enter places it at the keyboard pen
+	Click to place points; Enter or double-click finishes
+	Click to zoom in, Alt+click to zoom out, drag left or right to zoom smoothly
+	Clip to Layer Below
+	Clip to the layer below
+	Clip volume here
+	Clip {n}: {name}
+	clipped
+	Close gaps
+	Close gaps by default
+	Close gaps up to about {n} px
+	Closed (M B P)
+	Clouds
+	Colour #{hex}
+	Colour burn
+	Colour dodge
+	Colour fringe
+	Colour jitter
+	Colour key
+	Colour layer added: paint under the lines, it follows their timing
+	Colour of the drawings after this one
+	Colour of the drawings before this one
+	Colour of {layer}
+	Colour opacity
+	Colour Picker
+	Colour picker
+	Colour pickup
+	Colour to replace
+	Colours
+	Colours already premultiplied
+	Colours you paint with show up here
+	Comic
+	Concentric ruler
+	Copied
+	Copied {frames} frames from {layers} layers
+	copy
+	Copy / cut / paste frames
+	Copy Frames
+	Copy look from
+	Copy opacity, blend mode, label colour, folder, peg, depth and effects to this layer
+	Copy Pixels
+	Copy the layer with its drawings, just above it
+	Could not keep the workspace: {error}
+	Could not make the folder {dir}: {error}
+	Could not open the effects: {error}
+	Could not open the palette: {error}
+	Could not open {file}: {error}
+	Could not save the effects: {error}
+	Could not save the palette: {error}
+	Could not save: {error}
+	Crop to Camera
+	Crop to the camera frame at the current frame (no rotation)
+	Current colour #{hex}
+	Current colour: open the Colour panel
+	Curve ruler
+	Curve: {source} to {target}
+	Custom curve
+	Cut Frames
+	Cut Pixels
+	Cut the clip in two at the current frame
+	Dabs per step
+	Dark colour
+	Default size
+	Delete Current Layer
+	Delete Frame
+	Delete frame
+	Delete Frame in All Layers
+	Delete Item
+	Delete Palette
+	Delete Peg
+	Delete Swatch
+	Delete the current layer
+	Delete {name}
+	Detect Mouths from Sound
+	Digits in frame numbers
+	Distance from the drawing plane for the camera: above 0 is further away, below 0 nearer
+	Don’t Save
+	Drag around an area to fill it
+	Drag around the centre to turn the view; double-click puts it upright
+	Drag from start to end; inside the selection when there is one
+	Drag further from the pivot to scale or turn
+	Drag inside to move, a corner to scale, the top knob to rotate
+	Drag the four corners freely (perspective), then Apply
+	Drag the handles to move, scale or turn the selection
+	Drag to move this end of the loop range, or use the arrow keys when it has the focus
+	Drag to move, a corner to scale, the knob to turn, the cross to move the pivot
+	Drag to pan; wheel zooms, Alt+wheel rotates
+	Draw the peg's other values faintly, each scaled to fit, to compare their timing
+	Drawing
+	Drawing at frame {n}: {mark}
+	Drawing duplicated
+	Drawing files
+	Drawing Layer
+	Drawing Library
+	Drawing names
+	Drawing thumbnails in the cells
+	Drawing {id}
+	drawing {id}
+	Drawing {id}, {name}
+	drawing {id}, {name}
+	Drawing {n}
+	drawing {n}
+	Drawing: a big canvas, colour and brushes on the right, the timeline below
+	Drawings
+	Drawings are moved, never resampled; paint outside the new canvas is cut (undo brings it back).
+	Drawings no frame shows
+	Dream
+	Drop shadow
+	Drop the text (Escape)
+	Dry chalk
+	Dry wash
+	Duplicate Brush
+	Duplicate clip {n} here
+	Duplicate Current Layer
+	Duplicate Drawing
+	Duplicate drawing
+	Duplicate Swatch
+	Dynamics for {target}
+	Each drawing on {n}s
+	Ease curve
+	Ease for {n} chosen keys
+	Ease handles: {a}, {b} and {c}, {d}
+	Ease in
+	Ease in and out
+	Ease out
+	Ease to next key
+	Edit Decisions (OpenTimelineIO)…
+	Edit swatch
+	Edit Swatch…
+	Edit the curve of {source}
+	Effect stack
+	Effects on {layer}, frame {frame}
+	Ellipse ruler
+	Ellipse select
+	Empty
+	Empty Only
+	Erase Selection
+	Erasers
+	Every drawing of the layer
+	Every panel back in its first place
+	Every unlocked layer: paint in the old colour takes the new one
+	Export Brush…
+	Export failed: {error}
+	Export Mouth Sheet…
+	Export paper
+	Export Sound Mix…
+	Export through the camera
+	Exported {count} files to {folder}
+	Exported {count} frames to {folder}
+	Exported {file}
+	Exposure emptied
+	Exposure sheet
+	Exposure sheet: the sheet down the right side, layers as columns
+	Fade in
+	Fade other layers
+	Fade out
+	Fade per step
+	Fade to transparent
+	Favourites
+	Field Guide
+	File {name}
+	Fill Empty Frames
+	Fill only empty areas; a click on paint does nothing
+	Fill Selection
+	Fill selection
+	Fill the area under the click
+	Fill the canvas
+	Filled
+	Film
+	Find a command
+	Find a command by its name or key ({key})
+	Find brush
+	Find Command
+	Fine liner
+	Finish the line where the pen lifts
+	Finish the stroke first
+	First / last frame
+	First Frame
+	First frame
+	first frame
+	Fit / actual size
+	Fit inside the canvas
+	Fit to Window
+	Flatten Layers
+	Flip Drawing Horizontally
+	Flip Drawing Vertically
+	Flip H
+	Flip Horizontally
+	Flip horizontally
+	Flip to Next Chosen Frame
+	Flip to the next chosen frame
+	Flip to the previous chosen frame
+	Flip V
+	Flip Vertically
+	Flip vertically
+	Float
+	Flow
+	Flow jitter
+	Focus Exposure Sheet
+	Fold {name}
+	Folder for the exposure sheet and drawings
+	Folder for the JPEG frames
+	Folder for the layer sequences
+	Folder for the OpenEXR frames
+	Folder for the PNG frames
+	Folder for the TGA frames
+	Folder for the TIFF frames
+	Folder {name}
+	Folder {n}
+	For review copies: a bar along the bottom of every frame
+	Four ways
+	Four-way
+	Frame rate
+	Frame ruler
+	Frame {frame} / {total}
+	Frame {n} (between keys)
+	Frame {n} added to the flip set ({count} frames)
+	Frame {n} has no drawing
+	Frame {n} taken out of the flip set
+	Frame {n}, {tc}: {text}
+	Frame {n}: {text}
+	Frames
+	Frames down the page, layers as columns
+	Frames either side for Play Around
+	Frames per second
+	Frames per second of the shot
+	Frames {a}–{b}, {px} px
+	Full size
+	Gaps
+	Ghosts
+	GIMP palette (.gpl) or Photoshop swatches (.aco)
+	Give an area already painted on this layer a new colour
+	Give the preset a name
+	Give the workspace a name
+	Glow and fringe
+	Glow colour
+	Go
+	Go back to just after this step
+	Go To
+	Go To Frame
+	Gradient map
+	Grain from Image…
+	Grain image
+	Grain size
+	Grain strength

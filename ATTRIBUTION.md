@@ -269,6 +269,13 @@ Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room
 `Half-Width Line-End Punctuation`, `Ink Limit`, `Note`. No native-speaker review of these rows is recorded. 128
 are listed in `drafts/pt-br/designcraft.tsv`.
 
+## AniCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-25)
+
+509 rows of `locales/pt-br/anicraft.tsv`, from `Resize the left dock` to `“{name}” is already open.`. The
+English was checked against `anicraft@a34e95a8` and craft-libs. They were translated with Claude Code for Lucas
+Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
+review of these rows is recorded. 509 are listed in `drafts/pt-br/`.
+
 ## WordCraft manual Viewing mode (Romanian)
 
 Bogdan Claudiu Petanec (@multipointmaster-glitch), with Codex assistance,

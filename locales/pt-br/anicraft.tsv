@@ -2092,54 +2092,108 @@ button state	Down	Pressionado
 	Resize the dock above the stage	Redimensionar o encaixe acima do palco
 	Resize the dock below the stage	Redimensionar o encaixe abaixo do palco
 	Resize the layer names and the frames	Redimensionar os nomes das camadas e os quadros
+	Resize the left dock	Redimensionar o painel acoplado esquerdo
 	Resize the right-hand panels	Redimensionar os painéis à direita
 	Resize the timeline	Redimensionar a linha do tempo
+	Resize {first} and {second}	Redimensionar {first} e {second}
+	Rest	Repouso
 	Restart from frame 1 with the document as it is now ({key})	Reiniciar a partir do quadro 1 com o documento como está agora ({key})
 	Restore Autosaved Document	Restaurar documento salvo automaticamente
 	Restore {name}	Restaurar {name}
 	Restored “{name}” as a new document (the file on disk is newer). Save to keep it.	“{name}” restaurado como um novo documento (o arquivo em disco é mais recente). Salve para mantê-lo.
 	Restored “{name}”. It isn't saved yet: Save to keep it.	“{name}” restaurado. Ainda não está salvo: Salve para mantê-lo.
 	Result {n} of {total}	Resultado {n} de {total}
+	Reverse Frames	Inverter quadros
+	Reversed frames {from} to {to} — {undo} to undo	Quadros {from} a {to} invertidos — {undo} para desfazer
 	Right 9-slice guide	Guia direita de 9 fatias
 	Right channel	Canal direito
 	Right channel volume	Volume do canal direito
+	Right margin	Margem direita
 	Right-click	Clique com o botão direito
 	Rises from silence to full volume while it plays	Aumenta do silêncio ao volume total durante a reprodução
 	Roadmap	Roteiro
 	Rotate 90° CCW	Girar 90° no sentido anti-horário
 	Rotate 90° CW	Girar 90° no sentido horário
 	Rotate Camera	Girar câmera
+	Rotate instances	Girar instâncias
+	Rough	Áspero
+	Rough edge	Borda áspera
 	Round	Arredondado
+	Round Taper	Afunilamento arredondado
+	Round dots spaced along the stroke.	Pontos redondos espaçados ao longo do traçado.
+	Rounded lips: oh, oo and w	Lábios arredondados: ó, ô e w
+	Row Spacing (Y)	Espaçamento entre linhas (Y)
+	Row X Offset	Deslocamento X da linha
+	Row Y Offset	Deslocamento Y da linha
+	Row number	Número da linha
+	Row offset Every N	Deslocar linha a cada N
+	Rulers, Grid and Guides	Réguas, grade e guias
 	Run	Executar
+	Run Command…	Executar comando…
 	Run Plug-in	Executar plug-in
+	Run a saved command (a .json file)	Executa um comando salvo (um arquivo .json)
+	Run it on the selection (one undo step)	Executar na seleção (um único passo de desfazer)
+	Run the text along the path the other way, on its other side	Percorre o caminho no sentido contrário, do outro lado
+	Run “{name}”	Executar “{name}”
+	Runs each time the viewer changes the field's text, on the timeline the field is on. Scripts hear the same event with addEventListener(Event.CHANGE, …).	É executado cada vez que o espectador altera o texto do campo, na linha do tempo em que o campo está. Os scripts recebem o mesmo evento com addEventListener(Event.CHANGE, …).
 	Runs in Test Movie and the HTML canvas export	Executa em Testar filme e na exportação HTML Canvas
 	Run…	Executar…
 	Rust crates: licence inventory	Crates Rust: inventário de licenças
 	SVG image	Imagem SVG
 	Safety	Segurança
 	Same for all	Igual para todos
+	Sample Colour	Amostrar cor
 	Sample animation	Animação de amostra
 	Sample rate	Taxa de amostragem
+	Save All	Salvar tudo
+	Save As Command	Salvar como comando
+	Save As Command…	Salvar como comando…
+	Save Brush	Salvar pincel
+	Save Ease	Salvar amortecimento
+	Save Filter Preset	Salvar predefinição de filtro
 	Save Preset	Salvar predefinição
 	Save Template	Salvar modelo
+	Save Workspace	Salvar espaço de trabalho
+	Save Workspace…	Salvar espaço de trabalho…
+	Save as	Salvar como
+	Save as Preset…	Salvar como predefinição…
+	Save brush as preset	Salvar pincel como predefinição
+@plural	Save changes to {n} document before closing?|Save changes to {n} documents before closing?	Salvar as alterações em {n} documento antes de fechar?|Salvar as alterações em {n} documentos antes de fechar?
 	Save changes to “{name}” before closing?	Salvar alterações em “{name}” antes de fechar?
 	Save document as	Salvar documento como
 	Save it in this category	Salvar nesta categoria
 	Save the document first: Publish writes its files beside it.	Salve o documento primeiro: a publicação grava os arquivos ao lado dele.
 	Save the document first: files go beside it.	Salve o documento primeiro: os arquivos são colocados ao lado dele.
+	Save these settings as one of your brushes	Salva estas configurações como um dos seus pincéis
+	Save these swatches as a swatch file (.json) for other documents	Salva estas amostras como um arquivo de amostras (.json) para outros documentos
 	Save your work and stop running tasks before installing an update.	Salve seu trabalho e interrompa as tarefas em execução antes de instalar uma atualização.
+	Saved command	Comando salvo
+	Saved command name	Nome do comando salvo
+	Saved commands	Comandos salvos
+	Saved commands are kept in a folder on your computer: save them in the desktop app.	Os comandos salvos ficam em uma pasta no seu computador: salve-os no aplicativo para desktop.
+	Saved commands are small JSON files: share one by sending it; Commands › Run Command… runs a file without adding it.	Comandos salvos são pequenos arquivos JSON: compartilhe um enviando-o; Comandos › Executar comando… executa um arquivo sem adicioná-lo.
 	Saved documents and exports go where you type in the save box; a plain name lands in the folder AniCraft was started from.	Documentos salvos e exportações vão para onde você digitar na caixa de salvamento; um nome simples vai para a pasta de onde o AniCraft foi iniciado.
+	Saved ease name	Nome do amortecimento salvo
+	Saved ease “{name}”	Amortecimento “{name}” salvo
+	Saved eases	Amortecimentos salvos
+	Saved the brush “{name}” to your brushes.	Pincel “{name}” salvo nos seus pincéis.
 	Saved the preset “{name}”	Predefinição “{name}” salva
 	Saved the template “{name}”. File › New from Template starts a document from it.	Modelo “{name}” salvo. Arquivo › Novo a partir de modelo inicia um documento a partir dele.
 	Saved {path}	{path} salvo
 	Saved {path} to your downloads	{path} salvo em seus downloads
+	Saved “{name}”: find it at the end of the Commands menu	“{name}” salvo: está no fim do menu Comandos
+	Saved:	Salvos:
+	Saves the brush in hand as one of yours (one with that name is replaced)	Salva o pincel em uso como um dos seus (um com o mesmo nome é substituído)
 	Scale X	Escala X
 	Scale Y	Escala Y
 	Scale height	Dimensionar altura
+	Scale of the value	Escala do valor
 	Scale to the browser window	Dimensionar para a janela do navegador
 	Scale width	Dimensionar largura
+	Scale, turn and skew it with the Gradient Transform tool (F).	Dimensione, gire e incline com a ferramenta Transformação de gradiente (F).
 	Scaled instances keep the corners outside the guides unscaled, stretch the edges one way and the centre both ways (for buttons and panels). Edit the symbol to drag the guides	Instâncias dimensionadas mantêm os cantos fora das guias sem distorção, esticam as bordas em uma direção e o centro em ambas as direções (para botões e painéis). Edite o símbolo para arrastar as guias
 	Scanning installed fonts…	Verificando fontes instaladas…
+	Scatter	Dispersão
 	Scene	Cena
 	Screenshots	Capturas de tela
 	Script	Script
@@ -2149,39 +2203,74 @@ button state	Down	Pressionado
 	Search for	Pesquisar por
 	Search the Library	Pesquisar na biblioteca
 	Search the Movie Explorer	Pesquisar no navegador do filme
+	Search the User Guide	Pesquisar no guia do usuário
 	Seconds	Segundos
+	Seconds into the video to begin at	Segundo do vídeo em que começar
+	Seconds of video to take. 0 takes it to its end	Segundos do vídeo a usar. 0 vai até o fim
 	Select All Frames	Selecionar todos os quadros
 	Select Connected	Selecionar conectados
 	Select Elements	Selecionar elementos
 	Select Layer	Selecionar camada
 	Select Parts	Selecionar partes
 	Select Unused Items	Selecionar itens não usados
+	Select a graphic symbol instance on the stage to choose the frame it starts on.	Selecione uma instância de símbolo gráfico no palco para escolher o quadro em que ela começa.
 	Select a keyframe with a sound to edit its envelope	Selecione um quadro-chave com áudio para editar seu envelope
+	Select a line to turn it into a fill. A fill on its own stays as it is	Selecione uma linha para transformá-la em preenchimento. Um preenchimento sozinho fica como está
+	Select a tweened span to edit its ease	Selecione um intervalo interpolado para editar o amortecimento
 	Select an item to preview it	Selecione um item para pré-visualizá-lo
 	Select at Point	Selecionar no ponto
 	Select one button or movie clip instance on the stage	Selecione uma instância de botão ou clipe de filme no palco
 	Select one button or movie clip instance on the stage to give it events (a graphic can't have them: set its symbol's Type in Properties).	Selecione uma instância de botão ou clipe de filme no palco para atribuir-lhe eventos (um elemento gráfico não pode tê-los: defina o Tipo do símbolo em Propriedades).
+	Select one button or movie clip instance on the stage to give it events (a graphic can't have them: set its symbol's Type in Properties). An input text field has a change event.	Selecione uma instância de botão ou de clipe de filme no palco para atribuir eventos a ela (um gráfico não pode ter eventos: defina o Tipo do símbolo em Propriedades). Um campo de texto de entrada tem um evento de alteração.
+	Select one symbol instance on the active layer to make an array.	Selecione uma instância de símbolo na camada ativa para criar uma matriz.
+	Select one symbol instance to bind to data.	Selecione uma instância de símbolo para vincular a dados.
 	Select some artwork first	Selecione uma arte primeiro
 	Select the object to see its path on the stage. Drag the path to bend it and its ends to move them; {drag} the path or the object to move the whole path. With the Subselection tool (A), drag points and handles, double-click the path to add a point (or Alt-click it with the Pen), Delete removes points, and right-click makes them smooth or corners.	Selecione o objeto para ver seu caminho no palco. Arraste o caminho para curvá-lo e suas extremidades para movê-las; {drag} o caminho ou o objeto para mover todo o caminho. Com a ferramenta Subseleção (A), arraste pontos e alças, dê um duplo clique no caminho para adicionar um ponto (ou Alt+clique com a Caneta), Delete remove pontos e o clique com o botão direito os torna suaves ou cantos.
+	Selectable	Selecionável
+	Selected one piece: a fill and its outline, and lines that meet, are separate pieces. Double-click to select the pieces joined to it	Uma parte selecionada: um preenchimento e seu contorno, e linhas que se encontram, são partes separadas. Clique duas vezes para selecionar as partes unidas a ela
 	Selected {name}	{name} selecionado
 	Selection Tool Target	Alvo da ferramenta Seleção
+	Selection edges hidden	Bordas da seleção ocultas
+	Selection edges shown	Bordas da seleção exibidas
 	Set Actions	Definir ações
+	Set Data Cell	Definir célula de dados
+	Set Data Table	Definir tabela de dados
+	Set Ease	Definir amortecimento
 	Set Frame Script	Definir script de quadro
+	Set Key Column	Definir coluna-chave
+	Set Point Weight	Definir peso do ponto
 	Set Script Class	Definir classe de script
+	Set Transformation Point	Definir ponto de transformação
 	Set Tween Easing	Definir amortecimento de interpolação
+	Set in the colour picker or picked with the Eyedropper. Choose Solid in the picker to fill with a colour again.	Definida no seletor de cores ou coletada com o Conta-gotas. Escolha Sólido no seletor para voltar a preencher com uma cor.
 	Set property	Definir propriedade
 	Shadow offset	Deslocamento de sombra
 	Shadow options	Opções de sombra
 	Shape Hints	Pontos de controle de forma
+	Shape the curve point by point, save it, copy it to other tweens	Molde a curva ponto a ponto, salve-a e copie-a para outras interpolações
 	Shape tween	Interpolação de forma
 	Short	Curto
+	Shortcut for “{name}”	Atalho para “{name}”
+	Shortcut…	Atalho…
+	Show Array	Mostrar matriz
+	Show Array Handles	Mostrar alças da matriz
 	Show Folder	Mostrar pasta
+	Show Panels	Mostrar painéis
 	Show all again	Mostrar tudo novamente
+	Show all layers	Mostrar todas as camadas
+	Show all layers as artwork	Mostrar todas as camadas como arte
+	Show all layers as outlines	Mostrar todas as camadas como contornos
 	Show another bitmap from the Library here, keeping its position and transform	Mostrar outro bitmap da Biblioteca aqui, mantendo sua posição e transformação
 	Show another symbol here, keeping position, colour effect, filters and name	Mostrar outro símbolo aqui, mantendo posição, efeito de cor, filtros e nome
+	Show border	Mostrar borda
+	Show grid	Mostrar grade
+	Show guides	Mostrar guias
 	Show hit areas	Mostrar áreas de clique
+	Show in File Explorer	Mostrar no Explorador de Arquivos
 	Show in the Movie Explorer	Mostrar no navegador do filme
 	Show only the effect, not the artwork	Mostrar apenas o efeito, não a arte
+	Show over objects	Mostrar sobre os objetos
+	Show the built-in preset {name}	Mostrar a predefinição integrada {name}
 	Show the keyframes between the markers at full strength, and select and move their artwork together	Mostrar os quadros-chave entre os marcadores com opacidade total, e selecionar e mover sua arte em conjunto
 	Show the markers on the frame ruler even when onion skin is off	Mostrar os marcadores na régua de quadros mesmo quando o papel vegetal estiver desativado
 	Show the stage as the movie shows it (View › Preview Through Camera)	Mostrar o palco como o filme o exibe (Exibir › Pré-visualizar pela câmera)
@@ -2192,23 +2281,55 @@ button state	Down	Pressionado
 	Show {name}	Mostrar {name}
 	Show/Hide Layer	Mostrar/ocultar camada
 	Shown	Exibido
+	Shown in your system's file viewer	Mostrado no visualizador de arquivos do sistema
+	Shows every row and column (or double-click the table in the list)	Mostra todas as linhas e colunas (ou clique duas vezes na tabela na lista)
 	Shows its Up frame	Mostra seu quadro Normal
+	Shows the folder your own themes are kept in.	Mostra a pasta onde ficam os seus temas.
+	Shows the points of shapes with bones: a square follows one bone, a triangle several. Click a bone to see the points it moves (filled). Click a point, or drag a box around points, to make them follow only that bone; Shift shares the bone with the ones they follow, Ctrl takes them from it. Turn on Paint Weights in Properties to brush the bone's influence on, off or smooth, shown as a heat map.	Mostra os pontos das formas com ossos: um quadrado segue um osso, um triângulo, vários. Clique em um osso para ver os pontos que ele move (preenchidos). Clique em um ponto, ou arraste um retângulo em torno de pontos, para que sigam apenas esse osso; Shift compartilha o osso com os que eles já seguem, Ctrl os retira dele. Ative Pintar pesos em Propriedades para pincelar a influência do osso (adicionar, remover ou suavizar), exibida como um mapa de calor.
+	Side	Lado
+	Sides	Lados
+	Silence below	Silêncio abaixo de
 	Silence this layer's sounds while you work and in every export	Silenciar os sons desta camada enquanto trabalha e em todas as exportações
+	Silence: the mouth at rest	Silêncio: a boca em repouso
+	Sine	Senoide
 	Single frame	Quadro único
+	Single frame holds the chosen frame; Loop and Play once play on from it	Quadro único mantém o quadro escolhido; Repetir e Reproduzir uma vez reproduzem a partir dele
+	Single line	Linha única
 	Six 2-second panels at 1920 × 1080, labelled Panel 1 to 6, with action- and title-safe areas	Seis painéis de 2 segundos a 1920 × 1080, rotulados de Painel 1 a 6, com áreas seguras para ações e títulos
 	Skipped	Ignorado
+	Slide X	Deslizar X
+	Slide Y	Deslizar Y
+	Smaller pictures fit more frames in view	Imagens menores permitem ver mais quadros
 	Smooth	Suave
 	Smooth (bezier)	Suave (Bézier)
+	Smooth angle above	Suavizar ângulos acima de
+	Smooth angle above, degrees	Suavizar ângulos acima de, em graus
+	Smooth angle below	Suavizar ângulos abaixo de
+	Smooth angle below, degrees	Suavizar ângulos abaixo de, em graus
 	Smooth when scaled or turned; off keeps hard pixel edges, for pixel art	Suavizar quando dimensionado ou girado; desativado mantém bordas de pixel nítidas, para pixel art
 	Smoothing	Suavização
+	Smoothing strength	Intensidade da suavização
+	Smooths only the corners in the ranges of angles that are on; the others keep their place and their handles.	Suaviza apenas os cantos nos intervalos de ângulos ativados; os outros mantêm a posição e as alças.
+	Smooths the corners at least this open, such as the small bumps along a hand-drawn line.	Suaviza os cantos com pelo menos esta abertura, como as pequenas saliências em uma linha feita à mão.
+	Smooths the corners at least this sharp: a corner's angle is the one between the two lines meeting there, 180° where the outline runs straight through.	Suaviza os cantos com pelo menos esta agudeza: o ângulo de um canto é o formado pelas duas linhas que se encontram nele, 180° onde o contorno segue reto.
 	Snap Point	Ponto de ajuste
+	Snap accuracy	Precisão do ajuste
+	Snap to Guides	Alinhar às guias
 	Snap to Objects	Ajustar a objetos
+	Snap to Pixels	Ajustar aos pixels
+	Snap to grid	Ajustar à grade
+	Snap to guides	Alinhar às guias
 	Snap to objects	Ajustar a objetos
 	Snapping	Ajuste automático
 	Social	Redes sociais
 	Social square	Quadrado para redes sociais
+	Soft Focus	Foco suave
+	Soft Shadow	Sombra suave
+	Soften Fill Edges	Suavizar bordas do preenchimento
+	Soften Fill Edges…	Suavizar bordas do preenchimento…
 	Solid	Sólido
 	Solid, dashed or dotted	Sólido, tracejado ou pontilhado
+	Some artwork on this frame is left out: it holds more than AniCraft draws at once. Nothing is lost. Look for symbols nested many times over.	Parte da arte neste quadro não é exibida: ele contém mais do que o AniCraft desenha de uma só vez. Nada foi perdido. Procure símbolos aninhados muitas vezes.
 	Some plug-ins could not be loaded: {list}	Alguns plug-ins não puderam ser carregados: {list}
 	Sound	Som
 	Sound Settings	Configurações de som
@@ -2217,11 +2338,38 @@ button state	Down	Pressionado
 	Sound sync	Sincronização de som
 	Sound · {seconds} s	Som · {seconds} s
 	Sound, image or drawing	Som, imagem ou desenho
+	Sounds	Sons
 	Sounds and bitmaps	Sons e bitmaps
 	Sounds on keyframes, and bitmaps	Sons em quadros-chave e bitmaps
+	Space Evenly Horizontally	Espaçar uniformemente na horizontal
+	Space Evenly Vertically	Espaçar uniformemente na vertical
 	Space between the dots	Espaço entre os pontos
+	Spacing X	Espaçamento X
+	Spacing Y	Espaçamento Y
+	Spacing ↔	Espaçamento ↔
+	Spacing ↕	Espaçamento ↕
+	Span Length	Duração do intervalo
+	Spatial Array	Matriz espacial
+	Speed as pressure	Velocidade como pressão
+	Spiral	Espiral
+	Spiral Offset	Deslocamento da espiral
+	Split Audio	Dividir áudio
+	Split Motion	Dividir movimento
+	Split the motion tween in two at frame {frame} — {undo} to undo	Interpolação de movimento dividida em duas no quadro {frame} — {undo} para desfazer
+	Split the sound at frame {frame} — {undo} to undo	Som dividido no quadro {frame} — {undo} para desfazer
+	Spread lips: ee and e, and the hiss of s and t	Lábios esticados: i e é, e o chiado do s e do t
+	Spring	Mola
+	Spring damping	Amortecimento da mola
+	Spring strength	Força da mola
+	Springs	Molas
 	Sprite sheet	Folha de sprites
+	Square corners.	Cantos retos.
+	Square corners; a whole, closed oval with no hole.	Cantos retos; uma oval inteira e fechada, sem furo.
 	Square post	Publicação quadrada
+	Squash and stretch without growing: scale goes geometrically between keys, and a scale axis without keys follows the other so the area stays	Achatar e esticar sem crescer: a escala varia geometricamente entre as chaves, e um eixo de escala sem chaves acompanha o outro para que a área se mantenha
+	Squash and stretch without growing: scale goes geometrically between keys, so keys of one area keep it on every frame	Achatar e esticar sem crescer: a escala varia geometricamente entre as chaves, de modo que chaves com a mesma área a mantêm em todos os quadros
+	Stack With	Empilhar com
+	Stack first copy in front	Empilhar a primeira cópia na frente
 	Stage	Palco
 	Stage Rendering	Renderização do palco
 	Stage colour	Cor do palco
@@ -2229,18 +2377,38 @@ button state	Down	Pressionado
 	Stage height	Altura do palco
 	Stage size	Tamanho do palco
 	Stage width	Largura do palco
+	Stage · Array preview	Palco · Pré-visualização da matriz
 	Stage · previewing through the camera · {tool} tool · frame {frame}	Palco · pré-visualizando pela câmera · ferramenta {tool} · quadro {frame}
 	Stage · {tool} tool · frame {frame}	Palco · ferramenta {tool} · quadro {frame}
+	Stagger	Escalonar
+	Stamp the tip as separate dabs along the stroke	Carimba a ponta como marcas separadas ao longo do traçado
+	Star point size	Tamanho das pontas da estrela
 	Star points	Pontas da estrela
 	Start	Iniciar
 	Start Screen	Tela inicial
+	Start X	X inicial
+	Start Y	Y inicial
+	Start a bone inside a shape, or on a symbol instance and drag to the instance or shape it moves.	Comece um osso dentro de uma forma, ou em uma instância de símbolo, e arraste até a instância ou forma que ele move.
 	Start a bone on a symbol instance (convert artwork with F8), then drag to the instance it moves.	Inicie um osso em uma instância de símbolo (converta a arte com F8), depois arraste para a instância que ele move.
+	Start angle	Ângulo inicial
+	Start at	Começar em
+	Start at (seconds)	Começar em (segundos)
+	Start it from the menu like any app, and open .anicraft, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Abra-o pelo menu como qualquer aplicativo e abra arquivos .anicraft, .fla e .xfl com um clique duplo. Somente a sua própria pasta de dados é alterada; Preferências › Sobre o remove novamente.
 	Starting the graphics card…	Iniciando a placa gráfica…
+	Static text	Texto estático
+	Static text is drawn as laid out. Scripts set dynamic text while the movie plays; viewers type into input text.	O texto estático é desenhado como foi diagramado. Os scripts definem o texto dinâmico durante a reprodução do filme; os espectadores digitam no texto de entrada.
+	Stay on this symbol whatever is selected; a pick then goes to its instance at the playhead	Permanece neste símbolo, seja qual for a seleção; uma escolha então vai para a instância dele no cursor de reprodução
+	Step	Degrau
 	Step one frame	Avançar um quadro
+	Steps	Etapas
 	Stereo	Estéreo
 	Stop after the frame being made; formats not started don't run	Parar após o quadro que está sendo gerado; formatos não iniciados não executam
 	Stop colour (this stop stays transparent)	Cor do ponto de parada (este ponto permanece transparente)
+	Stop reading the video. The document stays as it is	Para de ler o vídeo. O documento fica como está
+	Stop the export; nothing is written	Interrompe a exportação; nada é gravado
 	Stop the preview	Parar a pré-visualização
+	Stop {n}	Parada {n}
+	Stop {stop} at	Parada {stop} em
 	Stopping…	Parando…
 	Stops this sound	Interrompe este som
 	Storyboard	Storyboard
@@ -2249,22 +2417,42 @@ button state	Down	Pressionado
 	Straighten	Endireitar
 	Straighten Path	Endireitar caminho
 	Straighten motion path	Endireitar trajetória de movimento
+	Straighten strength	Intensidade do endireitamento
 	Stream	Fluxo
+@plural	Stretched the tween to {n} frame, its keys in proportion — {undo} to undo|Stretched the tween to {n} frames, its keys in proportion — {undo} to undo	Interpolação esticada para {n} quadro, com as chaves em proporção — {undo} para desfazer|Interpolação esticada para {n} quadros, com as chaves em proporção — {undo} para desfazer
 	Stroke Style	Estilo do traçado
 	Stroke cap	Extremidade do traçado
 	Stroke colour	Cor do traçado
+	Stroke colour: click to pick the colour and how clear it is	Cor do traçado: clique para escolher a cor e a transparência
 	Stroke join	Junção do traçado
 	Stroke on/off	Ativar/desativar traçado
 	Stroke style	Estilo do traçado
 	Stroke width	Largura do traçado
 	Stroke width profile	Perfil de largura do traçado
+	Stroke width: drag all the way down for a hairline	Largura do traçado: arraste até o fim para baixo para obter uma linha finíssima
 	Strokes	Traçados
+	Strokes are one colour	Traçados têm uma só cor
 	Subselect	Subselecionar
 	Subselect Rectangle	Retângulo de subseleção
 	Subselection	Subseleção
+	Superscript and subscript	Sobrescrito e subscrito
+	Swap	Trocar
 	Swap Bitmap	Substituir bitmap
+	Swap Colours	Trocar cores
 	Swap Symbol	Substituir símbolo
+	Swap the stroke and fill colours	Troca as cores do traçado e do preenchimento
 	Swap…	Substituir…
+	Swatch clicks set the fill: a colour or a gradient	Cliques nas amostras definem o preenchimento: uma cor ou um gradiente
+	Swatch clicks set the stroke colour (gradients still go to the fill)	Cliques nas amostras definem a cor do traçado (gradientes continuam indo para o preenchimento)
+	Swatch file	Arquivo de amostras
+	Swatch file or GIMP palette	Arquivo de amostras ou paleta do GIMP
+	Swatch name	Nome da amostra
+	Swatch options: import, export, defaults	Opções de amostras: importar, exportar, padrões
+	Swatch {n}: {name}	Amostra {n}: {name}
+	Swatches Panel	Painel Amostras
+	Swatches set the	Amostras definem o
+	Swatches: the web-safe palette, the colours used lately and the document's swatches	Amostras: a paleta segura para a web, as cores usadas recentemente e as amostras do documento
+	Sweep	Varredura
 	Symbol Type	Tipo de símbolo
 	Symbol definitions	Definições de símbolo
 	Symbol instance	Instância de símbolo
@@ -2274,6 +2462,10 @@ button state	Down	Pressionado
 	Sync	Sincronização
 	System language ({name})	Idioma do sistema ({name})
 	Take it off the list	Remover da lista
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	Retire das escolhas a {n} etapa que não pode ser mantida (Ctrl+clique nela) para salvar as outras.|Retire das escolhas as {n} etapas que não podem ser mantidas (Ctrl+clique nelas) para salvar as outras.
+	Takes the mesh and its pins off the artwork on every keyframe: it shows as drawn again	Remove a malha e seus pinos da arte em todos os quadros-chave: ela volta a aparecer como foi desenhada
+	Taper at the end	Afunilar no final
+	Taper at the start	Afunilar no início
 	Taper both ends	Afunilar ambas as pontas
 	Taper end	Afunilar ponta final
 	Taper start	Afunilar ponta inicial
@@ -2282,77 +2474,214 @@ button state	Down	Pressionado
 	Template name	Nome do modelo
 	Test Movie	Testar filme
 	Test Movie — {name}	Testar filme — {name}
+	Test the movie ({key}): its trace actions, frame-script logs and anything that couldn't run appear here.	Teste o filme ({key}): as ações trace, os logs de scripts de quadro e tudo o que não pôde ser executado aparecem aqui.
+	Test the movie: its trace actions, frame-script logs and anything that couldn't run appear here.	Teste o filme: as ações trace, os logs de scripts de quadro e tudo o que não pôde ser executado aparecem aqui.
+	Text Character Style	Estilo de caractere do texto
+	Text Paragraph Style	Estilo de parágrafo do texto
+	Text Styles	Estilos de texto
+	Text Type	Tipo de texto
 	Text alignment	Alinhamento do texto
 	Text colour	Cor do texto
 	Text field	Campo de texto
 	Text fields	Campos de texto
+	Text link	Link do texto
+	Text on Path	Texto no caminho
 	Text on the stage	Texto no palco
 	Text to find	Texto a localizar
+	Text type	Tipo de texto
 	Text width	Largura do texto
+	Text: at the caret	Texto: no cursor de texto
+@plural	Text: {n} character selected|Text: {n} characters selected	Texto: {n} caractere selecionado|Texto: {n} caracteres selecionados
 	Text: {text}	Texto: {text}
 	That autosaved copy is gone	Aquela cópia salva automaticamente se foi
 	That bone is pinned (or hangs from a pinned bone): unpin it in Properties to drag it.	Esse osso está fixado (ou depende de um osso fixado): desafixe-o em Propriedades para arrastá-lo.
+	That fill is a solid colour. Click its Fill swatch and choose Linear, Radial or Bitmap to give it a gradient.	Esse preenchimento é uma cor sólida. Clique na amostra de Preenchimento e escolha Linear, Radial ou Bitmap para dar um gradiente a ele.
+	That is a large document. A reference layer shows the same video without keeping its frames.	Esse é um documento grande. Uma camada de referência mostra o mesmo vídeo sem manter os quadros dele.
+	That name belongs to a built-in workspace	Esse nome pertence a um espaço de trabalho integrado
+	That name is too long	Esse nome é longo demais
+	The ArtCraft Launcher's switch decides whether AI agents may use AniCraft (Settings › AI agents).	A chave no ArtCraft Launcher decide se agentes de IA podem usar o AniCraft (Configurações › Agentes de IA).
 	The GPU stage drew a picture the window can't show.	O palco da GPU desenhou uma imagem que a janela não consegue exibir.
+	The HTML export carries these characters' outlines in this field's font, so text a script sets looks the same in every browser. Left out, with a note in the export's report, when the font's licence doesn't allow embedding.	A exportação HTML leva os contornos destes caracteres na fonte deste campo, para que o texto definido por um script tenha a mesma aparência em todos os navegadores. São deixados de fora, com uma nota no relatório da exportação, quando a licença da fonte não permite incorporação.
 	The HTML page on, every other format off	A página HTML ativada, todos os outros formatos desativados
+	The Library folder the new symbol goes into	A pasta da biblioteca para onde vai o novo símbolo
 	The Library folder the new symbol goes into (the next conversion offers it again)	A pasta da biblioteca na qual o novo símbolo será colocado (a próxima conversão oferecerá novamente)
 	The Library has none	A Biblioteca não tem nenhum
+	The Mac's own graphics.	Os gráficos do próprio Mac.
+	The applications menu belongs to an AppImage on Linux: use the desktop app	O menu de aplicativos é um recurso do AppImage no Linux: use o aplicativo para desktop
+	The applications menu now starts this copy of AniCraft	O menu de aplicativos agora abre esta cópia do AniCraft
+	The artwork has a warp mesh. Add more pins, then drag one to bend it around the others.	A arte tem uma malha de distorção. Adicione mais pinos e arraste um para dobrá-la em torno dos outros.
+	The artwork keeps its place and size: the stage changes around it.	A arte mantém a posição e o tamanho: o palco muda em torno dela.
+	The base "{base}" is not one of "dark", "light" or "high-contrast".	A base "{base}" não é uma de "dark", "light" ou "high-contrast".
+@plural	The bone moves {n} point. {undo} to undo the stroke.|The bone moves {n} points. {undo} to undo the stroke.	O osso move {n} ponto. {undo} para desfazer a pincelada.|O osso move {n} pontos. {undo} para desfazer a pincelada.
+	The bones that move the point, and their shares	Os ossos que movem o ponto e a participação de cada um
+	The brush's radius on the stage ({keys})	Raio do pincel no palco ({keys})
 	The camera layer is hidden: the movie shows the stage as it is.	A camada da câmera está oculta: o filme mostra o palco como ele é.
+	The characters differ here; it shows the first one's. A change applies to all of them	Os caracteres diferem aqui; são mostrados os dados do primeiro. Uma alteração se aplica a todos
+	The characters in this text	Os caracteres deste texto
 	The class scripts create this symbol by (its linkage), extending {base}. Kept with the document; scripts don't run yet	Os scripts de classe criam este símbolo por (sua vinculação), estendendo {base}. Mantido com o documento; scripts ainda não executam
 	The class scripts create this symbol by (its linkage). Kept with the document; scripts don't run yet	Os scripts de classe criam este símbolo por (sua vinculação). Mantido com o documento; scripts ainda não executam
 	The class scripts run the main timeline as (the document class). Kept with the document; scripts don't run yet	Os scripts de classe executam a linha do tempo principal como (a classe do documento). Mantido com o documento; scripts ainda não executam
 	The colour of the layer's outlines and of its bar on the timeline	A cor dos contornos da camada e de sua barra na linha do tempo
+	The colour of {role}, {value}, is not written as "#rrggbb" or "#rrggbbaa".	A cor de {role}, {value}, não está escrita como "#rrggbb" ou "#rrggbbaa".
+	The column's number times this	O número da coluna multiplicado por este
+	The copied picture could not be pasted: {error}	Não foi possível colar a imagem copiada: {error}
+	The current Array preview cannot be applied.	A pré-visualização atual da matriz não pode ser aplicada.
 	The current scene and every symbol in it	A cena atual e todos os símbolos nela
 	The data font shows numbers, timecode, rulers and shortcuts; only monospaced families are listed so digits stay aligned.	A fonte de dados mostra números, código de tempo, réguas e atalhos; apenas famílias monoespaçadas são listadas para manter dígitos alinhados.
 	The direction the shadow falls (the light comes from the opposite side)	A direção em que a sombra se projeta (a luz vem do lado oposto)
+	The distance between dabs, as a part of the size	A distância entre as marcas, como parte do tamanho
 	The document that is open stays as it is	O documento aberto permanece como está
+	The effects apply over the keyframe at the playhead, inside the layer's own; a classic or shape tween carries them to the next keyframe's	Os efeitos se aplicam sobre o quadro-chave no cursor de reprodução, dentro dos da própria camada; uma interpolação clássica ou de forma os leva até os do próximo quadro-chave
+	The effects apply to everything the layer draws, on every frame	Os efeitos se aplicam a tudo o que a camada desenha, em todos os quadros
 	The ends of a motion path are always pinned, to the first and last position keys	As extremidades de uma trajetória de movimento estão sempre fixadas, às primeiras e últimas chaves de posição
 	The ends of a motion path are where the motion starts and ends: drag them to move them	As extremidades de uma trajetória de movimento são onde o movimento começa e termina: arraste-as para movê-las
+	The export stopped unexpectedly	A exportação parou inesperadamente
+	The fewest frames a mouth is held, so it doesn't flicker; lips together are kept however short	O mínimo de quadros em que uma boca é mantida, para não piscar; lábios unidos são mantidos por mais curtos que sejam
+	The file could not be read: {e}	Não foi possível ler o arquivo: {e}
+	The file dialog could not be shown	Não foi possível mostrar a caixa de diálogo de arquivo
+	The file has no "anicraft_theme" number, so it is not a theme.	O arquivo não tem o número "anicraft_theme", portanto não é um tema.
+	The file held more than a table keeps; the rest was left out.	O arquivo continha mais do que uma tabela comporta; o restante foi deixado de fora.
+	The file is larger than {size} KB, so it is not a theme.	O arquivo é maior que {size} KB, portanto não é um tema.
+	The file is not valid JSON: {e}	O arquivo não é um JSON válido: {e}
 	The file was saved after this copy, so it opens as a new document and Save asks for a name.	O arquivo foi salvo após esta cópia, portanto ele abre como um novo documento e Salvar solicita um nome.
 	The file's name	O nome do arquivo
+	The fill grows by the distance; its corners round	O preenchimento cresce pela distância; os cantos se arredondam
+	The fill shrinks by the distance; its corners stay sharp	O preenchimento encolhe pela distância; os cantos continuam retos
+	The final stop has no outgoing segment.	A última parada de cor não tem segmento de saída.
+	The first frame of the span the table is played over	O primeiro quadro do intervalo em que a tabela é reproduzida
 	The frame rate is for every new document made here. Change the size later in Modify › Document Settings.	A taxa de quadros é para cada novo documento criado aqui. Altere o tamanho mais tarde em Modificar › Configurações do documento.
 	The frame the playhead is on	O quadro no qual o cursor de reprodução está posicionado
+	The frames after these	Os quadros depois destes
+	The frames before these	Os quadros antes destes
 	The graphics card can't draw the stage, so the CPU does: {why}	A placa gráfica não consegue desenhar o palco, então a CPU desenha: {why}
+	The graphics card draws the stage again.	A placa gráfica voltou a desenhar o palco.
+	The graphics card stopped drawing the stage, so the CPU does for now; AniCraft tries the graphics card again soon. It said: {why}	A placa gráfica parou de desenhar o palco, então a CPU faz isso por enquanto; o AniCraft tentará a placa gráfica novamente em breve. Ela informou: {why}
+	The graphics card stopped drawing the stage, so the CPU does for the rest of this session. It said: {why}	A placa gráfica parou de desenhar o palco, então a CPU faz isso no restante desta sessão. Ela informou: {why}
+	The graphics card stopped drawing the stage, so the CPU draws it for the rest of this session.	A placa gráfica parou de desenhar o palco, então a CPU o desenha no restante desta sessão.
+	The graphics card stopped drawing the stage, so the CPU draws it now; AniCraft tries the graphics card again in {seconds} s.	A placa gráfica parou de desenhar o palco, então a CPU o desenha agora; o AniCraft tentará a placa gráfica novamente em {seconds} s.
+	The graphics driver reported a problem; AniCraft carried on and autosaved your work (the details are in anicraft.log).	O driver gráfico relatou um problema; o AniCraft continuou e salvou seu trabalho automaticamente (os detalhes estão em anicraft.log).
+	The hole in the middle, as a share of the oval's radius.	O furo no meio, como proporção do raio da oval.
 	The joint's turn from where the bone was drawn, measured from the bone it hangs from	A rotação da articulação em relação a onde o osso foi desenhado, medida a partir do osso do qual depende
+	The layer stays where it is on screen while the camera moves: for titles and HUDs	A camada fica onde está na tela enquanto a câmera se move: para títulos e HUDs
+	The layer stays; it no longer shows a video	A camada permanece; ela não mostra mais um vídeo
+	The layer whose object the sound drives: the keys are written on it	A camada cujo objeto o som controla: as chaves são gravadas nela
+	The layers are now the symbol “{name}” — {undo} to undo	As camadas agora são o símbolo “{name}” — {undo} para desfazer
+	The marquee takes objects it touches	O retângulo de seleção pega os objetos que toca
+	The mask's brightness reveals: white shows, black hides, greys show partly	O brilho da máscara revela: branco mostra, preto oculta, tons de cinza mostram parcialmente
+	The mask's fills reveal fully, whatever their colour or opacity	Os preenchimentos da máscara revelam por completo, seja qual for a cor ou a opacidade
+	The mask's opacity reveals: gradients to transparent and faded shapes give soft edges	A opacidade da máscara revela: gradientes até o transparente e formas esmaecidas dão bordas suaves
+	The menu starts another AppImage: {path}	O menu abre outro AppImage: {path}
 	The movie has no sounds yet, so Publish skips the audio.	O filme ainda não tem áudio, portanto a Publicação pula o som.
+	The movie shows what the frame on the stage shows. Deeper layers (Window › Layer Depth) move and zoom less.	O filme mostra o que o quadro no palco mostra. Camadas mais profundas (Janela › Profundidade da camada) movem-se e ampliam menos.
 	The movie shows what the frame on the stage shows. Layer depth (in Frame, per layer) moves far layers less.	O filme mostra o que o quadro no palco exibe. A profundidade da camada (em Quadro, por camada) move camadas distantes em menor grau.
 	The movie's sounds play in the page	Os sons do filme são reproduzidos na página
 	The movie's sounds: Opus in WebM, AAC in MP4	Os sons do filme: Opus em WebM, AAC em MP4
 	The movie's soundtrack as a WAV file.	A trilha sonora do filme como arquivo WAV.
 	The movie: point, click and type to play it	O filme: aponte, clique e digite para reproduzi-lo
 	The name actions use to address it (letters, digits and _)	O nome que as ações usam para referenciá-lo (letras, dígitos e _)
+	The name scripts use for the field, as in score_txt.text = "10" (letters, digits and _)	O nome que os scripts usam para o campo, como em score_txt.text = "10" (letras, dígitos e _)
+	The next segment starts as a corner. Click the point again, or press Enter, to finish.	O próximo segmento começa como um canto. Clique no ponto novamente, ou pressione Enter, para concluir.
 	The object doesn't move yet	O objeto ainda não se move
+	The object is not an instance of a graphic symbol	O objeto não é uma instância de um símbolo gráfico
+	The object on the layer that the sound drives	O objeto na camada que o som controla
 	The object passes this point exactly on frame {frame}	O objeto passa por este ponto exatamente no quadro {frame}
 	The object stays as it is on the span's first frame	O objeto permanece como está no primeiro quadro do intervalo
 	The object stays as it is on the span's first frame ({undo} to undo)	O objeto permanece como está no primeiro quadro do intervalo ({undo} para desfazer)
 	The output is a folder; the frames in it are frame_00001.png and on.	A saída é uma pasta; os quadros nela são frame_00001.png em diante.
+	The pen's tilt turns the tip: the way it leans adds to the brush's angle	A inclinação da caneta gira a ponta: a direção em que ela se inclina é somada ao ângulo do pincel
+	The pictures' longest edge. A smaller video is never enlarged; smaller pictures make a smaller document	A maior aresta das imagens. Um vídeo menor nunca é ampliado; imagens menores geram um documento menor
 	The playhead is on an empty frame of this layer.	O cursor de reprodução está em um quadro vazio desta camada.
 	The plug-in runs each time the playhead enters this keyframe, reads where the movie is, and sends actions back. It can't change the document.	O plug-in é executado sempre que o cursor de reprodução entra neste quadro-chave, lê o estado do filme e envia ações de volta. Ele não pode alterar o documento.
 	The plug-in “{id}” is no longer installed	O plug-in “{id}” não está mais instalado
 	The point shapes the path only; its frame's X and Y keyframes go	O ponto apenas molda o caminho; os quadros-chave X e Y do seu quadro saem
+	The point whose weights show below (ringed on the stage). Click one with the Bind tool, or type its number	O ponto cujos pesos aparecem abaixo (circulado no palco). Clique em um com a ferramenta Vínculo ou digite o número dele
 	The pointer comes up over it	O botão do mouse é solto sobre ele
 	The pointer goes down on it	O botão do mouse é pressionado sobre ele
 	The pointer moves off it	O cursor sai de cima dele
 	The pointer moves onto it	O cursor se move para cima dele
+	The previous AniCraft Nightly session did not finish normally. The start-up log in Preferences › About says what it did last; no report has been sent.	A sessão anterior do AniCraft Nightly não terminou normalmente. O log de inicialização em Preferências › Sobre informa o que ela fez por último; nenhum relatório foi enviado.
+	The property's curve in the motion tween on the span (one is made for a lone object): the span stays whole, and the Motion Editor shows the curve	A curva da propriedade na interpolação de movimento do intervalo (uma é criada para um objeto isolado): o intervalo permanece inteiro, e o Editor de movimento mostra a curva
+	The property's value on the sound's loudest frame	O valor da propriedade no quadro mais alto do som
+	The property's value where nothing sounds (or the sound is under the threshold)	O valor da propriedade onde nada soa (ou o som está abaixo do limiar)
 	The reference renderer: slower on large stages. Exports always use it.	O renderizador de referência: mais lento em palcos grandes. Exportações sempre o utilizam.
+	The reference video can't be shown: {why}	Não é possível mostrar o vídeo de referência: {why}
+	The reference video is relinked — {undo} to undo	O vídeo de referência foi revinculado — {undo} para desfazer
+	The selected bitmaps become filled shapes, one for each area of colour. Pixels under half opacity stay empty.	Os bitmaps selecionados tornam-se formas preenchidas, uma para cada área de cor. Pixels com menos da metade da opacidade ficam vazios.
 	The selected elements differ here; it shows the first one's. A change applies to all of them	Os elementos selecionados diferem aqui; exibe o do primeiro. Uma alteração aplica-se a todos eles
+	The selected layers differ here; it shows the first one's. A change applies to all of them	As camadas selecionadas diferem aqui; são mostrados os dados da primeira. Uma alteração se aplica a todas
+	The selected objects turn, scale and skew together, as one arrangement	Os objetos selecionados giram, são dimensionados e inclinados juntos, como um único arranjo
+	The soft edge is added round the fill	A borda suave é adicionada em volta do preenchimento
+	The soft edge is taken from the fill, which keeps its size	A borda suave é tirada do preenchimento, que mantém o tamanho
+	The sound that is read: any sound on this timeline's keyframes	O som que é lido: qualquer som nos quadros-chave desta linha do tempo
+	The sound's in and out points: set them in Edit Envelope	Os pontos de entrada e saída do som: defina-os em Editar envelope
+	The sound's loudness on each frame keys a property of an object.	O volume do som em cada quadro cria chaves em uma propriedade de um objeto.
+	The source filter sets the number and order of colour stops	O filtro de origem define o número e a ordem das paradas de cor
+@plural	The span is {n} frame long — {undo} to undo|The span is {n} frames long — {undo} to undo	O intervalo tem {n} quadro — {undo} para desfazer|O intervalo tem {n} quadros — {undo} para desfazer
+	The speech picks a mouth for each frame: a first pass to polish by hand.	A fala escolhe uma boca para cada quadro: uma primeira versão para refinar à mão.
+	The stage's height, in pixels	A altura do palco, em pixels
+	The stage's width, in pixels	A largura do palco, em pixels
 	The standard dark look: graphite panels, colour where it means something.	O visual escuro padrão: painéis em grafite, cor onde há significado.
+	The symbol is now layers, without: {what} — {undo} to undo	O símbolo agora são camadas, sem: {what} — {undo} para desfazer
+@plural	The symbol is now {n} layer in a folder — {undo} to undo|The symbol is now {n} layers in a folder — {undo} to undo	O símbolo agora é {n} camada em uma pasta — {undo} para desfazer|O símbolo agora são {n} camadas em uma pasta — {undo} para desfazer
 	The template keeps the document as it is now. The open document doesn't change.	O modelo mantém o documento como está agora. O documento aberto não muda.
+	The text follows the shape's outline. {undo} to undo.	O texto segue o contorno da forma. {undo} para desfazer.
+	The text is darker than the panels, but the base is dark. Use "base": "light".	O texto é mais escuro que os painéis, mas a base é escura. Use "base": "light".
+	The text is lighter than the panels, but the base is light. Use "base": "dark".	O texto é mais claro que os painéis, mas a base é clara. Use "base": "dark".
+	The theme is in format {theirs}; this AniCraft reads format {ours}. Update AniCraft to use it.	O tema está no formato {theirs}; este AniCraft lê o formato {ours}. Atualize o AniCraft para usá-lo.
+	The theme “{name}” is not in the themes folder. Showing {palette}.	O tema “{name}” não está na pasta de temas. Mostrando {palette}.
+	The theme “{name}” is not used: {why} Showing {palette}.	O tema “{name}” não é usado: {why} Mostrando {palette}.
 	The timeline always leaves room before frame 1 for the playhead; this adds more. It stays the same at every zoom.	A linha do tempo sempre deixa espaço antes do quadro 1 para o cursor de reprodução; isto adiciona mais. Permanece igual em qualquer zoom.
+	The transformation point (the white circle Free Transform shows): what this instance turns, scales and skews about, on the stage, here and in tweens. Drag the circle with Free Transform, or set it here	O ponto de transformação (o círculo branco que a Transformação livre mostra): é em torno dele que esta instância gira, é dimensionada e inclinada, no palco, aqui e nas interpolações. Arraste o círculo com a Transformação livre ou defina-o aqui
 	The update failed: {error}	A atualização falhou: {error}
 	The update worker stopped unexpectedly. Try checking again.	O processo de atualização parou inesperadamente. Tente verificar novamente.
+	The video could not be imported: this computer would not start another thread.	Não foi possível importar o vídeo: este computador não iniciou outra thread.
+	The video could not be read.	Não foi possível ler o vídeo.
+	The video could not be read: this computer would not start another thread.	Não foi possível ler o vídeo: este computador não iniciou outra thread.
+@plural	The video is longer than one import takes: only the first {n} picture ({secs} s) comes in. Raise the frame step, lower the size, shorten the length, or use a reference layer.|The video is longer than one import takes: only the first {n} pictures ({secs} s) come in. Raise the frame step, lower the size, shorten the length, or use a reference layer.	O vídeo é mais longo do que uma importação aceita: apenas a primeira {n} imagem ({secs} s) é importada. Aumente o passo de quadros, reduza o tamanho, encurte a duração ou use uma camada de referência.|O vídeo é mais longo do que uma importação aceita: apenas as primeiras {n} imagens ({secs} s) são importadas. Aumente o passo de quadros, reduza o tamanho, encurte a duração ou use uma camada de referência.
+@plural	The video is on a locked guide layer under the layer you are on, for {n} frame. Draw on the layers above it; it is never exported. {undo} to undo.|The video is on a locked guide layer under the layer you are on, for {n} frames. Draw on the layers above it; it is never exported. {undo} to undo.	O vídeo está em uma camada guia bloqueada abaixo da camada em que você está, por {n} quadro. Desenhe nas camadas acima dela; ela nunca é exportada. {undo} para desfazer.|O vídeo está em uma camada guia bloqueada abaixo da camada em que você está, por {n} quadros. Desenhe nas camadas acima dela; ela nunca é exportada. {undo} para desfazer.
+	The video was longer than one import takes: the rest was left out.	O vídeo era mais longo do que uma importação aceita: o restante foi deixado de fora.
+	The video was not imported: another document was opened while it was being read. Import it again.	O vídeo não foi importado: outro documento foi aberto enquanto ele era lido. Importe-o novamente.
+	The video's frames become bitmaps on a new layer, one keyframe each at the document's frame rate, with its sound. They are saved in the document and export with the movie	Os quadros do vídeo viram bitmaps em uma nova camada, um quadro-chave para cada um, na taxa de quadros do documento, com o som. Eles são salvos no documento e exportados com o filme
+	The video's sound goes on a layer of its own as a stream sound, in time with the frames	O som do vídeo vai para uma camada própria como som de fluxo, sincronizado com os quadros
+	The viewer changed the field's text	O espectador alterou o texto do campo
 	The volume of this layer's sounds, and of the sounds in the symbols on it	O volume dos sons desta camada e dos sons nos símbolos nela
 	The whole document	O documento inteiro
+	The whole selection	A seleção inteira
+	The whole table, however long it gets	A tabela inteira, por mais longa que fique
+	Then click a shape on the stage: the text follows its outline (Esc cancels)	Depois, clique em uma forma no palco: o texto segue o contorno dela (Esc cancela)
+	There are too many workspaces; replace one of yours	Há espaços de trabalho demais; substitua um dos seus
+	There is already a workspace of that name	Já existe um espaço de trabalho com esse nome
+	There is no colour role named "{role}".	Não há nenhuma função de cor chamada "{role}".
+	There is no data table yet: import one with File › Import › Import Data Table.	Ainda não há tabela de dados: importe uma com Arquivo › Importar › Importar tabela de dados.
 	There is no settings folder to keep templates in on this system	Não há pasta de configurações para manter modelos neste sistema
 	These run when the playhead enters frame {keyframe} (the keyframe). For frame {frame}, add a keyframe there ({key}).	Estes são executados quando o cursor de reprodução entra no quadro {keyframe} (o quadro-chave). Para o quadro {frame}, adicione um quadro-chave ali ({key}).
 	This build has the interface in English only. Builds with translations list their languages here.	Esta compilação possui interface apenas em inglês. Compilações com traduções listam seus idiomas aqui.
 	This cannot be undone.	Isso não pode ser desfeito.
+	This copy	Esta cópia
+	This copy is portable, but {path} can't be written ({error}), so your user folder is used instead.	Esta cópia é portátil, mas não é possível gravar em {path} ({error}), então a sua pasta de usuário é usada.
+	This copy of AniCraft has no themes folder	Esta cópia do AniCraft não tem pasta de temas
+	This file doesn't say how long it is, so it can only come in as frames	Este arquivo não informa a duração, então só pode ser importado como quadros
+	This file is missing. Relink it to show the video again.	Este arquivo está ausente. Vincule-o novamente para mostrar o vídeo de novo.
+	This frame is empty on the layer: a keyframe's effects need a keyframe	Este quadro está vazio na camada: os efeitos de um quadro-chave precisam de um quadro-chave
 	This installation is managed externally. Update it with its package manager or open Releases.	Esta instalação é gerenciada externamente. Atualize-a com seu gerenciador de pacotes ou abra Versões.
+	This keyframe	Este quadro-chave
+	This kind of layer can't follow a parent	Este tipo de camada não pode seguir um pai
 	This pattern has more dashes and gaps than these two; they stay as they are	Este padrão possui mais traços e lacunas do que estes dois; eles permanecem como estão
+	This preview build is managed by ArtCraft Launcher; its updates come from there.	Esta versão de pré-visualização é gerenciada pelo ArtCraft Launcher; as atualizações vêm por ele.
 	This scene	Esta cena
 	This span has no motion tween. Create one to animate its object property by property.	Este intervalo não possui interpolação de movimento. Crie uma para animar seu objeto propriedade por propriedade.
+	This span has no tween: create a classic or motion tween to ease it	Este intervalo não tem interpolação: crie uma interpolação clássica ou de movimento para aplicar amortecimento
 	This span is empty. Draw or place an object, then create a motion tween.	Este intervalo está vazio. Desenhe ou posicione um objeto, depois crie uma interpolação de movimento.
+	This symbol has no frames to show.	Este símbolo não tem quadros para mostrar.
+	This table has no rows.	Esta tabela não tem linhas.
+	Three documents are open: click a tab to show it, or press {key}.	Há três documentos abertos: clique em uma guia para mostrá-lo ou pressione {key}.
+	Throws dabs either side of the stroke, up to this part of the size away, and varies their size: spatter and stipple	Lança marcas dos dois lados do traçado, a até esta parte do tamanho, e varia o tamanho delas: respingos e pontilhado
 	Tied to the frames: plays over this span and follows the playhead (lip sync)	Vinculado aos quadros: reproduz ao longo deste intervalo e acompanha o cursor de reprodução (sincronia labial)
+	Tight	Justo
 	Time at the playhead	Tempo no cursor de reprodução
+	Timeline Animation	Animação na linha do tempo
+	Timeline Animation is available for Linear and Radial Arrays only.	A animação na linha do tempo está disponível apenas para matrizes lineares e radiais.
+	Timeline Panel	Painel Linha do tempo
 	Times it plays	Vezes que reproduz
 	Times it plays in a row	Vezes que reproduz seguidas
 	Tint amount	Quantidade de tonalidade
@@ -2362,25 +2691,53 @@ button state	Down	Pressionado
 	Tint green	Tonalidade verde
 	Tint red	Tonalidade vermelha
 	Tiny	Minúsculo
+	Tip	Ponta
 	Title card	Cartão de título
+	To Keyframes…	Em quadros-chave…
 	To stage	Para o palco
+@plural	Took {n} point from the bone; it follows {bound} points.|Took {n} points from the bone; it follows {bound} points.	{n} ponto retirado do osso; ele segue {bound} pontos.|{n} pontos retirados do osso; ele segue {bound} pontos.
+	Tools Panel	Painel Ferramentas
+	Tools panel menu	Menu do painel Ferramentas
 	Top 9-slice guide	Guia superior de 9 fatias
+	Top corners	Cantos superiores
+	Top-left corner radius	Raio do canto superior esquerdo
+	Top-right corner radius	Raio do canto superior direito
 	Trace	Rastrear
+	Trace Bitmap	Rastrear bitmap
+	Trace Bitmap…	Rastrear bitmap…
 	Trace actions, frame-script logs and anything that couldn't run appear here.	Ações de rastreamento, registros de scripts de quadro e o que não pôde ser executado aparecem aqui.
 	Trace message	Mensagem de rastreamento
+	Transform about	Transformar em torno de
 	Transform on Multiple Frames	Transformar em vários quadros
+	Transformation origin: {mode}.	Origem da transformação: {mode}.
+	Transformation point X	X do ponto de transformação
+	Transformation point Y	Y do ponto de transformação
+	Transformed the fill. {undo} to undo.	Preenchimento transformado. {undo} para desfazer.
+	Try this if the window flickers or goes black with another choice.	Tente isto se a janela piscar ou ficar preta com outra opção.
+	Turn Off	Desativar
+	Turn On	Ativar
 	Turn a format on first	Ative um formato primeiro
 	Turn off on Linux desktops without an XDG desktop portal; AniCraft then asks for a path instead.	Desative em desktops Linux sem o portal XDG; o AniCraft solicitará um caminho em vez disso.
+	Turn off to see and pose the armature's keyed poses without the springs' swing; every export plays them on	Desative para ver e posicionar as poses com chave da armadura sem o balanço das molas; todas as exportações as reproduzem
+	Turn on at least one range of angles to smooth.	Ative pelo menos um intervalo de ângulos para suavizar.
 	Turn the object as its motion path turns	Girar o objeto conforme sua trajetória de movimento curva
+	Turn the selected raw shapes into a drawing object	Transforma as formas brutas selecionadas em um objeto de desenho
 	Turn with the motion guide as it bends	Girar com a guia de movimento conforme ela curva
+	Turn {filter} off (it keeps its settings)	Desativar {filter} (mantém as configurações)
+	Turn {filter} on	Ativar {filter}
+@plural	Turned {n} line into a fill. {undo} to undo.|Turned {n} lines into fills. {undo} to undo.	{n} linha transformada em preenchimento. {undo} para desfazer.|{n} linhas transformadas em preenchimentos. {undo} para desfazer.
 	Turns a flattened tip (clockwise)	Gira uma ponta achatada (sentido horário)
+	Turns each selected line into a fill of its outline, in the line's colour, and keeps a fill the shape already has	Transforma cada linha selecionada em um preenchimento do seu contorno, na cor da linha, e mantém o preenchimento que a forma já tiver
 	Turns the stroke into straight segments.	Transforma o traçado em segmentos retos.
 	Tween	Interpolação
 	Tween kind	Tipo de interpolação
+	Tween on {layer}, frames {a}–{b}	Interpolação em {layer}, quadros {a}–{b}
 	Tween to the next keyframe	Interpolar até o próximo quadro-chave
 	Tween to the next keyframe instead	Interpolar até o próximo quadro-chave em vez disso
+	Tweens using it keep their curves ({undo} to undo)	As interpolações que o usam mantêm as curvas ({undo} para desfazer)
 	Type a command, tool or setting…	Digite um comando, ferramenta ou configuração…
 	Type on the stage (or double-click the text)	Digite no palco (ou clique duas vezes no texto)
+	Type on the stage (or double-click the text); select characters to style them on their own	Digite no palco (ou clique duas vezes no texto); selecione caracteres para estilizá-los separadamente
 	Type text	Digitar texto
 	Type what to find in Find and Replace	Digite o que localizar em Localizar e Substituir
 	Type what to find: results show as you type.	Digite o que localizar: resultados aparecem enquanto você digita.
@@ -2388,13 +2745,25 @@ button state	Down	Pressionado
 	Ubuntu (fallback) + JetBrains Mono	Ubuntu (reserva) + JetBrains Mono
 	Ubuntu + Hack (built-in defaults; build with CRAFT_FONTS_DIR for Inter + JetBrains Mono)	Ubuntu + Hack (padrões integrados; compile com CRAFT_FONTS_DIR para Inter + JetBrains Mono)
 	Undid {action}	{action} desfeita
+	Undo Array edit	Desfazer edição da matriz
+	Unfold Group	Desdobrar grupo
+	Unfold this panel group	Desdobrar este grupo de painéis
+	Unfold {filter}	Desdobrar {filter}
+	Unlock all layers	Desbloquear todas as camadas
+	Unmute sounds	Reativar sons
 	Unmute this layer's sounds	Ativar o som dos áudios desta camada
+	Unpick Step	Desmarcar etapa
+	Unpick every step	Desmarcar todas as etapas
 	Unpin	Desafixar
 	Unpin Motion Path Point	Desafixar ponto da trajetória de movimento
 	Unpin from Frame {frame}	Desafixar do quadro {frame}
 	Unpin point {anchor} of the motion path from frame {frame}: its X and Y keyframes go	Desafixar o ponto {anchor} da trajetória de movimento do quadro {frame}: seus quadros-chave X e Y saem
 	Unpin the motion path point at this frame	Desafixar o ponto da trajetória de movimento neste quadro
 	Unpinned point {anchor} from frame {frame}: it shapes the path only. {undo} to undo.	Ponto {anchor} desafixado do quadro {frame}: agora apenas molda o caminho. {undo} para desfazer.
+	Untick one to hide it from this menu	Desmarque um para ocultá-lo deste menu
+	Untitled {n}	Sem título {n}
+button state	Up	Para cima
+@plural	Up to {n} picture of {size} from frame {from}, at most {memory} in memory while you edit.|Up to {n} pictures of {size} from frame {from}, at most {memory} in memory while you edit.	Até {n} imagem de {size} a partir do quadro {from}, no máximo {memory} na memória durante a edição.|Até {n} imagens de {size} a partir do quadro {from}, no máximo {memory} na memória durante a edição.
 	Up/Down choose · Enter run · Esc close	Cima/Baixo escolhe · Enter executa · Esc fecha
 	Up: the button as it first shows	Normal: o botão conforme exibido inicialmente
 	Update and restart	Atualizar e reiniciar
@@ -2402,57 +2771,124 @@ button state	Down	Pressionado
 	Updated the preset “{name}”	Predefinição “{name}” atualizada
 	Updated to {version}.	Atualizado para {version}.
 	Updated {name} {version} — find it in Commands › Plug-ins	{name} {version} atualizado — localize-o em Comandos › Plug-ins
+	Uppercase (A–Z)	Maiúsculas (A–Z)
+	Use	Usar
 	Use Releases or your package manager to update this installation.	Use as Versões ou seu gerenciador de pacotes para atualizar esta instalação.
+	Use This Copy	Usar esta cópia
 	Use count	Contagem de uso
 	Use it for {action}	Usar para {action}
 	Use the format's usual name: {name}	Usar o nome comum do formato: {name}
 	Use the system's open and save dialogs	Usar as caixas de diálogo abrir e salvar do sistema
+	Use {frames} frames	Usar {frames} quadros
+	User Guide	Guia do usuário
+	User guide	Guia do usuário
 	Uses	Usos
+	Uses source settings	Usa as configurações de origem
+	Value at the loudest frame	Valor no quadro mais alto
+	Value in silence	Valor no silêncio
+	Variable	Variável
 	Version {version} · {stage}	Versão {version} · {stage}
 	Vertical Center	Centro vertical
+	Vertical ruler	Régua vertical
+	Vertical spacing	Espaçamento vertical
 	Vertical story	História vertical
+	Very Smooth	Muito suave
+	Very Tight	Muito justo
 	Video (WebM or MP4)	Vídeo (WebM ou MP4)
+	Video Information	Informações do vídeo
 	Video export runs ffmpeg, which a web browser can't start: use the desktop app, or export an animated GIF or a PNG sequence	A exportação de vídeo executa o ffmpeg, que um navegador web não pode iniciar: use o aplicativo para computador ou exporte um GIF animado ou uma sequência PNG
+	View Table	Ver tabela
 	View action	Ver ação
 	View as outlines in the layer's colour (on the stage only)	Exibir como contornos na cor da camada (apenas no palco)
 	View layer as outlines	Exibir camada como contornos
+	View only the active layer	Ver apenas a camada ativa
+	View only the active layer: hide the other layers' rows here (they stay on the stage). Click again to show every layer	Ver apenas a camada ativa: oculta aqui as linhas das outras camadas (elas continuam no palco). Clique novamente para mostrar todas as camadas
+	Viewers can select the text while the movie plays	Os espectadores podem selecionar o texto durante a reprodução do filme
 	Visible	Visível
 	Volume	Volume
 	Volume points of your own, per channel (Edit Envelope)	Pontos de volume próprios, por canal (Editar envelope)
 	WAV	WAV
 	WAV sound	Áudio WAV
+	Wait for the export to finish first.	Aguarde primeiro a exportação terminar.
 	Waiting	Aguardando
 	Walk cycle	Ciclo de caminhada
+	Warp Mesh	Malha de distorção
+	Warp Mesh Resolution	Resolução da malha de distorção
+	Wears the edge in by up to this part of the size, like chalk. The same every time	Desgasta a borda em até esta parte do tamanho, como giz. O resultado é sempre o mesmo
 	Web page	Página web
 	WebAssembly plug-in	Plug-in WebAssembly
 	WebM or MP4 video, made with your ffmpeg (ffmpeg.org).	Vídeo WebM ou MP4, gerado com seu ffmpeg (ffmpeg.org).
+	Weight brush size	Tamanho do pincel de peso
+	Weight brush strength	Intensidade do pincel de peso
+	Weights	Pesos
 	Welcome to AniCraft. Press Enter to play the sample animation.	Boas-vindas ao AniCraft. Pressione Enter para reproduzir a animação de amostra.
 	Went to {row}	Foi para {row}
 	What runs when the playhead enters a keyframe	O que é executado quando o cursor de reprodução entra em um quadro-chave
 	What runs when the playhead enters this keyframe ({key})	O que é executado quando o cursor de reprodução entra neste quadro-chave ({key})
+	What several selected objects are transformed about. Give Modify › Transform › Next Transformation Origin a key in the shortcut editor to change it from the keyboard.	Em torno de que vários objetos selecionados são transformados. Atribua uma tecla a Modificar › Transformar › Próxima origem de transformação no editor de atalhos para mudar isso pelo teclado.
+	What several selected objects are transformed about. {key} moves to the next choice.	Em torno de que vários objetos selecionados são transformados. {key} passa para a próxima opção.
 	What the Movie Explorer shows	O que o navegador do filme exibe
+	What the binding gives at the playhead (the instance stays as placed when the table or column is missing or has no number)	O que o vínculo fornece no cursor de reprodução (a instância fica como foi colocada quando a tabela ou a coluna está ausente ou não tem número)
 	What the selected button or movie clip does on clicks and the pointer	O que o botão ou clipe de filme selecionado faz em cliques e com o cursor
+	What the span's first frame shows	O que o primeiro quadro do intervalo mostra
+	What the span's last frame shows. Before the first plays the table backwards	O que o último quadro do intervalo mostra. Se vier antes do primeiro, a tabela é reproduzida de trás para frente
 	What to search for	O que pesquisar
 	Wheel	Roda
 	Where AniCraft's documents and files are on this computer	Onde os documentos e arquivos do AniCraft ficam neste computador
+	Where in the sound each play ends	Onde no som cada reprodução termina
+	Where in the sound each play starts	Onde no som cada reprodução começa
+	Where the characters link to in SVG and other exports; empty for no link	Para onde os caracteres apontam em SVG e outras exportações; vazio para não ter link
 	Where the motion starts. Changing it moves the whole path, and the object with it; the timing stays.	Onde o movimento começa. Alterar isso move todo o caminho e o objeto junto; a temporização permanece.
+	Where the ramp starts, from the centre along the gradient's axis (drag the triangle with the Gradient Transform tool)	Onde a rampa começa, a partir do centro ao longo do eixo do gradiente (arraste o triângulo com a ferramenta Transformação de gradiente)
+	Where the text sits along the path: its alignment decides whether it starts, is centred or ends there	Onde o texto fica ao longo do caminho: o alinhamento decide se ele começa, fica centralizado ou termina ali
 	Where to search	Onde pesquisar
+	Whether sharp turns in the outlines stay corners or are smoothed	Se as curvas fechadas nos contornos permanecem como cantos ou são suavizadas
 	Whichever comes first. 0 changes: by time only. Copies are written in the background, so drawing never waits.	O que ocorrer primeiro. 0 alterações: apenas por tempo. As cópias são gravadas em segundo plano, portanto o desenho nunca espera.
 	White text on black, a yellow focus and selection colour, outlined controls.	Texto branco sobre preto, cor amarela para foco e seleção, controles com contorno.
+	Whole Sound	Som inteiro
+	Whole layer	Camada inteira
 	Whole word	Palavra inteira
+	Wide	Larga
 	Width Profile	Perfil de largura
 	Width at Point	Largura no ponto
+	Window graphics	Gráficos da janela
+	Window grip: drag to dock this window	Alça da janela: arraste para acoplar esta janela
+	Window › Brush Library: every brush with a preview, and your own	Janela › Biblioteca de pincéis: todos os pincéis com pré-visualização, e os seus
+	Windows' own graphics: try this if the window flickers or goes black with another choice.	Os gráficos do próprio Windows: tente isto se a janela piscar ou ficar preta com outra opção.
+	Without a pen: drawing faster makes the stroke thinner, as a pen pressed lightly would	Sem caneta: desenhar mais rápido afina o traçado, como faria uma caneta pressionada de leve
 	Working…	Trabalhando…
+	Workspace “{name}” deleted	Espaço de trabalho “{name}” excluído
+	Workspace “{name}” reset	Espaço de trabalho “{name}” redefinido
+	Workspace “{name}” saved	Espaço de trabalho “{name}” salvo
+	Workspace “{old}” renamed “{new}”	Espaço de trabalho “{old}” renomeado para “{new}”
 	Wrap	Quebra de linha
 	Wrap lines at a fixed width; off, each paragraph stays on one line	Quebrar linhas em largura fixa; desativado, cada parágrafo permanece em uma única linha
+	Write	Gravar
+	Write your filter presets to a file, to use on another computer	Grava suas predefinições de filtro em um arquivo, para usar em outro computador
+	Writes the look in use to the themes folder as a file to start your own from.	Grava a aparência em uso na pasta de temas como um arquivo para você começar o seu.
+	Writes what the bindings show as plain keyframes and removes the bindings: every frame looks as it did	Grava o que os vínculos mostram como quadros-chave comuns e remove os vínculos: cada quadro fica com a mesma aparência
+	Writes your brushes to a brush set file, to use on another computer	Grava seus pincéis em um arquivo de conjunto de pincéis, para usar em outro computador
+	X Offset	Deslocamento X
+	X offset	Deslocamento X
+	X translation	Translação X
+	Y Offset	Deslocamento Y
+	Y offset	Deslocamento Y
+	Y translation	Translação Y
+	You can add AniCraft to the applications menu any time in Preferences › About.	Você pode adicionar o AniCraft ao menu de aplicativos a qualquer momento em Preferências › Sobre.
 	You have unsaved changes.	Você tem alterações não salvas.
 	You have {n} presets, the most there can be: delete one first	Você tem {n} predefinições, o máximo permitido: exclua uma primeiro
 	You're up to date.	Você está atualizado.
+	Your brush. Right-click to rename, export or delete it.	Seu pincel. Clique com o botão direito para renomear, exportar ou excluir.
+	Your brushes	Seus pincéis
 	Your own templates are kept in a folder on your computer: save them in the desktop app.	Seus próprios modelos são mantidos em uma pasta no seu computador: salve-os no aplicativo para computador.
 	Your templates are kept in a folder on your computer: use the desktop app (the built-in templates work here)	Seus modelos são mantidos em uma pasta no seu computador: use o aplicativo para computador (os modelos integrados funcionam aqui)
+	Your theme, by {author}, from {file}.	Seu tema, por {author}, de {file}.
+	Your theme, from {file}.	Seu tema, de {file}.
+	Yours	Suas
 	Zoom Camera	Zoom da câmera
 	Zoom at the cursor	Zoom no cursor
 	Zoom in / out	Aumentar / diminuir zoom
+	Zoom presets	Predefinições de zoom
 	Zoom to fit	Zoom para ajustar
 	actions	ações
 @plural	and {n} more|and {n} more	e mais {n}|e mais {n}
@@ -2523,32 +2959,46 @@ button state	Down	Pressionado
 	sound	som
 	stopped	parado
 	the browser could not read it	o navegador não conseguiu ler
+	the browser didn't open {url}	o navegador não abriu {url}
 	the browser's storage for this site is full (documents with large images or sounds may not fit)	o armazenamento do navegador para este site está cheio (documentos com imagens ou sons grandes podem não caber)
 	the command palette	a paleta de comandos
+	the native Windows identity did not match the selected nightly channel	a identidade nativa do Windows não correspondeu ao canal nightly selecionado
 	the shortcut editor	o editor de atalhos
 	the sound device has no usable format ({error})	o dispositivo de som não tem formato utilizável ({error})
+	the sound device stopped working	o dispositivo de som parou de funcionar
 	the sound device wants {format} samples, which AniCraft doesn't write yet	o dispositivo de som requer amostras em {format}, que o AniCraft ainda não grava
+	the themes folder is full of exported themes	a pasta de temas está cheia de temas exportados
 	the web version of AniCraft has no sound output yet	a versão web do AniCraft ainda não tem saída de som
+	the window launch identity was already selected	a identidade de abertura da janela já foi selecionada
 	these files	estes arquivos
 	this action	esta ação
 	this browser keeps no storage for the site (private browsing?)	este navegador não mantém armazenamento para o site (navegação anônima?)
 	this browser's storage for this site	armazenamento deste navegador para este site
 	this build of AniCraft has no sound output	esta compilação do AniCraft não tem saída de som
+	this page has no window	esta página não tem janela
 	to	para
+	to the end	até o fim
 	undo {steps} · {size} MB	desfazer {steps} · {size} MB
 	web browser	navegador web
+	with sound	com som
 	written to Output	gravado na Saída
 	{action} shortcut {key}	atalho de {action}: {key}
 	{action}: back to the default	{action}: de volta ao padrão
 	{action}: key removed	{action}: tecla removida
 	{action}: {key}	{action}: {key}
 	{action}: {key} (removed from {other})	{action}: {key} (removida de {other})
+	{axis} guide {n} position	Posição da guia {axis} {n}
 	{bits}-bit	{bits} bits
 	{channel}: click to add a volume point	{channel}: clique para adicionar um ponto de volume
+	{column} (missing)	{column} (ausente)
 	{command}\nSelect something to align	{command}\nSelecione algo para alinhar
 	{description} · {fps} fps	{description} · {fps} fps
 	{detail} · locked	{detail} · bloqueado
 	{done}. Left out {file}: {why}	{done}. Deixado de fora {file}: {why}
+	{enter} converts · {esc} cancels	{enter} converte · {esc} cancela
+	{file} is not used. {why}	{file} não é usado. {why}
+	{file} isn't a saved command: {why}	{file} não é um comando salvo: {why}
+	{filter} (off)	{filter} (desativado)
 	{filter} angle	Ângulo de {filter}
 	{filter} blur X	Desfoque X de {filter}
 	{filter} blur Y	Desfoque Y de {filter}
@@ -2565,10 +3015,18 @@ button state	Down	Pressionado
 	{filter} stop position	Posição do ponto de parada de {filter}
 	{filter} strength	Intensidade de {filter}
 	{filter} type {kind}	Tipo {kind} de {filter}
+	{first}–{last} of {total}	{first}–{last} de {total}
 	{folder} already has “{name}”; the new symbol will be “{becomes}”.	{folder} já possui “{name}”; o novo símbolo será “{becomes}”.
 	{format} output name	Nome de saída em {format}
 	{fps} fps	{fps} fps
 	{frames}: {what}	{frames}: {what}
+	{frame} is the instance's first frame, from a new keyframe at the playhead.	{frame} é o primeiro quadro da instância, a partir de um novo quadro-chave no cursor de reprodução.
+	{frame} is the instance's first frame.	{frame} é o primeiro quadro da instância.
+	{frame}: click to make it the instance's first frame	{frame}: clique para torná-lo o primeiro quadro da instância
+	{frame}: the instance's first frame	{frame}: o primeiro quadro da instância
+	{from} s to {to} s	{from} s a {to} s
+	{from} to {to}	{from} a {to}
+	{hex}, a document swatch	{hex}, uma amostra do documento
 	{instance} ({bitmap})	{instance} ({bitmap})
 	{instance} ({symbol})	{instance} ({symbol})
 	{key} could not be moved.	{key} não pôde ser movida.
@@ -2586,14 +3044,25 @@ button state	Down	Pressionado
 	{level} % at {time} · drag to move, right-click to delete	{level} % em {time} · arraste para mover, clique com o botão direito para excluir
 	{name} (button)	{name} (botão)
 	{name} (graphic)	{name} (gráfico)
+	{name} (imported)	{name} (importado)
+	{name} (keyframe)	{name} (quadro-chave)
+	{name} (layer)	{name} (camada)
 	{name} (main timeline)	{name} (linha do tempo principal)
 	{name} (missing)	{name} (ausente)
 	{name} (movie clip)	{name} (clipe de filme)
+	{name} (refused)	{name} (recusado)
 	{name} (scene {number} of {count})	{name} (cena {number} de {count})
+	{name} ({hex}), a document swatch	{name} ({hex}), uma amostra do documento
 	{name} ({kind})	{name} ({kind})
+	{name} ({number} of {count})	{name} ({number} de {count})
 	{name} ({secs} s) is in the Library. Select a keyframe and pick it under Sound in Properties.	{name} ({secs} s) está na Biblioteca. Selecione um quadro-chave e escolha-o sob Som em Propriedades.
 	{name} ({secs} s) is on a new layer from frame {frame}. Set its sync in Properties. {undo} to undo.	{name} ({secs} s) está em uma nova camada a partir do quadro {frame}. Defina sua sincronização em Propriedades. {undo} para desfazer.
+	{name} brush	Pincel {name}
+	{name} can lead other layers: drag from their dots to this layer	{name} pode conduzir outras camadas: arraste dos pontos delas até esta camada
 	{name} folder row	Linha da pasta {name}
+	{name} follows {parent}. Drag to another layer to change its parent; click to pick or remove it	{name} segue {parent}. Arraste até outra camada para mudar o pai; clique para escolher ou remover
+	{name} is in the Library: {rows} × {columns}. Select an instance and choose Modify › Data › Bind to Data.	{name} está na biblioteca: {rows} × {columns}. Selecione uma instância e escolha Modificar › Dados › Vincular a dados.
+	{name} now has {rows} × {columns}; what is bound to it follows.	{name} agora tem {rows} × {columns}; o que está vinculado acompanha.
 	{name} · armature layer	{name} · camada de armadura
 	{name} · camera layer	{name} · camada de câmera
 	{name} · folder	{name} · pasta
@@ -2604,7 +3073,10 @@ button state	Down	Pressionado
 	{name} · {state} · Enter selects, Esc goes back to the stage	{name} · {state} · Enter seleciona, Esc volta ao palco
 	{name} · {what}	{name} · {what}
 	{name} — {undo} to undo	{name} — {undo} para desfazer
+	{name}, imported	{name}, importado
+	{name}, imported, unsaved changes	{name}, importado, alterações não salvas
 	{name}, missing	{name}, ausente
+	{name}, unsaved changes	{name}, alterações não salvas
 	{name}: off\nDragged points and selections snap to points, lines and fill edges within 10 pixels.	{name}: desativado\nPontos e seleções arrastados ajustam-se a pontos, linhas e bordas de preenchimento em até 10 pixels.
 	{name}: on\nDragged points and selections snap to points, lines and fill edges within 10 pixels.	{name}: ativado\nPontos e seleções arrastados ajustam-se a pontos, linhas e bordas de preenchimento em até 10 pixels.
 	{name}: {message} — {undo} to undo	{name}: {message} — {undo} para desfazer
@@ -2706,9 +3178,13 @@ right channel	R	D
 @plural	used {n} time|used {n} times	usado {n} vez|usado {n} vezes
 @plural	{first}–{last} of {n} layer|{first}–{last} of {n} layers	{first}–{last} de {n} camada|{first}–{last} de {n} camadas
 @plural	{name} and {n} more|{name} and {n} more	{name} e mais {n}|{name} e mais {n}
+@plural	{n} character embedded in the HTML export|{n} characters embedded in the HTML export	{n} caractere incorporado na exportação HTML|{n} caracteres incorporados na exportação HTML
+@plural	{n} column|{n} columns	{n} coluna|{n} colunas
 @plural	{n} command is scriptable with anicraft-cli|{n} commands are scriptable with anicraft-cli	{n} comando pode ser controlado por script com anicraft-cli|{n} comandos podem ser controlados por script com anicraft-cli
 @plural	{n} day ago|{n} days ago	há {n} dia|há {n} dias
 @plural	{n} element|{n} elements	{n} elemento|{n} elementos
+@plural	{n} document is open, the most at once. Close one to open another.|{n} documents are open, the most at once. Close one to open another.	{n} documento está aberto, o máximo de uma vez. Feche um para abrir outro.|{n} documentos estão abertos, o máximo de uma vez. Feche um para abrir outro.
+@plural	{n} ease, in the ease menus|{n} eases, in the ease menus	{n} amortecimento, nos menus de amortecimento|{n} amortecimentos, nos menus de amortecimento
 @plural	{n} element in a new folder of {layers} layers with a mask.|{n} elements in a new folder of {layers} layers with a mask.	{n} elemento em uma nova pasta de {layers} camadas com uma máscara.|{n} elementos em uma nova pasta de {layers} camadas com uma máscara.
 @plural	{n} element in a new folder of {layers} layers with {masks} masks.|{n} elements in a new folder of {layers} layers with {masks} masks.	{n} elemento em uma nova pasta de {layers} camadas com {masks} máscaras.|{n} elementos em uma nova pasta de {layers} camadas com {masks} máscaras.
 @plural	{n} element on a new layer.|{n} elements on a new layer.	{n} elemento em uma nova camada.|{n} elementos em uma nova camada.
@@ -2721,19 +3197,52 @@ right channel	R	D
 @plural	{n} frame before and after the playhead|{n} frames before and after the playhead	{n} quadro antes e depois do cursor de reprodução|{n} quadros antes e depois do cursor de reprodução
 @plural	{n} frame script doesn't run|{n} frame scripts don't run	{n} script de quadro não executa|{n} scripts de quadro não executam
 @plural	{n} frame · {secs} s|{n} frames · {secs} s	{n} quadro · {secs} s|{n} quadros · {secs} s
+@plural	{n} gradient or bitmap fill stayed where it was: a fill follows a distortion only while the frame's opposite sides are parallel. Move it with the Gradient Transform tool.|{n} gradient or bitmap fills stayed where they were: a fill follows a distortion only while the frame's opposite sides are parallel. Move them with the Gradient Transform tool.	{n} preenchimento com gradiente ou bitmap ficou onde estava: um preenchimento acompanha uma distorção somente enquanto os lados opostos da moldura estão paralelos. Mova-o com a ferramenta Transformação de gradiente.|{n} preenchimentos com gradiente ou bitmap ficaram onde estavam: um preenchimento acompanha uma distorção somente enquanto os lados opostos da moldura estão paralelos. Mova-os com a ferramenta Transformação de gradiente.
 @plural	{n} h ago|{n} h ago	há {n} h|há {n} h
+@plural	{n} key from the sound. {undo} to undo.|{n} keys from the sound. {undo} to undo.	{n} chave a partir do som. {undo} para desfazer.|{n} chaves a partir do som. {undo} para desfazer.
+@plural	{n} key on the motion tween's curve|{n} keys on the motion tween's curve	{n} chave na curva da interpolação de movimento|{n} chaves na curva da interpolação de movimento
+@plural	{n} key · {by} frames → frame {frame}|{n} keys · {by} frames → frame {frame}	{n} chave · {by} quadros → quadro {frame}|{n} chaves · {by} quadros → quadro {frame}
 @plural	{n} keyframe span on {name}|{n} keyframe spans on {name}	intervalo de {n} quadro-chave em {name}|intervalo de {n} quadros-chave em {name}
+@plural	{n} keyframe|{n} keyframes	{n} quadro-chave|{n} quadros-chave
+@plural	{n} layer selected: what you change here is set on it.|{n} layers selected: what you change here is set on all of them.	{n} camada selecionada: o que você alterar aqui é definido nela.|{n} camadas selecionadas: o que você alterar aqui é definido em todas elas.
+@plural	{n} layer selected|{n} layers selected	{n} camada selecionada|{n} camadas selecionadas
+@plural	{n} layer|{n} layers	{n} camada|{n} camadas
 @plural	{n} line|{n} lines	{n} linha|{n} linhas
 @plural	{n} min ago|{n} min ago	há {n} min|há {n} min
 @plural	{n} more element is not listed: pick it on the stage, or use Select All or Find|{n} more elements are not listed: pick them on the stage, or use Select All or Find	mais {n} elemento não está listado: escolha-o no palco ou use Selecionar tudo ou Localizar|mais {n} elementos não estão listados: escolha-os no palco ou use Selecionar tudo ou Localizar
 @plural	{n} more span is not listed: go there with , and . or Home and End|{n} more spans are not listed: go there with , and . or Home and End	mais {n} intervalo não está listado: vá até lá com , e . ou Home e End|mais {n} intervalos não estão listados: vá até lá com , e . ou Home e End
 @plural	{n} plug-in installed|{n} plug-ins installed	{n} plug-in instalado|{n} plug-ins instalados
+@plural	{n} more theme file in the folder is not listed.|{n} more theme files in the folder are not listed.	{n} arquivo de tema a mais na pasta não está listado.|{n} arquivos de tema a mais na pasta não estão listados.
+@plural	{n} mouth keyframe from the speech. {undo} to undo.|{n} mouth keyframes from the speech. {undo} to undo.	{n} quadro-chave de boca a partir da fala. {undo} para desfazer.|{n} quadros-chave de boca a partir da fala. {undo} para desfazer.
+@plural	{n} picture of {size} from frame {from}, about {memory} in memory while you edit.|{n} pictures of {size} from frame {from}, about {memory} in memory while you edit.	{n} imagem de {size} a partir do quadro {from}, cerca de {memory} na memória durante a edição.|{n} imagens de {size} a partir do quadro {from}, cerca de {memory} na memória durante a edição.
 @plural	{n} plug-in installed; {failed} could not be loaded|{n} plug-ins installed; {failed} could not be loaded	{n} plug-in instalado; {failed} não pôde ser carregado|{n} plug-ins instalados; {failed} não puderam ser carregados
+@plural	{n} point now follows only this bone; it moves {bound} points.|{n} points now follow only this bone; it moves {bound} points.	{n} ponto agora segue apenas este osso; ele move {bound} pontos.|{n} pontos agora seguem apenas este osso; ele move {bound} pontos.
+@plural	{n} point now shares the bone; it moves {bound} points.|{n} points now share the bone; it moves {bound} points.	{n} ponto agora compartilha o osso; ele move {bound} pontos.|{n} pontos agora compartilham o osso; ele move {bound} pontos.
 @plural	{n} point|{n} points	{n} ponto|{n} pontos
 @plural	{n} result|{n} results	{n} resultado|{n} resultados
 @plural	{n} row|{n} rows	{n} linha|{n} linhas
 @plural	{n} second|{n} seconds	{n} segundo|{n} segundos
+@plural	{n} shape was too complex to cut along the selection, so all of it is selected.|{n} shapes were too complex to cut along the selection, so all of each is selected.	{n} forma era complexa demais para ser cortada ao longo da seleção, então ela está inteira selecionada.|{n} formas eram complexas demais para serem cortadas ao longo da seleção, então cada uma está inteira selecionada.
 @plural	{n} silenced this session|{n} silenced this session	{n} silenciado nesta sessão|{n} silenciados nesta sessão
+@plural	{n} step picked|{n} steps picked	{n} etapa escolhida|{n} etapas escolhidas
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} etapa, executada em ordem como um único passo de desfazer:|{n} etapas, executadas em ordem como um único passo de desfazer:
+@plural	{n} theme read from the themes folder|{n} themes read from the themes folder	{n} tema lido da pasta de temas|{n} temas lidos da pasta de temas
+@plural	{n} theme read; {refused} refused (see Preferences › Theme)|{n} themes read; {refused} refused (see Preferences › Theme)	{n} tema lido; {refused} recusado(s) (veja Preferências › Tema)|{n} temas lidos; {refused} recusado(s) (veja Preferências › Tema)
 @plural	{n} unused item selected|{n} unused items selected	{n} item não usado selecionado|{n} itens não usados selecionados
+@plural	{n} video frame is on a new layer from frame {from}, with its sound on the layer below. {undo} to undo.|{n} video frames are on a new layer from frame {from}, with their sound on the layer below. {undo} to undo.	{n} quadro de vídeo está em uma nova camada a partir do quadro {from}, com o som na camada abaixo. {undo} para desfazer.|{n} quadros de vídeo estão em uma nova camada a partir do quadro {from}, com o som na camada abaixo. {undo} para desfazer.
+@plural	{n} video frame is on a new layer from frame {from}. {undo} to undo.|{n} video frames are on a new layer from frame {from}. {undo} to undo.	{n} quadro de vídeo está em uma nova camada a partir do quadro {from}. {undo} para desfazer.|{n} quadros de vídeo estão em uma nova camada a partir do quadro {from}. {undo} para desfazer.
+	{pair} has a contrast of {ratio}:1; it needs {needs}:1.	{pair} tem contraste de {ratio}:1; precisa de {needs}:1.
+@plural	{pair} has a contrast of {ratio}:1; it needs {needs}:1. {n} more pair is too low.|{pair} has a contrast of {ratio}:1; it needs {needs}:1. {n} more pairs are too low.	{pair} tem contraste de {ratio}:1; precisa de {needs}:1. Mais {n} par está baixo demais.|{pair} tem contraste de {ratio}:1; precisa de {needs}:1. Mais {n} pares estão baixos demais.
+	{panel} (floating)	{panel} (flutuante)
+	{panel} panel menu	Menu do painel {panel}
 @plural	{properties} · {n} key frame|{properties} · {n} key frames	{properties} · {n} quadro-chave|{properties} · {n} quadros-chave
+	{property} curve: Left and Right move the picked keys a frame	Curva de {property}: Esquerda e Direita movem um quadro as chaves escolhidas
+	{property} follows {table} · {column}. Change it under Data in Properties. {undo} to undo.	{property} segue {table} · {column}. Altere em Dados, nas Propriedades. {undo} para desfazer.
+	{property} has no keyframes: Keep area moves it against the other scale axis. Click ◇ or drag its value to key it yourself.	{property} não tem quadros-chave: Manter área a move em sentido contrário ao outro eixo de escala. Clique em ◇ ou arraste o valor para criar você mesmo as chaves.
+	{role} must be a solid colour ("#rrggbb"): text and surfaces can't be see-through.	{role} deve ser uma cor sólida ("#rrggbb"): texto e superfícies não podem ser transparentes.
+	{row} · {percent} % opacity	{row} · {percent} % de opacidade
+	{seconds} seconds	{seconds} segundos
+	{sound} on {layer}, frame {frame}	{sound} em {layer}, quadro {frame}
+	{tool} tool selected	Ferramenta {tool} selecionada
 @plural	{what} · {n} element selected|{what} · {n} elements selected	{what} · {n} elemento selecionado|{what} · {n} elementos selecionados
+	“{name}” is already open.	“{name}” já está aberto.

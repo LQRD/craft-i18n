@@ -7343,41 +7343,180 @@ file-filter	Templates	Modelos
 	The Print Tiling tool placed the pages.	A ferramenta Tesselação de impressão colocou as páginas.
 @msg	The printer {_1} is no longer installed: the script's print jobs were not sent	A impressora {_1} não está mais instalada: os trabalhos de impressão do script não foram enviados
 @msg	The printer's paper sizes are still loading; try Print again in a moment.	Os tamanhos de papel da impressora ainda estão sendo carregados; tente Imprimir novamente daqui a pouco.
+@msg	the profile question changed since it was asked: answer the question it asks now	a pergunta sobre o perfil mudou desde que foi feita: responda à pergunta feita agora
+	The profile's file is a link or a folder, so new documents get the default settings	O arquivo do perfil é um link ou uma pasta, portanto os novos documentos recebem as configurações padrão
 @msg	the program asks for a resource that isn't defined	o programa solicita um recurso que não está definido
 @msg	the program ends a dictionary it didn't begin	o programa encerra um dicionário que não iniciou
 @msg	the program goes past one of the reader's limits	o programa ultrapassa um dos limites do leitor
 @msg	the program opens a file, which the reader can't do	o programa abre um arquivo, o que o leitor não pode fazer
 @msg	the program restores a saved state that was already restored	o programa restaura um estado salvo que já foi restaurado
+@msg	the program runs too long	o programa é executado por tempo demais
 @msg	the program runs, deletes or renames a file, which the reader can't do	o programa executa, exclui ou renomeia um arquivo, o que o leitor não pode fazer
+@msg	the program uses too much memory	o programa usa memória demais
+@msg	the Promise executor is not a function	o executor do Promise não é uma função
+@msg	the prompt's text is longer than {MAX_PROMPT_BYTES} bytes	o texto do prompt tem mais de {MAX_PROMPT_BYTES} bytes
+@msg	the property cannot be redefined	a propriedade não pode ser redefinida
+@msg	the prototype of the class's superclass is not an object or null	o protótipo da superclasse da classe não é um objeto nem null
+@msg	the provider stopped with an internal error: {0}	o provedor parou com um erro interno: {0}
+@msg	the provider's results do not match the request or are malformed	os resultados do provedor não correspondem à solicitação ou estão malformados
+@msg	the proxy did not set it	o proxy não o definiu
+@msg	the proxy handler's {name} is not a function	o {name} do handler do proxy não é uma função
+@msg	the proxy has been revoked	o proxy foi revogado
+@msg	the proxy's defineProperty trap returned false	a trap defineProperty do proxy retornou false
+@msg	the proxy's ownKeys trap returned too many names	a trap ownKeys do proxy retornou nomes demais
+@msg	the proxy's {trap} trap {why}	a trap {trap} do proxy {why}
 @msg	the PSD file has an unknown colour mode ({m})	o arquivo PSD tem um modo de cor desconhecido ({m})
 @msg	the PSD file is cut short	o arquivo PSD está incompleto
 @msg	the PSD file's header is damaged	o cabeçalho do arquivo PSD está danificado
 @msg	the PSD file's image data can't be read: {e}	os dados de imagem do arquivo PSD não podem ser lidos: {e}
 @msg	the PSD file's image data uses an unknown compression ({m})	os dados de imagem do arquivo PSD usam uma compactação desconhecida ({m})
+@msg	the PSD file's layer data uses an unknown compression ({m})	os dados de camada do arquivo PSD usam uma compactação desconhecida ({m})
+@msg	the PSD file's layer groups are nested too deeply	os grupos de camadas do arquivo PSD estão aninhados profundamente demais
+@msg	the PSD file's layer records are damaged	os registros de camadas do arquivo PSD estão danificados
+@msg	the PSD file's layers take more memory to read than allowed	as camadas do arquivo PSD precisam de mais memória do que o permitido para serem lidas
 @msg	the PSD image is too large to read ({_1} × {_2} pixels)	a imagem PSD é grande demais para ser lida ({_1} × {_2} pixels)
+@msg	the radix must be between 2 and 36	a base deve estar entre 2 e 36
+	The Recolor Artwork rows changed while the Color Picker was open	As linhas de Recolorir arte mudaram enquanto o Seletor de cores estava aberto
+@msg	the Recolor with Preset target is missing	o destino de Recolorir com predefinido está ausente
+@msg	the rectangle must have a width and a height	o retângulo deve ter largura e altura
+@msg	the rectangle needs a size and must lie on the canvas	o retângulo precisa de um tamanho e deve ficar na tela
+@msg	the rectangle or line reaches too many paths to check	o retângulo ou a linha alcança caminhos demais para verificar
+@msg	the relative object must be a page item or a layer	o objeto relativo deve ser um item de página ou uma camada
+@msg	the replacement font is not available	a fonte substituta não está disponível
 @msg	the request may not read the New Document profiles folder	a solicitação não tem permissão para ler a pasta de perfis de Novo documento
+@msg	the results would have more than {0} anchor points: lower Detail or choose fewer styles	os resultados teriam mais de {0} pontos de ancoragem: reduza Detalhe ou escolha menos estilos
+@msg	the revolved object has no fill or stroke	o objeto revolvido não tem preenchimento nem traçado
+@msg	the RGB policy can't be {_1}	a política RGB não pode ser {_1}
+@msg	the right side of 'in' is not an object	o lado direito de 'in' não é um objeto
+@msg	the right side of 'instanceof' is not a function	o lado direito de 'instanceof' não é uma função
+@msg	the RTF file has too many paragraphs or formatting changes to place as type (at most {MAX_PARAGRAPHS} paragraphs and {MAX_RUNS} runs)	o arquivo RTF tem parágrafos ou mudanças de formatação demais para ser colocado como texto (no máximo {MAX_PARAGRAPHS} parágrafos e {MAX_RUNS} trechos)
+@msg	the RTF file is too large to place as type (at most {_1} MB)	o arquivo RTF é grande demais para ser colocado como texto (no máximo {_1} MB)
+@msg	the runtime panicked	o ambiente de execução falhou
 	The samples show this brush on a blue stroke.	As amostras mostram este pincel em um traçado azul.
 @msg	the Save PDF dialog didn't open	a caixa de diálogo Salvar PDF não abriu
+@msg	the Save PDF dialog is not open	a caixa de diálogo Salvar PDF não está aberta
+@msg	the save would keep only some of its artboards: save it with saveAs first, or close with SaveOptions.DONOTSAVECHANGES	o salvamento manteria apenas algumas das pranchetas: salve-o primeiro com saveAs ou feche com SaveOptions.DONOTSAVECHANGES
 @msg	the scale is not a usable number	a escala não é um número utilizável
 @msg	the screen color sampler is already open	o coletor de cores da tela já está aberto
+@msg	the script added more objects and data to the documents than one run may add	o script adicionou aos documentos mais objetos e dados do que uma execução pode adicionar
+	The script asks to print these jobs. Its changes to the documents are kept whether or not you print.	O script pede para imprimir estes trabalhos. As alterações feitas por ele nos documentos são mantidas, quer você imprima ou não.
+	The script asks to read a file you choose.	O script pede para ler um arquivo que você escolher.
+	The script asks to read and write a file you choose.	O script pede para ler e gravar um arquivo que você escolher.
+	The script asks to read and write a folder you choose, with everything in it.	O script pede para ler e gravar uma pasta que você escolher, com todo o seu conteúdo.
 @msg	The script asks to turn off the warning shown before a script picked with File › Scripts › Other Script… runs. Scripts picked later would then run without it. Turn the warning off?	O script pede para desativar o aviso mostrado antes de executar um script escolhido em Arquivo › Scripts › Outro script… Os scripts escolhidos depois seriam executados sem ele. Desativar o aviso?
+@msg	The script changed after its warning opened: check the warning again	O script mudou depois que o aviso sobre ele foi aberto: verifique o aviso novamente
+@msg	The script file access was already revoked	O acesso do script a arquivos já estava revogado
+@msg	the script file permissions could not be read: {e}	não foi possível ler as permissões de arquivos dos scripts: {e}
+@msg	the script file permissions could not be saved: {e}	não foi possível salvar as permissões de arquivos dos scripts: {e}
+@msg	the script is no longer in the Scripts folder	o script não está mais na pasta Scripts
+@msg	the script is not UTF-8 text	o script não é texto UTF-8
+@msg	the script is too large to run	o script é grande demais para ser executado
+@msg	the script left a document that cannot be kept	o script deixou um documento que não pode ser mantido
+@msg	the script made more host calls than one run may make	o script fez mais chamadas ao host do que uma execução pode fazer
+@msg	the script opened more file data than one run may open (32 MiB)	o script abriu mais dados de arquivo do que uma execução pode abrir (32 MiB)
+@msg	the script palette event was dropped without a run: its palette or control can no longer take it	o evento da paleta de script foi descartado sem execução: a paleta ou o controle não pode mais recebê-lo
+@msg	the script palette {id} is hidden	a paleta de script {id} está oculta
+@msg	the script passed more data to and from commands than one run may pass	o script passou mais dados para os comandos e a partir deles do que uma execução pode passar
+	The script reports an error.	O script relata um erro.
+@msg	The script was stopped and its changes were undone	O script foi parado e suas alterações foram desfeitas
+@msg	the script wrote more file data than one run may write (32 MiB)	o script gravou mais dados de arquivo do que uma execução pode gravar (32 MiB)
+@msg	The script's print jobs were not sent	Os trabalhos de impressão do script não foram enviados
+@msg	the script's run is no longer available	a execução do script não está mais disponível
+	The Scripts folder cannot be read	Não é possível ler a pasta Scripts
+	The Scripts folder is still being read	A pasta Scripts ainda está sendo lida
+@msg	The scripts waiting to run were not run	Os scripts que aguardavam execução não foram executados
 @msg	the search couldn't start: try again in a moment	não foi possível iniciar a pesquisa: tente novamente em instantes
 	The search stopped at its limit: search a smaller folder.	A pesquisa parou no limite: pesquise uma pasta menor.
+	The second scratch disk choice: Startup, None or a folder path; VectorCraft stores it but does not use scratch disks yet.	A segunda opção de disco de trabalho: Startup, None ou o caminho de uma pasta; o VectorCraft a armazena, mas ainda não usa discos de trabalho.
+	The second transparency grid color. Set both colors the same for a solid background.	A segunda cor da grade de transparência. Defina as duas cores iguais para um fundo sólido.
+@msg	the segment can't be bent that far	o segmento não pode ser curvado tanto
+@msg	The selected art has no islands to bridge	A arte selecionada não tem ilhas para unir
+@msg	the selected art has no width	a arte selecionada não tem largura
+@msg	the selected art is nested more than {MAX_DEPTH} levels deep	a arte selecionada está aninhada em mais de {MAX_DEPTH} níveis
+@msg	the selected art is too large to measure	a arte selecionada é grande demais para medir
+	The selected artwork changed. Restore the selection to continue.	A arte selecionada mudou. Restaure a seleção para continuar.
+	The selected character's font is not available.	A fonte do caractere selecionado não está disponível.
+	The selected objects have different graphics.	Os objetos selecionados têm gráficos diferentes.
 	The selected objects have no CSS of their own (see below).	Os objetos selecionados não têm CSS próprio (veja abaixo).
+@msg	the selected objects' colors differ: give `color`	as cores dos objetos selecionados são diferentes: informe `color`
+@msg	the selected objects' colors differ: give `opacity` or `color`	as cores dos objetos selecionados são diferentes: informe `opacity` ou `color`
 @msg	the selected paths are painted with brushes of different types	os caminhos selecionados estão pintados com pincéis de tipos diferentes
 @msg	the selected stroke's profile is already listed as {_1}	o perfil do traçado selecionado já está listado como {_1}
+	The selected text changed. Restore the selection to continue.	O texto selecionado mudou. Restaure a seleção para continuar.
+	The selection changed. Run Export Selection again.	A seleção mudou. Execute Exportar seleção novamente.
+@msg	the selection does not fit the sheet	a seleção não cabe na folha
+@msg	the selection draws nothing	a seleção não desenha nada
+@msg	the selection has more than {MAX_LISTED} objects	a seleção tem mais de {MAX_LISTED} objetos
+@msg	the selection has no area	a seleção não tem área
+@msg	the selection has no area to repeat	a seleção não tem área para repetir
+@msg	the selection has no art to export	a seleção não tem arte para exportar
+@msg	the selection has no bounds	a seleção não tem limites
+@msg	the selection has no gradient fill	a seleção não tem gradiente de preenchimento
+@msg	the selection has no gradient stroke	a seleção não tem gradiente de traçado
+@msg	the selection has no graphic style	a seleção não tem estilo gráfico
+	The selection has no key object.	A seleção não tem objeto-chave.
+@msg	the selection has no outlines to weed around	a seleção não tem contornos em volta dos quais descascar
+@msg	the selection has no pattern fill	a seleção não tem padrão de preenchimento
+@msg	the selection has no pattern stroke	a seleção não tem padrão de traçado
 @msg	the selection has no URL (or they differ)	a seleção não tem URL (ou elas diferem)
+@msg	the selection has nothing to nest	a seleção não tem nada para encaixar
 @msg	the selection isn't in perspective	a seleção não está em perspectiva
 	The selection tools select type only on its baseline, its area's frame or its path, not anywhere inside its box.	As ferramentas de seleção selecionam o texto só na linha de base, no quadro do texto de área ou no seu caminho, e não em qualquer ponto dentro da sua caixa.
+@msg	the session is gone	a sessão não existe mais
 	The set of angles the construction guides follow while Construction Guides is on.	O conjunto de ângulos que as guias de construção seguem enquanto Guias de construção está ativado.
+	The set of colors the interface is drawn in.	O conjunto de cores em que a interface é desenhada.
+@msg	the set “{_1}” has more than one action “{_2}”	o conjunto “{_1}” tem mais de uma ação “{_2}”
+@msg	the set “{_1}” has no action “{_2}”	o conjunto “{_1}” não tem a ação “{_2}”
+@msg	the sets must be a list of Kinsoku sets	os conjuntos devem ser uma lista de conjuntos Kinsoku
+	The shape click document is missing	O documento do clique da forma está ausente
+	The shape click position is missing	A posição do clique da forma está ausente
+@msg	The shape contains invalid coordinates	A forma contém coordenadas inválidas
 @msg	the shape is not an editable original shape of that Shaper Group	a forma não é uma forma original editável desse grupo do Formador
 @msg	The shape is too complex for a 3D effect	A forma é complexa demais para um efeito 3D
+@msg	the shape would have no size	a forma não teria tamanho
+@msg	the shape would reach past the edge of the canvas	a forma ultrapassaria a borda da tela
+@msg	the shape's numbers are out of range	os valores da forma estão fora do intervalo
+@msg	the shapes are too complex: at most 2000 segments in all	as formas são complexas demais: no máximo 2000 segmentos no total
+@msg	the shapes are too degenerate to combine	as formas são degeneradas demais para combinar
+@msg	the shapes cross themselves and each other too often to combine	as formas se cruzam consigo mesmas e entre si vezes demais para combinar
 @msg	the Simplify slider is not open	o controle deslizante Simplificar não está aberto
 	The source couldn't be added: {error}	Não foi possível adicionar a origem: {error}
 	The source couldn't be removed: {error}	Não foi possível remover a origem: {error}
+	The size of anchor points and direction handle ends on the canvas; larger anchors can also be picked from farther away.	O tamanho dos pontos de ancoragem e das pontas das alças de direção na tela; pontos de ancoragem maiores também podem ser pegos de mais longe.
+	The size of each transparency grid square on screen.	O tamanho de cada quadrado da grade de transparência na tela.
+	The slice selection changed while the dialog was open.	A seleção de fatias mudou enquanto a caixa de diálogo estava aberta.
+@msg	the slice would leave the canvas	a fatia sairia da tela
+@msg	the slices are stored in version {v}, which isn't read	as fatias estão salvas na versão {v}, que não é lida
+@msg	the slices are too large for PSD (at most 4 GB)	as fatias são grandes demais para PSD (no máximo 4 GB)
+@msg	the slices can't be read ({e}) and were left out	as fatias não podem ser lidas ({e}) e foram omitidas
+@msg	the slices' descriptor has a reference of an unknown kind ({_1})	o descritor das fatias tem uma referência de um tipo desconhecido ({_1})
+@msg	the slices' descriptor has a value of an unknown type ({_1})	o descritor das fatias tem um valor de um tipo desconhecido ({_1})
+@msg	the slices' descriptor has a version other than 16	o descritor das fatias tem uma versão diferente de 16
+@msg	the slices' descriptor has no list of slices	o descritor das fatias não tem uma lista de fatias
+@msg	the slices' descriptor holds too many values	o descritor das fatias contém valores demais
+@msg	the slices' descriptor lists something other than a slice	o descritor das fatias lista algo que não é uma fatia
+@msg	the slices' descriptor nests too deep	o descritor das fatias está aninhado fundo demais
+@msg	The source art must be in this document	A arte de origem deve estar neste documento
+@msg	the source does not fit in the typed array at that offset	a origem não cabe na matriz tipada nesse deslocamento
+@msg	the source image has no single resolution	a imagem de origem não tem uma resolução única
+@msg	the source object has no height	o objeto de origem não tem altura
+@msg	the source object has no width	o objeto de origem não tem largura
+@msg	the source object has no width or no height	o objeto de origem não tem largura ou não tem altura
+@msg	the spacing makes more than {MAX_GROMMETS} grommets	o espaçamento gera mais de {MAX_GROMMETS} ilhoses
 @msg	the spine has no segments	a coluna não tem segmentos
+	The Split Into Grid dialog is closed.	A caixa de diálogo Dividir em grade está fechada.
 @msg	the spot colour couldn't be added	não foi possível adicionar a cor spot
+@msg	the startup preset's name is too long	o nome da predefinição de inicialização é longo demais
+	The step for baseline shift: in horizontal type, Alt and Shift with the Up or Down Arrow move the baseline by one step, or five with Cmd/Ctrl.	O passo do deslocamento da linha de base: em texto horizontal, Alt e Shift com a seta para cima ou para baixo movem a linha de base em um passo, ou em cinco com Cmd/Ctrl.
+	The step for tracking and kerning, in thousandths of an em: in horizontal type, Alt with the Left or Right Arrow changes the kerning at the caret or the tracking of the selected text by one step, or five with Cmd/Ctrl.	O passo do rastreamento e do kerning, em milésimos de em: em texto horizontal, Alt com a seta para a esquerda ou para a direita muda o kerning no cursor ou o rastreamento do texto selecionado em um passo, ou em cinco com Cmd/Ctrl.
+	The step for type size and leading: Cmd/Ctrl+Shift+. and Cmd/Ctrl+Shift+, change the size by one step, or five with Alt too; in horizontal type, Alt with the Up or Down Arrow changes the leading by one step, or five with Cmd/Ctrl.	O passo do tamanho do texto e da entrelinha: Cmd/Ctrl+Shift+. e Cmd/Ctrl+Shift+, mudam o tamanho em um passo, ou em cinco com Alt também; em texto horizontal, Alt com a seta para cima ou para baixo muda a entrelinha em um passo, ou em cinco com Cmd/Ctrl.
+	The stop was changed by another edit. No stop is selected.	A parada foi alterada por outra edição. Nenhuma parada está selecionada.
 @msg	the stroke has no weight	o traçado não tem espessura
+	The stroke's brush keeps its own size, so a width profile does not change it. Remove the brush to use a profile.	O pincel do traçado mantém o próprio tamanho, então um perfil de largura não o altera. Remova o pincel para usar um perfil.
+@msg	The stroke's brush keeps its own size, so a width profile does not change it. Remove the brush to use a profile.	O pincel do traçado mantém o próprio tamanho, então um perfil de largura não o altera. Remova o pincel para usar um perfil.
+@msg	the styles of a text range cannot be added or removed	não é possível adicionar nem remover os estilos de um intervalo de texto
+@msg	the subpath has no ends to extend (it is closed or a single point)	o subcaminho não tem extremidades para estender (é fechado ou é um único ponto)
+@msg	the subpath is closed	o subcaminho está fechado
 @msg	the SVG's elements are nested more than {0} deep	os elementos do SVG estão aninhados em mais de {0} níveis
 	The system's settings of this printer	As configurações do sistema desta impressora
 @msg	the target layer is locked or hidden	a camada de destino está bloqueada ou oculta

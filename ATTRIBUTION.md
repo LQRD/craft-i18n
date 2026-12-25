@@ -1139,6 +1139,21 @@ Migrates 19 Hebrew labels from [DesignCraft #3006](https://github.com/storytold/
 
 Migrates seven Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2), four verbatim and three AI-assisted wording refinements. Exact callsites checked in official DesignCraft b5b5019509f6078e40a7c873d24c96151137ebf6, crates/ui-egui/src/panels/library.rs. The empty-library hint uses the same label as the Add Selection button. Shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
 
+## VectorCraft: Brazilian Portuguese rows, part 40 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from
+`the profile question changed since it was asked: answer the question it asks now` to `the subpath is closed`.
+The English was checked against `vectorcraft@a12ab85c`, and for 2 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 83 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 2 more started from that wording and were reworded
+in review, AI-assisted. The other 54 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## DesignCraft: Hebrew hyperlink, bookmark and article panels
 
 Migrates seven Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2), four verbatim and three AI-assisted refinements. The official DesignCraft source b5b5019509f6078e40a7c873d24c96151137ebf6, crates/ui-egui/src/panels/interactive.rs, establishes that PDF outline refers to the bookmark tree and articles are created from selected objects. Shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.

@@ -15,6 +15,7 @@
 	Changed since added
 	Clear Filters
 	Clear Search
+@msg	Converting {name}
 	Couldn't copy to your system's fonts folder: {error}
 	Couldn't download
 	Couldn't install
@@ -419,6 +420,7 @@ shape	Open
 	Open-source vector illustration in pure Rust.
 	Opening Files
 	Opening the connection…
+@msg	Opening {name}
 	OpenType Features
 @msg	operand too large
 	Optical
@@ -482,6 +484,7 @@ shape	Open
 	Page preview
 @msg	page takes a number
 @msg	page thumbnail: {e}
+	Page {n} of {total}
 @msg	page {page} of the PDF has no objects
 @msg	page {page}: `{file}` has {n} {artboards}
 @msg	page {page}: `{name}` has {n} {pages}
@@ -3147,6 +3150,7 @@ variable-list-two	{0}, {1}
 @plural	{n} linked image changed since this document was saved. Show the new version?|{n} linked images changed since this document was saved. Show the new versions?
 	{n} match
 	{n} matches
+@plural	{n} more file waiting|{n} more files waiting
 	{n} more paths follow.
 @plural	{n} more save waiting|{n} more saves waiting
 	{n} ppi

@@ -111,3 +111,143 @@
 	{what} {percent}
 	{what} {percent} %
 	{what}…
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	no selected or given object has a visible 3D effect
+@msg	no series {i}
+@msg	no sheet to fill
+@msg	no similar objects found (reflected copies are not matched); change the Global Edit Options and try again
+@msg	no slice {n} in the image (see slice.list)
+@msg	no source art
+@msg	no startup preset called {name}
+@msg	no stop {i} (the gradient has {n})
+@msg	no style `{name}`
+@msg	no such action set
+@msg	no such action step
+@msg	no such assets (see assets.list)
+@msg	no such color
+@msg	no such frame anchor, or the frame would reach past the canvas
+@msg	no such function key
+@msg	no such Kinsoku set
+@msg	no such object id {_1}
+@msg	no such objects
+@msg	no such path anchor, or the path would reach past the canvas
+@msg	no such rows
+@msg	no such toolbar
+@msg	no SVG filter at index {k}
+@msg	no swatch `{keep}`
+@msg	no swatch `{n}`
+@msg	no swatch `{n}` (swatches and colour groups move separately)
+@msg	no swatch library `{key}` (see swatch.library.list)
+@msg	no swatch library `{key}` (see swatch.library.list; "document": the document's swatches)
+@msg	no swatch named `{name}`
+@msg	no swatch named `{n}`
+@msg	no swatch or colour group `{n}`
+@msg	no swatch or colour group `{n}` in `{_1}`
+@msg	no symbol `{n}`
+@msg	no symbol `{n}` in `{_1}`
+@msg	no symbol library `{key}` (see symbol.libraries)
+@msg	no symbol named `{_1}`
+@msg	no symbol named `{name}`
+@msg	no symbol named `{name}` in the document it came from
+@msg	no symbol set selected
+@msg	no tab stop to delete
+@msg	no tab stop to repeat
+	No tangent circle here
+@msg	no target has that fill or stroke to take the opacity
+@msg	no text
+@msg	no text objects selected
+@msg	no thread was left to load it
+	No timed recovery copies are made of documents with more than 20,000 objects.
+@msg	No tool is named "{name}"
+@msg	no toolbar named `{_1}`
+@msg	no toolbar named `{bar}`
+@msg	no toolbar named `{name}`
+@msg	no two circles are within reach: raise the reach
+	No unused symbols
+	No usable display profile was found: the canvas is drawn in sRGB.
+@msg	no user library folder here (save with a path, or without one to get the data)
+@msg	no variable named `{from}`
+@msg	no variable named `{name}`
+@msg	no variable named `{var}`
+@msg	no variable named `{v}`
+@msg	no view named `{name}`
+@msg	no width profile called {name} (see stroke.widthProfile.list)
+	no window
+	No window
+@msg	no window
+@msg	no window to ask in
+@msg	no window to open the dialog in
+@msg	no window to show Recolor Artwork in
+@msg	no window to show the dialog in
+	No window to show the dialog in.
+@msg	no window to show the {kind} dialog
+@msg	no workspace `{key}`
+@msg	no writer configured
+@msg	node {_1} already has the text variable `{_2}`
+@msg	node {_1} has no content a variable can drive
+@msg	node {_1} is an embedded image, and an image variable drives only a linked image
+@msg	node {_1} is not a graph
+@msg	node {_1} is not an image
+@msg	node {_1} is not type
+@msg	node {_1} is on a locked artboard
+@msg	none of the fonts could be loaded
+@msg	None of these issues are left: check again
+	Noon
+	Norwegian
+@msg	not a closed path
+@msg	not a color table: an .act file is 768 or 772 bytes long and uses 1 to 256 colors
+@msg	not a composite fonts file: no compositeFonts list
+@msg	not a composite fonts file: {e}
+@msg	not a DCS file
+@msg	not a flattener presets file (format `{_1}`)
+@msg	not a flattener presets file: {e}
+@msg	not a gradient mesh or mesh envelope
+@msg	not a graphic style library: {e}
+@msg	not a layer or group
+@msg	not a library file: {e}
+@msg	not a mesh envelope point
+@msg	not a number
+@msg	not a PDF presets file (format `{_1}`)
+@msg	not a PDF presets file: {e}
+@msg	not a perspective grid presets file (format `{_1}`)
+@msg	not a perspective grid presets file: {e}
+@msg	not a PICT file
+@msg	not a plain file
+@msg	not a preferences file (format `{format}`)
+@msg	not a preferences file: no `format`
+@msg	not a preferences file: no `prefs`
+@msg	not a preferences file: no `version`
+@msg	not a preferences file: no JSON object
+@msg	not a preferences file: {e}
+@msg	not a print presets file (format `{_1}`)
+@msg	not a print presets file: {e}
+@msg	not a RegExp object
+@msg	not a regular expression
+@msg	not a save dialog
+@msg	not a stored or deflated central record
+@msg	not a supported palette (.gpl, .ase, or .acb)
+@msg	not a swatch library (.vcswatches or .gpl)
+@msg	not a swatch library (format `{_1}`)
+@msg	not a swatch library: {e}
+@msg	not a tracing presets file: {why}
+@msg	not a valid SVGZ file: {e}
+@msg	not a WebAssembly binary (missing \\0asm header)
+@msg	not a Word document: its compound file has no WordDocument stream
+@msg	not a Word document: its main part is not a WordprocessingML document
+@msg	not a Word document: its package has no main document part
+@msg	not a Word document: its WordDocument stream doesn't start with a file information block
+@msg	not an action set file
+@msg	not an action set file ({e})
+@msg	not an action set: the text doesn't start with /version and a number
+	not an application
+@msg	not an export presets file (format `{_1}`)
+@msg	not an export presets file: {e}
+@msg	not an HP-GL file
+@msg	not an image VectorCraft reads (see document.formats)
+@msg	not area type (text in a frame) outside perspective
+	Not checked
+@msg	not editing an opacity mask
+@msg	Not found
+	Not found: {path}
+	Not in Dictionary:
+@msg	not JSON: {e}

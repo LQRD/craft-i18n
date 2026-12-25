@@ -1090,3 +1090,143 @@ preflight-output	Screen
 @msg	select an image with a color mask
 @msg	select an image, or pass id
 @msg	select an object (or pass `id`)
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	select an object with a 3D effect
+@msg	select an object with a 3D effect (or give its ids)
+@msg	select an object with a 3D effect, or give its id in ids
+@msg	select an object with a freeform gradient
+@msg	select an object with an opacity mask
+	Select an SVG filter
+@msg	select an SVG filter
+	Select an unselected path when the Width tool or its Width Point Edit dialog changes its variable-width stroke. Turn this off to keep the previous selection instead.
+@msg	select anchor points or segments first
+	Select and Zoom
+@msg	select another anchor point to align to the key anchor
+@msg	select area type
+@msg	select area type (text in a frame)
+@msg	select area type and closed paths (at least one area type object)
+@msg	select area type whose first line can fit its frame
+	Select Art of Highlighted Rows
+	Select art of {row}
+	Select Artwork on Canvas
+@msg	select artwork to add its colours
+@msg	select artwork to make a group of its colours
+	Select artwork to open a dialog with Map Art
+@msg	select artwork to recolor
+@msg	select artwork to recolour, or give a colour `group`
+	Select at least two objects to blend.
+@msg	select at most 2000 circles to bridge
+@msg	select at most {MAX_SHAPES} objects to nest
+	Select by Color Kind
+	Select by Link Status
+	Select by Link Status…
+@msg	Select dimensions to update
+	Select Embedded
+@msg	select exactly two objects
+@msg	select exactly two path ends to join
+@msg	Select horizontal point or area type whose text fits
+	Select Inside Unfilled Shapes
+@msg	select instances of one symbol
+	Select Linked
+@msg	select members of a compound shape
+	Select Missing
+	Select Modified
+	Select Newly Drawn Objects
+	Select Object on Path
+@msg	select objects or give `color`
+@msg	select objects or give ids
+	Select objects to adjust their colors.
+@msg	select objects to align to the guide
+	Select objects to find the swatches nearest their colors.
+	Select objects, then pick an object type to give them a 3D effect.
+	Select one character with the Type tool first.
+@msg	select one generated art object
+@msg	select one image or an unexpanded Image Trace object
+@msg	select one image or pass id
+@msg	select one Intertwine group
+@msg	select one layer, group or object to rename
+@msg	select one object
+@msg	select one whole path or compound path
+@msg	Select only dimensions
+@msg	select only one path
+@msg	select open paths to close
+@msg	select paths
+	Select Paths Edited with Width Tool
+@msg	select paths or compound paths
+@msg	select plain rectangles, ellipses or regular polygons to convert
+@msg	Select point type
+@msg	select rows or objects to collect
+@msg	select segments, or paths, to add points to
+	Select Shade
+@msg	select something to export
+@msg	select something to export (or turn off selectedOnly)
+	Select Symbol Instance Part
+@msg	select text to redefine the style from
+@msg	select the art and, on top of it, the mask object
+@msg	select the art for the design
+@msg	select the art for the pattern tile
+@msg	select the art to add first
+@msg	select the art to collect (or give its ids)
+@msg	select the art to weed
+@msg	select the banner, or mark every artboard
+@msg	select the content and a path on top
+@msg	select the images to relink, or pass ids
+@msg	select the images, or pass ids
+@msg	select the linked images or placed documents, or pass ids
+@msg	select the object to copy from
+@msg	select the objects (or give their ids)
+@msg	select the objects to attach to the path
+@msg	select the objects to bind
+	Select the original artwork to export it, or reopen Text Export Options.
+	Select the original blends before applying these options.
+	Select the original image to create the mosaic.
+@msg	select two or more circles to bridge
+@msg	select two or more circles to bridge: {why}
+@msg	select two or more objects to intertwine
+@msg	Select two or more objects, or a group
+@msg	Select two or more one-line point type objects on one baseline to combine
+@msg	Select two or more one-line point type objects to join
+@msg	select two or more slices to combine
+@msg	select two or three paths or compound paths
+@msg	select type on a path or area type
+	Select what the drawing and type tools make: shapes, arcs, spirals, flares, Pencil, Paintbrush and Blob Brush strokes, Smart Connector lines, Pen and Curvature paths once you finish them, and type once you stop typing, including from a size dialog. Turn this off to keep the previous selection instead.
+@msg	selected must be a PathPointSelection value
+@msg	selected objects must be in a layer or group without live structural roles
+	Selected: {n}, Total number of files to export: {m}
+@msg	selection `{m}`: one or each
+	Selection Size in Units
+	Selection Tools
+@msg	selection: give an item of this list, its index or null
+	Selects anchor points and path segments to reshape a path.
+	Selects whole objects and groups to move, resize or rotate them.
+@msg	selectTool needs a tool name, as a string
+	Send
+	Send PDF directly (bypass driver)
+	Sending to a cutter is experimental: it has not been tried on a machine yet.
+	Sending to a cutter needs the desktop app: export the cut file instead.
+	Sending: {sent} of {total} bytes.
+	Sent {bytes} bytes to the cutter.
+@msg	Sent “{title}” to {to}
+@msg	Sent “{title}” to {to}. The spooler replied: {note}
+	Separate the words with commas.
+	Serbian: Cyrillic
+	Serbian: Latin
+	Serial Port:
+	Set As Base Color
+	Set Current Color As Base Color
+	Set New Art Appearance
+	Set Panel View
+	Set Saved State
+	Set the current fill or stroke to the selected color
+	Set {n}
+@msg	setBooleanPreference needs true or false
+@msg	setEntirePath needs an array of [x, y] points
+@msg	setEntirePath takes at most {MAX_POINTS} points
+@msg	setIntegerPreference needs a whole number
+@msg	setRealPreference needs a finite number
+	Sets the direction and length of a gradient.
+@msg	setStringPreference needs a string
+	Setting description
+@msg	settings is an object of document.exportForScreens params
+@msg	settings must be an object
+	Several menu items match. Choose one from the list.

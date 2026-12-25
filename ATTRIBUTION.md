@@ -1706,6 +1706,13 @@ in review, AI-assisted. The other 57 were translated with Claude Code for Lucas 
 the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
+## TextureCraft: Brazilian Portuguese rows, part 2 of 3 (2026-12-25)
+
+574 rows of `locales/pt-br/texturecraft.tsv`, from `Goose-eye twill` to `Save preprocessed scene files`. The
+English was checked against `texturecraft@b7ce09a0` and craft-libs. They were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
+native-speaker review of these rows is recorded. 574 are listed in `drafts/pt-br/`.
+
 ## DesignCraft: Hebrew glyph panel controls (existing catalog migration)
 
 Migrates four Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2); two verbatim and two AI-assisted refinements for Unicode search and the glyph count/insertion hint. The count wording works for zero, one and multiple glyphs without changing the placeholder. Exact source callsites verified in official DesignCraft e02e95cba94c12a172b79f175b1a0e6d655848f3, crates/ui-egui/src/panels/glyphs.rs. Shared Insert and pending shared Glyphs excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.

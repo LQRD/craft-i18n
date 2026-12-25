@@ -251,7 +251,6 @@
 @msg	`channel` must be one of {_1}
 @msg	`charAlign` must be "romanBaseline", "emBoxTop", "emBoxCenter", "emBoxBottom", "icfTop" or "icfBottom"
 @msg	`charDirection` must be "default", "leftToRight" or "rightToLeft"
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	`circle` is past the last circle found ({found})
 @msg	`circle` must be from 0 to 64
 @msg	`clear` must be a list of type object ids, not {v}
@@ -391,7 +390,6 @@
 @msg	`guide` must be a guide index (guide.list)
 @msg	`guideLabel` is null, a layer color's name or #rrggbb
 @msg	`hAlign` must be default, left, center or right
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	`handles` is empty
 @msg	`handles` must be an array
 @msg	`help` must be 1-{MAX_HELP} printable characters
@@ -531,7 +529,6 @@
 @msg	`outputKinds` lists `{shown}` twice
 @msg	`outputKinds` names an unknown kind `{shown}`: use type, image, layer or artboard
 @msg	`outputKinds` needs plug-in API level {OUTPUT_KINDS_API}: give `api` {OUTPUT_KINDS_API}
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	`pageSize` must be one of {_1}
 @msg	`paintOutput` is only for a live effect (`kind` "effect") at `api` 2
 @msg	`paintOutput` may only be true
@@ -671,7 +668,6 @@
 @msg	`text` must be a string
 @msg	`text` must be a string of at most 100 characters
 @msg	`text` must be at most {MAX_CHARS} characters
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	`text` must be one line, without line breaks or other control characters
 @msg	`text` must not be empty
 @msg	`text` must not hold control characters other than line breaks and tabs
@@ -811,7 +807,6 @@
 @msg	`{key}` must be 1-{MAX_NAME_CHARS} characters, without control or text direction characters
 @msg	`{key}` must be [min, desired, max] or {{min?, desired?, max?}}, in percent
 @msg	`{key}` must be [x, y, width, height]: four finite numbers, width and height not negative
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	`{key}` must be [x, y]
 @msg	`{key}` must be [x, y] numbers
 @msg	`{key}` must be a #rrggbb color or a layer color name
@@ -951,7 +946,6 @@
 @msg	`{n}` isn't a solid colour
 @msg	`{n}`: colour groups hold solid colours only
 @msg	`{other}` doesn't search the installed fonts
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	`{panel}` has no display sizes to cycle
 @msg	`{path}` goes with `{key}`: "assign" only
 @msg	`{path}` is nested too deeply
@@ -1091,7 +1085,6 @@
 @msg	a layer's form has no dictionary
 @msg	a layer's name cannot be empty
 @msg	a layer's name has at most {MAX_LAYER_NAME} characters
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	a layer's relative object must be a layer or a document
 @msg	a legend draws at most {MAX_CHIPS} swatches
 @msg	a line can't run from a point to itself
@@ -1231,7 +1224,6 @@
 @msg	a stroke has only `paint`, `width`, `join`, `cap` and `miterLimit`
 @msg	a stroke has only `paint`, `width`, `join`, `cap`, `miterLimit`, `opacity`, `blend` and `effects`
 @msg	a style name must be a string
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	a style name must be at most {MAX_STYLE_NAME} characters
 @msg	a style name must not be empty
 @msg	a style name must not hold control characters
@@ -1371,7 +1363,6 @@ file-filter	Action sets
 @msg	an image that couldn't be read was left out
 @msg	an imported path must include its geometry in `path`
 @msg	an importer always gets an import's budget: leave `budget` out
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	an importer declares 1 to {MAX_EXTENSIONS} `extensions`
 @msg	an importer returns `objects` and `warnings`, not `{key}`
 @msg	an importer returns new paths without `id`
@@ -1511,7 +1502,6 @@ file-filter	Applications
 	at the start of a word
 @msg	at/rect lie outside the canvas
 	Attack
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	attribute `{key}` must be average or userDefined, not {v}
 @msg	attribute must be size|leading|tracking|kerning|baselineShift
 	Attribute:
@@ -1651,7 +1641,6 @@ liquify-tool	Bloat
 @msg	call depth
 @msg	can't add page thumbnails: {why}
 @msg	can't add the editing data for other apps: {why}
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	can't edit the written PDF: {why}
 @msg	can't encode the input
 @msg	can't encrypt the PDF: {why}
@@ -1791,7 +1780,6 @@ liquify-tool	Bloat
 	Chisel Flow
 @msg	choices must be 1-64 non-empty, printable strings
 @msg	Choose a .js, .mjs or .jsx script
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 	Choose Align To at playback
 @msg	choose anchors where two sides meet at an angle: only those take a corner
 @msg	choose at least one artboard
@@ -1931,7 +1919,6 @@ file-filter	Composite fonts
 	Concept to Vector…
 	Configure Shape
 	Conic gradient
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	connect end must be "start" or "end"
 @msg	connect needs a path other than the one extended
 @msg	connect needs extend
@@ -2071,7 +2058,6 @@ liquify-tool	Crystallize
 @msg	dash needs a length that is not 0
 @msg	dash takes at most {MAX_DASHES} lengths
 	Dash Trail
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 	Draws the grid as lines, or as dots along the major gridlines at each subdivision.
 	Draws the grid behind the artwork; off, the grid is drawn over it.
 	Drop Script Engine
@@ -2211,7 +2197,6 @@ liquify-tool	Crystallize
 	Every Style
 	Exceptions
 @msg	executeMenuCommand needs a menu command, as a string
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	executeMenuCommand: no command {id}
 @msg	executeMenuCommand: unknown menu command "{name}"
 @msg	exit isolation mode before filling artboards
@@ -2351,7 +2336,6 @@ arrowhead	Feather
 @msg	flattens the object to a line or a point
 	Flex Ribbon
 @msg	flipProfile must be along|across, got {o}
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 	Flips objects across an axis through a reference point.
 	Float
 	Float Tab Group
@@ -2491,7 +2475,6 @@ arrowhead	Feather
 @msg	give `x` and `y` (and a `tolerance` of 0 or more)
 @msg	give `xml`, one SVG <filter> element
 @msg	give `{a}` and `{b}`
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	give `{key}` or `{other}`, not both
 @msg	give a character's Unicode code point, as U+3001
 @msg	give a CoordinateSystem value
@@ -2631,7 +2614,6 @@ digits	Gujarati
 @msg	hiddenLayers applies to a PSD file placed with layers: true
 @msg	hiddenLayers must be true or false
 @msg	hiddenObjects {v}: "layer" (the default), "omit" or "visible"
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	invalid color
 @msg	invalid colour {c}
 @msg	invalid delta
@@ -2771,7 +2753,6 @@ digits	Kannada
 	Lattice Braid
 	Lavender
 @msg	layer `{name}` has no art to export
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	layer must name a layer or sublayer
 	Layer Options can only change the document it was opened for.
 	Layer:
@@ -2911,7 +2892,6 @@ digits	Malayalam
 @msg	Matches replaced: {n}
 	Matching fonts
 	Materials
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	matrix must be a Matrix with a finite {k}
 @msg	matrix must be finite and invertible, depth finite
 @msg	matte: {e}
@@ -3051,7 +3031,6 @@ liquify-kind	meshes
 @msg	missing x, y
 	missing: shown in {family} {style}
 	Mist
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 	Mixed
 @msg	mode is set, add or toggle, not `{other}`
 @msg	mode must be "cmyk" or "rgb"
@@ -3191,7 +3170,6 @@ liquify-kind	meshes
 @msg	no custom arrowhead {name} (see stroke.arrowheads.list)
 @msg	no custom bevel {name} (see threeD.bevels.list)
 @msg	No cut lines are among the given objects.
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	No cut lines are in the document.
 @msg	No cut lines are in the selection.
 @msg	no data sets
@@ -3331,7 +3309,6 @@ liquify-kind	meshes
 @msg	no script dialog waits
 	No script has kept file access.
 @msg	no selected object fits on the sheet
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 	Dash:
 	Dashed Arrow
 @msg	dashOffset needs a dash pattern
@@ -3471,7 +3448,6 @@ digits	Devanagari
 	Draws smooth curves through the points you click.
 	Draws stars.
 	Draws the ends of direction handles as solid dots, hollow dots or larger solid dots.
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 	Hide Corner Widget for Angles Greater Than
 	Hide Curvature Comb
 	Hide Effect

@@ -3050,3 +3050,143 @@ variable-list-two	{0}, {1}
 @msg	{key}: give color, none, swatch or gradient
 @msg	{key}: U+{_1} is a control or space character
 @msg	{key}: unknown setting `{k}` (a paint takes {_1})
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	{kind} files have no transparency, and the file would have {what}: flatten it first (object.flattenTransparency)
+@msg	{kind} images can't be opened (see document.formats)
+@msg	{kind} options: {e}
+@msg	{kind} scale must be a positive number up to {_1}, not {scale}
+@msg	{k} `{v}` is not one of the choices
+@msg	{k} has control characters
+@msg	{k} has control characters or line breaks
+@msg	{k} is too long (at most {MAX_TEXT} characters)
+@msg	{k} must be > 0
+@msg	{k} must be a number (pt) or a length such as "210 mm"
+@msg	{k} must be a number from {min} to {max}
+@msg	{k} must be a number or "auto"
+@msg	{k} must be a string
+@msg	{k} must be text
+@msg	{k} must be true or false
+@msg	{k} must be {{size?, position?}}
+@msg	{k}: a custom arrowhead's path needs an area to fill and at most {most} anchors and {most} subpaths, each anchor within {far} head units of its tip
+@msg	{k}: bad custom arrowhead path: {e}
+@msg	{k}: bad custom arrowhead: {e}
+@msg	{k}: baseline must be {_1} to {_2}%
+@msg	{k}: can't read `{s}` as a length
+@msg	{k}: custom must be a name
+@msg	{k}: give a font
+@msg	{k}: only kana can be scaled at the center
+@msg	{k}: only kana, roman and numerals can be scaled
+@msg	{k}: scale must be {_1} to {_2}%
+@msg	{k}: size must be {_1} to {_2}%
+@msg	{label} can't build a solid from the instance of symbol "{symbol}": the symbol's art isn't available
+@msg	{label} currently requires a path, compound path, type, group, blend or symbol instance. Expand other objects first.
+@msg	{label} draws no faces for this object
+@msg	{label} draws the source art for this object instead of its 3D surface
+@msg	{label} failed: {e}
+@msg	{label} files hold real numbers up to {max}, and the page of artboard {n}, {side} pt long, needs larger ones: choose PDF 1.6 or later without a PDF/X standard, or a smaller artboard
+@msg	{label} must be a number
+@msg	{label} must be a number at most {max}
+@msg	{label} must be a number from -1296 to 1296
+@msg	{label} must be a number from 1 to 10000
+@msg	{label} must be a number from {min} to {max}
+@msg	{label} must be a number of at least 0.1
+@msg	{label} must be a whole number from {min} to {max}
+@msg	{label} must be at most {max} characters
+@msg	{label} must be one character
+@msg	{label} on a group needs paths, compound paths, type, groups, clipping groups, blends and symbol instances: release or expand its {what} first.
+@msg	{label} on a group takes at most {MAX_MEMBERS} objects
+@msg	{LABEL} produced an empty result
+@msg	{label} requires a group holding a shape with at least two anchors
+@msg	{label}: the clipping masks hide the selected art
+@msg	{label}: {e} to cut with the open paths; select fewer paths
+	{language} spelling and hyphenation need a Language pack.
+@msg	{len} bytes is over the {MAX_CATALOG_BYTES}-byte limit
+@msg	{MAX_WAITING} script palette events already wait; this one was not kept
+@msg	{message} (no window to ask in)
+@msg	{method} needs a File
+@msg	{METRICS} is not available now
+@msg	{mode_key} is one of {ERASER_MODES}, not `{id}`
+@msg	{mode_key} is one of {ERASER_MODES}, not {other}
+	{name} (document)
+@msg	{name} already has that name
+@msg	{name} is a default SVG filter, and the document holds no copy of it to delete
+@msg	{name} is built in and can't be deleted
+@msg	{name} is built in and can't be renamed
+@msg	{name} is built in and cannot change
+@msg	{name} is not a CMYK profile
+@msg	{name} is not a function
+@msg	{name} is not an RGB profile
+@msg	{name} Iterator.prototype.next was called on a value that is not a {name} Iterator
+@msg	{name} must be a finite number
+@msg	{name} must be a number
+@msg	{name} must be a TextFrame or null
+@msg	{name} must be called with new
+@msg	{name} must be from -1296 to 1296 points
+@msg	{name} must be from 1 to 10000 percent
+@msg	{name} must be {range} (got {v})
+@msg	{name}.prototype.{method} was called on a value that is not a {name}
+@msg	{name}: `answers` has no answer left for this dialog
+@msg	{name}: a dialog cannot open inside a callback of a built-in function, a getter, a conversion or a file $.evalFile runs; call it from the script's own code
+@msg	{name}: CRC or size mismatch
+@msg	{name}: give a message
+@msg	{name}: give the text the field starts with
+@msg	{name}: larger than {MAX_FILE} bytes
+@msg	{name}: only area type and type on a path can be threaded
+@msg	{name}: only this Affinity file's embedded preview could be read; use File › Open to see it with its warning, or export SVG or PDF from Affinity before placing
+@msg	{name}: the constructor property is not an object
+@msg	{name}: the message is longer than 16 KiB
+@msg	{name}: the next answer in `answers` is for {_1}, not {_2}
+@msg	{name}: the next answer in `answers` is for {_1}, not {name}
+@msg	{name}: the text the field starts with is longer than 16 KiB
+@msg	{name}: the title is longer than 256 bytes
+@msg	{name}: the two frames are in different documents
+@msg	{native}; its embedded preview can't be read either ({e})
+@msg	{none} (give ids, id or item to edit an object's)
+@msg	{noun} {_1} cannot be distorted this way: it is being edited flat in Edit Text
+@msg	{noun} {_1} cannot be distorted this way: its corners would be too close together for a perspective map
+@msg	{noun} {_1} cannot be distorted this way: its corners would cross the warp's horizon
+@msg	{noun} {_1} cannot be distorted this way: its corners would not make a convex shape
+@msg	{n} adjustment layers were not applied
+@plural	{n} column|{n} columns
+@plural	{n} earlier line dropped|{n} earlier lines dropped
+@plural	{n} file in {folder} {note}. Show the package folder?|{n} files in {folder} {note}. Show the package folder?
+@plural	{n} file in {folder}. Show the package folder?|{n} files in {folder}. Show the package folder?
+@plural	{n} file|{n} files
+@msg	{n} fill layers were not drawn (a gradient or pattern fill, a color that can't be read, or a shape that stores no pixels)
+@plural	{n} folder or file couldn't be read|{n} folders or files couldn't be read
+@plural	{n} folder skipped, such as another app's or the system's folder or a hidden one|{n} folders skipped, such as other apps' and the system's folders and hidden ones
+@plural	{n} folder|{n} folders
+@plural	{n} host call|{n} host calls
+@plural	{n} instance|{n} instances
+@msg	{n} layers clipped to fill layers that weren't drawn were left out
+@msg	{n} layers clipped to the layer below came in unclipped: the merge needs more memory than allowed
+@msg	{n} layers in blend modes VectorCraft doesn't have came in as Normal: the merge needs more memory than allowed
+@msg	{n} layers were left out (hidden layers and the layers clipped to them)
+@plural	{n} line cut|{n} lines cut
+@plural	{n} linked file not found|{n} linked files not found
+@plural	{n} linked image changed on disk. Show the new version?|{n} linked images changed on disk. Show the new versions?
+@plural	{n} linked image changed since this document was saved. Show the new version?|{n} linked images changed since this document was saved. Show the new versions?
+	{n} match
+	{n} matches
+	{n} more paths follow.
+@plural	{n} more save waiting|{n} more saves waiting
+	{n} ppi
+@plural	{n} result|{n} results
+@plural	{n} row|{n} rows
+@msg	{n} slices lie outside the canvas or have no size and were left out
+@msg	{n} slices would lie outside the canvas and were left out
+@msg	{n} type layers came in as pixels: the text isn't editable
+@plural	{n} use|{n} uses
+@msg	{paragraphs} paragraphs (limit {MAX_INPUT_RUNS})
+@msg	{path}: copy takes a DCS file only when its plates are inside it; relink to it where its plate files are
+@msg	{path}: could not be read
+@msg	{path}: invalid pixel buffer
+@msg	{path}: larger than {_1} MB
+@msg	{path}: not a PNG, JPEG, WebP, TIFF or BMP image
+@msg	{reason} ({id}, {script} line {line}, column {column})
+	{row} swatch
+@msg	{saving} failed: {e}
+	{setting}: {page} page
+@msg	{source} is not a gradient
+@msg	{std} files are CMYK, and the file would have colours in {_1}
+@msg	{std} files embed their fonts, and the file would have one that isn't

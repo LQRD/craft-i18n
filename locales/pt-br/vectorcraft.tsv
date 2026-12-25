@@ -2567,18 +2567,37 @@ swatch	Chocolate	Chocolate
 @msg	choose a location for the package	escolha um local para o pacote
 @msg	Choose a precision from 0 to 6	Escolha uma precisão de 0 a 6
 @msg	choose a source folder	escolha uma pasta de origem
+	Choose Align To at playback	Escolher Alinhar a na reprodução
+@msg	choose anchors where two sides meet at an angle: only those take a corner	escolha pontos de ancoragem onde dois lados se encontram em ângulo: só esses aceitam um canto
+@msg	choose at least one artboard	escolha pelo menos uma prancheta
+@msg	choose at least one status	escolha pelo menos um status
+	Choose how to merge the template first.	Primeiro escolha como mesclar o modelo.
+@msg	Choose original artwork, not a dimension's generated paths	Escolha a arte original, não os caminhos gerados por uma cota
+	Choose Size, Rotation or Stacking Order.	Escolha Tamanho, Rotação ou Ordem de empilhamento.
 	Choose the file to relink each linked file to. Files with the size and contents saved with the link come first.	Escolha o arquivo ao qual revincular cada arquivo vinculado. Arquivos com o tamanho e o conteúdo salvos com o link vêm primeiro.
 @msg	choose the font files to add	escolha os arquivos de fonte a adicionar
+@msg	choose the object to detach with its Select/Move widget	escolha o objeto a desanexar com o controle Selecionar/Mover dele
 @msg	Choose two different points	Escolha dois pontos diferentes
 @msg	Choose two non-parallel straight segments	Escolha dois segmentos retos não paralelos
 @msg	Choose two nonzero angle arms	Escolha dois lados de ângulo não nulos
 	Chop Design	Cortar design
+	Chosen: {n} of {total}	Escolhidas: {n} de {total}
+	Chroma	Croma
 	Chrome	Cromo
 	Chrome Rim	Borda cromada
 	Chrome…	Cromo…
 	Circle (open)	Círculo (aberto)
+	Circle Center	Centro do círculo
+	Circle Radii Lines	Linhas de raio do círculo
+	Circle Through Points	Círculo por pontos
+	Circle too large	Círculo grande demais
+	Circle Tool	Ferramenta Círculo
+	Circle:	Círculo:
+	Circuit Trace	Trilha de circuito
 	Classic Defaults	Padrões clássicos
+	Clay	Argila
 	Clay to Teal	Argila a verde-azulado
+	Clean Up	Limpar
 	Clean Up…	Limpar…
 	Clear Actions	Limpar ações
 	Clear All Tabs	Limpar todas as paradas de tabulação
@@ -2586,33 +2605,48 @@ swatch	Chocolate	Chocolate
 	Clear Appearance	Limpar aparência
 	Clear Events	Limpar eventos
 	Clear Filters	Limpar filtros
+	Clear existing fields and use the template's	Limpar os campos existentes e usar os do modelo
 	Clear Hold	Limpar pressionamento longo
 	Clear Overrides	Limpar substituições
+	Clear Plug-in Cache	Limpar cache do plug-in
 	Clear Recent Commands	Limpar comandos recentes
 	Clear Search	Limpar pesquisa
+	Clear Script Console	Limpar console de scripts
+	Clear search	Limpar pesquisa
 	Clear Selection	Limpar seleção
 	Clear Similar Fonts	Limpar fontes semelhantes
+@msg	clearingOverrides must be true or false	clearingOverrides deve ser true ou false
 	Click	Clique
+	Click again	Clique novamente
 	Click an anchor point	Clique em um ponto de ancoragem
+@msg	Click in type with a Type tool to split it	Clique em um texto com uma ferramenta Texto para dividi-lo
 @msg	Click on the canvas to place the artboards (Esc cancels)	Clique na tela para posicionar as pranchetas (Esc cancela)
 	Click or drag	Clique ou arraste
+	Click or drag across the art to pick its colors; Shift adds more	Clique ou arraste sobre a arte para pegar suas cores; Shift adiciona mais
 	Click the art with the Gradient tool to add or select points.	Clique na arte com a ferramenta Gradiente para adicionar ou selecionar pontos.
 	Click the first point	Clique no primeiro ponto
 	Click the ramp or a type button to apply a gradient.	Clique na rampa ou em um botão de tipo para aplicar um gradiente.
 	Click to add a tab stop, drag to move it, drag it off the ruler to delete it	Clique para adicionar uma parada de tabulação, arraste para movê-la, arraste-a para fora da régua para excluí-la
+	Click to add an artboard on this side	Clique para adicionar uma prancheta deste lado
+	Click to add an artboard on this side; Alt-click to duplicate this artboard with its art	Clique para adicionar uma prancheta deste lado, Alt-clique para duplicar esta prancheta com sua arte
 	Click to apply to the selected type	Clique para aplicar ao texto selecionado
+	Click to choose a swatch	Clique para escolher uma amostra
 	Click to choose a swatch, Shift-click to mix a colour	Clique para escolher uma amostra, Shift-clique para misturar uma cor
+	Click to edit	Clique para editar
 	Click to edit the mask; Alt-click to view only the mask; Shift-click to disable or enable it	Clique para editar a máscara; Alt-clique para ver apenas a máscara; Shift-clique para desativá-la ou ativá-la
 	Click to place each file at 100%, or drag to size it; arrow keys switch files, Esc skips one.	Clique para colocar cada arquivo a 100%, ou arraste para dimensionar; as setas alternam os arquivos, Esc pula um.
+	Click to replace	Clique para substituir
 	Click to select, double-click to edit	Clique para selecionar, clique duas vezes para editar
 	Click to toggle visibility	Clique para alternar a visibilidade
 	Click to zoom in, Alt-click to zoom out, drag to pan, double-click to fit	Clique para ampliar, Alt-clique para reduzir, arraste para mover, clique duas vezes para ajustar
 	Click, then press the key this code stands for (Esc cancels)	Clique e depois pressione a tecla que este código representa (Esc cancela)
 	Click, then press the new shortcut (Esc cancels)	Clique e depois pressione o novo atalho (Esc cancela)
+	Clicking with the Paintbrush tool without dragging draws a dot with the current stroke, when no named brush is applied. When off, a click draws nothing.	Clicar com a ferramenta Pincel de pintura sem arrastar desenha um ponto com o traçado atual, quando nenhum pincel nomeado está aplicado. Quando desativado, um clique não desenha nada.
 	Client-side (.html)	Lado do cliente (.html)
 	Clip	Recortar
 	Clip Complex Regions	Recortar regiões complexas
 	Clip Group	Grupo de recorte
+@msg	clip must be true or false	clip deve ser true ou false
 	Clip to Art	Recortar para a arte
 	Clip to Artboard	Recortar para a prancheta
 	Clip to Bounding Box	Recortar para a caixa delimitadora
@@ -2623,49 +2657,90 @@ swatch	Chocolate	Chocolate
 	Clipboard Formats	Formatos da área de transferência
 	Clipboard Handling	Manuseio da área de transferência
 @msg	clipboard is empty	a área de transferência está vazia
+@msg	clipBounds does not overlap the art	clipBounds não se sobrepõe à arte
+@msg	clipBounds must be an array of four numbers [left, top, right, bottom]	clipBounds deve ser uma matriz de quatro números [left, top, right, bottom]
+@msg	clipBounds must be four finite numbers [x0, y0, x1, y1]	clipBounds deve ter quatro números finitos [x0, y0, x1, y1]
+@msg	clipBounds must have its right edge right of its left edge and its bottom edge below its top edge	clipBounds deve ter a borda direita à direita da borda esquerda e a borda inferior abaixo da borda superior
+@msg	clipBounds must have x1 greater than x0 and y1 greater than y0	clipBounds deve ter x1 maior que x0 e y1 maior que y0
 	Clipping Mask	Máscara de recorte
 	Clipping Masks	Máscaras de recorte
+@msg	clipping paths	caminhos de recorte
+@msg	clippingMask must be true or false	clippingMask deve ser true ou false
 	Clockwise	Sentido horário
 	Close Gaps With Paths	Fechar lacunas com caminhos
 	Close Library	Fechar biblioteca
 	Close or Join	Fechar ou unir
+	Close Other Panels in Group	Fechar outros painéis no grupo
+	Close Panel Group	Fechar grupo de painéis
 	Close Path	Fechar caminho
 	Close Path:	Fechar caminho:
 	Close paths when ends are within:	Fechar caminhos quando as extremidades estiverem a menos de:
 	Close Path…	Fechar caminho…
+	Close Tab Group	Fechar grupo de guias
+	Close the circular ends of open profiles. Partial sweeps also close their cut sides.	Fecha as extremidades circulares dos perfis abertos. Giros parciais também fecham as faces de corte.
 	Close the circular ends of open profiles. Partial sweeps keep their cut sides open.	Fecha as extremidades circulares dos perfis abertos. Giros parciais mantêm as faces de corte abertas.
 	Closed	Fechado
+@msg	closed must be a boolean	closed deve ser um booleano
+	Closest Passing Color	Cor aprovada mais próxima
 	Closing bracket with no opening one	Delimitador de fechamento sem abertura
 @msg	closing needs three anchors	fechar exige três pontos de ancoragem
+	Closing the connection…	Fechando a conexão…
+	Cloud	Nuvem
 	Clumped	Aglomerado
 	Cluster Width	Largura do grupo
+	Cmd/Ctrl-Click to Select Objects Behind	Cmd/Ctrl-clique para selecionar objetos atrás
+@msg	CMX fills other than uniform colors were left out	os preenchimentos do CMX que não são cores uniformes foram omitidos
+@msg	CMX lenses were not applied	as lentes do CMX não foram aplicadas
+@msg	CMX library colors that the file stores only by number were opened as black spot colors	cores de biblioteca do CMX que o arquivo guarda apenas pelo número foram abertas como cores spot pretas
+@msg	CMX outline arrowheads were left out	as pontas de seta das linhas de contorno do CMX foram omitidas
+@msg	CMX pages longer than 163,830 pt were opened at that length, and art near their edges lies outside the artboard	páginas do CMX com mais de 163.830 pt foram abertas com esse comprimento, e a arte perto das bordas fica fora da prancheta
 @msg	CMX text, images, rectangles, ellipses, clipping paths and other objects VectorCraft doesn't read yet were left out	textos, imagens, retângulos, elipses, caminhos de recorte e outros objetos do CMX que o VectorCraft ainda não lê foram omitidos
 	CMYK	CMYK
+	CMYK and Gray percent fields show and take whole numbers, and a color the Color panel's CMYK sliders convert to CMYK (such as a spectrum pick or a hex value) stores whole percents. When off, they show up to two decimals.	Os campos de porcentagem de CMYK e Cinza mostram e aceitam números inteiros, e uma cor que os controles deslizantes CMYK do painel Cor convertem para CMYK (como uma escolha no espectro ou um valor hex) armazena porcentagens inteiras. Quando desativado, eles mostram até duas casas decimais.
 	CMYK colours print with their own values; off, they go through the colour settings too.	Cores CMYK imprimem com seus próprios valores; desativado, elas também passam pelas configurações de cor.
 	CMYK Equivalents	Equivalentes CMYK
+	CMYK Images	Imagens CMYK
+@msg	CMYK images whose samples couldn't be read in CMYK were imported in RGB	As imagens CMYK cujas amostras não puderam ser lidas em CMYK foram importadas em RGB
+@msg	CMYK JPEG XL images can't be read	imagens JPEG XL em CMYK não podem ser lidas
+	CMYK Policy:	Política CMYK:
 	CMYK profile in effect	Perfil CMYK em vigor
+	CMYK Values	Valores CMYK
 	Coarse Dots	Pontos grossos
 	Coarse Grit	Grão grosso
 	Cobalt Phosphor	Fósforo cobalto
+	Code	Código
 swatch	Coffee	Café
+	Coin Shine	Brilho de moeda
+	Coincidence	Coincidência
 	Collapse Panel Group	Recolher grupo de painéis
 	Collapse Panels to Icons	Recolher painéis em ícones
 	Collapse to Icons	Recolher em ícones
+@msg	collapsed must be true or false	collapsed deve ser true ou false
 	Collect for Export	Coletar para exportação
 	Collect in New Layer	Coletar em nova camada
 	Collect Links in a Separate Folder	Reunir links em uma pasta separada
 	Collinear Anchors	Pontos de ancoragem colineares
+	Color (, or Shift+,)	Cor (, ou Shift+,)
 	Color (,)	Cor (,)
 	Color Adjustments	Ajustes de cor
 	Color bars	Barras de cores
+	Color Bars	Barras de cores
 	Color blindness – Deuteranopia-type	Daltonismo – tipo deuteranopia
 	Color blindness – Protanopia-type	Daltonismo – tipo protanopia
 	Color blindness – Tritanopia-type	Daltonismo – tipo tritanopia
+@msg	color book version {version} isn't supported (only 1)	a versão {version} do livro de cores não tem suporte (somente 1)
+@msg	color books in color space {other} aren't supported (only RGB, CMYK and Lab)	livros de cores no espaço de cores {other} não têm suporte (somente RGB, CMYK e Lab)
+	Color box	Caixa de cor
 	Color Burn	Subexposição de cor
 	Color conversion:	Conversão de cor:
+	Color display	Exibição de cores
 	Color Dodge	Sobreexposição de cor
+	Color Effects	Efeitos de cor
+	Color Effects Panel	Painel Efeitos de cor
 	Color field	Campo de cor
+	Color Flecks	Respingos de cor
 	Color Group	Grupo de cores
+@msg	color group `{g}` holds swatches that are not colors, which Save Changes can't keep	o grupo de cores `{g}` contém amostras que não são cores, o que Salvar alterações não consegue manter
 	Color Group Options	Opções de grupo de cores
 	Color Group Options…	Opções de grupo de cores…
 	Color Group:	Grupo de cores:
@@ -2682,12 +2757,16 @@ swatch	Coffee	Café
 	Color Mask…	Máscara de cor…
 	Color Mixer (Shift-click the chip)	Misturador de cores (clique com Shift no quadrado de cor)
 	Color Mode	Modo de cor
+	Color mode	Modo de cor
 	Color Mode:	Modo de cor:
 	Color Model	Modelo de cor
 	Color Model:	Modelo de cor:
 	Color Models	Modelos de cor
+@msg	color must be an object with red, green and blue	color deve ser um objeto com red, green e blue
 	Color Panel Options	Opções do painel Cor
+	Color panel parameters must be an object or null	Os parâmetros do painel Cor devem ser um objeto ou null
 	Color Picker	Seletor de cores
+	Color Picker...	Seletor de cores...
 	Color Picker…	Seletor de cores…
 	Color Reduction:	Redução de cores:
 	Color Scheme	Esquema de cores
@@ -2704,35 +2783,73 @@ swatch	Coffee	Café
 	Color Theme Picker	Seletor de tema de cores
 	Color Themes	Temas de cores
 	Color Type:	Tipo de cor:
+	Color vision preview	Visualização de visão de cores
 	Color Wheel	Roda de cores
 	Color wheel	Roda de cores
 	Color Wheel Options	Opções da roda de cores
+@msg	color.profile: no RGB or CMYK profile is called “{profile}”	color.profile: nenhum perfil RGB ou CMYK se chama “{profile}”
+@msg	color.{key} must be a whole number from 0 to 255	color.{key} deve ser um número inteiro de 0 a 255
 	Colored Pencil	Lápis de cor
 	Colored Pencil…	Lápis de cor…
 	Coloring Controls	Controles de coloração
 	Colorization	Colorização
 	Colorization Tips	Dicas de colorização
 	Colorize	Colorizar
+@msg	colorMode must be rgb or cmyk, not `{m}`	colorMode deve ser rgb ou cmyk, não `{m}`
+@msg	colorModel must be {own} (the document's mode), grayscale or bitmap	colorModel deve ser {own} (o modo do documento), grayscale ou bitmap
+@msg	colors in CDR color models VectorCraft doesn't read were opened as black	cores em modelos de cor do CDR que o VectorCraft não lê foram abertas em preto
+@msg	colors in CMX color models VectorCraft doesn't read were opened as black	cores em modelos de cor do CMX que o VectorCraft não lê foram abertas em preto
+@msg	colorSpace must be a DocumentColorSpace value	colorSpace deve ser um valor de DocumentColorSpace
+@msg	colorTable.deleted: at least one color has to stay in the color table	colorTable.deleted: pelo menos uma cor deve permanecer na tabela de cores
+@msg	colorTable.shifted: `{k}` names a color another key names	colorTable.shifted: `{k}` indica uma cor que outra chave também indica
 @msg	colorTable.{what}: `{h}` is not a colour such as "#ff8800"	colorTable.{what}: `{h}` não é uma cor como "#ff8800"
 @msg	colorTable.{what}: at most {MAX_TABLE} colours	colorTable.{what}: no máximo {MAX_TABLE} cores
+@msg	colorType must be a ColorModel value	colorType deve ser um valor de ColorModel
+@msg	colour groups can't go into colour groups	grupos de cores não podem ficar dentro de grupos de cores
+@msg	colour, mode and spot apply to solid-colour swatches only	colour, mode e spot se aplicam somente a amostras de cor sólida
 @msg	column docks a set as a dock column, with no anchor or icon	column encaixa um conjunto como coluna de encaixe, sem âncora nem ícone
 	Column Graph	Gráfico de colunas
 	Column Graph Tool	Ferramenta Gráfico de colunas
 @msg	column must be true or a number from 1	column deve ser true ou um número a partir de 1
+	Column Type	Tipo de coluna
 	Column Type:	Tipo de coluna:
 	Column Width	Largura da coluna
 	Column Width:	Largura da coluna:
+@msg	column {column}: `{cell}` names `{name}`, which is a {_1} variable	coluna {column}: `{cell}` indica `{name}`, que é uma variável de {_1}
+@msg	column {column}: `{cell}` names no variable	coluna {column}: `{cell}` não indica nenhuma variável
+@msg	column {column}: the variable name is longer than {MAX_NAME} characters	coluna {column}: o nome da variável tem mais de {MAX_NAME} caracteres
+@msg	column: true floats the whole column and takes no onto, above or below	column: true torna flutuante a coluna inteira e não aceita onto, above nem below
+@msg	columns {first} and {column} both name the variable `{name}`	as colunas {first} e {column} nomeiam a mesma variável `{name}`
 	Column…	Coluna…
 	Combine Point Text	Combinar texto de ponto
 	Combine Slices	Combinar fatias
 @msg	Combine Slices: the slices have no bounds	Combinar fatias: as fatias não têm limites
 	Coming soon — tracked in the parity plan	Em breve — rastreado no plano de paridade
+@msg	command (a command's id) is required	command (o id de um comando) é obrigatório
 @msg	command `{0}` is not available right now: {1}	o comando `{0}` não está disponível agora: {1}
+@msg	command `{id}` is not available right now	o comando `{id}` não está disponível agora
 	Command API Reference	Referência da API de comandos
+@msg	command call size (vc_call `{shown}`: {len} bytes, limit {MAX_CALL_DATA})	tamanho de uma chamada de comando (vc_call `{shown}`: {len} bytes, limite {MAX_CALL_DATA})
+@msg	command calls ({MAX_CALLS} calls and {MAX_CALL_BYTES} bytes per run)	chamadas de comandos ({MAX_CALLS} chamadas e {MAX_CALL_BYTES} bytes por execução)
 	Command Click to Select Objects Behind	Cmd/Ctrl+clique para selecionar objetos atrás
 	Command Dialog	Diálogo de comandos
+@msg	command must be a shape.* command	command deve ser um comando shape.*
+@msg	command must be text	command deve ser texto
+@msg	command {name} is declared twice	o comando {name} está declarado duas vezes
+@msg	command {name} must be an object with an `id` and a `label`	o comando {name} deve ser um objeto com `id` e `label`
+@msg	command {name}: `label` must be 1-64 printable characters	comando {name}: `label` deve ter 1-64 caracteres imprimíveis
+@msg	command {name}: use an id of 1-{MAX_COMMAND_ID} characters from a-z 0-9 _ that starts with a letter	comando {name}: use um id de 1-{MAX_COMMAND_ID} caracteres de a-z 0-9 _ que comece com uma letra
+@msg	command {name}: {e}	comando {name}: {e}
+	Command-Click to Select Objects Behind	Command-clique para selecionar objetos atrás
+	Commands	Comandos
 	Comment not closed	Comentário não fechado
 	Commenting, filling in form fields and signing	Comentar, preencher campos de formulário e assinar
+	Common Tangents	Tangentes comuns
+	Common Tangents…	Tangentes comuns…
+	Compact Tools	Ferramentas compactas
+	Compare with Image	Comparar com imagem
+@msg	comparing with an image file isn't available in the browser	a comparação com um arquivo de imagem não está disponível no navegador
+	Compass Rose	Rosa dos ventos
 	Compatibility:	Compatibilidade:
 	Compatible Gradient and Gradient Mesh Printing	Impressão compatível de gradiente e malha de gradiente
 	Compiled or not text	Compilado ou não é texto
@@ -2745,22 +2862,44 @@ swatch	Coffee	Café
 	Complete	Completa
 	Complexity:	Complexidade:
 	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	As cores compostas são convertidas para ele; as separações separam com ele quando é um perfil CMYK.
+	Composite Font	Fonte composta
+	Composite Fonts	Fontes compostas
+	Composite fonts	Fontes compostas
+file-filter	Composite fonts	Fontes compostas
+	Composite Fonts can only change the document where it was opened.	A caixa de diálogo Fontes compostas só pode alterar o documento em que foi aberta.
+	Composite Fonts…	Fontes compostas…
+	Composition	Composição
 	Compound	Composta
 	Compound 2	Composta 2
+@msg	compound must be true or false	compound deve ser true ou false
 	Compound Path	Caminho composto
+@msg	compound path {id} has a hidden, locked or guide member, so its members can't be replaced	o caminho composto {id} tem um membro oculto, bloqueado ou guia, por isso seus membros não podem ser substituídos
+@msg	compound path {id} has a member that isn't a path, so its members can't be replaced	o caminho composto {id} tem um membro que não é um caminho, por isso seus membros não podem ser substituídos
+	Compound Paths	Caminhos compostos
 @msg	compound paths can only contain paths	caminhos compostos só podem conter caminhos
 	Compound Shape	Forma composta
 	Compound Shapes	Formas compostas
+@msg	compound shapes take paths, compound paths, groups, compound shapes, type, blends and envelopes	formas compostas aceitam caminhos, caminhos compostos, grupos, formas compostas, texto, mesclagens e envelopes
+@msg	compound {_1} must contain exactly one open path to join	o composto {_1} deve conter exatamente um caminho aberto para unir
 	Compress (RLE)	Comprimir (RLE)
 	Compress text and line art	Comprimir texto e arte de linha
 @msg	compressed (RLE) bitmaps can't be read yet	bitmaps compactados (RLE) ainda não podem ser lidos
 	Compression › Color › Above Ppi	Compressão › Cor › Acima de ppi
 	Compression:	Compressão:
+@msg	concat exceeds the maximum safe length	concat excede o comprimento máximo seguro
 	Concave	Côncava
 	Concentric Dividers:	Divisórias concêntricas:
+	Concept to Vector	Conceito para vetor
+@msg	Concept to Vector jobs are not saved, so a recorded insert or cancel does not play again: generate again	as tarefas de Conceito para vetor não são salvas, por isso uma inserção ou um cancelamento gravado não é reproduzido: gere novamente
+	Concept to Vector Providers	Provedores de Conceito para vetor
+	Concept to Vector Results	Resultados de Conceito para vetor
+@msg	Concept to Vector stopped: its thread ended without results (please report this bug)	Conceito para vetor parou: a thread terminou sem resultados (relate este bug)
+	Concept to Vector…	Conceito para vetor…
 	Condition identifier:	Identificador de condição:
+	Configure Shape	Configurar forma
 	Conflict {n} of {count}	Conflito {n} de {count}
 	Conic Gradient	Gradiente cônico
+	Conic gradient	Gradiente cônico
 	Connect	Conectar
 	Connect Data Points	Conectar pontos de dados
 	Connect Selected End Points	Conectar extremidades selecionadas

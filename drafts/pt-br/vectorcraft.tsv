@@ -1791,3 +1791,143 @@ liquify-tool	Bloat
 	Chisel Flow
 @msg	choices must be 1-64 non-empty, printable strings
 @msg	Choose a .js, .mjs or .jsx script
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+	Choose Align To at playback
+@msg	choose anchors where two sides meet at an angle: only those take a corner
+@msg	choose at least one artboard
+@msg	choose at least one status
+	Choose how to merge the template first.
+@msg	Choose original artwork, not a dimension's generated paths
+	Choose Size, Rotation or Stacking Order.
+@msg	choose the object to detach with its Select/Move widget
+	Chosen: {n} of {total}
+	Chroma
+	Circle Center
+	Circle Radii Lines
+	Circle Through Points
+	Circle too large
+	Circle Tool
+	Circle:
+	Circuit Trace
+	Clay
+	Clean Up
+	Clear existing fields and use the template's
+	Clear Plug-in Cache
+	Clear Script Console
+	Clear search
+@msg	clearingOverrides must be true or false
+	Click again
+@msg	Click in type with a Type tool to split it
+	Click or drag across the art to pick its colors; Shift adds more
+	Click to add an artboard on this side
+	Click to add an artboard on this side; Alt-click to duplicate this artboard with its art
+	Click to choose a swatch
+	Click to edit
+	Click to replace
+	Clicking with the Paintbrush tool without dragging draws a dot with the current stroke, when no named brush is applied. When off, a click draws nothing.
+@msg	clip must be true or false
+@msg	clipBounds does not overlap the art
+@msg	clipBounds must be an array of four numbers [left, top, right, bottom]
+@msg	clipBounds must be four finite numbers [x0, y0, x1, y1]
+@msg	clipBounds must have its right edge right of its left edge and its bottom edge below its top edge
+@msg	clipBounds must have x1 greater than x0 and y1 greater than y0
+@msg	clipping paths
+@msg	clippingMask must be true or false
+	Close Other Panels in Group
+	Close Panel Group
+	Close Tab Group
+	Close the circular ends of open profiles. Partial sweeps also close their cut sides.
+@msg	closed must be a boolean
+	Closest Passing Color
+	Closing the connection…
+	Cloud
+	Cmd/Ctrl-Click to Select Objects Behind
+@msg	CMX fills other than uniform colors were left out
+@msg	CMX lenses were not applied
+@msg	CMX library colors that the file stores only by number were opened as black spot colors
+@msg	CMX outline arrowheads were left out
+@msg	CMX pages longer than 163,830 pt were opened at that length, and art near their edges lies outside the artboard
+	CMYK and Gray percent fields show and take whole numbers, and a color the Color panel's CMYK sliders convert to CMYK (such as a spectrum pick or a hex value) stores whole percents. When off, they show up to two decimals.
+	CMYK Images
+@msg	CMYK images whose samples couldn't be read in CMYK were imported in RGB
+@msg	CMYK JPEG XL images can't be read
+	CMYK Policy:
+	CMYK Values
+	Code
+	Coin Shine
+	Coincidence
+@msg	collapsed must be true or false
+	Color (, or Shift+,)
+	Color Bars
+@msg	color book version {version} isn't supported (only 1)
+@msg	color books in color space {other} aren't supported (only RGB, CMYK and Lab)
+	Color box
+	Color display
+	Color Effects
+	Color Effects Panel
+	Color Flecks
+@msg	color group `{g}` holds swatches that are not colors, which Save Changes can't keep
+	Color mode
+@msg	color must be an object with red, green and blue
+	Color panel parameters must be an object or null
+	Color Picker...
+	Color vision preview
+@msg	color.profile: no RGB or CMYK profile is called “{profile}”
+@msg	color.{key} must be a whole number from 0 to 255
+@msg	colorMode must be rgb or cmyk, not `{m}`
+@msg	colorModel must be {own} (the document's mode), grayscale or bitmap
+@msg	colors in CDR color models VectorCraft doesn't read were opened as black
+@msg	colors in CMX color models VectorCraft doesn't read were opened as black
+@msg	colorSpace must be a DocumentColorSpace value
+@msg	colorTable.deleted: at least one color has to stay in the color table
+@msg	colorTable.shifted: `{k}` names a color another key names
+@msg	colorType must be a ColorModel value
+@msg	colour groups can't go into colour groups
+@msg	colour, mode and spot apply to solid-colour swatches only
+	Column Type
+@msg	column {column}: `{cell}` names `{name}`, which is a {_1} variable
+@msg	column {column}: `{cell}` names no variable
+@msg	column {column}: the variable name is longer than {MAX_NAME} characters
+@msg	column: true floats the whole column and takes no onto, above or below
+@msg	columns {first} and {column} both name the variable `{name}`
+@msg	command (a command's id) is required
+@msg	command `{id}` is not available right now
+@msg	command call size (vc_call `{shown}`: {len} bytes, limit {MAX_CALL_DATA})
+@msg	command calls ({MAX_CALLS} calls and {MAX_CALL_BYTES} bytes per run)
+@msg	command must be a shape.* command
+@msg	command must be text
+@msg	command {name} is declared twice
+@msg	command {name} must be an object with an `id` and a `label`
+@msg	command {name}: `label` must be 1-64 printable characters
+@msg	command {name}: use an id of 1-{MAX_COMMAND_ID} characters from a-z 0-9 _ that starts with a letter
+@msg	command {name}: {e}
+	Command-Click to Select Objects Behind
+	Commands
+	Common Tangents
+	Common Tangents…
+	Compact Tools
+	Compare with Image
+@msg	comparing with an image file isn't available in the browser
+	Compass Rose
+	Composite Font
+	Composite Fonts
+	Composite fonts
+file-filter	Composite fonts
+	Composite Fonts can only change the document where it was opened.
+	Composite Fonts…
+	Composition
+@msg	compound must be true or false
+@msg	compound path {id} has a hidden, locked or guide member, so its members can't be replaced
+@msg	compound path {id} has a member that isn't a path, so its members can't be replaced
+	Compound Paths
+@msg	compound shapes take paths, compound paths, groups, compound shapes, type, blends and envelopes
+@msg	compound {_1} must contain exactly one open path to join
+@msg	concat exceeds the maximum safe length
+	Concept to Vector
+@msg	Concept to Vector jobs are not saved, so a recorded insert or cancel does not play again: generate again
+	Concept to Vector Providers
+	Concept to Vector Results
+@msg	Concept to Vector stopped: its thread ended without results (please report this bug)
+	Concept to Vector…
+	Configure Shape
+	Conic gradient

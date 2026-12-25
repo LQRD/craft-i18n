@@ -3191,3 +3191,143 @@ liquify-kind	meshes
 @msg	no custom arrowhead {name} (see stroke.arrowheads.list)
 @msg	no custom bevel {name} (see threeD.bevels.list)
 @msg	No cut lines are among the given objects.
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	No cut lines are in the document.
+@msg	No cut lines are in the selection.
+@msg	no data sets
+@msg	no dataset named `{from}`
+@msg	no dataset named `{name}`
+@msg	no datasets
+@msg	no design named `{name}`
+@msg	no design named `{n}`
+@msg	no design named `{old}`
+@msg	No document
+@msg	no drawing
+@msg	no effect
+@msg	no encoder for {_1} yet
+@msg	no export preset `{name}` (see document.exportPresets.list)
+@msg	no export preset `{n}` (see document.exportPresets.list)
+@msg	no field {field}
+@msg	no fields
+@msg	no file picker here
+	No file reader is available
+@msg	no file to open
+@msg	no folder picked
+@msg	no font family matches `filter`
+	No font matches the selected shapes.
+@msg	No fonts are missing
+@msg	no fonts to look for: they are all available
+@msg	no format takes it (see document.formats)
+@msg	no formats to export
+@msg	no free data set file name in destination folder
+@msg	no free name for a placed composite font
+@msg	no gradient preset `{name}` (see gradient.presets.list)
+@msg	no gradient swatch `{name}`
+	No gradient to save
+@msg	no graphic style `{n}` in `{_1}`
+@msg	no graphic style library `{key}` (see graphicStyle.libraries)
+@msg	no guide selected
+@msg	no guide selected (or give an index)
+@msg	no guide {i}
+@msg	no history state {v}
+@msg	no hosted dialog is open
+@msg	no HP-GL encoder
+@msg	no HP-GL format
+@msg	no images in the folder
+	No images match.
+	No importer plug-ins installed
+@msg	no instructions
+	No issues found.
+@msg	no item at index {_1}
+@msg	no item at index {from}
+@msg	no item at one of the indices {idx}
+	No JavaScript files linked
+@msg	no key object: set one with select.key
+@msg	no Kinsoku set is picked
+@msg	no Kinsoku set named `{from}`
+@msg	no Kinsoku set to base the new one on
+	No Language packs are installed.
+@msg	no layer
+@msg	no layer or group {_1}
+@msg	no layer to rename
+@msg	no layer {id} (see layer.list)
+@msg	no layers to export
+@msg	no library `{key}`
+@msg	No line breaks to remove
+@msg	no map value {key}
+@msg	No matches found
+	No matching images
+	No matching settings
+	No media size: the preview shows the cut's own box.
+	No menu item
+	No menu item matches.
+@msg	no menu item that can be inserted runs this command
+@msg	no metadata templates folder here
+@msg	no metafile format
+@msg	no object at path {shown} in the symbol's art
+@msg	no object that can be selected has a note matching “{query}”
+@msg	no object {_1}
+@msg	no objects
+	No objects are selected.
+	No OpenType feature draws this glyph here, so it replaces the character's glyph and may not join its neighbors.
+@msg	no option class {class}
+@msg	no option class {c}
+@msg	no options
+@msg	no Package dialog open
+	No panel plug-ins installed
+@msg	no panels are docked on the {_1} side
+@msg	No paragraph breaks to remove
+@msg	no params
+@msg	no parent layer
+@msg	no pattern `{pat}`
+@msg	no pattern named `{choice}`
+@msg	no pattern swatch `{name}`
+@msg	no PDF preset named `{n}`
+@msg	no perspective grid preset called {name}
+@msg	no perspective grid preset named `{b}` (see perspective.presets.list)
+@msg	no perspective grid preset named `{n}`
+@msg	no plug-in effect is deferred
+	No plug-in failed to load
+@msg	no plug-in filter to repeat: run one from Object › Plug-ins first
+	No plug-ins are disabled.
+@msg	no point selected (give `index`)
+@msg	no preset called `{from}` (see file.newPresets)
+@msg	no preset called `{name}` (see file.newPresets)
+@msg	no preset named `{name}`
+@msg	no preset named `{n}`
+@msg	no preset named {from}
+@msg	no print preset named `{b}` (see print.presets.list)
+@msg	no print preset named `{key}`
+@msg	no print preset named `{name}` (presets: {_1})
+@msg	no print preset named `{n}`
+@msg	no profile named `{name}`
+@msg	no random numbers ({e})
+@msg	no readable files in the folder
+	No Recent Fonts
+@msg	no recovery copy `{f}` (see file.recovery.list)
+	No results found for "{text}"
+@msg	no row in the range is visible, unlocked and inside the isolated group
+@msg	no row is highlighted
+@msg	no rows
+@msg	no save format takes it (see file.formatOptions)
+@msg	no saved export preset `{name}`
+@msg	no saved export presets to export (name built-in ones in `names`)
+@msg	no saved gradient preset called {name}
+@msg	no saved gradient presets
+@msg	no saved PDF preset named `{name}`
+@msg	no saved preset called `{name}`
+@msg	no saved preset named `{name}`
+@msg	no saved preset named `{name}` to rename
+@msg	no saved preset named `{n}`
+@msg	no saved presets to export (name [Default] in `names` to export it)
+@msg	no saved presets to export (name built-in ones in `names`)
+@msg	no saved print preset named `{name}`
+@msg	no saved profile called {name}
+@msg	no saved profiles, and the list is in its first order
+@msg	no saved selection `{name}`
+@msg	no saved theme called {name} (see colorTheme.list)
+@msg	no saved tracing presets to export
+@msg	no saved views
+@msg	no script dialog waits
+	No script has kept file access.
+@msg	no selected object fits on the sheet

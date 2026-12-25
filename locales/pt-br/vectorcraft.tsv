@@ -6238,85 +6238,224 @@ liquify-kind	meshes	malhas
 @msg	no custom arrowhead {name} (see stroke.arrowheads.list)	nenhuma ponta de seta personalizada {name} (veja stroke.arrowheads.list)
 @msg	no custom bevel {name} (see threeD.bevels.list)	nenhum chanfro personalizado {name} (consulte threeD.bevels.list)
 @msg	No cut lines are among the given objects.	Não há linhas de corte entre os objetos indicados.
+@msg	No cut lines are in the document.	Não há linhas de corte no documento.
+@msg	No cut lines are in the selection.	Não há linhas de corte na seleção.
 @msg	no data	sem dados
 	no data set to edit	nenhum conjunto de dados para editar
 	no data set to rename	nenhum conjunto de dados para renomear
+@msg	no data sets	nenhum conjunto de dados
+@msg	no dataset named `{from}`	nenhum conjunto de dados chamado `{from}`
+@msg	no dataset named `{name}`	nenhum conjunto de dados chamado `{name}`
+@msg	no datasets	nenhum conjunto de dados
+@msg	no design named `{name}`	nenhum design chamado `{name}`
+@msg	no design named `{n}`	nenhum design chamado `{n}`
+@msg	no design named `{old}`	nenhum design chamado `{old}`
 @msg	no dialog open	nenhuma caixa de diálogo aberta
 	No Dither	Sem dither
 	No Document	Sem documento
 	no document	nenhum documento
 @msg	no document	nenhum documento
+@msg	No document	Nenhum documento
 @msg	no document open	nenhum documento aberto
 	No document open.	Nenhum documento aberto.
 	No downsampling	Sem redução de amostragem
+@msg	no drawing	nenhum desenho
+@msg	no effect	nenhum efeito
 @msg	no effect applied yet	nenhum efeito aplicado ainda
 @msg	no effect at index {k}	nenhum efeito no índice {k}
 @msg	no empty artboards to delete	não há pranchetas vazias para excluir
+@msg	no encoder for {_1} yet	ainda não há codificador para {_1}
 @msg	no end record	sem registro final
 	No equivalent	Sem equivalente
+@msg	no export preset `{name}` (see document.exportPresets.list)	nenhuma predefinição de exportação `{name}` (veja document.exportPresets.list)
+@msg	no export preset `{n}` (see document.exportPresets.list)	nenhuma predefinição de exportação `{n}` (consulte document.exportPresets.list)
+@msg	no field {field}	nenhum campo {field}
+@msg	no fields	nenhum campo
 @msg	no file manager here	nenhum gerenciador de arquivos aqui
+@msg	no file picker here	não há seletor de arquivos aqui
 @msg	no file reader	sem leitor de arquivos
+	No file reader is available	Nenhum leitor de arquivos está disponível
 @msg	no file system here	nenhum sistema de arquivos aqui
+@msg	no file to open	nenhum arquivo para abrir
 @msg	no file writer	sem gravador de arquivos
 @msg	no files to place	nenhum arquivo para inserir
 	No filter plug-ins installed	Nenhum filtro plug-in instalado
+@msg	no folder picked	nenhuma pasta escolhida
 @msg	no folder: pass `path` or set Preferences › Plug-ins & Scratch Disks › Additional Plug-ins Folder	nenhuma pasta: passe `path` ou defina Preferências › Plug-ins e discos de trabalho › Pasta adicional de plug-ins
+@msg	no font family matches `filter`	nenhuma família de fontes corresponde a `filter`
+	No font matches the selected shapes.	Nenhuma fonte corresponde às formas selecionadas.
 	No fonts are available.	Nenhuma fonte disponível.
+@msg	No fonts are missing	Nenhuma fonte está ausente
 @msg	No fonts are missing in this document	Nenhuma fonte está ausente neste documento
 	No fonts match	Nenhuma fonte corresponde
+@msg	no fonts to look for: they are all available	nenhuma fonte a procurar: todas estão disponíveis
+@msg	no format takes it (see document.formats)	nenhum formato o aceita (consulte document.formats)
 @msg	no format to export to	nenhum formato para exportar
+@msg	no formats to export	nenhum formato para exportar
+@msg	no free data set file name in destination folder	não há nome de arquivo livre para o conjunto de dados na pasta de destino
+@msg	no free name for a placed composite font	nenhum nome livre para uma fonte composta inserida
 @msg	no free recovery area	nenhuma área de recuperação livre
+@msg	no gradient preset `{name}` (see gradient.presets.list)	nenhuma predefinição de gradiente `{name}` (veja gradient.presets.list)
 @msg	no gradient stop or freeform point is selected	nenhuma parada de gradiente ou ponto de forma livre selecionado
+@msg	no gradient swatch `{name}`	nenhuma amostra de gradiente `{name}`
 	No gradient swatches	Sem amostras de gradiente
+	No gradient to save	Nenhum gradiente para salvar
 @msg	no graphic style `{name}`	nenhum estilo gráfico `{name}`
 @msg	no graphic style `{n}`	nenhum estilo gráfico `{n}`
+@msg	no graphic style `{n}` in `{_1}`	nenhum estilo gráfico `{n}` em `{_1}`
+@msg	no graphic style library `{key}` (see graphicStyle.libraries)	nenhuma biblioteca de estilos gráficos `{key}` (veja graphicStyle.libraries)
 	No graphic styles	Sem estilos gráficos
 	No Group	Sem grupo
+@msg	no guide selected	nenhuma guia selecionada
+@msg	no guide selected (or give an index)	nenhuma guia selecionada (ou informe um índice)
+@msg	no guide {i}	nenhuma guia {i}
+@msg	no history state {v}	nenhum estado do histórico {v}
 @msg	no history to clear	nenhum histórico para limpar
+@msg	no hosted dialog is open	nenhuma caixa de diálogo hospedada está aberta
+@msg	no HP-GL encoder	nenhum codificador HP-GL
+@msg	no HP-GL format	nenhum formato HP-GL
 	No images	Sem imagens
 	No installed fonts match	Nenhuma fonte instalada corresponde
+@msg	no images in the folder	nenhuma imagem na pasta
+	No images match.	Nenhuma imagem corresponde.
+	No importer plug-ins installed	Nenhum plug-in de importação instalado
+@msg	no instructions	nenhuma instrução
 @msg	no interaction in progress	nenhuma interação em andamento
+	No issues found.	Nenhum problema encontrado.
+@msg	no item at index {_1}	nenhum item no índice {_1}
+@msg	no item at index {from}	nenhum item no índice {from}
+@msg	no item at one of the indices {idx}	nenhum item em um dos índices {idx}
 	No items in this library match “{query}”.	Nenhum item desta biblioteca corresponde a “{query}”.
+	No JavaScript files linked	Nenhum arquivo JavaScript vinculado
 @msg	no key object	nenhum objeto-chave
+@msg	no key object: set one with select.key	nenhum objeto-chave: defina um com select.key
+@msg	no Kinsoku set is picked	nenhum conjunto Kinsoku foi escolhido
+@msg	no Kinsoku set named `{from}`	nenhum conjunto Kinsoku chamado `{from}`
+@msg	no Kinsoku set to base the new one on	nenhum conjunto Kinsoku para servir de base ao novo
+	No Language packs are installed.	Nenhum pacote de idiomas está instalado.
+@msg	no layer	nenhuma camada
+@msg	no layer or group {_1}	nenhuma camada ou grupo {_1}
+@msg	no layer to rename	nenhuma camada para renomear
+@msg	no layer {id} (see layer.list)	nenhuma camada {id} (veja layer.list)
+@msg	no layers to export	nenhuma camada para exportar
 	No Legend	Sem legenda
 @msg	no library `{id}`	nenhuma biblioteca `{id}`
+@msg	no library `{key}`	nenhuma biblioteca `{key}`
 @msg	no library `{key}` (see {list})	nenhuma biblioteca `{key}` (veja {list})
+@msg	No line breaks to remove	Nenhuma quebra de linha a remover
 @msg	No linked files to look for	Nenhum arquivo vinculado para procurar
 @msg	no Live Paint edge near that point	nenhuma aresta de Pintura dinâmica perto desse ponto
 @msg	no Live Paint face at that point	nenhuma face de Pintura dinâmica nesse ponto
+@msg	no map value {key}	nenhum valor de mapa {key}
+@msg	No matches found	Nenhuma correspondência encontrada
 	No matching fonts	Nenhuma fonte correspondente
+	No matching images	Nenhuma imagem correspondente
+	No matching settings	Nenhuma configuração correspondente
+	No media size: the preview shows the cut's own box.	Sem tamanho de mídia: a visualização mostra a caixa do próprio corte.
+	No menu item	Nenhum item de menu
+	No menu item matches.	Nenhum item de menu corresponde.
+@msg	no menu item that can be inserted runs this command	nenhum item de menu que possa ser inserido executa este comando
+@msg	no metadata templates folder here	não há pasta de modelos de metadados aqui
+@msg	no metafile format	nenhum formato de metarquivo
 	No model credits were built into this copy.	Esta cópia foi compilada sem créditos de modelos.
 @msg	no native format	sem formato nativo
 @msg	no New Document profile called `{shown}` ({_1})	nenhum perfil de Novo documento chamado `{shown}` ({_1})
+@msg	no object at path {shown} in the symbol's art	nenhum objeto no caminho {shown} na arte do símbolo
+@msg	no object that can be selected has a note matching “{query}”	nenhum objeto que possa ser selecionado tem uma nota correspondente a “{query}”
+@msg	no object {_1}	nenhum objeto {_1}
+@msg	no objects	nenhum objeto
+	No objects are selected.	Nenhum objeto selecionado.
+	No OpenType feature draws this glyph here, so it replaces the character's glyph and may not join its neighbors.	Nenhum recurso OpenType desenha este glifo aqui, então ele substitui o glifo do caractere e pode não se unir aos caracteres vizinhos.
+@msg	no option class {class}	nenhuma classe de opção {class}
+@msg	no option class {c}	nenhuma classe de opção {c}
 	No options	Sem opções
+@msg	no options	sem opções
+@msg	no Package dialog open	nenhuma caixa de diálogo Empacotar aberta
 @msg	no pages	sem páginas
+	No panel plug-ins installed	Nenhum plug-in de painel instalado
+@msg	no panels are docked on the {_1} side	nenhum painel está encaixado no lado {_1}
+@msg	No paragraph breaks to remove	Nenhuma quebra de parágrafo a remover
+@msg	no params	nenhum parâmetro
+@msg	no parent layer	nenhuma camada pai
 @msg	no path painted with a brush is selected	nenhum caminho pintado com pincel selecionado
 @msg	no Pathfinder operation applied yet	nenhuma operação do Pathfinder aplicada ainda
 @msg	no pattern `{name}`	nenhum padrão `{name}`
+@msg	no pattern `{pat}`	nenhum padrão `{pat}`
+@msg	no pattern named `{choice}`	não há padrão chamado `{choice}`
+@msg	no pattern swatch `{name}`	nenhuma amostra de padrão `{name}`
+@msg	no PDF preset named `{n}`	nenhuma predefinição de PDF chamada `{n}`
+@msg	no perspective grid preset called {name}	nenhuma predefinição de grade de perspectiva chamada {name}
+@msg	no perspective grid preset named `{b}` (see perspective.presets.list)	nenhuma predefinição de grade de perspectiva chamada `{b}` (veja perspective.presets.list)
 @msg	no perspective grid preset named `{name}`	nenhuma predefinição de grade de perspectiva chamada `{name}`
+@msg	no perspective grid preset named `{n}`	nenhuma predefinição de grade de perspectiva chamada `{n}`
+@msg	no plug-in effect is deferred	nenhum efeito de plug-in está adiado
+	No plug-in failed to load	Nenhum plug-in falhou ao carregar
+@msg	no plug-in filter to repeat: run one from Object › Plug-ins first	nenhum filtro de plug-in para repetir: execute um em Objeto › Plug-ins primeiro
 @msg	no plug-in {0} is installed	o plug-in {0} não está instalado
 @msg	no plug-in {id} is installed	o plug-in {id} não está instalado
+	No plug-ins are disabled.	Nenhum plug-in está desativado.
 @msg	no PNG encoder	sem codificador de PNG
+@msg	no point selected (give `index`)	nenhum ponto selecionado (informe `index`)
 @msg	no point {i} (the gradient has {_1})	nenhum ponto {i} (o gradiente tem {_1})
+@msg	no preset called `{from}` (see file.newPresets)	nenhuma predefinição chamada `{from}` (veja file.newPresets)
+@msg	no preset called `{name}` (see file.newPresets)	nenhuma predefinição chamada `{name}` (veja file.newPresets)
 @msg	no preset editor	sem editor de predefinições
+@msg	no preset named `{name}`	nenhuma predefinição chamada `{name}`
+@msg	no preset named `{n}`	nenhuma predefinição chamada `{n}`
+@msg	no preset named {from}	nenhuma predefinição chamada {from}
 @msg	no previous transform	nenhuma transformação anterior
 @msg	no print preset named `{base}`	nenhuma predefinição de impressão chamada `{base}`
+@msg	no print preset named `{b}` (see print.presets.list)	nenhuma predefinição de impressão chamada `{b}` (veja print.presets.list)
+@msg	no print preset named `{key}`	nenhuma predefinição de impressão chamada `{key}`
 @msg	no print preset named `{name}`	nenhuma predefinição de impressão chamada `{name}`
+@msg	no print preset named `{name}` (presets: {_1})	nenhuma predefinição de impressão chamada `{name}` (predefinições: {_1})
+@msg	no print preset named `{n}`	nenhuma predefinição de impressão chamada `{n}`
 @msg	no print service	sem serviço de impressão
 	No printer settings to open here	Nenhuma configuração de impressora para abrir aqui
+@msg	no profile named `{name}`	nenhum perfil chamado `{name}`
+@msg	no random numbers ({e})	sem números aleatórios ({e})
+@msg	no readable files in the folder	nenhum arquivo legível na pasta
+	No Recent Fonts	Nenhuma fonte recente
+@msg	no recovery copy `{f}` (see file.recovery.list)	nenhuma cópia de recuperação `{f}` (veja file.recovery.list)
+	No results found for "{text}"	Nenhum resultado encontrado para "{text}"
 @msg	no revert command	sem comando de reverter
+@msg	no row in the range is visible, unlocked and inside the isolated group	nenhuma linha no intervalo está visível, desbloqueada e dentro do grupo isolado
+@msg	no row is highlighted	nenhuma linha está realçada
+@msg	no rows	nenhuma linha
+@msg	no save format takes it (see file.formatOptions)	nenhum formato de salvamento o aceita (consulte file.formatOptions)
+@msg	no saved export preset `{name}`	nenhuma predefinição de exportação salva `{name}`
+@msg	no saved export presets to export (name built-in ones in `names`)	nenhuma predefinição de exportação salva para exportar (informe as integradas em `names`)
+@msg	no saved gradient preset called {name}	nenhuma predefinição de gradiente salva chamada {name}
+@msg	no saved gradient presets	nenhuma predefinição de gradiente salva
+@msg	no saved PDF preset named `{name}`	nenhuma predefinição de PDF salva chamada `{name}`
 @msg	no saved PDF preset named `{name}` (built-in presets are read-only: start a new one from them)	nenhuma predefinição de PDF salva chamada `{name}` (as predefinições integradas são somente leitura: crie uma nova a partir delas)
+@msg	no saved preset called `{name}`	nenhuma predefinição salva chamada `{name}`
+@msg	no saved preset named `{name}`	nenhuma predefinição salva chamada `{name}`
+@msg	no saved preset named `{name}` to rename	nenhuma predefinição salva chamada `{name}` para renomear
+@msg	no saved preset named `{n}`	nenhuma predefinição salva chamada `{n}`
 @msg	no saved presets	nenhuma predefinição salva
+@msg	no saved presets to export (name [Default] in `names` to export it)	nenhuma predefinição salva para exportar (indique [Default] em `names` para exportá-la)
+@msg	no saved presets to export (name built-in ones in `names`)	nenhuma predefinição salva para exportar (indique as integradas em `names`)
+@msg	no saved print preset named `{name}`	nenhuma predefinição de impressão salva chamada `{name}`
 @msg	no saved print preset named `{name}` ({DEFAULT_PRESET} is protected: start a new one from it)	nenhuma predefinição de impressão salva chamada `{name}` ({DEFAULT_PRESET} é protegida: crie uma nova a partir dela)
+@msg	no saved profile called {name}	nenhum perfil salvo chamado {name}
 @msg	no saved profiles	nenhum perfil salvo
+@msg	no saved profiles, and the list is in its first order	nenhum perfil salvo, e a lista está na ordem inicial
+@msg	no saved selection `{name}`	nenhuma seleção salva `{name}`
 @msg	no saved selection recalled	nenhuma seleção salva relembrada
 @msg	no saved selections	nenhuma seleção salva
 @msg	No saved selections (Select → Save Selection…)	Nenhuma seleção salva (Selecionar → Salvar seleção…)
+@msg	no saved theme called {name} (see colorTheme.list)	nenhum tema salvo chamado {name} (veja colorTheme.list)
 	No saved themes	Sem temas salvos
 @msg	no saved themes	nenhum tema salvo
+@msg	no saved tracing presets to export	nenhuma predefinição de traçado salva para exportar
+@msg	no saved views	nenhuma visualização salva
 	No saved views (View → New View…)	Nenhuma visualização salva (Exibir → Nova visualização…)
 @msg	No saved views (View → New View…)	Nenhuma visualização salva (Exibir → Nova visualização…)
+@msg	no script dialog waits	nenhuma caixa de diálogo de script aguardando
+	No script has kept file access.	Nenhum script manteve acesso a arquivos.
 @msg	no segment {segment} on line {line}	nenhum segmento {segment} na linha {line}
+@msg	no selected object fits on the sheet	nenhum objeto selecionado cabe na folha
 @msg	no selected slice in the image: select slices, or save all of them	nenhuma fatia selecionada na imagem: selecione fatias ou salve todas
 	No Selection	Sem seleção
 	No selection	Sem seleção

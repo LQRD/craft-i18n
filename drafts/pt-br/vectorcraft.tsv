@@ -3190,3 +3190,119 @@ variable-list-two	{0}, {1}
 @msg	{source} is not a gradient
 @msg	{std} files are CMYK, and the file would have colours in {_1}
 @msg	{std} files embed their fonts, and the file would have one that isn't
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	{target} is the file this document was read from, and reading it left things out ({what}): writing over it would lose them for good. Write another file instead, or pass acknowledgeLoss: true to replace it anyway
+	{text} - see all results
+@msg	{title}: not saved, so not closed
+	{toolbar}, in the {tool} group
+@msg	{TRACE_PRESET_MAX_COUNT} tracing presets are saved, the most there can be: delete one first
+@msg	{ty} brushes need selected art (or params.{k})
+@msg	{var_key} must be 0 or more
+@msg	{var_key} must be at most {most}
+@msg	{v} is not an asset id
+@msg	{v} names no layer or sublayer
+@msg	{what} can't be exported in 3D: {e}
+@msg	{what} can't be intertwined
+@msg	{what} cannot be empty
+@msg	{what} cannot be NoColor
+@msg	{what} cannot hold control characters
+@msg	{what} doesn't fit the paper with its bleed and marks
+@msg	{what} holds {n}, not an asset id
+@msg	{what} is at most {max}
+@msg	{what} is larger than {_1} MiB
+@msg	{what} is longer than 255 bytes
+@msg	{what} is longer than {MAX_NAME_BYTES} bytes
+@msg	{what} is not a function
+@msg	{what} is not available yet
+@msg	{what} is not iterable
+@msg	{what} is outside the canvas
+@msg	{what} is too long
+@msg	{what} must be 0 or from {MIN_PAPER} to {MAX_PAPER}
+@msg	{what} must be a color object
+@msg	{what} must be a File
+@msg	{what} must be a finite number
+@msg	{what} must be a Matrix
+@msg	{what} must be a number
+@msg	{what} must be a number above 0
+@msg	{what} must be a string
+@msg	{what} must be a string or a number
+@msg	{what} must be a whole number from 0 to {_1}
+@msg	{what} must be a whole number from 1 or a range
+@msg	{what} must be a whole number from {lo} to {hi}
+@msg	{what} must be a whole number from {min} to {max}
+@msg	{what} must be a {c}
+@msg	{what} must be a {enumeration} value
+@msg	{what} must be a {e} value
+@msg	{what} must be an array of asset ids
+@msg	{what} must be an array of four numbers
+@msg	{what} must be an array of lengths
+@msg	{what} must be an array of two numbers
+@msg	{what} must be an integer from 0 to 2^53 - 1
+@msg	{what} must be an object
+@msg	{what} must be an RGBColor
+@msg	{what} must be an RGBColor, CMYKColor, GrayColor or LabColor
+@msg	{what} must be at least 0.0001 and at most 1000
+@msg	{what} must be at least 1 and at most 776.19
+@msg	{what} must be at least 1 point wide and tall
+@msg	{what} must be at most 3999856 points wide and tall
+@msg	{what} must be from 0 to 3999856 points
+@msg	{what} must be from {lo} to {hi}
+@msg	{what} must be more than 0 and at most 3999856 points
+@msg	{what} must be true or false
+@msg	{what} must have its right side right of its left side and its bottom below its top
+@msg	{what} must name a {kind}
+@msg	{what} named {new} already exists
+@msg	{what} names no {kind}: {name}
+@msg	{what} needs a File
+@msg	{what} needs a length that is not 0
+@msg	{what} points outside memory
+@msg	{what} takes at most {MAX_DASHES} lengths
+@msg	{what} would print more than {MAX_COPIES_PER_SHEET} copies on a sheet: scale it up
+@msg	{what} would print on more than {MAX_TILES} tiles: scale it down
+@msg	{what} {i} out of range
+@msg	{what}.next was called on a value that is not an {what}
+@msg	{what}: an invalid UnitValue cannot be converted or calculated with
+@msg	{what}: RasterImageLocation.LINK is not available yet
+@msg	{what}: the array index {index} is out of range
+@msg	{what}: the base must be null or a UnitValue of a length greater than 0
+@msg	{what}: the count must be a finite number, 0 or more
+@msg	{what}: the file cannot be updated
+@msg	{what}: the file is closed
+@msg	{what}: the library {name} is not available
+@msg	{what}: the namespace {uri} is not registered
+@msg	{what}: the object is not a File or a Folder
+@msg	{what}: the object is not a UnitValue
+@msg	{what}: the object is not an {class} object
+@msg	{what}: the path is too long
+@msg	{what}: the result is not a finite number
+@msg	{what}: the text holds a character XML does not allow
+@msg	{what}: the unit is not known
+@msg	{what}: the value must be a finite number
+@msg	{what}: the value {value} is not available yet
+@msg	{what}: the XMP data is too large
+@msg	{what}: the XMP packet is not well-formed XMP
+@msg	{what}: this is not a list
+@msg	{what}: this is not a list item
+@msg	{what}: this is not a ScriptUI window
+@msg	{what}: this is not a ScriptUI window or control
+@msg	{what}: {name} is not a language alternative array
+@msg	{what}: {name} is not a simple property
+@msg	{what}: {name} is not a valid property name
+@msg	{what}: {name} is not an array
+@msg	{why} (the {_1} role's swatch; addon.packaging.setRoleSwatch picks another)
+@msg	{width} × {height} pixels is too large for JPEG (at most 65535 pixels a side): lower the resolution
+@msg	{width} × {height} pixels is too large for Targa (at most 65535 pixels a side): lower the resolution
+@msg	{w} × {h} pixels (limit {MAX_IMAGE_SIDE} pixels a side)
+@msg	{w} × {h} pixels is too large for PSD (at most {MAX_SIDE} pixels a side): lower the resolution
+@msg	{w} × {h} pixels take {rgba} bytes as RGBA
+	{x} × {y} ppi
+@msg	“{_1}” asks for a heavy budget (each run up to {minutes} minutes and {times} times the usual instructions): a person has to approve it in the desktop app, or pass `allowHeavy: true` in a session started with --allow-plugin-grants
+@msg	“{name}” asks for a heavy budget (each run up to {minutes} minutes and {times} times the usual instructions): a person has to approve it in the desktop app, or pass `allowHeavy: true` in a session started with --allow-plugin-grants
+@msg	“{name}” asks for the permissions {asked}: a person has to approve them in the desktop app, or pass `grant` in a session started with --allow-plugin-grants
+@msg	“{name}” is another module than the plug-in with id {_1} and would get the settings and cache kept for it: install it with `replace: true` once the user agrees
+@msg	“{name}” is not a word the custom dictionary takes
+@msg	“{name}” lists `{id}` in `commandAllowlist`, which a plug-in may not call
+@msg	“{name}” wasn't granted `{p}`, which its output needs: nothing was changed
+@msg	“{shown}” opens files but doesn't place them: its manifest doesn't set `place`
+@msg	“{shown}” opens {_1} files, not `{_2}`
+	… {n} more lines

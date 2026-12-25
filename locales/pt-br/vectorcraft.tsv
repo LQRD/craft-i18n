@@ -9155,16 +9155,131 @@ variable-list-two	{0}, {1}	{0} e {1}
 @msg	{status} ({e})	{status} ({e})
 @msg	{std} files are CMYK, and the file would have colours in {_1}	os arquivos {std} são CMYK, e o arquivo teria cores em {_1}
 @msg	{std} files embed their fonts, and the file would have one that isn't	os arquivos {std} incorporam as fontes, e o arquivo teria uma que não está incorporada
+@msg	{target} is the file this document was read from, and reading it left things out ({what}): writing over it would lose them for good. Write another file instead, or pass acknowledgeLoss: true to replace it anyway	{target} é o arquivo do qual este documento foi lido, e a leitura deixou coisas de fora ({what}): gravar por cima dele as perderia de vez. Grave outro arquivo, ou passe acknowledgeLoss: true para substituí-lo mesmo assim
+	{text} - see all results	{text} - ver todos os resultados
 	{title} (selection)	{title} (seleção)
+@msg	{title}: not saved, so not closed	{title}: não foi salvo, por isso não foi fechado
+	{toolbar}, in the {tool} group	{toolbar}, no grupo {tool}
 @msg	{tool} isn't in a toolbar group of several tools	{tool} não está em um grupo de barra de ferramentas com várias ferramentas
 	{tool} Options	Opções de {tool}
 	{tool} Tool Options	Opções de ferramenta {tool}
+@msg	{TRACE_PRESET_MAX_COUNT} tracing presets are saved, the most there can be: delete one first	há {TRACE_PRESET_MAX_COUNT} predefinições de traçado salvas, o máximo possível: exclua uma primeiro
+@msg	{ty} brushes need selected art (or params.{k})	os pincéis {ty} precisam de arte selecionada (ou de params.{k})
+@msg	{var_key} must be 0 or more	{var_key} deve ser 0 ou mais
+@msg	{var_key} must be at most {most}	{var_key} deve ser no máximo {most}
+@msg	{v} is not an asset id	{v} não é um id de ativo
+@msg	{v} names no layer or sublayer	{v} não indica nenhuma camada ou subcamada
 	{warning}: click to correct to the closest color ({hex})	{warning}: clique para corrigir para a cor mais próxima ({hex})
 	{what} {percent}	{what} {percent}
 	{what} {percent} %	{what} {percent}%
 	{what}…	{what}…
+@msg	{what} can't be exported in 3D: {e}	não é possível exportar {what} em 3D: {e}
+@msg	{what} can't be intertwined	{what} não pode ser entrelaçado
+@msg	{what} cannot be empty	{what} não pode estar vazio
+@msg	{what} cannot be NoColor	{what} não pode ser NoColor
+@msg	{what} cannot hold control characters	{what} não pode conter caracteres de controle
+@msg	{what} doesn't fit the paper with its bleed and marks	{what} não cabe no papel com a sangria e as marcas
+@msg	{what} holds {n}, not an asset id	{what} contém {n}, que não é um id de ativo
+@msg	{what} is at most {max}	{what} é no máximo {max}
+@msg	{what} is larger than {_1} MiB	{what} é maior que {_1} MiB
+@msg	{what} is longer than 255 bytes	{what} tem mais de 255 bytes
+@msg	{what} is longer than {MAX_NAME_BYTES} bytes	{what} tem mais de {MAX_NAME_BYTES} bytes
+@msg	{what} is not a function	{what} não é uma função
+@msg	{what} is not available yet	{what} ainda não está disponível
+@msg	{what} is not iterable	{what} não é iterável
+@msg	{what} is outside the canvas	{what} está fora da tela
+@msg	{what} is too long	{what} é longo demais
+@msg	{what} must be 0 or from {MIN_PAPER} to {MAX_PAPER}	{what} deve ser 0 ou de {MIN_PAPER} a {MAX_PAPER}
+@msg	{what} must be a color object	{what} deve ser um objeto de cor
+@msg	{what} must be a File	{what} deve ser um File
+@msg	{what} must be a finite number	{what} deve ser um número finito
+@msg	{what} must be a Matrix	{what} deve ser um Matrix
+@msg	{what} must be a number	{what} deve ser um número
+@msg	{what} must be a number above 0	{what} deve ser um número acima de 0
+@msg	{what} must be a string	{what} deve ser uma string
+@msg	{what} must be a string or a number	{what} deve ser uma string ou um número
+@msg	{what} must be a whole number from 0 to {_1}	{what} deve ser um número inteiro de 0 a {_1}
+@msg	{what} must be a whole number from 1 or a range	{what} deve ser um número inteiro a partir de 1 ou um intervalo
+@msg	{what} must be a whole number from {lo} to {hi}	{what} deve ser um número inteiro de {lo} a {hi}
+@msg	{what} must be a whole number from {min} to {max}	{what} deve ser um número inteiro de {min} a {max}
+@msg	{what} must be a {c}	{what} deve ser um {c}
+@msg	{what} must be a {enumeration} value	{what} deve ser um valor de {enumeration}
+@msg	{what} must be a {e} value	{what} deve ser um valor de {e}
+@msg	{what} must be an array of asset ids	{what} deve ser uma matriz de ids de ativos
+@msg	{what} must be an array of four numbers	{what} deve ser uma matriz de quatro números
+@msg	{what} must be an array of lengths	{what} deve ser uma matriz de comprimentos
+@msg	{what} must be an array of two numbers	{what} deve ser uma matriz de dois números
+@msg	{what} must be an integer from 0 to 2^53 - 1	{what} deve ser um número inteiro de 0 a 2^53 - 1
+@msg	{what} must be an object	{what} deve ser um objeto
+@msg	{what} must be an RGBColor	{what} deve ser um RGBColor
+@msg	{what} must be an RGBColor, CMYKColor, GrayColor or LabColor	{what} deve ser um RGBColor, CMYKColor, GrayColor ou LabColor
+@msg	{what} must be at least 0.0001 and at most 1000	{what} deve ser no mínimo 0.0001 e no máximo 1000
+@msg	{what} must be at least 1 and at most 776.19	{what} deve ser no mínimo 1 e no máximo 776.19
+@msg	{what} must be at least 1 point wide and tall	{what} deve ter pelo menos 1 ponto de largura e de altura
+@msg	{what} must be at most 3999856 points wide and tall	{what} deve ter no máximo 3999856 pontos de largura e de altura
+@msg	{what} must be from 0 to 3999856 points	{what} deve ser de 0 a 3999856 pontos
+@msg	{what} must be from {lo} to {hi}	{what} deve estar entre {lo} e {hi}
+@msg	{what} must be more than 0 and at most 3999856 points	{what} deve ser maior que 0 e no máximo 3999856 pontos
+@msg	{what} must be true or false	{what} deve ser true ou false
+@msg	{what} must have its right side right of its left side and its bottom below its top	{what} deve ter o lado direito à direita do lado esquerdo e a base abaixo do topo
+@msg	{what} must name a {kind}	{what} deve indicar o nome de um {kind}
+@msg	{what} named {new} already exists	{what} com o nome {new} já existe
+@msg	{what} names no {kind}: {name}	{what} não indica nenhum {kind}: {name}
+@msg	{what} needs a File	{what} precisa de um File
+@msg	{what} needs a length that is not 0	{what} precisa de um comprimento diferente de 0
+@msg	{what} points outside memory	{what} aponta para fora da memória
+@msg	{what} takes at most {MAX_DASHES} lengths	{what} aceita no máximo {MAX_DASHES} comprimentos
+@msg	{what} would print more than {MAX_COPIES_PER_SHEET} copies on a sheet: scale it up	{what} imprimiria mais de {MAX_COPIES_PER_SHEET} cópias em uma folha: aumente a escala
+@msg	{what} would print on more than {MAX_TILES} tiles: scale it down	{what} seria impresso em mais de {MAX_TILES} blocos: reduza a escala
+@msg	{what} {i} out of range	{what} {i} fora do intervalo
+@msg	{what}.next was called on a value that is not an {what}	{what}.next foi chamado em um valor que não é um {what}
+@msg	{what}: an invalid UnitValue cannot be converted or calculated with	{what}: um UnitValue inválido não pode ser convertido nem usado em cálculos
+@msg	{what}: RasterImageLocation.LINK is not available yet	{what}: RasterImageLocation.LINK ainda não está disponível
+@msg	{what}: the array index {index} is out of range	{what}: o índice de matriz {index} está fora do intervalo
+@msg	{what}: the base must be null or a UnitValue of a length greater than 0	{what}: a base deve ser null ou um UnitValue de um comprimento maior que 0
+@msg	{what}: the count must be a finite number, 0 or more	{what}: a contagem deve ser um número finito, 0 ou mais
+@msg	{what}: the file cannot be updated	{what}: não é possível atualizar o arquivo
+@msg	{what}: the file is closed	{what}: o arquivo está fechado
+@msg	{what}: the library {name} is not available	{what}: a biblioteca {name} não está disponível
+@msg	{what}: the namespace {uri} is not registered	{what}: o namespace {uri} não está registrado
+@msg	{what}: the object is not a File or a Folder	{what}: o objeto não é um File nem um Folder
+@msg	{what}: the object is not a UnitValue	{what}: o objeto não é um UnitValue
+@msg	{what}: the object is not an {class} object	{what}: o objeto não é um objeto {class}
+@msg	{what}: the path is too long	{what}: o caminho é longo demais
+@msg	{what}: the result is not a finite number	{what}: o resultado não é um número finito
+@msg	{what}: the text holds a character XML does not allow	{what}: o texto contém um caractere que o XML não permite
+@msg	{what}: the unit is not known	{what}: a unidade não é conhecida
+@msg	{what}: the value must be a finite number	{what}: o valor deve ser um número finito
+@msg	{what}: the value {value} is not available yet	{what}: o valor {value} ainda não está disponível
+@msg	{what}: the XMP data is too large	{what}: os dados XMP são grandes demais
+@msg	{what}: the XMP packet is not well-formed XMP	{what}: o pacote XMP não é um XMP bem formado
+@msg	{what}: this is not a list	{what}: isto não é uma lista
+@msg	{what}: this is not a list item	{what}: isto não é um item de lista
+@msg	{what}: this is not a ScriptUI window	{what}: isto não é uma janela do ScriptUI
+@msg	{what}: this is not a ScriptUI window or control	{what}: isto não é uma janela nem um controle do ScriptUI
+@msg	{what}: {name} is not a language alternative array	{what}: {name} não é uma matriz de alternativas de idioma
+@msg	{what}: {name} is not a simple property	{what}: {name} não é uma propriedade simples
+@msg	{what}: {name} is not a valid property name	{what}: {name} não é um nome de propriedade válido
+@msg	{what}: {name} is not an array	{what}: {name} não é uma matriz
+@msg	{why} (the {_1} role's swatch; addon.packaging.setRoleSwatch picks another)	{why} (a amostra do tipo de linha {_1}; addon.packaging.setRoleSwatch escolhe outra)
+@msg	{width} × {height} pixels is too large for JPEG (at most 65535 pixels a side): lower the resolution	{width} × {height} pixels é grande demais para JPEG (no máximo 65535 pixels por lado): reduza a resolução
+@msg	{width} × {height} pixels is too large for Targa (at most 65535 pixels a side): lower the resolution	{width} × {height} pixels é grande demais para Targa (no máximo 65535 pixels por lado): reduza a resolução
+@msg	{w} × {h} pixels (limit {MAX_IMAGE_SIDE} pixels a side)	{w} × {h} pixels (limite de {MAX_IMAGE_SIDE} pixels por lado)
+@msg	{w} × {h} pixels is too large for PSD (at most {MAX_SIDE} pixels a side): lower the resolution	{w} × {h} pixels é grande demais para PSD (no máximo {MAX_SIDE} pixels por lado): reduza a resolução
+@msg	{w} × {h} pixels take {rgba} bytes as RGBA	{w} × {h} pixels ocupam {rgba} bytes como RGBA
+	{x} × {y} ppi	{x} × {y} ppi
+@msg	“{_1}” asks for a heavy budget (each run up to {minutes} minutes and {times} times the usual instructions): a person has to approve it in the desktop app, or pass `allowHeavy: true` in a session started with --allow-plugin-grants	“{_1}” pede um orçamento de processamento grande (cada execução até {minutes} minutos e {times} vezes as instruções habituais): uma pessoa precisa aprová-lo no aplicativo de desktop, ou passe `allowHeavy: true` em uma sessão iniciada com --allow-plugin-grants
 	“{file}” is protected by a password.	“{file}” é protegido por uma senha.
 	“{name}” already exists. Replace it?	“{name}” já existe. Substituir?
+@msg	“{name}” asks for a heavy budget (each run up to {minutes} minutes and {times} times the usual instructions): a person has to approve it in the desktop app, or pass `allowHeavy: true` in a session started with --allow-plugin-grants	“{name}” pede um orçamento de processamento grande (cada execução até {minutes} minutos e {times} vezes as instruções habituais): uma pessoa precisa aprová-lo no aplicativo de desktop, ou passe `allowHeavy: true` em uma sessão iniciada com --allow-plugin-grants
+@msg	“{name}” asks for the permissions {asked}: a person has to approve them in the desktop app, or pass `grant` in a session started with --allow-plugin-grants	“{name}” pede as permissões {asked}: uma pessoa precisa aprová-las no aplicativo de desktop, ou passe `grant` em uma sessão iniciada com --allow-plugin-grants
+@msg	“{name}” is another module than the plug-in with id {_1} and would get the settings and cache kept for it: install it with `replace: true` once the user agrees	“{name}” é um módulo diferente do plug-in com ID {_1} e receberia as configurações e o cache guardados para ele: instale-o com `replace: true` depois que o usuário concordar
 @msg	“{name}” is not a file	“{name}” não é um arquivo
+@msg	“{name}” is not a word the custom dictionary takes	“{name}” não é uma palavra que o dicionário personalizado aceite
+@msg	“{name}” lists `{id}` in `commandAllowlist`, which a plug-in may not call	“{name}” lista `{id}` em `commandAllowlist`, que um plug-in não pode chamar
+@msg	“{name}” wasn't granted `{p}`, which its output needs: nothing was changed	“{name}” não recebeu `{p}`, de que sua saída precisa: nada foi alterado
+@msg	“{shown}” opens files but doesn't place them: its manifest doesn't set `place`	“{shown}” abre arquivos, mas não os insere: seu manifesto não define `place`
+@msg	“{shown}” opens {_1} files, not `{_2}`	“{shown}” abre arquivos {_1}, não `{_2}`
+	… {n} more lines	… mais {n} linhas
 	▾ Default Actions	▾ Ações padrão
 	⚠ {chord} was already used by {names} — it has been removed there.	Atenção: {chord} já era usado por {names}; foi removido de lá.

@@ -686,6 +686,21 @@ the plain meaning of the English (clean-room), AI-assisted. No native-speaker re
 
 50 clean-room Hebrew additions (9 in FilmCraft from `filmcraft@740adb3`, 10 in VectorCraft from `vectorcraft@01c602d` and `vectorcraft@8b0b808`, and 31 in CADCraft from `cadcraft@0d4b100`) contributed by @nocturney (AI-assisted) and integrated in #42 by @hrb9 with gender-neutral and suite-terminology adjustments (`cadcraft.tsv` block-library instructions and `Keyboard Shortcuts...`). Independent native-speaker review pending.
 
+## VectorCraft: Brazilian Portuguese rows, part 9 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `a style name must be at most {MAX_STYLE_NAME} characters` to
+`` an importer always gets an import's budget: leave `budget` out ``. The English was checked against
+`vectorcraft@a12ab85c`, and for 6 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 65 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 5 more started from that wording and were reworded
+in review, AI-assisted. The other 69 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## CADCraft: Hebrew dialog, manager, settings, and recovery additions (2026-11-26)
 
 120 clean-room Hebrew CADCraft rows (52 consolidated by @nocturney in `hrb9/craft-i18n#9` against `cadcraft@12eef227` plus 68 source-backed rows from `cadcraft@0d4b100`, `cadcraft@29baf193`, `cadcraft@414e5442`, and `cadcraft#3210` at `33e4068f`, covering alias import, right-click/update/options settings, find/hatch, PDF import, Dimension Style Manager, Block Attribute Manager, Named Viewports, autosave/fault recovery notices, WCS migration, and drawing-dialog labels) contributed by @nocturney (AI-assisted; `Type something to find` carried from `cadcraft#3210` by @hrb9). Verified against `cadcraft` `origin/main`; independent native-speaker and live RTL validation pending.

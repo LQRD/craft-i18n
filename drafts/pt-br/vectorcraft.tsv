@@ -1231,3 +1231,143 @@
 @msg	a stroke has only `paint`, `width`, `join`, `cap` and `miterLimit`
 @msg	a stroke has only `paint`, `width`, `join`, `cap`, `miterLimit`, `opacity`, `blend` and `effects`
 @msg	a style name must be a string
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	a style name must be at most {MAX_STYLE_NAME} characters
+@msg	a style name must not be empty
+@msg	a style name must not hold control characters
+@msg	a style named `{name}` already exists
+@msg	a style named `{to}` already exists
+@msg	a style named {name} already exists
+@msg	a style named {to} already exists
+@msg	a swatch exchange block is too long
+@msg	a swatch exchange name is too long
+@msg	a swatch needs a colour, gradient or pattern
+@msg	a swatch or color group named `{name}` already exists
+@msg	a symbol can't hold an instance of itself
+@msg	a symbol named `{n}` already exists
+@msg	A tag is added to a page item's tags, not to the document's
+@msg	a tag's {key} is longer than 65,536 bytes
+@msg	a template whose strings do not match
+@msg	a text in the slices has more than the {MAX_TEXT} characters read
+@msg	a theme has 1 to {THEME_SIZE} colours
+@msg	a theme is already called {name} (replace: "{name}" overwrites it)
+@msg	a toolbar holds at most {MAX_COMMANDS} commands
+@msg	a toolbar name has at most {MAX_NAME} characters
+@msg	a tracing's source image cannot leave its tracing
+	A two-finger rotate gesture on a trackpad rotates the canvas view.
+@msg	a type fill must be a color or a gradient
+@msg	a variable cannot be given the kind VariableKind.Unknown
+@msg	a variable of unknown kind can't be bound to objects
+@msg	a view named `{_1}` exists
+@msg	a view named `{name}` exists
+@msg	a WebAssembly module's manifest leaves `runtime` out: "js" is for a JavaScript plug-in
+@msg	a word's `id` must be a type object's id
+@msg	a word's `{k}` must be a whole number
+@msg	a workspace keeps at most {MAX} toolbars
+@msg	a {_1} series can't go in a {_2} graph
+@msg	a {sw} × {sh} image can't be resized to {width} × {height} pixels
+@msg	a {width} × {height} image is too large
+@msg	a {width} × {height} image: {e}
+@msg	absolute needs objects selected: ruler guides have no bounding box angle
+	Accelerated
+	Acceleration:
+	Achromatopsia
+	Action
+	Action sets
+file-filter	Action sets
+@msg	action step {_1} (`{id}`) failed: {reason}
+	Active Artboard
+	Active Artboard Only
+@msg	activeDataset must be a Dataset
+	Add Around Object
+	Add art with Add as Single Graphic, or drop art here.
+	Add Artboard Guides
+	Add Artboard Guides…
+	Add Artboards When Full
+	Add as Effect
+	Add as Single Graphic
+	Add Color Tool
+	Add Command
+	Add Inscribed Circle
+	Add Menu Item
+	Add New Color
+	Add Registration Marks
+	Add This Color to Swatches
+	Add to
+	Add to Custom Dictionary
+@msg	add: give a list's items as an array
+@msg	add: give a list's items as the third argument or in properties.items, not both
+@msg	addDocument needs a startup preset's name
+@msg	addEventListener: give the handler as a function
+	Address:
+	Adds curved details along the outlines of paths.
+	Adds spiky details along the outlines of paths.
+	Adds text at a point, or in a frame you drag.
+	Adds wrinkles along the outlines of paths.
+	Adjustment
+	Advanced Character Formats
+	After Latin Text
+	Agents can connect on 127.0.0.1:{port}.
+@msg	agents can't change the agent settings: the person sets them in Preferences › AI Integrations
+	Agents can't change the agent settings: the person sets them in Preferences › AI Integrations.
+	Agents can't connect: Allow Agent Control is off in the preferences file.
+	Agents can't connect: the control port {port} is outside 0 to 65535.
+	Agents can't connect: the token file could not be written: {error}
+	Agents can't connect: {app} has no settings folder (no home folder).
+@msg	agents can't use this window: it keeps no preferences (VECTORCRAFT_NO_PREFS), or it is a nightly
+@msg	agents in the open window need the desktop app
+	AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect.
+	AI Integrations
+@msg	aiVersion 7 writes legacy .ai files, not .ait templates
+	Align and Distribute measure area type by the ink of its glyphs instead of its frame.
+	Align and Distribute measure point type by the ink of its glyphs instead of its em box.
+	Align by Optical Center
+	Align steps use the key object, key anchor or key guide when one is set.
+	Align To
+	Alignment buttons and shortcuts leave the longest line of point type where it is; off, the lines move about the point the type was placed at.
+@msg	alignToPixelGrid must be true or false
+@msg	All colors are within the CMYK gamut
+	Allow Agent Control
+	Allow Once
+@msg	allowContinue must be true or false
+@msg	allPages takes true or false
+@msg	already editing an opacity mask
+@msg	already editing another object's opacity mask
+@msg	already in pattern editing mode
+	Alt Key Selects the Menu Bar
+	Alt pressed alone gives the menu bar the keyboard, and Alt with a letter opens a menu; off, F10 and clicks still do, and Alt shortcuts still run.
+	Alt-click: reset the horizontal scale too
+	Always Allow This Script
+	Always Export Group as Block Reference
+@msg	an action in the action set file has more than 10,000 steps
+@msg	an action is already playing
+@msg	an action is already recording
+@msg	an action with this name already exists
+@msg	an action's or a set's name is at most {MAX_NAME_BYTES} bytes
+@msg	an array buffer of {len} bytes is larger than the heap limit allows
+@msg	an arrow function is not a constructor
+@msg	an artboard is listed twice
+	An artboard selected when the dialog opened was removed.
+@msg	an async function is not a constructor
+@msg	an effect on a fill returns only `fills`
+@msg	an effect on a stroke returns only `strokes`
+@msg	an element cannot be deleted
+@msg	an embedded image of {_1} × {_2} pixels was reduced to {_3} × {_4} pixels to keep the layers
+@msg	an empty artboard has no width or height to scale to
+@msg	an entry is not an object
+@msg	an exporter always gets an export's budget: leave `budget` out
+@msg	an exporter declares 1 to {MAX_EXTENSIONS} `extensions`
+@msg	an image could not be written: {e}
+@msg	an image couldn't be decoded and is missing from the picture
+@msg	an image is too large for DXF and was left out
+@msg	an image is too large to draw
+@msg	an image of {_1} MB, at most {_2} MB
+@msg	an image of {declared_w} × {declared_h} pixels is too large to draw
+@msg	an image of {sw} × {sh} pixels is too large to resample
+@msg	an image of {width} × {height} pixels is too large to draw
+@msg	an image of {w} × {h} pixels is shown at reduced size
+@msg	an image of {w} × {h} pixels is too large to change
+@msg	an image of {w} × {h} pixels is too large to convert (at most {_1} pixels)
+@msg	an image that couldn't be read was left out
+@msg	an imported path must include its geometry in `path`
+@msg	an importer always gets an import's budget: leave `budget` out

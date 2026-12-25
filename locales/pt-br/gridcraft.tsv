@@ -32,6 +32,575 @@
 	White-Green Scale	Escala branco-verde
 	Duplicate Values	Valores duplicados
 	Clustered Column	Colunas agrupadas
+	Flash Fill	Preenchimento rápido
+	Flash\nFill	Preenchimento\nrápido
+functionDescription	Flattens an array into a single column, optionally skipping blanks or errors.	Achata uma matriz em uma única coluna, opcionalmente ignorando vazios ou erros.
+functionDescription	Flattens an array into a single row, optionally skipping blanks or errors.	Achata uma matriz em uma única linha, opcionalmente ignorando vazios ou erros.
+	Font Color	Cor da fonte
+	Footer	Rodapé
+	Footer (in):	Rodapé (pol.):
+	Footer Margin	Margem do rodapé
+	Footer:	Rodapé:
+	For a reference made of several areas, which area to use; the first is 1.	Em uma referência formada por várias áreas, qual área usar; a primeira é 1.
+	Forecast end (date or number; blank: a third of the history):	Fim da previsão (data ou número; em branco: um terço do histórico):
+	Forecast Sheet	Planilha de previsão
+	Forecast\nSheet	Planilha de\nprevisão
+functionDescription	Forecasts a value by additive (AAA) exponential smoothing.	Prevê um valor por suavização exponencial aditiva (AAA).
+functionArgument	form	forma
+functionArgument	format	formato
+	Format all cells based on their values	Formatar todas as células com base em seus valores
+	Format as Table	Formatar como tabela
+	Format Cell Alignment…	Formatar alinhamento da célula…
+	Format Cells	Formatar células
+	Format cells	Formatar células
+	Format cells that are (value):	Formatar células que são (valor):
+	Format cells that contain a date occurring:	Formatar células que contêm uma data que ocorre:
+	Format cells that contain the text:	Formatar células que contêm o texto:
+	Format Cells…	Formatar células…
+	Format Chart Area…	Formatar área do gráfico…
+	Format Chart pane	Painel Formatar gráfico
+	Format columns	Formatar colunas
+	Format Control: {name}	Formatar controle: {name}
+	Format Control…	Formatar controle…
+	Format only cells that contain	Formatar somente células que contêm
+	Format only unique or duplicate values	Formatar somente valores exclusivos ou duplicados
+	Format only values that are above or below average	Formatar somente valores acima ou abaixo da média
+	Format Painter (double-click to keep it on)	Pincel de formatação (clique duas vezes para mantê-lo ativado)
+	Format rows	Formatar linhas
+	Format Style:	Estilo de formatação:
+	Format values where this formula is true:	Formatar valores em que esta fórmula é verdadeira:
+	Format\nas Table	Formatar\ncomo tabela
+	Format\nPane	Painel de\nformatação
+functionArgument	format_text	texto_de_formato
+	Formats (T)	Formatos (T)
+functionDescription	Formats a number as currency text, like DOLLAR.	Formata um número como texto monetário, como DOLLAR.
+functionDescription	Formats a number as currency text.	Formata um número como texto monetário.
+functionDescription	Formats a number as text.	Formata um número como texto.
+	Formula	Fórmula
+	Formula Bar	Barra de fórmulas
+	Formula:	Fórmula:
+	Formulas	Fórmulas
+	Formulas (F)	Fórmulas (F)
+	Formulas and number formats	Fórmulas e formatos de número
+	Fraction	Fração
+functionArgument	fraction	fração
+functionArgument	fractional_dollar	preço_fracionário
+	Freeze First Column	Congelar primeira coluna
+	Freeze Panes	Congelar painéis
+	Freeze Top Row	Congelar linha superior
+	Freeze\nPanes	Congelar\npainéis
+functionDescription	French degressive depreciation with a life-based coefficient.	Calcula a depreciação degressiva francesa com um coeficiente baseado na vida útil.
+functionDescription	French linear depreciation prorated for the first period.	Calcula a depreciação linear francesa proporcional no primeiro período.
+functionArgument	frequency	frequência
+functionArgument	friendly_name	nome_amigável
+functionArgument	from_unit	unidade_de_origem
+functionArgument	full_precision	precisão_total
+functionArgument	function	função
+functionArgument	function_num	num_função
+	Funnel	Funil
+functionDescription	Future value of a principal after a series of compound rates.	Retorna o valor futuro de um principal após uma série de taxas compostas.
+functionDescription	Future value of an investment with constant payments and rate.	Retorna o valor futuro de um investimento com pagamentos e taxa constantes.
+functionArgument	fv	valor_futuro
+functionDescription	Gamma distribution density or probability.	Retorna a densidade ou a probabilidade da distribuição gama.
+Options	General	Geral
+functionDescription	Geometric mean of positive numbers.	Retorna a média geométrica de números positivos.
+	Get Data\n(Text/CSV)	Obter dados\n(texto/CSV)
+	Glide the selection outline to the cell you move to instead of jumping there	Deslizar o contorno da seleção até a célula de destino em vez de saltar até lá
+	Go To	Ir para
+	Go to Footer	Ir para o rodapé
+	Go to Header	Ir para o cabeçalho
+	Go To Special	Ir para especial
+	Go To Special…	Ir para especial…
+	Go to\nFooter	Ir para o\nrodapé
+	Go to\nHeader	Ir para o\ncabeçalho
+	Go To…	Ir para…
+	Goal Seek	Buscar meta
+	Goal Seeking found a solution: {value}	A busca de meta encontrou uma solução: {value}
+	Got function '{function}' with no arguments as \\tag	A função '{function}' foi recebida sem argumentos como \\tag
+	Got function '{function}' with no arguments as argument to '{parent}'	A função '{function}' foi recebida sem argumentos como argumento de '{parent}'
+	Got function '{function}' with no arguments as subscript	A função '{function}' foi recebida sem argumentos como subscrito
+	Got function '{function}' with no arguments as superscript	A função '{function}' foi recebida sem argumentos como sobrescrito
+	greater than	maior que
+	greater than or equal to	maior ou igual a
+functionDescription	Greatest common divisor of integers.	Retorna o máximo divisor comum de números inteiros.
+	Green Fill with Dark Green Text	Preenchimento verde com texto verde-escuro
+	GRG Nonlinear	GRG não linear
+	Gridlines	Linhas de grade
+	Gridlines: None	Linhas de grade: nenhuma
+	Gridlines: Show	Linhas de grade: mostrar
+functionArgument	group_separator	separador_de_grupo
+	Grouped By:	Agrupado por:
+functionDescription	Groups rows by key fields and aggregates the values of each group.	Agrupa linhas por campos-chave e agrega os valores de cada grupo.
+functionDescription	Grows an array to the given size, filling new cells with a pad value.	Aumenta uma matriz até o tamanho informado, preenchendo as novas células com um valor de complemento.
+	Growth	Crescimento
+	Growth Trend	Tendência de crescimento
+functionArgument	guess	estimativa
+functionDescription	Half-width of the confidence interval around a FORECAST.ETS value.	Retorna a meia largura do intervalo de confiança em torno de um valor de FORECAST.ETS.
+functionDescription	Harmonic mean of positive numbers.	Retorna a média harmônica de números positivos.
+	Header	Cabeçalho
+	Header & Footer	Cabeçalho e rodapé
+	Header &\nFooter	Cabeçalho e\nrodapé
+	Header (in):	Cabeçalho (pol.):
+	Header Margin	Margem do cabeçalho
+functionArgument	height	altura
+	Height: {points} ({pixels} pixels)	Altura: {points} ({pixels} pixels)
+	Hidden: {sheets}	Ocultas: {sheets}
+	Hide Columns	Ocultar colunas
+	Hide Detail	Ocultar detalhe
+	Hide Rows	Ocultar linhas
+	Hide Sheet	Ocultar planilha
+	Hierarchy & more	Hierarquia e mais
+	Highest value	Valor mais alto
+	Highlight the active cell's row	Realçar a linha da célula ativa
+	Highlighter	Marca-texto
+functionArgument	holidays	feriados
+	Horizontal axis title:	Título do eixo horizontal:
+functionArgument	hour	hora
+	How agents drive GridCraft (MCP / control channel)	Como os agentes controlam o GridCraft (MCP / canal de controle)
+	How many characters to take from the end. Left out, 1.	Quantos caracteres extrair do final. Se omitido, 1.
+	How many characters to take from the start. Left out, 1.	Quantos caracteres extrair do início. Se omitido, 1.
+	How many characters to take.	Quantos caracteres extrair.
+	How many decimal places to round to: 0 rounds to a whole number, a negative number to tens, hundreds and so on.	Para quantas casas decimais arredondar: 0 arredonda para um número inteiro, um número negativo para dezenas, centenas e assim por diante.
+functionDescription	Hyperbolic cosecant of a complex number.	Retorna a cossecante hiperbólica de um número complexo.
+functionDescription	Hyperbolic cosecant.	Retorna a cossecante hiperbólica.
+functionDescription	Hyperbolic cosine of a complex number.	Retorna o cosseno hiperbólico de um número complexo.
+functionDescription	Hyperbolic cosine.	Retorna o cosseno hiperbólico.
+functionDescription	Hyperbolic cotangent.	Retorna a cotangente hiperbólica.
+functionDescription	Hyperbolic secant of a complex number.	Retorna a secante hiperbólica de um número complexo.
+functionDescription	Hyperbolic secant.	Retorna a secante hiperbólica.
+functionDescription	Hyperbolic sine of a complex number.	Retorna o seno hiperbólico de um número complexo.
+functionDescription	Hyperbolic sine.	Retorna o seno hiperbólico.
+functionDescription	Hyperbolic tangent.	Retorna a tangente hiperbólica.
+functionDescription	Hypergeometric probability of an exact count.	Retorna a probabilidade hipergeométrica de uma contagem exata.
+functionDescription	Hypergeometric probability.	Retorna a probabilidade hipergeométrica.
+functionArgument	i_num	coeficiente_imaginário
+	Icon Sets	Conjuntos de ícones
+	Icons	Ícones
+functionDescription	Identity matrix of the given size.	Retorna a matriz identidade do tamanho informado.
+functionArgument	if_empty	se_vazio
+functionArgument	if_not_found	se_não_encontrado
+functionArgument	ignore	ignorar
+	Ignore blank	Ignorar em branco
+	Ignore Once	Ignorar uma vez
+functionArgument	ignore_empty	ignorar_vazios
+functionDescription	Imaginary coefficient of a complex number.	Retorna o coeficiente imaginário de um número complexo.
+	Import a text or CSV file	Importar um arquivo de texto ou CSV
+	In the last 7 days	Nos últimos 7 dias
+	In-cell dropdown	Lista suspensa na célula
+functionArgument	include	incluir
+	Include forecast statistics	Incluir estatísticas da previsão
+	Increase Decimal	Aumentar casas decimais
+	Increase Indent	Aumentar recuo
+	Indent	Aumentar recuo
+functionArgument	index_num	num_índice
+functionArgument	info_type	tipo_de_informação
+	Information	Informações
+functionDescription	Information about a cell.	Retorna informações sobre uma célula.
+functionArgument	initial_value	valor_inicial
+	Ink to\nShape	Tinta para\nforma
+	Input message:	Mensagem de entrada:
+	Input Range:	Intervalo de entrada:
+	Input X Range:	Intervalo X de entrada:
+	Input Y Range:	Intervalo Y de entrada:
+Header Menu	Insert	Inserir
+Tab	Insert	Inserir
+	Insert a picture	Inserir uma imagem
+	Insert a slicer to filter a table	Inserir um filtro visual em uma tabela
+	Insert an icon	Inserir um ícone
+	Insert Calculated Field	Inserir campo calculado
+	Insert Cells…	Inserir células…
+	Insert Chart	Inserir gráfico
+	Insert checkboxes in the selected cells	Inserir caixas de seleção nas células selecionadas
+	Insert Copied Cells	Inserir células copiadas
+	Insert Copied Cells…	Inserir células copiadas…
+	Insert Cut Cells	Inserir células recortadas
+	Insert Function	Inserir função
+	Insert Function (⇧F3)	Inserir função (⇧F3)
+	Insert Hyperlink	Inserir hiperlink
+	Insert Link	Inserir link
+	Insert Page Break	Inserir quebra de página
+	Insert Paste	Inserir e colar
+	Insert rows	Inserir linhas
+	Insert Sheet	Inserir planilha
+	Insert Sheet Columns	Inserir colunas na planilha
+	Insert Sheet Rows	Inserir linhas na planilha
+	Insert Slicer	Inserir filtro visual
+	Insert\nFunction	Inserir\nfunção
+	Insert\nSlicer	Inserir filtro\nvisual
+	Insert…	Inserir…
+functionArgument	instance_num	num_da_ocorrência
+functionDescription	Integer part of a division.	Retorna a parte inteira de uma divisão.
+functionDescription	Interest paid in a period of a loan with even principal payments.	Calcula os juros pagos em um período de um empréstimo com amortizações iguais do principal.
+functionDescription	Interest part of a given period's payment.	Calcula a parte de juros do pagamento de um determinado período.
+functionDescription	Interest rate of a fully invested security.	Retorna a taxa de juros de um título totalmente investido.
+functionDescription	Interest rate per period of an annuity, found iteratively.	Calcula, por iteração, a taxa de juros por período de uma anuidade.
+	Interface size	Tamanho da interface
+functionDescription	Internal rate of return of cash flows on specific dates.	Retorna a taxa interna de retorno de fluxos de caixa em datas específicas.
+functionDescription	Internal rate of return of periodic cash flows.	Retorna a taxa interna de retorno de fluxos de caixa periódicos.
+	Interval:	Intervalo:
+functionArgument	inumber	número_complexo
+	Invalid color: '{color}'	Cor inválida: '{color}'
+	Invalid column alignment for array	Alinhamento de coluna inválido para a matriz
+	Invalid column alignment for subarray	Alinhamento de coluna inválido para a submatriz
+	Invalid delimiter '{delimiter}' after '{function}'	Delimitador '{delimiter}' inválido após '{function}'
+	Invalid delimiter type '{type}'	Tipo de delimitador inválido '{type}'
+	Invalid delimiter type '{type}' after '{function}'	Tipo de delimitador inválido '{type}' após '{function}'
+	Invalid environment name	Nome de ambiente inválido
+	Invalid environment name character: {character}	Caractere inválido no nome do ambiente: {character}
+	Invalid size: '{size}'	Tamanho inválido: '{size}'
+	Invalid unit: '{unit}'	Unidade inválida: '{unit}'
+functionDescription	Inverse hyperbolic cosine.	Retorna o cosseno hiperbólico inverso.
+functionDescription	Inverse hyperbolic cotangent.	Retorna a cotangente hiperbólica inversa.
+functionDescription	Inverse hyperbolic sine.	Retorna o seno hiperbólico inverso.
+functionDescription	Inverse hyperbolic tangent.	Retorna a tangente hiperbólica inversa.
+functionDescription	Inverse of a square matrix.	Retorna a inversa de uma matriz quadrada.
+functionDescription	Inverse of the cumulative beta distribution.	Retorna a inversa da distribuição beta cumulativa.
+functionDescription	Inverse of the cumulative lognormal distribution.	Retorna a inversa da distribuição lognormal cumulativa.
+functionDescription	Inverse of the Fisher transformation.	Retorna a inversa da transformação de Fisher.
+functionDescription	Inverse of the gamma cumulative distribution.	Retorna a inversa da distribuição cumulativa gama.
+functionDescription	Inverse of the left-tailed chi-squared distribution.	Retorna a inversa da distribuição qui-quadrado de cauda esquerda.
+functionDescription	Inverse of the left-tailed F distribution.	Retorna a inversa da distribuição F de cauda esquerda.
+functionDescription	Inverse of the normal cumulative distribution.	Retorna a inversa da distribuição cumulativa normal.
+functionDescription	Inverse of the right-tailed chi-squared distribution.	Retorna a inversa da distribuição qui-quadrado de cauda direita.
+functionDescription	Inverse of the right-tailed F distribution.	Retorna a inversa da distribuição F de cauda direita.
+functionDescription	Inverse of the standard normal cumulative distribution.	Retorna a inversa da distribuição cumulativa normal padrão.
+functionArgument	investment	investimento
+functionArgument	issue	emissão
+functionDescription	Joins several text values into one.	Une vários valores de texto em um só.
+functionDescription	Joins text from values and every cell of ranges, without a separator.	Une o texto de valores e de todas as células de intervalos, sem separador.
+functionDescription	Joins text from values and ranges with a delimiter, optionally skipping empty items.	Une o texto de valores e intervalos com um delimitador, opcionalmente ignorando itens vazios.
+	Just now	Agora mesmo
+functionDescription	k-th percentile, k from 0 to 1 inclusive.	Retorna o k-ésimo percentil, com k de 0 a 1, inclusive.
+functionDescription	k-th percentile, k strictly between 0 and 1.	Retorna o k-ésimo percentil, com k estritamente entre 0 e 1.
+	Keep	Manter
+	Keep Solver Solution	Manter a solução do Solver
+functionDescription	Keeps rows or columns from the start (or end) of an array.	Mantém linhas ou colunas do início (ou do fim) de uma matriz.
+functionDescription	Keeps the rows or columns of an array whose include flag is TRUE.	Mantém as linhas ou colunas de uma matriz cujo indicador de inclusão é TRUE.
+functionArgument	known_xs	x_conhecidos
+functionArgument	known_ys	y_conhecidos
+functionArgument	kpi_name	nome_do_kpi
+functionArgument	kpi_property	propriedade_do_kpi
+	Kth Largest (blank for none):	K-ésimo maior (em branco para nenhum):
+	Kth Smallest (blank for none):	K-ésimo menor (em branco para nenhum):
+	Labels in first row	Rótulos na primeira linha
+functionDescription	Largest number (0 when there are none).	Retorna o maior número (0 quando não há nenhum).
+functionDescription	Largest number in a field of the matching records.	Retorna o maior número em um campo dos registros correspondentes.
+	Largest to Smallest	Do maior para o menor
+functionDescription	Largest value among cells that meet every condition.	Retorna o maior valor entre as células que atendem a todas as condições.
+functionDescription	Largest value counting text as 0 and logicals as 1/0.	Retorna o maior valor, contando texto como 0 e valores lógicos como 1/0.
+	Last cell	Última célula
+	Last month	Mês passado
+	Last week	Semana passada
+functionArgument	last_interest	último_juro
+functionDescription	Least common multiple of integers.	Retorna o mínimo múltiplo comum de números inteiros.
+functionDescription	Least-squares line coefficients and optional regression statistics.	Calcula os coeficientes da reta de mínimos quadrados e estatísticas de regressão opcionais.
+	Left Margin	Margem esquerda
+	Left margin (in):	Margem esquerda (pol.):
+functionDescription	Left-tailed inverse of Student's t distribution.	Retorna a inversa de cauda esquerda da distribuição t de Student.
+	Legend Entries (Series)	Entradas da legenda (séries)
+	Legend: Bottom	Legenda: inferior
+	Legend: None	Legenda: nenhuma
+	Legend: Right	Legenda: direita
+	Legend: Top	Legenda: superior
+functionDescription	Length of the repeating pattern detected in a time series.	Retorna o comprimento do padrão repetitivo detectado em uma série temporal.
+	less than	menor que
+	less than or equal to	menor ou igual a
+	Licence	Licença
+functionArgument	life	vida_útil
+	Light Red Fill	Preenchimento vermelho-claro
+	Light Red Fill with Dark Red Text	Preenchimento vermelho-claro com texto vermelho-escuro
+	Line chart	Gráfico de linhas
+	Line or Area	Linhas ou área
+	Line with Markers	Linha com marcadores
+	Linear Trend	Tendência linear
+	Link to (web address, e-mail or Sheet!A1):	Vincular a (endereço da web, e-mail ou Sheet!A1):
+functionArgument	link_location	local_do_link
+	Lock Cell	Bloquear célula
+	Lock the sheet structure so sheets can't be added, moved, renamed or deleted.	Bloqueia a estrutura das planilhas para que não possam ser adicionadas, movidas, renomeadas nem excluídas.
+functionDescription	Logarithm to the given base (10 by default).	Retorna o logaritmo na base informada (10 por padrão).
+	Logical	Lógicas
+functionArgument	logical	lógico
+functionArgument	logical_test	teste_lógico
+functionDescription	Lognormal density or probability.	Retorna a densidade ou a probabilidade lognormal.
+	Long Date	Data por extenso
+	Lookup & Reference	Pesquisa e referência
+functionArgument	lookup_array	matriz_procurada
+functionArgument	lookup_value	valor_procurado
+functionArgument	lookup_vector	vetor_procurado
+functionArgument	lower_limit	limite_inferior
+	Lowest value	Valor mais baixo
+functionDescription	Macaulay duration of a security with periodic interest.	Retorna a duração de Macaulay de um título com juros periódicos.
+	Macro definitions are not supported in equations.	Definições de macro não são compatíveis com equações.
+	Macro “{name}” stopped: {message}	A macro “{name}” parou: {message}
+	Macros and scripts in this workbook (Alt+F8)	Macros e scripts nesta pasta de trabalho (Alt+F8)
+	Make Unconstrained Variables Non-Negative	Tornar não negativas as variáveis irrestritas
+	Markers	Marcadores
+	Match case	Diferenciar maiúsculas de minúsculas
+	Match entire cell contents	Coincidir conteúdo da célula inteira
+functionArgument	match_end	fim_da_correspondência
+functionArgument	match_mode	modo_de_correspondência
+functionArgument	match_type	tipo_de_correspondência
+	Math & Trig	Matemática e trigonometria
+functionDescription	Matrix product of two arrays.	Retorna o produto matricial de duas matrizes.
+functionArgument	maturity	vencimento
+	Max	Máx.
+functionArgument	max	máximo
+functionArgument	max_range	intervalo_máximo
+	Maximum Change must be a number of 0 or more.	A alteração máxima deve ser um número igual ou maior que 0.
+	Maximum Change:	Alteração máxima:
+	Maximum Iterations must be a whole number from 1 to 32767.	O máximo de iterações deve ser um número inteiro de 1 a 32767.
+	Maximum Iterations:	Máximo de iterações:
+	Maximum:	Máximo:
+functionArgument	mean	média
+functionDescription	Mean after trimming a fraction of points from both ends.	Retorna a média após descartar uma fração dos pontos nas duas extremidades.
+functionDescription	Mean counting text as 0 and logical values as 1 or 0.	Retorna a média, contando texto como 0 e valores lógicos como 1 ou 0.
+	medium	média
+functionArgument	member_expression	expressão_de_membro
+	Merge & Center	Mesclar e centralizar
+functionArgument	method	método
+	Middle Align	Alinhar ao meio
+functionDescription	Middle value of the numbers.	Retorna o valor central dos números.
+	Middle\nAlign	Alinhar\nao meio
+	Min	Mín.
+functionArgument	min	mínimo
+functionArgument	min_length	comprimento_mínimo
+functionArgument	min_range	intervalo_mínimo
+	Minimum / Source / Formula:	Mínimo / origem / fórmula:
+functionArgument	minute	minuto
+	Mismatch: \\begin{{begin}} matched by \\end{{end}}	Incompatibilidade: \\begin{{begin}} correspondido por \\end{{end}}
+	Mismatched {command}	{command} sem correspondência
+functionArgument	mode	modo
+functionDescription	Modified Bessel function of the first kind, I_n(x).	Retorna a função de Bessel modificada de primeira espécie, I_n(x).
+functionDescription	Modified Bessel function of the second kind, K_n(x).	Retorna a função de Bessel modificada de segunda espécie, K_n(x).
+functionDescription	Modified duration of a security with periodic interest.	Retorna a duração modificada de um título com juros periódicos.
+functionDescription	Modified internal rate of return using separate borrow and reinvest rates.	Retorna a taxa interna de retorno modificada, usando taxas distintas de captação e reinvestimento.
+	Month	Mês
+functionArgument	month	mês
+functionArgument	months	meses
+	More Accounting Formats…	Mais formatos contábeis…
+	More entries not shown	Há mais entradas não exibidas
+	More Functions	Mais funções
+	More Number Formats…	Mais formatos de número…
+	More Rules…	Mais regras…
+	More workbooks	Mais pastas de trabalho
+functionDescription	Most frequently occurring number.	Retorna o número que ocorre com mais frequência.
+	Move or Copy	Mover ou copiar
+	Move or Copy Sheet…	Mover ou copiar planilha…
+	Move or Copy…	Mover ou copiar…
+	Moving Average	Média móvel
+functionArgument	multiple	múltiplo
+	Multiple \\nonumber in a row	Vários \\nonumber em uma linha
+	Multiple \\tag in a row	Vários \\tag em uma linha
+functionDescription	Multiplies all the numbers in the arguments.	Multiplica todos os números dos argumentos.
+functionDescription	Multiplies matching elements of equally sized arrays and adds the products.	Multiplica os elementos correspondentes de matrizes de mesmo tamanho e soma os produtos.
+functionDescription	Multiplies the numbers in a field of the matching records.	Multiplica os números em um campo dos registros correspondentes.
+	My data has headers	Meus dados têm cabeçalhos
+	My list has headers	Minha lista tem cabeçalhos
+functionArgument	name	nome
+	Name Box	Caixa de nome
+	Name Manager	Gerenciador de nomes
+	Name\nManager	Gerenciador\nde nomes
+functionDescription	Names intermediate results.	Dá nomes a resultados intermediários.
+	Narrow	Estreita
+functionDescription	Natural log of the gamma function.	Retorna o logaritmo natural da função gama.
+functionDescription	Natural logarithm of a complex number.	Retorna o logaritmo natural de um número complexo.
+functionDescription	Natural logarithm.	Retorna o logaritmo natural.
+functionDescription	Negative binomial probability.	Retorna a probabilidade binomial negativa.
+functionDescription	Net present value of cash flows on specific dates.	Retorna o valor presente líquido de fluxos de caixa em datas específicas.
+functionDescription	Net present value of periodic cash flows at a discount rate.	Retorna o valor presente líquido de fluxos de caixa periódicos a uma taxa de desconto.
+	New Comment	Novo comentário
+	New Formatting Rule	Nova regra de formatação
+	New Macro	Nova macro
+	New Name	Novo nome
+	New Note	Nova nota
+	New sheet (⇧F11)	Nova planilha (⇧F11)
+	New title (Modify):	Novo título (Modificar):
+	New Worksheet Ply:	Nova planilha:
+	New\nComment	Novo\ncomentário
+functionArgument	new_text	novo_texto
+functionArgument	new_xs	novos_x
+	Next Comment	Próximo comentário
+functionDescription	Next coupon date after settlement.	Retorna a próxima data de cupom após a liquidação.
+	Next month	Próximo mês
+	Next sheet	Próxima planilha
+	Next week	Próxima semana
+	No names defined	Nenhum nome definido
+	No picture selected	Nenhuma imagem selecionada
+	No ranges yet.	Ainda não há intervalos.
+	No recent workbooks yet.	Ainda não há pastas de trabalho recentes.
+	No such environment: {name}	Não existe o ambiente: {name}
+	No workbook is open.	Nenhuma pasta de trabalho está aberta.
+functionArgument	no_commas	sem_separadores
+functionArgument	no_switch	sem_alternância
+functionDescription	Nominal annual rate from an effective rate and compounding periods.	Retorna a taxa anual nominal a partir de uma taxa efetiva e dos períodos de capitalização.
+functionArgument	nominal_rate	taxa_nominal
+	none	nenhum
+functionDescription	Normal distribution density or cumulative probability.	Retorna a densidade ou a probabilidade cumulativa da distribuição normal.
+	Normal Probability	Probabilidade normal
+	not between	não está entre
+	not equal to	diferente de
+	Not in Dictionary ({cell}):	Não está no dicionário ({cell}):
+	Not saved yet	Ainda não salvo
+	Note:	Nota:
+	Notes	Notas
+	Nothing to print.	Nada para imprimir.
+functionArgument	nper	num_períodos
+functionArgument	npery	períodos_por_ano
+functionArgument	num_chars	num_caracteres
+functionArgument	num_digits	num_dígitos
+functionArgument	number	número
+functionDescription	Number of areas in a reference.	Retorna o número de áreas em uma referência.
+functionDescription	Number of combinations with repetition.	Retorna o número de combinações com repetição.
+functionDescription	Number of combinations without repetition.	Retorna o número de combinações sem repetição.
+functionDescription	Number of coupons payable between settlement and maturity.	Retorna o número de cupons a pagar entre a liquidação e o vencimento.
+functionDescription	Number of ordered selections with repetition.	Retorna o número de seleções ordenadas com repetição.
+functionDescription	Number of ordered selections without repetition.	Retorna o número de seleções ordenadas sem repetição.
+	Number of Pages	Número de páginas
+functionDescription	Number of periods needed to pay off or accumulate an amount.	Retorna o número de períodos necessários para quitar ou acumular um valor.
+functionDescription	Number of sheets.	Retorna o número de planilhas.
+	Number Stored as Text	Número armazenado como texto
+	Number\nof Pages	Número\nde páginas
+functionArgument	number_chosen	número_escolhido
+functionArgument	number_f	número_de_fracassos
+functionArgument	number_pop	tamanho_da_população
+functionArgument	number_s	número_de_sucessos
+functionArgument	number_sample	tamanho_da_amostra
+functionArgument	number_times	número_de_vezes
+	Numbers	Números
+functionArgument	numerator	numerador
+	Numerical Count	Contagem numérica
+functionArgument	occurrence	ocorrência
+functionArgument	old_text	texto_antigo
+functionDescription	One- or two-tailed Student's t probability.	Retorna a probabilidade t de Student unicaudal ou bicaudal.
+functionDescription	One-tailed probability of a z-test.	Retorna a probabilidade unicaudal de um teste z.
+	only one infix operator per group	apenas um operador infixo por grupo
+	Open Hyperlink	Abrir hiperlink
+	Operation	Operação
+functionArgument	options	opções
+	Order	Ordem
+functionArgument	order	ordem
+Page Layout	Orientation	Orientação
+	Orientation (degrees)	Orientação (graus)
+	Other:	Outro:
+	Output options	Opções de saída
+	Output Range:	Intervalo de saída:
+	Over, then down	Na horizontal, depois para baixo
+functionArgument	pad_with	preencher_com
+	Page Break\nPreview	Visualização de\nquebras de página
+	Page Breaks	Quebras de página
+	Page Layout	Layout da página
+	Page Number	Número da página
+	Page order	Ordem das páginas
+	Page Setup	Configurar página
+	Page Setup…	Configurar página…
+	Page\nLayout	Layout da\npágina
+	Page\nNumber	Número da\npágina
+	Paper Size	Tamanho do papel
+functionArgument	par	valor_nominal
+functionArgument	parameter	parâmetro
+	Pareto (sorted histogram)	Pareto (histograma classificado)
+	Password (optional):	Senha (opcional):
+	Password:	Senha:
+	Paste Formatting	Colar formatação
+	Paste Formulas	Colar fórmulas
+	Paste formulas that refer to the copied cells	Colar fórmulas que fazem referência às células copiadas
+	Paste Link	Colar vínculo
+	Paste Special…	Colar especial…
+	Paste Values	Colar valores
+functionArgument	pattern	padrão
+functionDescription	Pearson product-moment correlation coefficient.	Retorna o coeficiente de correlação produto-momento de Pearson.
+	Pen\nBlack	Caneta\npreta
+	Pen\nBlue	Caneta\nazul
+	Pen\nRed	Caneta\nvermelha
+functionArgument	per	período
+functionArgument	percent	porcentagem
+	Percent Style	Estilo de porcentagem
+functionDescription	Percent-encodes text for use in a URL.	Codifica texto com sinais de porcentagem para uso em uma URL.
+	Percentile	Percentil
+functionArgument	period	período
+functionDescription	Periodic payment for a loan or annuity with constant payments and rate.	Calcula o pagamento periódico de um empréstimo ou anuidade com pagamentos e taxa constantes.
+functionDescription	Periods needed for an investment to grow to a target value.	Retorna os períodos necessários para um investimento crescer até um valor desejado.
+	Pick From Drop-down List…	Escolher na lista suspensa…
+	Pick From List	Escolher na lista
+functionDescription	Picks a value from the list by its position.	Escolhe um valor da lista pela posição.
+functionDescription	Picks columns of an array by position (negative counts from the end).	Escolhe colunas de uma matriz pela posição (negativos contam a partir do fim).
+functionDescription	Picks rows of an array by position (negative counts from the end).	Escolhe linhas de uma matriz pela posição (negativos contam a partir do fim).
+	Picture file path (PNG or JPEG):	Caminho do arquivo de imagem (PNG ou JPEG):
+	Picture in cell	Imagem na célula
+	Picture: {alt}	Imagem: {alt}
+	Pictures	Imagens
 	Pie	Pizza
+	Pie or Doughnut	Pizza ou rosca
+functionArgument	pivot_table	tabela_dinâmica
+	PivotTable	Tabela dinâmica
+	Place Picture in Cell	Colocar imagem na célula
+	Place Picture over Cells	Colocar imagem sobre as células
+functionArgument	places	casas
+functionDescription	Places arrays side by side.	Coloca matrizes lado a lado.
+	Platform	Plataforma
+functionArgument	pmt	pagamento
+functionDescription	Poisson probability.	Retorna a probabilidade de Poisson.
+functionDescription	Population covariance of paired values.	Retorna a covariância populacional de valores pareados.
+functionDescription	Population skewness.	Retorna a assimetria populacional.
+functionDescription	Population standard deviation counting text as 0 and logicals as 1/0.	Retorna o desvio padrão populacional, contando texto como 0 e valores lógicos como 1/0.
+functionDescription	Population standard deviation of a field over the matching records.	Retorna o desvio padrão populacional de um campo nos registros correspondentes.
+functionDescription	Population standard deviation.	Retorna o desvio padrão populacional.
+functionDescription	Population variance counting text as 0 and logicals as 1/0.	Retorna a variância populacional, contando texto como 0 e valores lógicos como 1/0.
+functionDescription	Population variance of a field over the matching records.	Retorna a variância populacional de um campo nos registros correspondentes.
+functionDescription	Population variance.	Retorna a variância populacional.
+functionArgument	population_s	sucessos_na_população
+functionDescription	Positive square root.	Retorna a raiz quadrada positiva.
+functionArgument	power	expoente
+functionArgument	pr	preço
+functionDescription	Predicts a value along a linear trend.	Prevê um valor ao longo de uma tendência linear.
+functionDescription	Present value of a series of equal future payments.	Retorna o valor presente de uma série de pagamentos futuros iguais.
+	Previous Comment	Comentário anterior
+functionDescription	Previous coupon date on or before settlement.	Retorna a data de cupom anterior à liquidação ou coincidente com ela.
+	Previous sheet	Planilha anterior
+functionDescription	Price per 100 face value of a discounted security.	Retorna o preço por 100 de valor nominal de um título com desconto.
+functionDescription	Price per 100 face value of a security paying interest at maturity.	Retorna o preço por 100 de valor nominal de um título que paga juros no vencimento.
+functionDescription	Price per 100 face value of a security paying periodic interest.	Retorna o preço por 100 de valor nominal de um título que paga juros periódicos.
+functionDescription	Price per 100 face value of a security with an odd first period.	Retorna o preço por 100 de valor nominal de um título com primeiro período irregular.
+functionDescription	Price per 100 face value of a security with an odd last period.	Retorna o preço por 100 de valor nominal de um título com último período irregular.
+functionDescription	Price per 100 face value of a Treasury bill.	Retorna o preço por 100 de valor nominal de uma letra do Tesouro.
+functionDescription	Principal part of a given period's payment.	Calcula a parte do principal no pagamento de um determinado período.
+	Print Active Sheets	Imprimir planilhas ativas
+	Print Area	Área de impressão
+	Print Entire Workbook	Imprimir toda a pasta de trabalho
+	Print Selection	Imprimir seleção
+	Print Titles	Títulos de impressão
+	Print What	O que imprimir
+	Print\nArea	Área de\nimpressão
+	Print\nTitles	Títulos de\nimpressão
+functionArgument	prob_range	intervalo_de_probabilidades
+functionArgument	probability	probabilidade
+functionDescription	Probability from Student's t-test.	Retorna a probabilidade do teste t de Student.
+functionDescription	Probability of a number of successes falling in a range.	Retorna a probabilidade de um número de sucessos cair em um intervalo.
+functionDescription	Probability that a standard normal value falls between the mean and z.	Retorna a probabilidade de um valor normal padrão ficar entre a média e z.
+functionDescription	Probability that values fall between two limits.	Retorna a probabilidade de os valores ficarem entre dois limites.
+functionArgument	probability_s	probabilidade_de_sucesso
+	Product	Produtório
+	Product Information	Informações do produto
+functionDescription	Product of complex numbers.	Retorna o produto de números complexos.
+	prooftree ended with {count} proof stack item(s), expected 1	prooftree terminou com {count} item(ns) na pilha de prova; esperado 1
+	prooftree has a \\LeftLabel or \\RightLabel without a following inference command	prooftree tem um \\LeftLabel ou \\RightLabel sem um comando de inferência em seguida
+functionArgument	property	propriedade
+	Protect Sheet	Proteger planilha
+	Protect Sheet…	Proteger planilha…
+	Protect Structure and Windows	Proteger estrutura e janelas
+	Protect Workbook	Proteger pasta de trabalho
+	Protect Workbook structure	Proteger estrutura da pasta de trabalho
+	Protect\nSheet	Proteger\nplanilha
+	Protect\nWorkbook	Proteger pasta\nde trabalho
+	Protection	Proteção
+functionArgument	pv	valor_presente
+	Python Mode	Modo Python
+functionArgument	quart	quartil
+functionDescription	Quartile (0–4) of a data set, inclusive method.	Retorna o quartil (0–4) de um conjunto de dados pelo método inclusivo.
+functionDescription	Quartile (0–4) of a data set.	Retorna o quartil (0–4) de um conjunto de dados.
+functionDescription	Quartile (1–3) of a data set, exclusive method.	Retorna o quartil (1–3) de um conjunto de dados pelo método exclusivo.
+functionDescription	Quotient of two complex numbers.	Retorna o quociente de dois números complexos.
+functionArgument	radix	base
+functionDescription	Raises a complex number to a power.	Eleva um número complexo a uma potência.
 	Recommended Charts	Gráficos recomendados
 	Scatter	Dispersão

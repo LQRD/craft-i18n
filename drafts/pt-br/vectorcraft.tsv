@@ -251,3 +251,143 @@
 @msg	`channel` must be one of {_1}
 @msg	`charAlign` must be "romanBaseline", "emBoxTop", "emBoxCenter", "emBoxBottom", "icfTop" or "icfBottom"
 @msg	`charDirection` must be "default", "leftToRight" or "rightToLeft"
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	`circle` is past the last circle found ({found})
+@msg	`circle` must be from 0 to 64
+@msg	`clear` must be a list of type object ids, not {v}
+@msg	`clear` must list type objects; {_1} is not one
+@msg	`clear` must not list `id`
+@msg	`clearStroke` requires `stroke: false`, `ids: []` and no `stop`
+@msg	`color` is not a colour
+@msg	`color` must be a #rrggbb color, [r, g, b] from 0 to 1 or a color object
+@msg	`color` needs a `rule` to make the theme from
+@msg	`colorGroup` needs `library: "document"`
+@msg	`colorGroup` needs `mode: "color"`
+@msg	`colorGroup` needs `palette: "documentLibrary"`
+@msg	`colorMode` must be one of rgb, cmyk
+@msg	`colors` does not apply to the {name} reduction
+@msg	`colors` is empty
+@msg	`colors` must be a count of at least 1
+@msg	`colors` must be a whole number from 2 to 256
+@msg	`colors` must be an array of colors, not {v}
+@msg	`colors` must be at least 9 for the uniform reduction
+@msg	`colors` must be between 1 and {MAX_THEME_COLORS} (got {n})
+@msg	`colors` must list 1 to 16 colors, each hex (#rrggbb or #rgb) or black, white, red, green or blue
+@msg	`columns` must be a whole number 1..50
+@msg	`columnType` is vertical, uniform, repeating or sliding
+@msg	`command` must be a string
+@msg	`command` must name a command
+@msg	`commandAllowlist` names `{shown}`, which is not a command id or is listed twice
+@msg	`commandAllowlist` needs the permission `commands`, and `commands` needs a `commandAllowlist`
+@msg	`commands` must be a list of commands, each with an `id` and a `label`
+@msg	`commands` must not be empty
+@msg	`constrainPie` needs one of `pieStart` and `pieEnd`, without `invertPie`
+@msg	`contents` goes with `to`
+@msg	`context` is for a filter, or a live effect with `commands`, at `api` 3 or later with the permission `doc.read`
+@msg	`context` must list distinct sections: settings, artboards, layers or swatches
+@msg	`control` must be a control's index, name or text
+@msg	`corners` must be four [x, y] pairs of numbers
+@msg	`corners` must be sharp, round or square, not `{other}`
+@msg	`corners` must list anchor indices (0, 1, 2…), not {v}
+@msg	`count` must be a whole number from 0 to {MAX_COUNT}
+@msg	`count` must be a whole number from 1 to 100
+@msg	`count` must be a whole number from 1 to 30
+@msg	`count` must be a whole number from 1 to 96
+@msg	`count` must be a whole number from 1 to {MAX_BRIDGES_PER_ISLAND}
+@msg	`count` must be a whole number from 3 to 1000
+@msg	`curved` joins the circles along their external tangents: give `tangents` "external" or leave it out
+@msg	`Custom` stands for changed settings: save the preset under another name
+@msg	`cutId` must be an object id
+@msg	`cutId` must be part of the selection
+@msg	`dataBase64` is larger than the module limit
+@msg	`dataBase64` is not valid base64
+@msg	`datasetFileNaming` must be `fileNumber`, `fileDataSetName` or `dataSetName`
+@msg	`defaultsOnly` cannot be combined with `brush`
+@msg	`defaultsOnly` cannot be combined with `ids`, `id` or `item`
+@msg	`defaultsOnly` cannot be combined with `ids`, `reverse` or `append`
+@msg	`depth` and `childLimit` slice the summary: pass `summary: true`
+@msg	`design` is a design name, or null for plain columns
+@msg	`design` is a design name, or null for the default marker
+@msg	`destination` must be `none`, `saveAndClose` or `folder`
+@msg	`destinationFolder` is required when destination is `folder`
+@msg	`detail` must be a whole number from 0 to 100
+@msg	`diameter` must be from 0.1 to 2500 pt
+@msg	`diameter` must be from 0.25 to 200 pt
+@msg	`digits` must be from 1 to {MAX_DIGITS}
+@msg	`digits` must be one of {_1}
+@msg	`dimImages` is a percentage or false
+@msg	`direction` must be "auto", "leftToRight" or "rightToLeft"
+@msg	`direction` must be row or column
+@msg	`dither` applies to gradient fills
+@msg	`ditherAmount` must be a number from 0 to 100
+@msg	`documentData` is {size} bytes (limit {MAX_DOCUMENT_DATA})
+@msg	`each` is the value one design stands for, more than 0
+@msg	`effects` must be an array of at most {MAX_LOOK_EFFECTS} records
+@msg	`end` must be "start" or "end"
+@msg	`ends` applies to joining exactly two paths
+@msg	`event` must be click, change or close
+@msg	`event` must be one of {_1}
+@msg	`events` lists `{shown}` twice
+@msg	`events` needs plug-in API level {EVENTS_API}: give `api` {EVENTS_API}
+@msg	`events` needs the permission `events`, and `events` needs a list of `events`
+@msg	`every` must be "all", "odd" or "even", not {v}
+@msg	`expand` must be true or false
+@msg	`exportPreset` is the name of a preset of document.exportPresets.list
+@msg	`families` must be a list of font family names
+@msg	`families` must name at least one family
+@msg	`families` names `{name}` twice
+@msg	`family` is required
+@msg	`family` must be a string
+@msg	`fidelity` must be from 0.01 to 100 pt
+@msg	`fidelity` must be from {lo} to {hi} pt
+@msg	`field` is not a string
+@msg	`fields` holds {_1} items; at most {MAX_DIALOG_FIELDS}
+@msg	`fields` holds {_1} items; at most {most}
+@msg	`fields` is not a list
+@msg	`fields` takes the place of `field` and `value`
+@msg	`file` must be a file plugin.list's failed names
+@msg	`files` must be 1 to 1000 paths of font files the last text.findFontFiles search found
+@msg	`fillRule` must be "nonzero" or "evenodd"
+@msg	`filter` must be a string
+@msg	`fingerprint` must be "v1:" and 16 lowercase hex digits
+@msg	`first` and `last` must be numbers of lines the console holds, first before last
+@msg	`focal` and `radius` cannot be used together
+@msg	`focal` applies to radial gradients
+@msg	`focal` must be an array of [subpath, anchor] pairs
+@msg	`focal` names [{si}, {ai}], which is not an anchor of the path
+@msg	`folder` must be an absolute folder path
+@msg	`follow` must be "average", "a" or "b"
+@msg	`fontAxes` must be an object of axis tags and values, such as {"wght"}
+@msg	`fontHeightReference` must be "emBox", "capHeight", "xHeight" or "icfBox"
+@msg	`format` must be a string
+@msg	`format` must be one of {_1}
+@msg	`fractions` is chop or scale
+@msg	`from.byte` is past the end of {id}'s text
+@msg	`from.byte` must be a whole number
+@msg	`from.id` must be a type object's id
+@msg	`from.id` {id} is not a type object
+@msg	`from.id` {id} is not one of the type objects checked
+@msg	`from` and `to` must differ
+@msg	`from` has an empty frame
+@msg	`from` must be a graphic style name
+@msg	`from` must be a non-negative integer
+@msg	`from` must be area type or type on a path
+@msg	`from` takes id and byte, not `{k}`
+@msg	`gap` must be from 0 to 6 pt
+@msg	`gid` must be a glyph id, not {v}
+@msg	`globalAdjust` must be an object
+@msg	`glyphAlternate` belongs to one character, not to a character style (text.setGlyphAlternate sets it)
+@msg	`glyphAlternate` takes only null, which takes a glyph choice away (text.setGlyphAlternate makes one)
+@msg	`glyphForm` must be one of {_1}
+@msg	`grant` and `allowHeavy` take effect only in a session started with --allow-plugin-grants: approve the plug-in in the desktop app
+@msg	`grant` must be a list of permission names
+@msg	`grant` names an unknown permission `{shown}`
+@msg	`group` does not apply to a preset
+@msg	`group` must be a color group name, not {v}
+@msg	`group` must be a colour group name
+@msg	`group` must be one of {_1}
+@msg	`groupColors` must be an array
+@msg	`groups`, `clipGroups` and `compoundPaths` are all false: there is nothing to release
+@msg	`guide` must be a guide index (guide.list)
+@msg	`guideLabel` is null, a layer color's name or #rrggbb
+@msg	`hAlign` must be default, left, center or right

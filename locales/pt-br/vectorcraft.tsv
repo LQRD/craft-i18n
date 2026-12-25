@@ -287,17 +287,156 @@ swatch	[Registration]	[Registro]
 @msg	`channel` must be one of {_1}	`channel` deve ser um destes: {_1}
 @msg	`charAlign` must be "romanBaseline", "emBoxTop", "emBoxCenter", "emBoxBottom", "icfTop" or "icfBottom"	`charAlign` deve ser "romanBaseline", "emBoxTop", "emBoxCenter", "emBoxBottom", "icfTop" ou "icfBottom"
 @msg	`charDirection` must be "default", "leftToRight" or "rightToLeft"	`charDirection` deve ser "default", "leftToRight" ou "rightToLeft"
+@msg	`circle` is past the last circle found ({found})	`circle` passa do último círculo encontrado ({found})
+@msg	`circle` must be from 0 to 64	`circle` deve ser de 0 a 64
+@msg	`clear` must be a list of type object ids, not {v}	`clear` deve ser uma lista de ids de objetos de texto, não {v}
+@msg	`clear` must list type objects; {_1} is not one	`clear` deve listar objetos de texto; {_1} não é um
+@msg	`clear` must not list `id`	`clear` não deve listar `id`
+@msg	`clearStroke` requires `stroke: false`, `ids: []` and no `stop`	`clearStroke` exige `stroke: false`, `ids: []` e nenhum `stop`
+@msg	`color` is not a colour	`color` não é uma cor
+@msg	`color` must be a #rrggbb color, [r, g, b] from 0 to 1 or a color object	`color` deve ser uma cor #rrggbb, [r, g, b] de 0 a 1 ou um objeto de cor
 @msg	`color` must be a colour	`color` deve ser uma cor
+@msg	`color` needs a `rule` to make the theme from	`color` precisa de uma `rule` para criar o tema
+@msg	`colorGroup` needs `library: "document"`	`colorGroup` requer `library: "document"`
+@msg	`colorGroup` needs `mode: "color"`	`colorGroup` requer `mode: "color"`
+@msg	`colorGroup` needs `palette: "documentLibrary"`	`colorGroup` requer `palette: "documentLibrary"`
+@msg	`colorMode` must be one of rgb, cmyk	`colorMode` deve ser um de rgb, cmyk
+@msg	`colors` does not apply to the {name} reduction	`colors` não se aplica à redução {name}
+@msg	`colors` is empty	`colors` está vazio
+@msg	`colors` must be a count of at least 1	`colors` deve ser uma contagem de pelo menos 1
+@msg	`colors` must be a whole number from 2 to 256	`colors` deve ser um número inteiro de 2 a 256
+@msg	`colors` must be an array of colors, not {v}	`colors` deve ser uma matriz de cores, não {v}
+@msg	`colors` must be at least 9 for the uniform reduction	`colors` deve ser pelo menos 9 para a redução uniforme
+@msg	`colors` must be between 1 and {MAX_THEME_COLORS} (got {n})	`colors` deve estar entre 1 e {MAX_THEME_COLORS} (recebido {n})
+@msg	`colors` must list 1 to 16 colors, each hex (#rrggbb or #rgb) or black, white, red, green or blue	`colors` deve listar de 1 a 16 cores, cada uma em hexadecimal (#rrggbb ou #rgb) ou como black, white, red, green ou blue
+@msg	`columns` must be a whole number 1..50	`columns` deve ser um número inteiro 1..50
+@msg	`columnType` is vertical, uniform, repeating or sliding	`columnType` é vertical, uniform, repeating ou sliding
 @msg	`command` must be a command whose menu item opens a dialog (see ui.menuDialog)	`command` deve ser um comando cujo item de menu abre uma caixa de diálogo (veja ui.menuDialog)
+@msg	`command` must be a string	`command` deve ser uma string
+@msg	`command` must name a command	`command` deve indicar um comando
+@msg	`commandAllowlist` names `{shown}`, which is not a command id or is listed twice	`commandAllowlist` lista `{shown}`, que não é um ID de comando ou aparece duas vezes
+@msg	`commandAllowlist` needs the permission `commands`, and `commands` needs a `commandAllowlist`	`commandAllowlist` precisa da permissão `commands`, e `commands` precisa de um `commandAllowlist`
+@msg	`commands` must be a list of commands, each with an `id` and a `label`	`commands` deve ser uma lista de comandos, cada um com `id` e `label`
+@msg	`commands` must not be empty	`commands` não deve ficar vazio
+@msg	`constrainPie` needs one of `pieStart` and `pieEnd`, without `invertPie`	`constrainPie` precisa de um entre `pieStart` e `pieEnd`, sem `invertPie`
+@msg	`contents` goes with `to`	`contents` acompanha `to`
+@msg	`context` is for a filter, or a live effect with `commands`, at `api` 3 or later with the permission `doc.read`	`context` é para um filtro, ou um efeito dinâmico com `commands`, com `api` 3 ou posterior e a permissão `doc.read`
+@msg	`context` must list distinct sections: settings, artboards, layers or swatches	`context` deve listar seções distintas: settings, artboards, layers ou swatches
+@msg	`control` must be a control's index, name or text	`control` deve ser o índice, o nome ou o texto de um controle
 @msg	`corners` must be an array of anchor indices, not {v}	`corners` deve ser uma matriz de índices de pontos de ancoragem, não {v}
+@msg	`corners` must be four [x, y] pairs of numbers	`corners` deve ser quatro pares [x, y] de números
+@msg	`corners` must be sharp, round or square, not `{other}`	`corners` deve ser sharp, round ou square, não `{other}`
+@msg	`corners` must list anchor indices (0, 1, 2…), not {v}	`corners` deve listar índices de pontos de ancoragem (0, 1, 2…), não {v}
+@msg	`count` must be a whole number from 0 to {MAX_COUNT}	`count` deve ser um número inteiro de 0 a {MAX_COUNT}
+@msg	`count` must be a whole number from 1 to 100	`count` deve ser um número inteiro de 1 a 100
+@msg	`count` must be a whole number from 1 to 30	`count` deve ser um número inteiro de 1 a 30
+@msg	`count` must be a whole number from 1 to 96	`count` deve ser um número inteiro de 1 a 96
+@msg	`count` must be a whole number from 1 to {MAX_BRIDGES_PER_ISLAND}	`count` deve ser um número inteiro de 1 a {MAX_BRIDGES_PER_ISLAND}
+@msg	`count` must be a whole number from 3 to 1000	`count` deve ser um número inteiro de 3 a 1000
+@msg	`curved` joins the circles along their external tangents: give `tangents` "external" or leave it out	`curved` une os círculos pelas tangentes externas: informe `tangents` "external" ou omita-o
+@msg	`Custom` stands for changed settings: save the preset under another name	`Custom` representa configurações alteradas: salve a predefinição com outro nome
+@msg	`cutId` must be an object id	`cutId` deve ser um id de objeto
+@msg	`cutId` must be part of the selection	`cutId` deve fazer parte da seleção
+@msg	`dataBase64` is larger than the module limit	`dataBase64` excede o limite do módulo
+@msg	`dataBase64` is not valid base64	`dataBase64` não é base64 válido
+@msg	`datasetFileNaming` must be `fileNumber`, `fileDataSetName` or `dataSetName`	`datasetFileNaming` deve ser `fileNumber`, `fileDataSetName` ou `dataSetName`
+@msg	`defaultsOnly` cannot be combined with `brush`	`defaultsOnly` não pode ser combinado com `brush`
+@msg	`defaultsOnly` cannot be combined with `ids`, `id` or `item`	`defaultsOnly` não pode ser combinado com `ids`, `id` ou `item`
+@msg	`defaultsOnly` cannot be combined with `ids`, `reverse` or `append`	`defaultsOnly` não pode ser combinado com `ids`, `reverse` ou `append`
+@msg	`depth` and `childLimit` slice the summary: pass `summary: true`	`depth` e `childLimit` recortam o resumo: passe `summary: true`
+@msg	`design` is a design name, or null for plain columns	`design` é o nome de um design, ou null para colunas simples
+@msg	`design` is a design name, or null for the default marker	`design` é o nome de um design, ou null para o marcador padrão
+@msg	`destination` must be `none`, `saveAndClose` or `folder`	`destination` deve ser `none`, `saveAndClose` ou `folder`
+@msg	`destinationFolder` is required when destination is `folder`	`destinationFolder` é obrigatório quando o destino é `folder`
+@msg	`detail` must be a whole number from 0 to 100	`detail` deve ser um número inteiro de 0 a 100
+@msg	`diameter` must be from 0.1 to 2500 pt	`diameter` deve estar entre 0.1 e 2500 pt
+@msg	`diameter` must be from 0.25 to 200 pt	`diameter` deve ser de 0.25 a 200 pt
+@msg	`digits` must be from 1 to {MAX_DIGITS}	`digits` deve ser de 1 a {MAX_DIGITS}
+@msg	`digits` must be one of {_1}	`digits` deve ser um de {_1}
+@msg	`dimImages` is a percentage or false	`dimImages` é uma porcentagem ou false
+@msg	`direction` must be "auto", "leftToRight" or "rightToLeft"	`direction` deve ser "auto", "leftToRight" ou "rightToLeft"
+@msg	`direction` must be row or column	`direction` deve ser row ou column
+@msg	`dither` applies to gradient fills	`dither` se aplica a preenchimentos com gradiente
 @msg	`dither` applies to gradient fills (paint.setFill)	`dither` aplica-se a preenchimentos de degradê (paint.setFill)
 @msg	`dither` applies to gradient fills (stroke: false)	`dither` aplica-se a preenchimentos de degradê (stroke: false)
 @msg	`dither` must be true or false	`dither` deve ser verdadeiro ou falso
+@msg	`ditherAmount` must be a number from 0 to 100	`ditherAmount` deve ser um número de 0 a 100
+@msg	`documentData` is {size} bytes (limit {MAX_DOCUMENT_DATA})	`documentData` tem {size} bytes (limite {MAX_DOCUMENT_DATA})
+@msg	`each` is the value one design stands for, more than 0	`each` é o valor que um design representa, maior que 0
+@msg	`effects` must be an array of at most {MAX_LOOK_EFFECTS} records	`effects` deve ser uma lista de no máximo {MAX_LOOK_EFFECTS} registros
+@msg	`end` must be "start" or "end"	`end` deve ser "start" ou "end"
+@msg	`ends` applies to joining exactly two paths	`ends` se aplica à união de exatamente dois caminhos
+@msg	`event` must be click, change or close	`event` deve ser click, change ou close
+@msg	`event` must be one of {_1}	`event` deve ser um de {_1}
+@msg	`events` lists `{shown}` twice	`events` lista `{shown}` duas vezes
+@msg	`events` needs plug-in API level {EVENTS_API}: give `api` {EVENTS_API}	`events` precisa do nível {EVENTS_API} da API de plug-ins: informe `api` {EVENTS_API}
+@msg	`events` needs the permission `events`, and `events` needs a list of `events`	`events` precisa da permissão `events`, e `events` precisa de uma lista de `events`
+@msg	`every` must be "all", "odd" or "even", not {v}	`every` deve ser "all", "odd" ou "even", não {v}
+@msg	`expand` must be true or false	`expand` deve ser true ou false
+@msg	`exportPreset` is the name of a preset of document.exportPresets.list	`exportPreset` é o nome de uma predefinição de document.exportPresets.list
 @msg	`Face` and `Edge` name the faces and edges of a Live Paint group: give the path another name	`Face` e `Edge` são os nomes das faces e arestas de um grupo de Pintura dinâmica: dê outro nome ao caminho
+@msg	`families` must be a list of font family names	`families` deve ser uma lista de nomes de famílias de fontes
+@msg	`families` must name at least one family	`families` deve indicar pelo menos uma família
+@msg	`families` names `{name}` twice	`families` indica `{name}` duas vezes
+@msg	`family` is required	`family` é obrigatório
+@msg	`family` must be a string	`family` deve ser uma string
+@msg	`fidelity` must be from 0.01 to 100 pt	`fidelity` deve estar entre 0.01 e 100 pt
+@msg	`fidelity` must be from {lo} to {hi} pt	`fidelity` deve estar entre {lo} e {hi} pt
+@msg	`field` is not a string	`field` não é uma string
+@msg	`fields` holds {_1} items; at most {MAX_DIALOG_FIELDS}	`fields` contém {_1} itens; no máximo {MAX_DIALOG_FIELDS}
+@msg	`fields` holds {_1} items; at most {most}	`fields` contém {_1} itens; no máximo {most}
+@msg	`fields` is not a list	`fields` não é uma lista
+@msg	`fields` takes the place of `field` and `value`	`fields` substitui `field` e `value`
+@msg	`file` must be a file plugin.list's failed names	`file` deve ser um dos nomes de arquivos com falha de plugin.list
+@msg	`files` must be 1 to 1000 paths of font files the last text.findFontFiles search found	`files` deve ter de 1 a 1000 caminhos de arquivos de fonte encontrados pela última pesquisa de text.findFontFiles
+@msg	`fillRule` must be "nonzero" or "evenodd"	`fillRule` deve ser "nonzero" ou "evenodd"
+@msg	`filter` must be a string	`filter` deve ser uma string
+@msg	`fingerprint` must be "v1:" and 16 lowercase hex digits	`fingerprint` deve ser "v1:" e 16 dígitos hexadecimais minúsculos
+@msg	`first` and `last` must be numbers of lines the console holds, first before last	`first` e `last` devem ser números de linhas que o console mantém, `first` antes de `last`
+@msg	`focal` and `radius` cannot be used together	`focal` e `radius` não podem ser usados juntos
+@msg	`focal` applies to radial gradients	`focal` se aplica a gradientes radiais
+@msg	`focal` must be an array of [subpath, anchor] pairs	`focal` deve ser uma matriz de pares [subpath, anchor]
+@msg	`focal` names [{si}, {ai}], which is not an anchor of the path	`focal` indica [{si}, {ai}], que não é um ponto de ancoragem do caminho
+@msg	`folder` must be an absolute folder path	`folder` deve ser um caminho absoluto de pasta
+@msg	`follow` must be "average", "a" or "b"	`follow` deve ser "average", "a" ou "b"
+@msg	`fontAxes` must be an object of axis tags and values, such as {"wght"}	`fontAxes` deve ser um objeto de tags de eixo e valores, como {"wght"}
+@msg	`fontHeightReference` must be "emBox", "capHeight", "xHeight" or "icfBox"	`fontHeightReference` deve ser "emBox", "capHeight", "xHeight" ou "icfBox"
+@msg	`format` must be a string	`format` deve ser uma string
+@msg	`format` must be one of {_1}	`format` deve ser um de {_1}
+@msg	`fractions` is chop or scale	`fractions` é chop ou scale
 @msg	`freeform.lines` must be an array	`freeform.lines` deve ser uma matriz
 @msg	`freeform.points` must be an array	`freeform.points` deve ser uma matriz
+@msg	`from.byte` is past the end of {id}'s text	`from.byte` está além do fim do texto de {id}
+@msg	`from.byte` must be a whole number	`from.byte` deve ser um número inteiro
+@msg	`from.id` must be a type object's id	`from.id` deve ser o id de um objeto de texto
+@msg	`from.id` {id} is not a type object	`from.id` {id} não é um objeto de texto
+@msg	`from.id` {id} is not one of the type objects checked	`from.id` {id} não é um dos objetos de texto verificados
+@msg	`from` and `to` must differ	`from` e `to` devem ser diferentes
+@msg	`from` has an empty frame	`from` tem uma moldura vazia
+@msg	`from` must be a graphic style name	`from` deve ser o nome de um estilo gráfico
+@msg	`from` must be a non-negative integer	`from` deve ser um inteiro não negativo
+@msg	`from` must be area type or type on a path	`from` deve ser texto de área ou texto em um caminho
+@msg	`from` takes id and byte, not `{k}`	`from` aceita id e byte, não `{k}`
+@msg	`gap` must be from 0 to 6 pt	`gap` deve estar entre 0 e 6 pt
+@msg	`gid` must be a glyph id, not {v}	`gid` deve ser um id de glifo, não {v}
+@msg	`globalAdjust` must be an object	`globalAdjust` deve ser um objeto
+@msg	`glyphAlternate` belongs to one character, not to a character style (text.setGlyphAlternate sets it)	`glyphAlternate` pertence a um caractere, não a um estilo de caractere (text.setGlyphAlternate o define)
+@msg	`glyphAlternate` takes only null, which takes a glyph choice away (text.setGlyphAlternate makes one)	`glyphAlternate` aceita somente null, que remove uma escolha de glifo (text.setGlyphAlternate faz uma)
+@msg	`glyphForm` must be one of {_1}	`glyphForm` deve ser um destes: {_1}
 @msg	`gradient` must be an object	`gradient` deve ser um objeto
+@msg	`grant` and `allowHeavy` take effect only in a session started with --allow-plugin-grants: approve the plug-in in the desktop app	`grant` e `allowHeavy` só têm efeito em uma sessão iniciada com --allow-plugin-grants: aprove o plug-in no aplicativo de desktop
+@msg	`grant` must be a list of permission names	`grant` deve ser uma lista de nomes de permissões
+@msg	`grant` names an unknown permission `{shown}`	`grant` cita uma permissão desconhecida `{shown}`
+@msg	`group` does not apply to a preset	`group` não se aplica a uma predefinição
+@msg	`group` must be a color group name, not {v}	`group` deve ser o nome de um grupo de cores, não {v}
+@msg	`group` must be a colour group name	`group` deve ser o nome de um grupo de cores
+@msg	`group` must be one of {_1}	`group` deve ser um de {_1}
 @msg	`group` must be the Objects on Path group of `member` and `target`	`group` deve ser o grupo Objetos no caminho de `member` e `target`
+@msg	`groupColors` must be an array	`groupColors` deve ser uma matriz
+@msg	`groups`, `clipGroups` and `compoundPaths` are all false: there is nothing to release	`groups`, `clipGroups` e `compoundPaths` são todos false: não há nada para liberar
+@msg	`guide` must be a guide index (guide.list)	`guide` deve ser um índice de guia (guide.list)
+@msg	`guideLabel` is null, a layer color's name or #rrggbb	`guideLabel` é null, o nome de uma cor de camada ou #rrggbb
+@msg	`hAlign` must be default, left, center or right	`hAlign` deve ser default, left, center ou right
 @msg	`id` is the step reference {r}, which only `run` and `command_batch` resolve	`id` é a referência de etapa {r}, que somente `run` e `command_batch` resolvem
 @msg	`ids` must be an array of object ids, not {v}	`ids` deve ser uma matriz de ids de objeto, não {v}
 @msg	`ids` must name Objects on Path groups or objects in them	`ids` deve indicar grupos Objetos no caminho ou objetos dentro deles

@@ -1,4 +1,5 @@
 # Português brasileiro (pt-BR) interface catalog for DeckCraft.
+# Português (Brasil) (pt-br) interface catalog for DeckCraft.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
 #   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
 #            word is a label that tells apart two meanings of the same English.
@@ -1143,3 +1144,166 @@ dash style	Dash	Traço
 @plural	{n} Column|{n} Columns	{n} Coluna|{n} Colunas
 @plural	{n} Slide|{n} Slides	{n} Slide|{n} Slides
 @plural	{n} contributor|{n} contributors	{n} colaborador|{n} colaboradores
+	 (notes)	 (anotações)
+	1 slide per page	1 slide por página
+	4 Point Star	Estrela de 4 pontas
+	5 Point Star	Estrela de 5 pontas
+	6 Point Star	Estrela de 6 pontas
+	8 Point Star	Estrela de 8 pontas
+	Across	Horizontal
+	Add a category	Adicionar uma categoria
+	Add a tag	Adicionar uma tag
+	Add a title	Adicionar um título
+	Add an author	Adicionar um autor
+	Add comments	Adicionar comentários
+	Airplane	Avião
+	Align Bottom	Alinhar abaixo
+	Align Center	Alinhar ao centro
+	Align Middle	Alinhar ao meio
+	Align Selected Objects	Alinhar objetos selecionados
+	Align Top	Alinhar acima
+	Align to Slide	Alinhar ao slide
+	All Borders	Todas as bordas
+	Animation Painter	Pincel de animação
+	Appear	Surgir
+	Arcs	Arcos
+	As One Object	Como um objeto
+	Back 0.25 seconds	Voltar 0,25 segundos
+	Bean	Feijão
+	Begin arrow	Seta inicial
+	Begin size	Tamanho inicial
+	Blinds	Persianas
+	Body	Corpo
+	Body font	Fonte do corpo
+	Bold Flash	Flash em negrito
+	Bottom Border	Borda inferior
+	Bottom bevel	Chanfro inferior
+	Bottom left	Inferior esquerdo
+	Bottom right	Inferior direito
+	Bounce	Salto
+	Bounce Left	Salto à esquerda
+	Bounce Right	Salto à direita
+	Box	Caixa
+	Briefing	Apresentação executiva
+	By Paragraph	Por parágrafo
+	Cameo	Imagem da câmera
+	Camera	Câmera
+	Cap type	Tipo de extremidade
+	Check Accessibility	Verificar acessibilidade
+	Check for Issues	Verificar problemas
+	Checking for updates…	Verificando atualizações…
+	Chime	Sino
+	Choose a Diagram Graphic	Escolher um elemento gráfico de diagrama
+	Choose a body font.	Escolha uma fonte de corpo.
+	Choose a heading font.	Escolha uma fonte de título.
+	Click	Clique
+	Clock	Relógio
+	Clockwise	Sentido horário
+	Color Pulse	Pulso de cor
+	Comb	Pente
+	Complementary Color	Cor complementar
+	Compose Text	Compor texto
+	Compound type	Tipo composto
+	Contract	Contrair
+	Conveyor	Esteira
+	Coral Reef	Recife de coral
+	Corner Point	Ponto de canto
+	Counterclockwise	Sentido anti-horário
+	Cover	Cobrir
+	Create PDF	Criar PDF
+	Create PDF Document	Criar documento PDF
+	Crescent Moon	Lua crescente
+	Crush	Amassar
+	Cube	Cubo
+	Curtains	Cortinas
+	Curved Segment	Segmento curvo
+	Curved Square	Quadrado curvo
+	Custom Path	Caminho personalizado
+	Custom Range	Intervalo personalizado
+	Custom Show	Apresentação personalizada
+	Dark downward diagonal	Diagonal para baixo escura
+	Dark horizontal	Horizontal escura
+	Dark upward diagonal	Diagonal para cima escura
+	Dark vertical	Vertical escura
+	Dashed downward diagonal	Diagonal para baixo tracejada
+	Dashed horizontal	Horizontal tracejada
+	Dashed upward diagonal	Diagonal para cima tracejada
+	Dashed vertical	Vertical tracejada
+	Decaying Wave	Onda decrescente
+	Delete Surrounding Text	Excluir texto ao redor
+	Diagonal Down Border	Borda diagonal inferior
+	Diagonal Down Right	Diagonal para baixo à direita
+	Diagonal Up Border	Borda diagonal superior
+	Diagonal Up Right	Diagonal para cima à direita
+	Diagonal brick	Tijolo diagonal
+	Diagonal cross	Cruz diagonal
+	Diamonds From Left	Losangos da esquerda
+	Disappear	Desaparecer
+	Dissolve	Dissolver
+	Dissolve In	Dissolver ao entrar
+	Dissolve Out	Dissolver ao sair
+	Distance from ground	Distância do solo
+	Doors	Portas
+	Dotted diamond	Losango pontilhado
+	Dotted grid	Grade pontilhada
+	Double Left	Duplo à esquerda
+	Double Right	Duplo à direita
+	Downward diagonal	Diagonal para baixo
+	Drape	Cortina
+	Drum Roll	Rufar de tambores
+	Dynamic Content	Conteúdo dinâmico
+	Edit Diagram Text	Editar texto do diagrama
+	Edit Header & Footer	Editar cabeçalho e rodapé
+	Ember	Brasa
+	Emphasis	Ênfase
+	End arrow	Seta final
+	End of slide show, click to exit.	Fim da apresentação de slides, clique para sair.
+	End size	Tamanho final
+	Enter a scheme name.	Digite um nome para o esquema.
+	Entrance	Entrada
+	Evening Talk	Palestra noturna
+	Exciting	Empolgante
+	Eyedropper: click the slide (Esc cancels)	Conta-gotas: clique no slide (Esc cancela)
+	Fade	Esmaecer
+	Fall Over	Tombar
+	Ferris Wheel	Roda-gigante
+	Field Notes	Notas de campo
+	Fill & Line	Preenchimento e linha
+	Fill Color	Cor de preenchimento
+	Float In	Flutuar para dentro
+	Float Out	Flutuar para fora
+	Fly In	Voar para dentro
+	Fly Out	Voar para fora
+	Fly Through	Voar através
+	Follow the layout	Seguir o layout
+	Football	Futebol americano
+	Format Painter	Pincel de formatação
+	Forward 0.25 seconds	Avançar 0,25 segundos
+	Fracture	Fraturar
+	From Bottom	De baixo
+	From Bottom-Left	De baixo à esquerda
+	From Left	Da esquerda
+	From Right	Da direita
+	From Top	De cima
+	Gallery	Galeria
+	Glitter	Purpurina
+	Grab bag	Diversos
+	Grow & Turn	Aumentar e girar
+	Grow/Shrink	Aumentar/diminuir
+	Harbor	Porto
+	Heading font	Fonte do título
+	Heartbeat	Batimento cardíaco
+	Height (in):	Altura (pol):
+	Hexagons From Top	Hexágonos de cima
+	Hidden slides	Slides ocultos
+	Honeycomb	Colmeia
+	Horizontal Figure 8	Oito horizontal
+	Horizontal brick	Tijolo horizontal
+	In	Para dentro
+	Ink to Math	Tinta em equação
+	Ink to Text	Tinta em texto
+	Insert Picture in Diagram	Inserir imagem no diagrama
+	Insert Picture in Diagram…	Inserir imagem no diagrama…
+	Inside Borders	Bordas internas
+	Inside Horizontal Border	Borda horizontal interna
+	Inside Vertical Border	Borda vertical interna

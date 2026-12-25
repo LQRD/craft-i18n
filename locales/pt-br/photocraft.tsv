@@ -1495,9 +1495,11 @@ layers	Fill:	Preenchimento:
 	Film Grain	Granulado do filme
 	Filter for adjustment layers	Filtrar camadas de ajuste
 	Filter for embedded smart objects	Filtrar objetos inteligentes incorporados
+	Filter for linked smart objects that are missing	Filtrar objetos inteligentes vinculados que estão ausentes
 	Filter for pixel layers	Filtrar camadas de pixels
 	Filter for shape layers	Filtrar camadas de forma
 	Filter for smart objects	Filtrar objetos inteligentes
+	Filter for smart objects linked locally	Filtrar objetos inteligentes vinculados localmente
 	Filter for type layers	Filtrar camadas de texto
 	Filter Gallery	Galeria de filtros
 	Filter Gallery…	Galeria de filtros…
@@ -1560,6 +1562,7 @@ layers	Fill:	Preenchimento:
 	Floating point	Ponto flutuante
 	Flow	Fluxo
 	Flow Jitter	Variação do fluxo
+	Flow:	Fluxo:
 	Flower Color	Cor da flor
 	Focal Distance	Distância focal
 	Focal Length	Distância focal
@@ -1586,6 +1589,7 @@ cameraData	Focal Length (35 mm)	Distância focal (35 mm)
 	Frame Duration	Duração do quadro
 	Frame from Layers	Quadro a partir de camadas
 	Frame from Layers…	Quadro a partir de camadas…
+	Frame Rate	Taxa de quadros
 	Frame Sync	Sincronização de quadros
 	Frame Tool	Ferramenta Quadro
 	Frame {current} / {total}	Quadro {current} / {total}
@@ -1629,6 +1633,8 @@ cameraData	Focal Length (35 mm)	Distância focal (35 mm)
 	Generator enabled	Gerador ativado
 	Generators	Geradores
 	Generic	Genérico
+	Geometric Distortion	Distorção geométrica
+	Geometric Distortion Correction	Correção de distorção geométrica
 	Gif	GIF
 cameraRaw	Global	Global
 	Global Light	Luz global
@@ -1671,18 +1677,21 @@ cameraRaw	Global	Global
 	Gradient Editor	Editor de degradê
 	Gradient Map	Mapa de degradê
 	Gradient Map…	Mapa de degradê…
+	Gradient mode	Modo de degradê
 	Gradient Options	Opções de degradê
 	Gradient Overlay	Sobreposição de degradê
 	Gradient Overlay…	Sobreposição de degradê…
 	Gradient picker	Seletor de degradê
 	Gradient Preset Options	Opções de predefinições de degradê
 	Gradient stops	Paradas do degradê
+	Gradient style	Estilo do degradê
 	Gradient Tool	Ferramenta Degradê
 	Gradient-corrected interpolation: sharp and fast, with some color fringing on fine detail.	Interpolação com correção de gradiente: nítida e rápida, com algum franjamento de cor em detalhes finos.
 	Gradients	Degradês
 	gradients	degradês
 	Gradient…	Degradê…
 	Grain	Granulação
+cameraRaw	Grain	Granulação
 	Grain Amount	Intensidade do granulado
 	Grain Roughness	Rugosidade do granulado
 	Grain Size	Tamanho do granulado
@@ -1713,6 +1722,7 @@ cameraRaw	Green	Verde
 	Grid color	Cor da grade
 	Grid colors	Cores da grade
 	Grid size	Tamanho da grade
+	Grid Size	Tamanho da grade
 	Grid Size:	Tamanho da grade:
 	Grid style	Estilo da grade
 	Grid unit	Unidade da grade
@@ -1721,6 +1731,7 @@ cameraRaw	Green	Verde
 	Group	Grupo
 	Group from Layers	Grupo a partir de camadas
 	Group from Layers…	Grupo a partir de camadas…
+	Group Images by Folder	Agrupar imagens por pasta
 	Group Layer	Camada de grupo
 	Group Layers	Agrupar camadas
 	Group name	Nome do grupo
@@ -1741,6 +1752,7 @@ cameraRaw	Green	Verde
 	Hand Tool (hold)	Ferramenta Mão (manter pressionado)
 	Handwritten	Manuscrita
 	Hanging Punctuation	Pontuação deslocada
+	Hard Edge	Borda rígida
 	Hardness	Dureza
 	Hardness:	Dureza:
 	HDR Toning	Tonalidade HDR
@@ -1772,6 +1784,7 @@ cameraRaw	Green	Verde
 	Hide the layer's effects and Smart Filters  ({key}-click: all layers)	Ocultar efeitos da camada e Filtros Inteligentes  ({key}-clique: todas as camadas)
 	Hide {app}	Ocultar {app}
 	High	Alta
+	High Memory Photoshop Document	Documento do Photoshop com uso intenso de memória
 	High Pass…	Passa-alta…
 	High Quality Preview	Visualização de alta qualidade
 	Higher values follow only edges that contrast sharply with their surroundings	Valores altos seguem só bordas com forte contraste com o entorno
@@ -1779,11 +1792,13 @@ cameraRaw	Green	Verde
 	Highlight Amount	Intensidade dos realces
 	Highlight Area	Área de realce
 	Highlight Clipping Warning (O)	Aviso de corte de realces (O)
+cameraRaw	Highlight Clipping Warning (O)	Aviso de corte de realces (O)
 	Highlight Color	Cor dos realces
 	Highlight Compression	Compressão de realces
 	Highlight Mode	Modo de realces
 	Highlight Opacity	Opacidade dos realces
 	Highlight Priority	Prioridade de realces
+cameraRaw	Highlight Priority	Prioridade de realces
 	Highlight Radius	Raio dos realces
 	Highlight Strength	Intensidade do realce
 	Highlight Tone	Tom dos realces
@@ -1795,6 +1810,7 @@ cameraRaw	Highlights	Realces
 	History Brush Tool	Ferramenta Pincel do histórico
 	History Log	Registro do histórico
 	History Log…	Registro do histórico…
+	History Options	Opções do histórico
 	History Options…	Opções de histórico…
 	History states	Estados do histórico
 	Hold Alt while drawing for straight segments	Segure Alt ao desenhar para segmentos retos
@@ -1813,6 +1829,7 @@ cameraRaw	Highlights	Realces
 	HSB Sliders	Controles deslizantes HSB
 	HSB/HSL	HSB/HSL
 	Hsl	HSL
+	HSL Color	Cor HSL
 	Hsl Hue	Matiz HSL
 	Hsl Lum	Luminância HSL
 	Hsl Sat	Saturação HSL
@@ -1842,6 +1859,8 @@ cameraRaw	Hue	Matiz
 	Image Size	Tamanho da imagem
 	Image Size:	Tamanho:
 	Image Size…	Tamanho da imagem…
+	Image Statistics	Estatísticas de imagem
+	Images in subfolders will start on a new Contact Sheet	As imagens em subpastas começarão em uma nova Folha de contato
 	Import .GRD	Importar .GRD
 	Import as New Group	Importar como novo grupo
 	Import as New Group keeps “{group}” and adds the file as a new group beside it.	Importar como novo grupo mantém “{group}” e adiciona o arquivo como um novo grupo ao lado dele.
@@ -1851,6 +1870,7 @@ cameraRaw	Hue	Matiz
 	Import Brushes…	Importar pincéis…
 	Import Brushes… (.abr or image)	Importar pincéis… (.abr ou imagem)
 	Import Brushes… (.abr)	Importar pincéis… (.abr)
+	Import Gradients	Importar degradês
 	Import Image	Importar imagem
 	Import Image…	Importar imagem…
 	Import keyboard shortcuts?	Importar atalhos de teclado?
@@ -1880,6 +1900,8 @@ cameraRaw	Hue	Matiz
 	Include Color	Incluir cor
 	Include ICC Profile	Incluir perfil ICC
 	Include in playback	Incluir na reprodução
+	Include Overlapping Areas	Incluir áreas sobrepostas
+	Include Subfolders	Incluir subpastas
 	Include Tool Settings	Incluir configurações da ferramenta
 	Including layers will increase file size.	Incluir as camadas aumentará o tamanho do arquivo.
 	Increase Brush Hardness	Aumentar dureza do pincel
@@ -1914,6 +1936,8 @@ cameraRaw	Hue	Matiz
 	Input Levels	Níveis de entrada
 	Input Mode	Modo de entrada
 	Insert Blank Frame	Inserir quadro em branco
+	Insert Menu Item	Inserir item de menu
+	Insert Stop	Inserir parada
 	Insert Stop…	Inserir parada…
 	Inside	Interno
 	Install Plug-in	Instalar plug-in
@@ -1941,7 +1965,9 @@ cameraRaw	Hue	Matiz
 	Invalid guide layout	Layout de guias inválido
 	Invalid nested file drop	Soltura de arquivo aninhada inválida
 	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	Entrada numérica inválida. É necessário um número inteiro entre {min}% e {max}%. O valor anterior foi inserido.
+	Invalid panel layout	Layout de painéis inválido
 	Invalid panel layout; restored the default dock	Layout de painéis inválido; a disposição padrão dos painéis foi restaurada
+	Invalid Zoom	Zoom inválido
 	Invalid {mode} profile	Perfil {mode} inválido
 	Inverse	Inverter
 	Inverse Selection	Inverter seleção
@@ -2013,16 +2039,20 @@ fontWeight	Italic	Itálico
 	Layer Count	Número de camadas
 	Layer deleted, but confirmation preference could not be saved: {error}	A camada foi excluída, mas não foi possível salvar a preferência de confirmação: {error}
 	Layer Edges	Bordas da camada
+	Layer Effects	Efeitos de camada
 	Layer From Background	Camada a partir do plano de fundo
 	Layer from Background	Camada a partir do plano de fundo
 	Layer From Background…	Camada a partir do plano de fundo…
 	Layer from Background…	Camada a partir do plano de fundo…
 	Layer Knocks Out Drop Shadow	A camada vaza a sombra projetada
+	Layer marquee	Letreiro da camada
 	Layer Mask	Máscara de camada
 	layer mask	máscara de camada
+	Layer Mask Display Options	Opções de exibição de máscara de camada
 	Layer Mask Display Options…	Opções de exibição de máscara de camada…
 	Layer Mask Hides Effects	A máscara de camada oculta os efeitos
 	Layer Properties	Propriedades da camada
+	Layer rollover	Destaque da camada ao passar o mouse
 	Layer Style	Estilo de camada
 	Layer Styles	Estilos de camada
 	Layer Via Copy	Camada via cópia
@@ -2056,6 +2086,7 @@ cameraData	Lens	Lente
 	Lens Blur	Desfoque de lente
 	Lens Blur…	Desfoque de lente…
 	Lens Correction	Correção de lente
+	Lens Correction Profile	Perfil de correção de lente
 	Lens Corrections	Correções de lente
 	Lens Correction…	Correção de lente…
 	Lens Flare…	Reflexo de lente…
@@ -2084,8 +2115,10 @@ fontWeight	Light	Leve
 	Lights	Claros
 cameraRaw	Lights	Claros
 	Limit Playback	Limitar reprodução
+	Limits	Limites
 	Limits each open document's pixels plus History. Oldest undo states are discarded when the limit is exceeded.	Limita os pixels mais o Histórico de cada documento aberto. Os estados de desfazer mais antigos são descartados ao exceder o limite.
 	Limits:	Limites:
+	Line preview	Pré-visualização da linha
 	Line Tool	Ferramenta Linha
 	Linear Dodge	Subexposição linear
 	Linear Dodge (Add)	Subexposição linear (adicionar)
@@ -2094,6 +2127,7 @@ cameraRaw	Lights	Claros
 	Linear-srgb	sRGB linear
 	Lines/Centimeter	Linhas/centímetro
 	Lines/Inch	Linhas/polegada
+	Lining	Alinhado
 	Link Layer Mask	Vincular máscara de camada
 	Link Layers	Vincular camadas
 	Link layers	Vincular camadas
@@ -2102,6 +2136,7 @@ cameraRaw	Lights	Claros
 	Link Vector Mask	Vincular máscara vetorial
 	Link width and height	Vincular largura e altura
 	Link with Layer	Vincular à camada
+	Linked	Vinculada
 	Linux display server	Servidor de exibição Linux
 	Liquify	Dissolver
 	Liquify is not open	Liquefazer não está aberto
@@ -2119,20 +2154,24 @@ cameraRaw	Lights	Claros
 	Load Default Type Styles	Carregar estilos de texto padrão
 	Load Files into Stack	Carregar arquivos em pilha
 	Load Files into Stack…	Carregar arquivos na pilha…
+	Load Luminosity	Carregar luminosidade
 	Load path as a selection	Carregar demarcador como seleção
 	Load Selection	Carregar seleção
 	Load Selection…	Carregar seleção…
 	Load settings from a Camera Raw .xmp file	Carregar configurações de um arquivo .xmp do Camera Raw
 	Load Settings…	Carregar configurações…
+cameraRaw	Load Settings…	Carregar configurações…
 	Load the brush after each stroke	Carregar o pincel após cada traço
 	Load transparency as alpha channel	Carregar transparência como canal alfa
 	Loaded contours from {file}	Contornos carregados de {file}
 	Loaded RAW Develop settings from {file}	Configurações do Revelação RAW carregadas de {file}
+cameraRaw	Loaded RAW Develop settings from {file}	Configurações do Revelação RAW carregadas de {file}
 	Loaded RAW Develop settings from {file} ({n} not supported)	Configurações do Revelação RAW carregadas de {file} ({n} sem suporte)
 @plural	Loaded {n} action from {file}|Loaded {n} actions from {file}	{n} ação carregada de {file}|{n} ações carregadas de {file}
 	Loading fonts…	Carregando fontes…
 	Loading…	Carregando…
 	Load…	Carregar…
+	Local Adaptation	Adaptação local
 	Localize Color Clusters	Agrupamentos de cores localizados
 	Localized Color Clusters	Agrupamentos de cores localizados
 	Lock All	Bloquear tudo
@@ -2174,6 +2213,7 @@ cameraRaw	Luminance Detail	Detalhe da luminância
 	Lut	LUT
 	LUT folder	Pasta de LUTs
 	LZW	LZW
+	LZW Compression	Compressão LZW
 	Mac Crisp	Mac definido
 	Mac LCD	LCD do Mac
 	Mac OS	Mac OS
@@ -2208,6 +2248,7 @@ cameraData	Make	Fabricante
 	Manage submitted jobs in the system print queue	Gerencie os trabalhos enviados na fila de impressão do sistema
 	Manual	Manual
 	manual	manual
+	Manual Refresh	Atualização manual
 	Map Document	Documento do mapa
 	Map Layer	Camada do mapa
 	Map Path	Caminho do mapa
@@ -2235,9 +2276,11 @@ cameraRaw	Masking	Mascaramento
 	Match Zoom	Corresponder zoom
 	Math Symbols	Símbolos matemáticos
 	Matte	Halo
+	Matte Color	Cor do halo
 	Matting	Halo
 	Max Offset	Deslocamento máximo
 	Max Radius	Raio máximo
+	Maximize Compatibility	Maximizar compatibilidade
 	Maximize psd compatibility	Maximizar compatibilidade de PSD
 	Maximum…	Máximo…
 	Mean	Média
@@ -2259,8 +2302,10 @@ fontWeight	Medium	Médio
 	Memory Usage	Uso de memória
 	Memory usage mb	Uso de memória (MB)
 	Memory usage percent	Uso de memória (%)
+	Memory Usage Percent	Uso de memória (%)
 	Menus	Menus
 	Menus…	Menus…
+	Merge Channels	Mesclar canais
 	Merge Channels…	Mesclar canais…
 	Merge Down	Mesclar para baixo
 	Merge Group	Mesclar grupo
@@ -2288,6 +2333,7 @@ cameraRaw	Midtones	Meios-tons
 	Midtones to:	Meios-tons até:
 	Migrate Presets	Migrar predefinições
 	Minimalistic	Minimalista
+	Minimize Panel	Minimizar painel
 	Minimum Depth	Profundidade mínima
 	Minimum Diameter	Diâmetro mínimo
 	Minimum Roundness	Arredondamento mínimo
@@ -2376,6 +2422,7 @@ cameraData	Model	Modelo
 	New Channel	Novo canal
 	New channel only	Somente novo canal
 	New Channel…	Novo canal…
+	New Crop Preset	Nova predefinição de corte
 	New Crop Preset…	Nova predefinição de corte…
 	New Document With Mask	Novo documento com máscara
 	New Document…	Novo documento…
@@ -2386,6 +2433,7 @@ cameraData	Model	Modelo
 	New Fill Layer	Nova camada de preenchimento
 	New Frame	Nova moldura
 	New from Clipboard	Novo a partir da área de transferência
+	New Group from Layers	Novo grupo a partir de camadas
 	New Group from Layers…	Novo grupo a partir de camadas…
 	New Group…	Novo grupo…
 	New Guide	Nova guia
@@ -2401,12 +2449,14 @@ cameraData	Model	Modelo
 	New Path	Novo demarcador
 	New Selection	Nova seleção
 	New selection	Nova seleção
+	New Set	Novo conjunto
 	New Set…	Novo conjunto…
 	New Shape Layer	Nova camada de forma
 	New Size	Novo tamanho
 	New Smart Object via Copy	Novo objeto inteligente via cópia
 	New Snapshot	Novo instantâneo
 	New Snapshot…	Novo instantâneo…
+	New Spot Channel	Novo canal de cor especial
 	New Spot Channel…	Novo canal de cor especial…
 	New Swatch Group…	Novo grupo de amostras…
 	New Swatch…	Nova amostra…
@@ -2422,10 +2472,12 @@ cameraData	Model	Modelo
 	Newspaper	Papel-jornal
 	Next	Avançar
 	Next Brush	Próximo pincel
+	Next Data Set	Próximo conjunto de dados
 	Next Document	Próximo documento
 	Next frame	Próximo quadro
 	Next note	Próxima anotação
 	Next Theme	Próximo tema
+	No Adv. Blending	Sem mesclagem avançada
 	No author	Sem autor
 	No brush presets	Nenhuma predefinição de pincel
 	No character style	Sem estilo de caractere
@@ -2433,13 +2485,17 @@ layerLabel	No Color	Sem cor
 	No Color Management	Sem gerenciamento de cores
 	No contributor data was built into this copy.	Esta cópia não inclui dados de colaboradores.
 	No custom shape "{name}": pick one in the options bar or Window › Shapes	Nenhuma forma personalizada “{name}”: escolha uma na barra de opções ou em Janela › Formas
+	no destination document	nenhum documento de destino
 	No Dither	Sem pontilhamento
 	No Document	Nenhum documento
+	No document is open.	Nenhum documento está aberto.
 	No favorite fonts yet: click the star beside a font to add it.	Ainda não há fontes favoritas: clique na estrela ao lado de uma fonte para adicioná-la.
 	No fonts match these filters.	Nenhuma fonte corresponde a estes filtros.
 	No Image	Nenhuma imagem
 	No import is waiting. Import the file again.	Nenhuma importação está aguardando. Importe o arquivo novamente.
 	No Layer Comps	Nenhuma composição de camadas
+	No Layer Effects	Sem efeitos de camada
+	No Layer Mask	Sem máscara de camada
 	No Layers	Nenhuma camada
 	No layers	Nenhuma camada
 	No matching fonts	Nenhuma fonte correspondente
@@ -2463,19 +2519,27 @@ layerLabel	No Color	Sem cor
 	No subject found — try Object Selection or the Lasso	Nenhum assunto encontrado — tente Seleção de objeto ou o Laço
 	No Thumbnails	Sem miniaturas
 	No tool presets.	Nenhuma predefinição de ferramenta.
+	No Vector Mask	Sem máscara vetorial
 	Noise Color	Cor do ruído
 	Noise Color Detail	Detalhe da cor do ruído
 	Noise Luminance	Luminância do ruído
 	Noise Luminance Detail	Detalhe da luminância do ruído
 	Noise Reduction	Redução de ruído
+cameraRaw	Noise Reduction	Redução de ruído
 	none	nenhum
 	Nonlinear History	Histórico não linear
 	Normal tip	Ponta normal
 	Not a web color: click for the nearest web color	Não é uma cor da Web: clique para a cor da Web mais próxima
 	Not a web colour: click for the nearest web colour	Não é uma cor da Web: clique para a cor da Web mais próxima
+	Not available yet	Ainda não disponível
+	Not Clipped	Não recortada
+	Not Empty	Não vazia
 	Not enough grayscale documents for this mode.	Não há documentos em tons de cinza suficientes para este modo.
 	Not in Dictionary:	Não está no dicionário:
+	Not Linked	Não vinculada
+	Not Locked	Não bloqueada
 	Not rendered: this adjustment ({key}) is kept as imported.	Não renderizado: este ajuste ({key}) é mantido como foi importado.
+	Not Visible	Não visível
 	Note Paper	Papel de carta
 	Note Tool	Ferramenta Anotação
 	Note tool	Ferramenta Anotação
@@ -2492,12 +2556,14 @@ layerLabel	No Color	Sem cor
 	Nudge Bundle Pause (ms)	Pausa para agrupar deslocamentos (ms)
 	Number Of Levels	Número de níveis
 	Numbers	Números
+	Numerals	Numerais
 	Object Aware	Com reconhecimento de objeto
 	Object Aware needs a segmentation model, which isn't available yet	Com reconhecimento de objeto requer um modelo de segmentação, ainda não disponível
 	Object Finder	Localizador de objetos
 	Object Name / Title	Nome do objeto / título
 	Object Selection found nothing there — try a tighter rectangle	A Seleção de objeto não encontrou nada ali — tente um retângulo mais justo
 	Object Selection Tool	Ferramenta Seleção de objeto
+	Object Subtract	Subtrair objeto
 	Ocean Ripple	Ondulação do oceano
 	Odd Fields	Campos ímpares
 	off	desativado
@@ -2518,12 +2584,14 @@ layerLabel	No Color	Sem cor
 	Opacity Mask	Máscara de opacidade
 	Opacity must be between 0% and 100%.	A opacidade deve estar entre 0% e 100%.
 	Opacity Threshold	Limiar de opacidade
+cameraRaw	Open	Abrir
 	Open a document to define variables.	Abra um documento para definir variáveis.
 	Open a document to select a color range.	Abra um documento para selecionar um intervalo de cores.
 	Open a document to select a colour range.	Abra um documento para selecionar um intervalo de cores.
 	Open a document to use the timeline.	Abra um documento para usar a linha do tempo.
 	Open As	Abrir como
 	Open as smart object	Abrir como objeto inteligente
+	Open as Smart Object…	Abrir como objeto inteligente…
 	Open As…	Abrir como…
 	Open cancelled	Abertura cancelada
 	Open color-less EXR as ACEScg	Abrir EXR sem espaço de cor como ACEScg
@@ -2534,16 +2602,22 @@ layerLabel	No Color	Sem cor
 	Open File	Abrir arquivo
 	Open Folder	Abrir pasta
 	Open Image	Abrir imagem
+	Open Panel in Own Window	Abrir painel em janela própria
 	Open paths use centered strokes	Caminhos abertos usam traçados centralizados
 	Open Recent is unavailable on the web	Abrir recentes não está disponível na web
 	open source	código aberto
 	Open the release page to choose an installer for your system.	Abra a página da versão para escolher um instalador para o seu sistema.
+	Opened Files	Arquivos abertos
 	Opened {name}	Aberto: {name}
+cameraRaw	Opened {name}	Aberto: {name}
 	Opened {url}	Aberto: {url}
 	OpenGL	OpenGL
 	Opening	Abrindo
+	Opening this document uses more memory and may slow down your computer or other running applications.	Abrir este documento usa mais memória e pode deixar o computador ou outros aplicativos em execução mais lentos.
 	Opening {name}	Abrindo {name}
 	Opening {name}…	Abrindo {name}…
+	Opening “{name}” requires an estimated {est} GiB of memory ({avail} GiB available).	Abrir “{name}” requer cerca de {est} GiB de memória ({avail} GiB disponíveis).
+	Opening “{name}” requires an estimated {est} GiB of memory. The available memory could not be measured.	Abrir “{name}” requer cerca de {est} GiB de memória. Não foi possível medir a memória disponível.
 	Opening…	Abrindo…
 	OpenType font	Fonte OpenType
 	Open…     ⌘O	Abrir…     ⌘O
@@ -2575,6 +2649,7 @@ smartSvg	Other application	Outro aplicativo
 	Outer Glow	Brilho externo
 	Outer Glow…	Brilho externo…
 	Output Channel:	Canal de saída:
+	Output Folder	Pasta de saída
 	Output Levels	Níveis de saída
 	Output Levels:	Níveis de saída:
 	Output Settings	Configurações de saída
@@ -2598,6 +2673,9 @@ smartSvg	Other application	Outro aplicativo
 	Paint Daubs	Manchas de tinta
 	Paint over hair or fur on the image; Alt paints the other mode	Pinte sobre cabelo ou pelo na imagem; Alt pinta no outro modo
 	Paint Overlay	Sobreposição de pintura
+cameraRaw	Paint Overlay	Sobreposição de pintura
+	Painting area diameter	Diâmetro da área de pintura
+	Painting tolerance	Tolerância de pintura
 	Paints from the document's opening state	Pinta a partir do estado de abertura do documento
 	Paints from the History panel's source state	Pinta a partir do estado de origem do painel Histórico
 	PAL/SECAM	PAL/SECAM
@@ -2624,6 +2702,8 @@ smartSvg	Other application	Outro aplicativo
 	Patch Tool	Ferramenta Correção
 	Patch:	Correção:
 	Path	Demarcador
+	Path alignment	Alinhamento de demarcadores
+	Path arrangement	Disposição de demarcadores
 	Path Blur	Desfoque de demarcador
 	Path Blur…	Desfoque de demarcador…
 	Path operations	Operações de demarcador
@@ -2644,10 +2724,12 @@ smartSvg	Other application	Outro aplicativo
 	Patterns	Padrões
 	Pattern…	Padrão…
 	Pause For	Pausar por
+	Pause For takes a whole number of seconds	Pausar por requer um número inteiro de segundos
 	Pause For:	Pausar por:
 	PDF Presentation…	Apresentação em PDF…
 	Pen Pressure	Pressão da caneta
 	Pen Tilt	Inclinação da caneta
+	pen tool	a ferramenta Caneta
 	Pencil Width	Largura do lápis
 	Per-document RAM limit (MB)	Limite de RAM por documento (MB)
 	Percentile:	Percentil:
@@ -2723,6 +2805,7 @@ smartSvg	PhotoCraft (internal editor)	PhotoCraft (editor interno)
 	Playback Options	Opções de reprodução
 	Playback Options…	Opções de reprodução…
 @plural	Played {n} step|Played {n} steps	{n} etapa reproduzida|{n} etapas reproduzidas
+	Playhead	Cursor de reprodução
 	Please wait…	Aguarde…
 	Plug-ins…	Plug-ins…
 	Plugins	Plug-ins
@@ -2766,6 +2849,7 @@ smartSvg	PhotoCraft (internal editor)	PhotoCraft (editor interno)
 	Presets:	Predefinições:
 	Press keys	Pressione as teclas
 	Pressure curve	Curva de pressão
+	Pressure Curve	Curva de pressão
 	Pressure for Opacity	Pressão para a opacidade
 	Pressure for Size	Pressão para o tamanho
 	Prevent Auto-Nesting	Impedir aninhamento automático
@@ -2775,6 +2859,7 @@ smartSvg	PhotoCraft (internal editor)	PhotoCraft (editor interno)
 	Preview on canvas when reordering layers	Pré-visualizar na tela ao reordenar camadas
 	Preview size	Preview size
 	Previous Brush	Pincel anterior
+	Previous Data Set	Conjunto de dados anterior
 	Previous Document	Documento anterior
 	Previous frame	Quadro anterior
 	Previous note	Anotação anterior
@@ -2782,7 +2867,7 @@ smartSvg	PhotoCraft (internal editor)	PhotoCraft (editor interno)
 	Prime105	Prime 105 mm
 	Prime35	Prime 35 mm
 	Print One Copy	Imprimir uma cópia
-	Print preview image	Print preview image
+	Print preview image	Imagem de pré-visualização da impressão
 	Print resolution	Resolução de impressão
 	Print Resolution:	Resolução de impressão:
 	Print Settings…	Configurações de impressão…
@@ -2811,12 +2896,16 @@ smartSvg	PhotoCraft (internal editor)	PhotoCraft (editor interno)
 	Processing…	Processando…
 	Profile Mismatches: Ask When Opening	Perfis não correspondentes: perguntar ao abrir
 	Promote	Promover
+	Proof Color	Cor de prova
 	Proof Colors	Cores de prova
 	Proof Setup	Configuração de prova
 	Proof Setup…	Configuração de prova…
 	ProPhoto	ProPhoto
 	ProPhoto RGB	ProPhoto RGB
 	Prophoto-compat	ProPhoto RGB (compatível)
+	Proportional	Proporcional
+	Proportional Lining	Alinhado proporcional
+	Proportional Oldstyle	Antigo proporcional
 	Protect Detail	Proteger detalhes
 	Protect Foreground Color	Proteger a cor de primeiro plano
 	Protect skin tones	Proteger tons de pele
@@ -2844,6 +2933,7 @@ cameraRaw	Purple	Roxo
 	Quick export format	Formato da exportação rápida
 	Quick export location	Local da exportação rápida
 	Quick Mask	Máscara rápida
+	Quick Mask Options	Opções de máscara rápida
 	Quick Selection	Seleção rápida
 	Quick Selection found nothing there	A Seleção rápida não encontrou nada ali
 	Quick Selection Tool	Ferramenta Seleção rápida
@@ -2870,7 +2960,9 @@ cameraRaw	Radius	Raio
 	Rasterize svg groups deeper than	Rasterizar grupos SVG além desta profundidade
 	Rasterize Type	Rasterizar texto
 	Rasterize Type Layer	Rasterizar camada de texto
+	Rasterize Vector Mask	Rasterizar máscara vetorial
 	Rate	Taxa
+liquify	Rate	Taxa
 	Raw Data	Dados brutos
 	RAW Defaults	Padrões RAW
 	Raw Defaults	Padrões Raw
@@ -2881,7 +2973,9 @@ cameraRaw	Radius	Raio
 	RAW Develop Filter	Filtro do Revelação RAW
 	RAW Develop Filter ({layer})	Filtro Revelação RAW ({layer})
 	RAW Develop Filter…	Filtro Revelação RAW…
+	RAW Develop is already open	O Revelação RAW já está aberto
 	RAW Develop isn't open	Revelação RAW não está aberto
+cameraRaw	RAW Develop isn't open	Revelação RAW não está aberto
 	Reading	Lendo
 	Reading…	Lendo…
 	Real-Time Refinement	Refinamento em tempo real
@@ -2929,6 +3023,7 @@ layerLabel	Red	Vermelho
 fontWeight	Regular	Normal
 	Relative Colorimetric	Colorimétrico relativo
 	Release Clipping Mask	Liberar máscara de corte
+	Release Notes	Notas da versão
 	Relight…	Reiluminar…
 	Relink to File	Revincular ao arquivo
 	Relink to File…	Revincular ao arquivo…
@@ -2941,15 +3036,18 @@ fontWeight	Regular	Normal
 	Remove after each stroke	Remover após cada traço
 	Remove All	Remover tudo
 	Remove All Pins	Remover todos os alfinetes
+	Remove area after a single stroke	Remover a área após um único traço
 	Remove Black Matte	Remover halo preto
 	Remove from Favorites	Remover dos favoritos
 	Remove from Recent	Remover dos recentes
+	Remove Ghosts	Remover fantasmas
 	Remove Jpeg Artifact	Remover artefato JPEG
 	Remove pair	Remover par
 	Remove Planes	Remover planos
 	Remove stop	Remover parada
 	Remove Tool	Ferramenta Remover
 	Remove variable	Remover variável
+	Remove Variable	Remover variável
 	Remove Warp Split	Remover divisão da deformação
 	Remove White Matte	Remover halo branco
 	Remove {name} from Recent	Remover {name} dos recentes
@@ -2985,6 +3083,7 @@ fontWeight	Regular	Normal
 	Replace Swatches…	Substituir amostras…
 	Report a Bug	Relatar um bug
 	Report an Issue	Relatar um problema
+	Reposition	Reposicionar
 	Resample	Reamostrar
 	Reselect	Selecionar novamente
 	Reset Alignment	Redefinir alinhamento
@@ -2994,6 +3093,7 @@ fontWeight	Regular	Normal
 	Reset All Tools	Redefinir todas as ferramentas
 	Reset all tools to their default settings?	Redefinir todas as ferramentas para as configurações padrão?
 	Reset bar position	Redefinir posição da barra
+	Reset Essentials	Redefinir Essenciais
 	Reset GPU Backend	Redefinir backend da GPU
 	Reset Preferences	Redefinir preferências
 	Reset Section	Redefinir seção
@@ -3007,6 +3107,7 @@ fontWeight	Regular	Normal
 	Reset View	Redefinir visualização
 	Reset Workspace	Redefinir espaço de trabalho
 	Resize image during place	Redimensionar imagem ao inserir
+	Resize to Fit	Redimensionar para ajustar
 	Resize Windows to Fit	Redimensionar janelas para caber
 	Resolution: {dpi} pixels/inch	Resolução: {dpi} pixels/polegada
 	Resolve Missing Fonts	Resolver fontes ausentes
@@ -3069,6 +3170,7 @@ fontWeight	Regular	Normal
 	Roughness	Aspereza
 cameraRaw	Roughness	Aspereza
 	Round	Redondo
+	Rounded Rectangle Tool	Ferramenta Retângulo arredondado
 	Rounded Steps	Degraus arredondados
 cameraRaw	Roundness	Arredondamento
 	Roundness Jitter	Variação do arredondamento

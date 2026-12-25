@@ -1,0 +1,452 @@
+# Drafts of locales/pt-br/materialcraft.tsv: rows not yet accepted by a Reviewer.
+	Quick nodes
+	Radius scale
+	Raise the mesh by the height output
+	Random seed
+	Raw
+	Raw surface
+	Ray traced
+	Read-only. Use Save as to save a copy.
+	Reading the image
+	Reading the pixel
+	Rebuild node thumbnails
+	Rebuild thumbnails
+	Recent documents
+	Recent packages
+	Recent packages list contains
+	Recovery failed for {count} modified package(s).
+	Rectangle links
+	Red weight
+	Reexport outputs
+	Reference
+	Reflection
+	Reflections opacity
+	Reflections roughness
+	Relative to input
+	Relative to parent
+	Release notes...
+	Reload library
+	Reload package
+	Reload resources
+	Remaps the input range, midtones and output range.
+	Remaps values through a tone curve.
+	Remove a graph or folder
+	Remove all layers
+	Remove all node shortcuts for this graph type
+	Remove from Favorites
+	Remove From Favorites
+	Remove metadata
+	Remove option
+	Remove rule
+	Remove selection
+	Remove shortcut {number} for {label}
+	Remove the color sampler
+	Remove usage
+	Rename a graph or folder
+	Render copied to the clipboard
+	Render height
+	Render progress
+	Render region
+	Render resolution
+	Render resolution scale
+	Render Time
+	Render width
+	Rendered frame
+	Renderer
+	Rendering canceled
+	Rendering Parent Size {width} × {height}
+	Rendering suspended
+	Rendering · resized from {width} × {height}
+	Rendering · {width} × {height} draft
+	Renders an SVG resource from the package.
+	Report a bug
+	Report a bug...
+	Report a problem
+	Republish .sbsar file
+	Requires GPU viewport rendering
+	Reset and view in 3D view
+	Reset and view outputs in 3D view
+	Reset Common Parameters
+	Reset Environment
+	Reset graph zoom
+	Reset layout
+	Reset Lights
+	Reset Material
+	Reset parameters
+	Reset Position
+	Reset scene
+	Reset Scene
+	Reset Selected
+	Reset shortcut for {label}
+	Reset the zoom by setting a 1:1 ratio between the image and the view.
+	Reset timings
+	Reset to default
+	Reset to default value
+	Reset zoom to 1
+	Resource menu
+	Resource URL
+	Resources
+	Return to parent graph
+	RGBA weights
+	Ridged bell
+	Right branch
+	Right-click a node parameter > Expose as graph input
+	RMB
+	Root
+	Root graph
+	Root node
+	Rotate 180°
+	Rotate 90° clockwise
+	Rotate 90° counter-clockwise
+	Rotation Angle
+	Roughness
+	Rounded cube
+	Rounded cylinder
+	Sample Color
+	Sample color
+	Sample count
+	Sample gray
+	Samplers
+	Samples
+	Samples per pixel
+	Saturation and brightness
+	Save a copy as...
+	Save all
+	Save as...
+	Save Current State As Default
+	Save Current State As Default, in the 3D view's Scene menu, saves the whole view here
+	Save Current State...
+	Save Image
+	Save Image...
+	Save package
+	Save preset
+	Save Render...
+	Save selected element
+	Save settings
+	Save the package before reloading it
+	Saved as the default 3D view
+	Saving a render needs the desktop app; copy it to the clipboard instead
+	SBS Package Download (*.zip)
+	SBS XML Package (*.sbs)
+	Scalar
+	Scalar multiplication
+	Scan processing
+	Scattering
+	Scattering color
+	Scattering distance
+	Scattering distance scale
+	Scene
+	Scene browser
+	Scene stats
+	Search actions or categories
+	Search by shortcut
+	Search for a node name, variable or UID. Press Enter to find the next match.
+	Search functions
+	Search FX-Map nodes
+	Search in fuzzy mode
+	Search in recursive mode
+	Search in the graph a node name, a variable or a UID
+	Search nodes or categories
+	Search nodes...
+	Search options
+	Search the library
+	Select a graph to edit its properties.
+	Select a node
+	Select a node to edit its parameters
+	Select all
+	Select an entry and click the star to add it to Favorites
+	Select downstream nodes
+	Select mesh
+	Select output
+	Select upstream nodes
+	Select: click the mesh (Shift+click with any tool)
+	Selected
+	Selected max
+	Selected node
+	Selected pixels
+	Selected range
+	Selection tool
+	Send to
+	Send to TextureCraft
+	Sent to TextureCraft: find it on the shelf under My smart materials
+	Sequence
+	Set a node as the root
+	Set as output
+	Set as output node
+	Set as root
+	Shadow color
+	Shadow intensity
+	Shadow mode
+	Shadow opacity
+	Shadow sample count
+	Sharpens local contrast with a four-neighbor Laplacian.
+	Sheen color
+	Sheen opacity
+	Sheen roughness
+	SHORTCUT
+	Shortcut categories
+	Shortcut for {label}
+	Shortcut {number} for {label}
+	Shortcuts are unavailable
+	Shortcuts list...
+	Show at startup
+	Show Checkerboard
+	Show environment as background
+	Show graph properties
+	Show in folder...
+	Show node properties
+	Show nodes for other graph types
+	Show nodes not in MaterialCraft yet
+	Show the library as a list
+	Show the parent size
+	Show the positions of created point lights
+	Showing
+	Shown on the mesh
+	Side
+	Sine
+	Slider
+	Small Icons
+	Smooth
+	Snap selected nodes to grid
+	Snap to grid
+	Snap to the grid
+	Soft light
+	Source alpha
+	Source Image
+	Source input
+	Source normals
+	Specific parameters
+	Specular
+	Specular edge color
+	Specular Glossiness
+	Specular level
+	Sphere
+	Sphere 2 tiles
+	Spline & Path tools
+	Spline & Path tools/Path tools
+	Spline & Path tools/Spline tools
+	Spline tools
+	Sqrt
+	Square root
+	Stack
+	Start export
+	Start from a template
+	Starts with
+	Status bar
+	Step
+	Step must be greater than zero.
+	Stone
+	Stop color
+	Stored value
+	Stored with the state; this renderer does not show it
+	Straight
+	Studio Backdrop
+	Subsurface
+	Subtract from a box selection
+	Subtraction
+	Sunset
+	Suspend engine
+	SVG resource
+	Swap links
+	Switch
+	Tab key shows the node search
+	Tag
+	Tags
+	Tangent
+	Target samples per pixel
+	Technical requirements...
+	Tessellation + Displacement
+	Tessellation factor
+	Texture depth
+	Texture generators
+	Texture generators/Noises
+	Texture generators/Patterns
+	Textures
+	The 3D mesh export could not start. Please try again.
+	The 3D mesh export stopped. Please try again.
+	The 3D view could not be read from the GPU. Please try again.
+	The 3D view could not read a material image from the GPU
+	The 3D view has not drawn a mesh yet
+	The AI agent settings were not saved
+	The background image could not be shown
+	The built-in default is in use
+	The clipboard contains no hex color
+	The copies are numbered files in
+	The displayed 3D mesh could not be read from the GPU
+	The export package changed. Reopen the Export window
+	The export stopped unexpectedly
+	The file dialog could not be shown
+	The full-resolution image is not ready yet
+	The graph view export stopped: another graph was opened
+	The graph view export stopped: the canvas moved or changed size
+	The graph view export stopped: the graph changed while it was captured
+	The graph view export stopped: the graph view changed size
+	The graph view export stopped: the material graph canvas is no longer visible
+	The graph view is too large to export at 1:1
+	The image could not be copied
+	The image could not be read from the GPU
+	The input could not be added.
+	The instanced graph is missing
+	The interface could not start completely: {error}
+	The log could not be saved
+	The material could not be added.
+	The mesh has no parts
+	The open graph has no view to export
+	The open package changed before the 3D resource could be created
+	The package chosen for the graph is no longer open
+	The pixel under the color sampler
+	The pixel under the pointer
+	The previous 3D mesh export is still in progress
+	The previous render export is still in progress
+	The render could not be copied: {reason}
+	The render export could not start. Please try again.
+	The render export stopped. Please try again.
+	the unsaved-changes prompt
+	The updated image has not been drawn yet
+	The view center is outside the range for placing a node
+	The visibility condition could not be evaluated. Check the expression and its input names.
+	These wheel controls are fixed. Edit mouse buttons and trackpad gestures under Mouse.
+	Thin walled
+	Thin-film
+	This function can't use this node
+	This graph and parameter functions
+	This graph exposes no inputs
+	This graph has no outputs
+	This graph only
+	This package
+	This shader has no parameters
+	This shortcut changed while Preferences was open
+	Thorn
+	Thumbs toolbar
+	Tiled view
+	Tiles
+	Tiling
+	Tiling mode
+	Tiling region
+	Tiny Icons
+	Title Visible
+	To Float
+	To Float2
+	To Float3
+	To Float4
+	To Integer
+	To Integer2
+	To Integer3
+	To Integer4
+	Toggle
+	Toggle a node or extend a box selection
+	Toggle icon label
+	Toggle repeated tiling on or off
+	Top left
+	Top right
+	Torus
+	Transform matrix
+	Transformation
+	Transformation 2D
+	Transforms
+	Transforms the input with an offset and a 2 by 2 matrix.
+	Translucency
+	Transmission
+	Transmissive
+	Transparency (alpha)
+	Troubleshooting...
+	True
+	Turn the environment
+	Turns
+	turns
+	Tutorials
+	Tutorials...
+	Twice the size
+	Two-finger scroll
+	Unassigned
+	Unavailable
+	unavailable
+	Undo history (steps)
+	Uniform Color
+	Uniform color
+	units
+	Unlit
+	Unspecified
+	unused
+	Up to 3 inputs
+	Updates are managed by ArtCraft Launcher
+	Updating
+	Usage
+	Usages
+	Use + to add an alternative and × to remove it. Select the pencil to edit a shortcut. Esc cancels recording.
+	Use letters, digits and underscores for the identifier.
+	Use Save as for:
+	Use the built-in default
+	Use the physical size to display the image
+	Use this parameter; off reads as if the material had none
+	Use viewport resolution
+	Use {group} {label}
+	Used range
+	User 0
+	User 1
+	User 2
+	User 3
+	User 4
+	User 5
+	User 6
+	User 7
+	User Data
+	User project
+	Utilities
+	UV scale U
+	UV scale V
+	UV Tile
+	Value inputs
+	Value processor
+	Value type
+	Values
+	Values/Constant
+	Variable name
+	Various
+	Vector
+	Vector Float2
+	Vector Float3
+	Vector Float4
+	Vector Graphic
+	Vector graphics
+	Vector Integer2
+	Vector Integer3
+	Vector Integer4
+	versions
+	Vertex Color
+	Vertical tiling
+	Vertices
+	Vertices: {count}
+	View in 2D view
+	View in 3D view
+	View modes
+	View output in 2D view
+	View outputs in 3D view
+	View Outputs In 3D View
+	View outputs in 3D view when opening a graph
+	Viewpoint
+	Views
+	Visible if
+	Warp angle
+	Waves
+	Weathering
+	Weighted sum of the RGBA channels.
+	Welcome to MaterialCraft
+	What's new
+	What's new...
+	Wheel
+	When enabled, nodes that would overlap when aligned will neatly stack.
+	While loop
+	Width (%)
+	Wireframe
+	Wood
+	Wood planks
+	Zoom at the pointer
+	Zoom the graph and the views
+	{count} GPU operations
+	{count} node(s) failed: see the graph
+	{format} export isn't available yet
+	{label} inheritance: {mode}
+	{name}: {count} entries
+	{text} is already the shortcut of {command}
+	{width} × {height} draft

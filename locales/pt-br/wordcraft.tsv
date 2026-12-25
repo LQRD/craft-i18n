@@ -20,6 +20,7 @@
 	0 or More Characters	0 ou mais caracteres
 	1. Formatting restrictions	1. Restrições de formatação
 	1.5 Line Spacing	Espaçamento de 1,5 linha
+	1.5 lines	1,5 linha
 	1/4 Em Space	Espaço de 1/4 de eme
 	1×2 Empty Matrix	Matriz vazia 1×2
 	1×3 Empty Matrix	Matriz vazia 1×3
@@ -42,6 +43,7 @@
 	3×3 Identity Matrix (sparse)	Matriz identidade 3×3 (esparsa)
 	<< Less	<< Menos
 	<< Remove	<< Remover
+	<<Selection in document>>	<<Seleção no documento>>
 	a drawing canvas can't be ungrouped	uma tela de desenho não pode ser desagrupada
 	a drawing canvas can't go inside a text box	uma tela de desenho não pode ficar dentro de uma caixa de texto
 	A file dialog is already open.	Já há uma caixa de diálogo de arquivo aberta.
@@ -52,6 +54,7 @@
 	A password is required to open this document.	É necessária uma senha para abrir este documento.
 	a shape inside a drawing canvas is placed by the canvas	uma forma dentro de uma tela de desenho é posicionada pela tela
 	A table of contents	Um sumário
+	A window for “{name}” could not be opened, so that document has no window.	Não foi possível abrir uma janela para “{name}”, portanto esse documento não tem janela.
 	A xor B	A xor B
 	A, B, C, …	A, B, C, …
 	a, b, c, …	a, b, c, …
@@ -73,6 +76,7 @@
 	Accept and Move to Next	Aceitar e ir para a próxima
 	Accept This Change	Aceitar esta alteração
 	Accessed on	Acessado em
+	Accessibility findings	Problemas de acessibilidade
 	Accessibility Pane	Painel de acessibilidade
 	Account	Conta
 	Acute	Acento agudo
@@ -117,14 +121,20 @@
 	Address	Endereço
 	Address Block	Bloco de endereço
 	Address labels	Etiquetas de endereço
+	Address part	Parte do endereço
+	Address parts	Partes do endereço
 	Address:	Endereço:
 	Address\nBlock	Bloco de\nendereço
 	Advanced Find	Localização avançada
 	Advanced Find…	Localização avançada…
 	Advanced Properties…	Propriedades avançadas…
 	Afrikaans	Africâner
+	After	Depois
+	After text	Depois do texto
 	After:	Depois:
 	Agents	Agentes
+	Agents can't open or save files: there is no agent folder. Choose one below.	Agentes não podem abrir nem salvar arquivos: não há pasta do agente. Escolha uma abaixo.
+	Agents can't open or save files: {error}	Agentes não podem abrir nem salvar arquivos: {error}
 	Agents connected to WordCraft can show you messages through the Assistant. Muted, they're told you'd rather not.	Agentes conectados ao WordCraft podem mostrar mensagens para você pelo assistente. Quando silenciados, eles são avisados de que você prefere não recebê-las.
 	Ah, Latin. The language of deadlines.	Ah, o latim. A língua oficial dos prazos.
 	Ah, the editing phase. My favourite. Very decisive.	Ah, a fase de edição. Minha favorita. Muito decidida.
@@ -169,6 +179,7 @@
 	Angle Brackets with Two Separators	Colchetes angulares com dois separadores
 	Angola	Angola
 	Animate the caret (it glides and fades)	Animar o ponto de inserção (desliza e esmaece)
+	Animation effects are turned off because the window is drawn using software rendering.	Os efeitos de animação estão desativados porque a janela é desenhada por renderização via software.
 	Animation effects:	Efeitos de animação:
 	Annotation Reference	Referência de anotação
 	Annotation Subject	Assunto da anotação
@@ -189,6 +200,7 @@
 	Apply formatting to:	Aplicar formatação a:
 	Apply Style	Aplicar estilo
 	Apply Styles	Aplicar estilos
+	Apply to the whole document	Aplicar ao documento inteiro
 	Arabic	Arábico
 numerals	Arabic	Arábicos
 	Arch Down	Arco para baixo
@@ -206,6 +218,7 @@ numerals	Arabic	Arábicos
 	Asian Typography	Tipografia asiática
 	Assistant	Assistente
 	Assistant Suggestions	Sugestões do assistente
+	At	Em
 	At least	Pelo menos
 	At least {n}	Pelo menos {n}
 	Atelier	Ateliê
@@ -237,6 +250,7 @@ numerals	Arabic	Arábicos
 	Automatic Table 2 (2 levels)	Tabela automática 2 (2 níveis)
 	Automatically add words to list (First Letter)	Adicionar palavras à lista automaticamente (Primeira Letra)
 	Automatically add words to list (INitial CAps)	Adicionar palavras à lista automaticamente (DUas MAiúsculas)
+	Automatically as you type	Automaticamente ao digitar
 	Automatically hyphenate document	Hifenizar o documento automaticamente
 	Automatically Update Document Styles	Atualizar automaticamente os estilos do documento
 	Automatically update document styles	Atualizar automaticamente os estilos do documento
@@ -265,6 +279,8 @@ numerals	Arabic	Arábicos
 	Basic Radial	Radial básico
 	Basic Venn	Venn básico
 	Bayes' rule	Regra de Bayes
+	Before	Antes
+	Before text	Antes do texto
 	Before:	Antes:
 	Beginning of Word	Início da palavra
 	Behind Text	Atrás do texto
@@ -297,6 +313,7 @@ numerals	Arabic	Arábicos
 	Bookmark	Indicador
 	Bookmark name:	Nome do indicador:
 	Bookmark text	Texto do indicador
+	Bookmark:	Indicador:
 	Bookmarks	Indicadores
 	Border lines	Linhas de borda
 	Border Painter	Pincel de bordas
@@ -336,8 +353,10 @@ numerals	Arabic	Arábicos
 	Built-in style	Estilo integrado
 	Built-in styles can't be deleted.	Estilos integrados não podem ser excluídos.
 	Bulgarian	Búlgaro
+	Bullet character	Caractere do marcador
 	Bullet Library	Biblioteca de marcadores
 	Bullets	Marcadores
+	By	Por
 	By author	Por autor
 	Cabo Verde	Cabo Verde
 	Calendar	Calendário
@@ -346,7 +365,10 @@ numerals	Arabic	Arábicos
 	Can't find a command? Press {key} and type what you want to do.	Não encontra um comando? Pressione {key} e digite o que você quer fazer.
 	can't split at the first row	não é possível dividir a tabela na primeira linha
 	Canada	Canadá
+	Cancel printing	Cancelar impressão
+	Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there.	Não foi possível confirmar o cancelamento aqui. O driver da impressora ainda pode estar processando o trabalho. Se ele aparecer na fila de impressão do sistema, cancele-o lá.
 	Canvas Member	Item da tela
+	Cap type	Tipo de extremidade
 	Capitalize Each Word	Capitalizar cada palavra
 	Capitalize first letter of sentences	Primeira letra das frases em maiúscula
 	Capitalize first letter of table cells	Primeira letra das células em maiúscula
@@ -397,6 +419,7 @@ numerals	Arabic	Arábicos
 	Change to Level 7	Alterar para Nível 7
 	Change to Level 8	Alterar para Nível 8
 	Change to Level 9	Alterar para Nível 9
+	Change to Level {n}	Alterar para Nível {n}
 	Change to:	Alterar para:
 	Change\nChart Type	Alterar tipo\nde gráfico
 	Change\nColors	Alterar\ncores
@@ -420,12 +443,16 @@ numerals	Arabic	Arábicos
 	Characters (with spaces)	Caracteres (com espaços)
 	Characters per line:	Caracteres por linha:
 	Chart	Gráfico
+	Chart data	Dados do gráfico
 	Chart Design	Design do gráfico
 	Chart Layouts	Layouts do gráfico
 	Chart Title	Título do gráfico
+	Chart types	Tipos de gráfico
 	charts and diagrams can't be moved or resized yet	gráficos e diagramas ainda não podem ser movidos nem redimensionados
 	Check	Cáron
 	Check Accessibility	Verificar acessibilidade
+	Check Again	Verificar novamente
+	Check box	Caixa de seleção
 	Check Box Content Control	Controle de conteúdo de caixa de seleção
 	Check Compatibility	Verificar compatibilidade
 	Check for Errors	Verificar erros
@@ -445,12 +472,15 @@ numerals	Arabic	Arábicos
 	Chinese (Traditional)	Chinês (tradicional)
 	Choose a command	Escolha um comando
 	Choose a shortcut	Escolha um atalho
+	Choose date	Escolher data
+	Choose item	Escolher item
 	Choose List Item	Escolher item da lista
 	Choose the sheet that holds the recipients.	Escolha a planilha que contém os destinatários.
 	Circle area from its radius	Área do círculo a partir do seu raio
 	Circled Dot	Ponto circulado
 	Circled Plus	Mais circulado
 	Circled Times	Multiplicação circulada
+	Citation Provider	Provedor de citações
 	Citation Style	Estilo de citação
 	Citations	Citações
 	Citations & Bibliography	Citações e bibliografia
@@ -472,6 +502,7 @@ numerals	Arabic	Arábicos
 	Close Header and Footer	Fechar cabeçalho e rodapé
 	Close Outline View	Fechar estrutura de tópicos
 	Close Outline\nView	Fechar estrutura\nde tópicos
+	Close\nOutline View	Fechar\nestrutura de tópicos
 	Clustered Bar	Barras agrupadas
 	Clustered Column	Colunas agrupadas
 	cm	cm
@@ -494,6 +525,7 @@ numerals	Arabic	Arábicos
 	Combo Box Content Control	Controle de conteúdo de caixa de combinação
 	Commands	Comandos
 	Commas	Vírgulas
+	Comment edits paused. Reopen the comment with the draft.	Edições do comentário pausadas. Reabra o comentário com o rascunho.
 	Comments beside each page and tracked changes in PDFs, prints and images; a comment list at the end of web pages, Markdown and text.	Comentários ao lado de cada página e alterações controladas em PDFs, impressões e imagens; uma lista de comentários no final de páginas da web, Markdown e texto.
 	Comments Pane	Painel de comentários
 	Common Accent Objects	Objetos de acentuação comuns
@@ -520,12 +552,15 @@ numerals	Arabic	Arábicos
 	CONFIDENTIAL	CONFIDENCIAL
 	Confirm password:	Confirmar senha:
 	Connect Shapes	Conectar formas
+	Connection sites	Pontos de conexão
 	Container Title	Título do contêiner
 	Content Control at Selection	Controle de conteúdo na seleção
 	Content Control Properties	Propriedades do controle de conteúdo
 	Contents can't be edited	O conteúdo não pode ser editado
 	Context	Contexto
 numerals	Context	Contexto
+	Context Menu	Menu de contexto
+	Contextual Tabs	Guias contextuais
 	Continue from previous section	Continuar da seção anterior
 	Continue without restoring	Continuar sem restaurar
 	Continuous	Contínua
@@ -537,7 +572,10 @@ numerals	Context	Contexto
 	Controls	Controles
 	Conversions	Conversões
 	Convert between built-up and linear form	Converter entre formato profissional e linear
+	Convert Indents to Spaces	Converter recuos em espaços
+	Convert Line Breaks to Paragraphs	Converter quebras de linha em parágrafos
 	Convert Notes	Converter notas
+	Convert Spaces to Indentation	Converter espaços em recuo
 	Convert Text to Table	Converter texto em tabela
 	Convert Text to Table…	Converter texto em tabela…
 	Convert to Shapes	Converter em formas
@@ -561,6 +599,7 @@ numerals	Context	Contexto
 	Costa Rica	Costa Rica
 	Cotangent Function	Função cotangente
 	Could not check for updates:\n{error}	Não foi possível verificar se há atualizações:\n{error}
+	Could not save the preferences: {error}	Não foi possível salvar as preferências: {error}
 	Couldn't download {name}: {error}	Não foi possível baixar {name}: {error}
 	Couldn't get the list of languages: {error}	Não foi possível obter a lista de idiomas: {error}
 	Couldn't install: {error}	Não foi possível instalar: {error}
@@ -583,6 +622,7 @@ numerals	Context	Contexto
 	Croatian	Croata
 	Crop on the page works on unturned pictures: set Rotation to 0° first, or use the crop boxes	O corte na página funciona em imagens não rotacionadas: defina a rotação como 0° primeiro ou use as caixas de corte
 	Cross-reference	Referência cruzada
+	Cross-reference text:	Texto da referência cruzada:
 	Cross-reference:	Referência cruzada:
 	Ctrl+Enter starts a new page. Much tidier than pressing Enter until it happens.	Ctrl+Enter inicia uma nova página. Muito mais prático do que pressionar Enter repetidamente.
 	Ctrl+H finds and replaces text, formatting and special characters.	Ctrl+H localiza e substitui texto, formatação e caracteres especiais.
@@ -602,6 +642,7 @@ numerals	Context	Contexto
 	Custom Document Properties	Propriedades personalizadas do documento
 	Custom Margins…	Margens personalizadas…
 	Custom mark:	Marca personalizada:
+	Custom Properties	Propriedades personalizadas
 	Custom range	Intervalo personalizado
 	Custom size	Tamanho personalizado
 	Custom Table of Contents…	Sumário personalizado…
@@ -626,6 +667,7 @@ numerals	Context	Contexto
 	Dark Yellow	Amarelo-escuro
 	Darker −20%	Mais escuro −20%
 	Darkroom	Câmara escura
+	Dash type	Tipo de traço
 	Data Labels	Rótulos de dados
 	Date & Time	Data e hora
 	Date format	Formato da data
@@ -637,14 +679,19 @@ numerals	Context	Contexto
 	Decrease Font Size	Diminuir tamanho da fonte
 	Decrease Indent	Diminuir recuo
 	Deep	Profundo
+	Default (field language)	Padrão (idioma do campo)
+	Default format saved.	Formato padrão salvo.
 	Default formatting	Formatação padrão
 	Default Paragraph Font	Fonte padrão do parágrafo
 	Default tab stops:	Tabulações padrão:
 	Define New Bullet	Definir novo marcador
+	Define New Bullet…	Definir novo marcador…
 	Define New Multilevel List	Definir nova lista de vários níveis
 	Define New Multilevel List…	Definir nova lista de vários níveis…
 	Define New Number Format	Definir novo formato de numeração
 	Deflate	Desinflar
+	Delete All Comments in Document	Excluir todos os comentários do documento
+	Delete All Resolved Comments	Excluir todos os comentários resolvidos
 	Delete Around Caret in Equation	Excluir ao redor do ponto de inserção na equação
 	Delete Back in Equation	Excluir para trás na equação
 	Delete Blank Paragraphs	Excluir parágrafos em branco
@@ -657,6 +704,7 @@ numerals	Context	Contexto
 	Delete in Equation	Excluir na equação
 	Delete Label	Excluir rótulo
 	Delete Next Word	Excluir próxima palavra
+	Delete Previous Sentence	Excluir frase anterior
 	Delete Previous Word	Excluir palavra anterior
 	Delete Rows	Excluir linhas
 	Delete Selected Ink	Excluir a tinta selecionada
@@ -682,6 +730,7 @@ numerals	Context	Contexto
 	Dictate	Ditar
 	Dictionaries	Dicionários
 	Dictionaries folder:	Pasta de dicionários:
+	Dictionary file:	Arquivo de dicionário:
 	Dictionary files	Arquivos de dicionário
 	Different First Page	Primeira página diferente
 	Different Odd & Even Pages	Páginas ímpares e pares diferentes
@@ -692,6 +741,7 @@ numerals	Context	Contexto
 	Differentials	Diferenciais
 	Direct formatting	Formatação direta
 	Directory	Diretório
+	Discard recovery copy	Descartar cópia de recuperação
 	Discard the recovery copy of {name}?	Descartar a cópia de recuperação de {name}?
 	Discard…	Descartar…
 	Discord community	Comunidade do Discord
@@ -732,6 +782,7 @@ numerals	Context	Contexto
 	Don't hyphenate	Não hifenizar
 	Don't read Zotero, Mendeley or EndNote citations and bibliographies	Não ler citações e bibliografias do Zotero, Mendeley ou EndNote
 	Don't show me this tip again	Não mostrar esta dica novamente
+	Don't show this again	Não mostrar isto novamente
 	Dot dash	Traço e ponto
 	Dot-dash	Ponto-traço
 	Dot-dot-dash	Ponto-ponto-traço
@@ -759,6 +810,7 @@ numerals	Context	Contexto
 	Double Vertical Bars	Barras verticais duplas
 	Doughnut	Rosca
 	Download fetches the dictionary from LibreOffice's dictionary collection into the dictionaries folder. Each keeps its own licence (GPL, LGPL or MPL) and stays a separate file that WordCraft only reads.	O botão Baixar obtém o dicionário do acervo de dicionários do LibreOffice para a pasta de dicionários. Cada um mantém sua própria licença (GPL, LGPL ou MPL) e permanece um arquivo separado que o WordCraft apenas lê.
+	Download the font. If it comes as a .zip file, unpack it.	Baixe a fonte. Se ela vier em um arquivo .zip, descompacte-o.
 	Downloading is off. Clicking Add a language… or Install turns it on: WordCraft then downloads language packs and fonts from GitHub.	O download está desativado. Clicar em “Adicionar um idioma…” ou “Instalar” o ativa: o WordCraft passa a baixar pacotes de idioma e fontes do GitHub.
 	Downloading the {language} dictionary…	Baixando o dicionário de {language}…
 	Downloading…	Baixando…
@@ -857,10 +909,12 @@ numerals	Context	Contexto
 	Equal to	Igual a
 	Equals:	É igual a:
 	Equation	Equação
+	Equation frame	Moldura da equação
 	Equation Gallery	Galeria de equações
 	Equation Info	Informações da equação
 	Equation Number	Número da equação
 	Equation Options	Opções de equação
+	Equation options	Opções de equação
 	Equatorial Guinea	Guiné Equatorial
 	Erase Ink	Apagar tinta
 	Errors ({n})	Erros ({n})
@@ -881,6 +935,8 @@ numerals	Context	Contexto
 	Exceptions…	Exceções…
 	Executive   7.25" × 10.50"	Executivo   7,25" × 10,50"
 	Existing File or Web Page	Página da Web ou arquivo existente
+	Exit Focus	Sair do foco
+	Exit Focus (Esc)	Sair do foco (Esc)
 	Expand or Collapse Heading	Expandir ou recolher título
 	Exponential	Exponencial
 	Exponential series	Série exponencial
@@ -893,8 +949,10 @@ numerals	Context	Contexto
 	F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps.	F4 repete sua última ação. Formatar dez títulos se torna apenas um clique e nove toques.
 	F7 checks the spelling and grammar of the whole document.	F7 verifica a ortografia e a gramática do documento inteiro.
 	Faster: {command} is {key} on the keyboard.	Mais rápido: {command} é {key} no teclado.
+	Field Code	Código de campo
 	Field code:	Código de campo:
 	Field Codes	Códigos de campo
+	Field codes	Códigos de campo
 	Field codes:	Códigos de campo:
 	Field name	Nome do campo
 	Field name:	Nome do campo:
@@ -934,6 +992,8 @@ numerals	Context	Contexto
 	First Name	Nome
 	First Record	Primeiro registro
 	First row of data contains column headers	A primeira linha de dados contém cabeçalhos de coluna
+	Fit One Page	Ajustar a uma página
+	Fit\nOne Page	Ajustar a\numa página
 	Fix Position on Page	Fixar posição na página
 	Fixed Column Width	Largura de coluna fixa
 	Flat OpenDocument Text (*.fodt)	Texto OpenDocument plano (*.fodt)
@@ -946,6 +1006,7 @@ numerals	Context	Contexto
 	Font color:	Cor da fonte:
 	Font Dialog	Diálogo de fonte
 	Font: {font}	Fonte: {font}
+	Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you.	As fontes têm termos de licença. Leia os termos de quem publica a fonte na página de download: cabe a você cumpri-los.
 	Font…	Fonte…
 	Footer	Rodapé
 	Footnote and Endnote	Nota de rodapé e nota de fim
@@ -1001,6 +1062,8 @@ numerals	Context	Contexto
 	German (Germany)	Alemão (Alemanha)
 	Germany	Alemanha
 	Get the list of languages again	Obter a lista de idiomas novamente
+	Get the Missing Fonts	Obter as fontes ausentes
+	Get the Missing Fonts…	Obter as fontes ausentes…
 	getartcraft.com/apps/wordcraft	getartcraft.com/apps/wordcraft
 	Gets the list of Language packs, then this language's pack if there is one.	Obtém a lista de pacotes de idioma e depois o pacote deste idioma, se houver.
 	Getting the list of languages…	Obtendo a lista de idiomas…
@@ -1043,7 +1106,9 @@ numerals	Context	Contexto
 	Grouping Character Below	Caractere de agrupamento abaixo
 	Grow Font 1 Point	Aumentar fonte em 1 ponto
 	Guatemala	Guatemala
+	Gujarati	Guzerate
 	H:	A:
+	Hanging	Deslocado
 	Hanging Indent	Recuo deslocado
 	Harvard (Anglia)	Harvard (Anglia)
 	Hat	Circunflexo
@@ -1064,6 +1129,7 @@ numerals	Context	Contexto
 	Hex:	Hex.:
 	Hi! I'm Nib, your writing assistant. I offer tips, shortcuts and the occasional unsolicited opinion. Shall I stick around?	Oi! Eu sou o Nib, seu assistente de escrita. Ofereço dicas, atalhos e, de vez em quando, uma opinião que ninguém pediu. Posso ficar por aqui?
 	Hidden bookmarks	Indicadores ocultos
+	Hidden text is not shown unless you display it.	O texto oculto não é mostrado, a menos que você o exiba.
 	Hide Codes	Ocultar códigos
 	Hide from style lists	Ocultar das listas de estilos
 	Hide Ink	Ocultar tinta
@@ -1137,6 +1203,7 @@ numerals	Hindi	Hindi
 	Increase Font Size	Aumentar tamanho da fonte
 	Increase Indent	Aumentar recuo
 	Indent	Recuo
+	Indent from left	Recuo à esquerda
 	Indent from left:	Recuo à esquerda:
 	Indent Leading Spaces	Converter espaços iniciais em recuo
 	Indentation	Recuo
@@ -1162,6 +1229,7 @@ numerals	Hindi	Hindi
 	Insert a new equation (Alt+=)	Inserir uma nova equação (Alt+=)
 	Insert Above	Inserir acima
 	Insert Below	Inserir abaixo
+	Insert Blank Paragraphs Between	Inserir parágrafos em branco entre
 	Insert Caption	Inserir legenda
 	Insert Caption…	Inserir legenda…
 	Insert Chart	Inserir gráfico
@@ -1198,6 +1266,7 @@ numerals	Hindi	Hindi
 	Insert\nCaption	Inserir\nlegenda
 	Insert\nCitation	Inserir\ncitação
 	Insert\nFootnote	Inserir\nnota de rodapé
+	Inserted	Inserido
 	Insertions and Deletions	Inserções e exclusões
 	Insertions:	Inserções:
 	Inside Borders	Bordas internas
@@ -1259,6 +1328,7 @@ numerals	Hindi	Hindi
 	Italy	Itália
 	Item Color	Cor do item
 	Its dictionary couldn't be read: {reason}	Não foi possível ler o dicionário dele: {reason}
+	Its licence limits who may use it: read the terms first.	A licença desta fonte limita quem pode usá-la: leia os termos primeiro.
 	Jamaica	Jamaica
 	Join Lines	Unir linhas
 	Join the ArtCraft community on Discord	Junte-se à comunidade ArtCraft no Discord
@@ -1269,6 +1339,7 @@ numerals	Hindi	Hindi
 	Justification	Alinhamento
 	Justification of a display equation	Alinhamento de uma equação destacada
 	Justified	Justificado
+	Justify low	Justificação baixa
 	Kazakhstan	Cazaquistão
 	Keep Lines Together	Manter linhas juntas
 	Keep lines together	Manter linhas juntas
@@ -1292,9 +1363,11 @@ numerals	Hindi	Hindi
 	Language packs come from a test source: {source}	Os pacotes de idiomas vêm de uma fonte de teste: {source}
 	Language packs need the font store folder, and there is none on this computer.	Os pacotes de idiomas precisam da pasta de armazenamento de fontes, e não há nenhuma neste computador.
 	Language Preferences…	Preferências de idioma…
+	Languages	Idiomas
 	Large\nOperator	Operador\ngrande
 	Largest Only	Somente o lado mais largo
 	Lasso Select	Seleção com laço
+	Lasso selection	Seleção com laço
 	Last Column	Última coluna
 	Last Modified	Última modificação
 	Last Name	Sobrenome
@@ -1302,6 +1375,7 @@ numerals	Hindi	Hindi
 	Last, First; Last, First	Sobrenome, Nome; Sobrenome, Nome
 	Latin text font:	Fonte de texto latino:
 	Latvian	Letão
+	Layout & Properties	Layout e propriedades
 	Layout Summary	Resumo do layout
 	Layouts	Layouts
 	Leader	Preenchimento
@@ -1451,9 +1525,12 @@ template	Letter	Carta
 	Mark grammar errors as you type	Marcar erros gramaticais enquanto você digita
 	Mark Index Entry	Marcar entrada de índice
 	Mark selected text as:	Marcar o texto selecionado como:
+	Mark the whole document as:	Marcar o documento inteiro como:
 	Mark\nCitation	Marcar\ncitação
 	Mark\nEntry	Marcar\nentrada
 	Markdown (*.md)	Markdown (*.md)
+	Markdown Source	Código-fonte Markdown
+	Markdown Source takes up to 2 MB of text	O código-fonte Markdown aceita até 2 MB de texto
 	Match case	Diferenciar maiúsculas de minúsculas
 	Match Fields	Corresponder campos
 	Match prefix	Coincidir prefixo
@@ -1476,6 +1553,7 @@ template	Letter	Carta
 	Mirror margins	Margens espelho
 	Mirrored	Espelhada
 	Missing Fonts	Fontes ausentes
+	Missing fonts	Fontes ausentes
 	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team e os colaboradores do WordCraft.
 	MLA	MLA
 	mm	mm
@@ -1522,6 +1600,7 @@ template	Letter	Carta
 	Mozambique	Moçambique
 	Multilevel List	Lista de vários níveis
 	Multilevel List Library	Biblioteca de listas de vários níveis
+	Multiple	Múltiplo
 	Multiple Pages	Várias páginas
 	Mute agent messages	Silenciar mensagens de agentes
 	Muted 50%	Atenuado 50%
@@ -1532,6 +1611,7 @@ template	Letter	Carta
 	Natural Logarithm	Logaritmo natural
 	Nature	Natureza
 	Navigation Pane	Painel de navegação
+	Navigation views	Modos de exibição de navegação
 	Negated Relations	Relações negadas
 	Netherlands	Países Baixos
 	New blank documents are written in this language	Novos documentos em branco são escritos neste idioma

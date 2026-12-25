@@ -97,6 +97,15 @@ equation, where the command deletes adjacent editing units. They were written fr
 the English meaning; no native-speaker review is recorded. They are separate from the earlier catalog
 migrations and translator credits above.
 
+## CADCraft: Brazilian Portuguese rows, part 2 of 2 (2026-12-24)
+
+79 rows of `locales/pt-br/cadcraft.tsv`, from `New...` to `{objects} written to "{path}".`; the English was
+checked against `cadcraft@6b727a48`. 12 carry over the wording of `crates/ui-egui/src/i18n/pt_br.tsv` by
+CADCraft contributors (catalog started by WladmirJunior) at `cadcraft@6b727a48`. The other 67 were translated
+with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room),
+AI-assisted. 2 older rows that still held the English text are translated the same way. No native-speaker review
+of these rows is recorded. 81 are listed in `drafts/pt-br/cadcraft.tsv`.
+
 ## WordCraft: the language name "Romanian"
 
 @vioreltus contributed the `Romanian` row (the language name, for WordCraft's Romanian proofing,

@@ -82,3 +82,84 @@
 	Named Viewports
 	New Dimension Style: {style}
 	New style name
+	New...
+	No block matches the filter.
+	No drawing needed a new recovery copy.
+	No objects selected and no command running:
+	Nothing needed autosaving.
+	Objects selected and no command running:
+	Only the first {n} are shown.
+	Open Library...
+	Opened drawings have no file name: save them to keep them.
+	Override Current Style: {style}
+	Override...
+	Page number
+	Paper units
+	Part of CADCraft failed, and the app kept running.
+	Part of CADCraft keeps failing, so it can't continue.
+	Paste Table
+	Pick center
+	Place this configuration's viewports in the layout
+	Primary Units
+	Read the library again
+	Reading the library...
+	Recovery copies of {k} drawings with unsaved changes were autosaved.
+	Remove from the list
+	Remove Style Overrides
+	Repeat last command
+	Repeat Placement
+	Report: {}
+	Right-Click Customization
+	Right-Click Customization...
+	Rotate items
+	Row elevation
+	Row spacing
+	Run ALIASEDIT with the file's contents using its text parameter.
+	Save as New Style...
+	Save to current style
+	Save your work and restart CADCraft. Recovery copies are offered at the next start if needed.
+	Save your work. Autosave tries again after the SAVETIME interval; its folder is in Options.
+	Saved model space configurations to place in this layout
+	Scale factor
+	Searches the current space.
+	Select a text object with the height to match
+	Select objects first
+	Shortcut Menu
+	Shortcut Menu: always enabled
+	Shortcut Menu: enabled when command options are present
+	Show this configuration's viewports
+	Small Icons
+	Specify new height
+	Start with
+	Styles in use
+	Symbols and Arrows
+	Tag
+	Text to find
+	The drawing changed. Close the window and open it again.
+	The drawing this window was opened for is closed; nothing was imported.
+	The graphics device stopped working (a driver reset or a GPU that stopped responding). CADCraft can't draw again until it restarts.
+	The graphics driver reported an error{times}. CADCraft kept running, but the drawing may not display correctly.
+	This block is already in the drawing, so its definition is used.
+	This drawing has no blocks with attributes.
+	This drawing has no blocks.
+	This drawing has no named viewport configurations.
+	This library has no drawings or blocks.
+	Tolerances
+	Turn on time-sensitive right-click
+	Turned off, a right-click while a command runs does what Right-Click Customization sets for Command mode.
+	Turned off, CADCraft never offers an update on its own; Help ▸ Check for Updates… still looks.
+	Type something to find
+	UCS Icon at Origin
+	Unnamed
+	Use the PDF's line widths
+	Values typed at the command line work too
+	Variable
+	What one paper-space unit is on this layout
+	While a command runs, a quick click is Enter and a longer click opens the shortcut menu.
+	While a command runs:
+	With no command running, a quick click repeats the last command or runs what was typed.
+	{count} differences
+	{n} more warnings; see the command line.
+@plural	{n} object selected|{n} objects selected
+@plural	{n} object|{n} objects
+	{objects} written to "{path}".

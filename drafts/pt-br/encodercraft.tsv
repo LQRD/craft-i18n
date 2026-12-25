@@ -499,3 +499,128 @@
 	Select Watch Folder to Monitor
 	Sequence / Composition
 	Set In (I)
+	Set Out (O)
+	Set Panel Visibility
+	Shortcut recording cancelled.
+	Showing the first 20000 items of this folder
+	Shut down the computer when the queue finishes
+	Shut the computer down 60 seconds after the queue finishes; you can cancel the countdown
+	Shutdown failed
+	Social Media
+	Soft Knee:
+	SOURCE
+	Source Archiving / Post-Action:
+	Source Clip
+	Source Cropping
+	Source Name
+	Source Preview (Loading / Standby)
+	Source Timecode (e.g. 01:00:00:00)
+	Split Compare
+	Split Screen Compare (Source vs Output)
+	Split:
+	Start Queue
+	Start Queue (Enter)
+	Start queue automatically when idle for
+	Start the queue knowing these outputs will overwrite each other
+	Start Timecode:
+	Stereo (2 Channels)
+	Stereo (2.0)
+	Stereo Channel Pairs (_Stems_Ch1-2.wav)
+	Stereo Mode:
+	Stereo Pairs
+	Still Image & Sequences
+	Still Image Settings
+	Stitch into Queue
+	Stitch Selected Clips into Sequence
+	Stitched Sequence
+	Stop batch queue (Esc)
+	Stop Queue
+	Subfolder…
+	Submitting Application:
+	Suffix:
+	System Compatibility Report
+	System Presets
+	T:
+	Target Bitrate
+	Target Bitrate [Mbps]:
+	Target Display Headroom:
+	Target Peak Luminance:
+	Target Rate
+	Text Opacity:
+	That key cannot be used as a shortcut.
+	The file dialog couldn't be shown: {error}
+	The queue has finished. This computer shuts down in {seconds} s.
+	The transcode queue is empty.
+	The update check failed.
+	The update could not be installed: {reason}
+	The update failed unexpectedly.
+	The update is installed. Close {app} to finish; it restarts by itself.
+	The update stopped unexpectedly.
+	Theme: Dark
+	Theme: High Contrast
+	Theme: Light
+	Theme: Match System
+	There is no log folder at {path} yet.
+	This action requires a media-item context menu.
+	This action requires a queue-row context menu.
+	This build includes English only.
+	This output requires irreversible video changes:
+	This project has several sequences; pick one or all are exported.
+	Thumbnail View
+	Time Offset:
+	Timecode Overlay (SMPTE Burn-In)
+	Title (dc:title):
+	to
+	Toggle background auto-encode
+	Toggle category
+	Toggle Favorite
+	Toggle Focused Panel
+	Toggle output targets
+	Toggle System Presets
+	Toggle User Presets
+	Track Layout:
+	Track Number (xmpDM:trackNumber):
+	Trimmed Length
+	True Peak Ceiling:
+	Update and Restart
+	Update available
+	Update ready. Close {app} to install it.
+	Updates have not been checked yet.
+	Upper Field First
+	Use the system title bar (applies after restart)
+	User Presets & Groups
+	User-Installable Codec Providers
+	VBR, 1 Pass
+	VBR, 2 Pass
+	Vector
+	Vector & Drafting
+	Video Codec
+	Video:
+	Videos
+	Warning: this output path is shared by another job and will be overwritten!
+	Watch folder added. Files dropped here will be automatically encoded.
+	Watch Folder Details:
+	Watch folder removed.
+	Watch Folders
+	Watch folders automatically detect, settle, and encode files dropped into monitored directories.
+	Watch scan complete: no new settled files.
+	Watched Folder
+	WAV/BWF Format Options:
+	Web Video & Streaming
+	What's New
+	workers
+	Workspace name
+	Year (xmpDM:releaseDate):
+	{app} updated to {version}.
+	{app} {running} follows the version chosen in the launcher, so it does not update itself.
+	{app} {running} is the newest version.
+	{done} of {total} items processed
+	{items} ({selected} selected)
+	{label} set to {shortcut}.
+@plural	{n} frame|{n} frames
+@plural	{n} page|{n} pages
+	↳ Clip #{number}: {name}
+	↳ Target #{number}
+	⚙ Columns ▾
+	⚠ Duplicate
+	✂ Crop Tool

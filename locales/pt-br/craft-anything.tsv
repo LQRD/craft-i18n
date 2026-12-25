@@ -126,3 +126,118 @@
 	Default follows Auto mode: with it on, what can be undone goes ahead and the rest is refused; with it off, the builder asks.	A opção Padrão segue o Modo automático: com ele ativado, o que pode ser desfeito é executado e o restante é recusado; com ele desativado, o agente pergunta antes.
 	Delivery status couldn't be confirmed: {reason}	Não foi possível confirmar o envio: {reason}
 	Device log	Log do dispositivo
+	Disconnect agent apps	Desconectar aplicativos de agentes
+	Drag to change the height	Arraste para mudar a altura
+	Each answer says how sure we are: Seen it, Worked it out or Best guess.	Cada resposta informa o grau de certeza: Observado, Deduzido ou Hipótese provável.
+	Each request is billed to the key's account.	Cada solicitação é cobrada na conta da chave.
+	Engines and settings	Engines e configurações
+	Enter a whole number, or 0 for no limit.	Digite um número inteiro, ou 0 para não ter limite.
+	Every build of this project.	Todas as criações deste projeto.
+	Every tool as well: a workbench with functions, bytes, references and evidence.	Acesso a todas as ferramentas, em uma bancada com funções, bytes, referências e evidências.
+	failed	falhou
+	Find in-page MCP tools	Localizar ferramentas MCP na página
+	Finish signing in to the site first.	Primeiro termine de entrar no site.
+	Forgot the saved sign-in. Studies of this site start signed out again.	O login salvo foi esquecido. Os estudos deste site voltam a começar sem login.
+	Found {} AI option(s) on this computer	Opções de IA encontradas neste computador: {}
+	free	grátis
+	Free models have their own daily request limits and can be busy.	Os modelos grátis têm seus próprios limites diários de solicitações e podem estar ocupados.
+	from the builder's own memory of the build	com base no histórico de trabalho do próprio agente
+	Game engines	Engines de jogo
+	Get Ghidra for Deep mode	Obter Ghidra para o modo Profundo
+	Get Ghidra {version}	Obter o Ghidra {version}
+	Ghidra is ready. Deep mode uses it from now on.	O Ghidra está pronto. O modo Profundo passará a utilizá-lo.
+	Ghidra isn't installed, so the built-in decompiler stands in. Get it in Settings → Engines.	O Ghidra não está instalado; o descompilador integrado será usado. Obtenha-o em Configurações → Engines.
+	Ghidra isn't on this computer yet, so the built-in decompiler stands in.	O Ghidra ainda não está neste computador; o descompilador integrado será usado.
+	Ghidra stays off for this project until your next request, which starts it again from the beginning. Until then, decompiling uses the built-in engine.	O Ghidra fica desligado para este projeto até o seu próximo pedido, que recomeça a análise do início. Até lá, a descompilação usa a engine integrada.
+	Ghidra {version}: {path}, from {source}.	Ghidra {version}: {path}, de {source}.
+	Ghidra's install is incomplete.	A instalação do Ghidra está incompleta.
+	Ghidra, a free reverse-engineering tool from the NSA, gives Deep mode richer decompiled code and types.	O Ghidra, uma ferramenta gratuita de engenharia reversa da NSA, oferece ao modo Profundo código descompilado e tipos mais detalhados.
+	Hide pinned builds	Ocultar criações fixadas
+	Hold to the floor	Exigir o mínimo
+	How should the builder use them?	Como o agente deve usá-los?
+	In Deep mode this one takes a game's own files out after the study. Click to stop.	No modo Profundo, esta opção extrai os arquivos do próprio jogo após o estudo. Clique para desativar.
+	Install a coding agent such as Claude Code, Codex or Gemini CLI and sign in to it once, then press Look again. Many sign in with your own subscription, so no API key is needed. Or add any engine that speaks the OpenAI API, such as llama.cpp, or a hosted service with its key.	Instale um agente de programação, como Claude Code, Codex ou Gemini CLI, entre nele uma vez e depois clique em Procurar novamente. Muitos permitem entrar com a sua própria assinatura, então não é preciso ter uma chave de API. Ou adicione qualquer engine compatível com a API da OpenAI, como o llama.cpp, ou um serviço hospedado com a chave dele.
+	Install an engine	Instalar uma engine
+	Install incomplete	Instalação incompleta
+	It answered with {n} tools: {names}.	Ele respondeu com {n} ferramentas: {names}.
+	It answered, with no tools.	Ele respondeu, sem nenhuma ferramenta.
+	Its context window is only {tokens} tokens, so long builds may not fit.	A janela de contexto dele tem só {tokens} tokens, então criações longas podem não caber.
+	Keep it in the sidebar to open any time, whatever later builds change.	Mantenha esta criação na barra lateral para abri-la a qualquer momento, mesmo depois de novas criações.
+	Keep the build as it is and stop offering to carry on.	Manter a criação como está e parar de sugerir a continuação do trabalho.
+	Keeps this version exactly as it is now. Later builds can't change or break it, and anything it saves stays with the copy.	Preserva esta versão exatamente como está, sem que novas criações a alterem ou prejudiquem seu funcionamento. Os arquivos que ela salvar ficam junto da cópia.
+	Keyed archive	Arquivo serializado com chaves
+	Lets the builder make realistic 3D models and textures for games, {model} a model, with a {budget} budget per project.	Permite ao agente gerar modelos 3D e texturas realistas para jogos, a {model} por modelo, com orçamento de {budget} por projeto.
+	List an agent's models	Listar os modelos de um agente
+	List an AI's models	Listar os modelos de uma IA
+	List engines	Listar engines
+	List JS runtime targets	Listar alvos do ambiente JavaScript
+	List open targets	Listar alvos abertos
+	List pinned builds	Listar criações fixadas
+	List questions about a build	Listar perguntas sobre uma criação
+	Live: the project's latest build	Sempre atualizada: a criação mais recente do projeto
+	Log	Log
+	Longer than shown here: Copy takes all of it.	É mais longo do que o mostrado aqui: Copiar leva tudo.
+	Look again	Procurar novamente
+	Look for AI on this computer	Procurar IA neste computador
+	Look for game engines	Procurar engines de jogo
+	Looking for AI on this computer…	Procurando IA neste computador…
+	Looking for game engines on this computer…	Procurando engines de jogo neste computador…
+	Looking inside needs Deep mode	A análise do conteúdo interno requer o modo Profundo
+	Many sign in with your own subscription, so no key is needed.	Muitos permitem entrar com a sua própria assinatura, então não é preciso ter uma chave.
+	Moves usage.json aside as usage.unreadable.json in the project folder and starts a new record. Builds from now on are counted; earlier ones aren't included.	Separa o usage.json como usage.unreadable.json na pasta do projeto e começa um novo registro. As criações a partir de agora são contadas; as anteriores não são incluídas.
+	Needs a ComfyUI address and checkpoint in Settings → Builds. Until then the game is built without them.	Requer um endereço do ComfyUI e um checkpoint em Configurações → Criações. Até lá, o jogo é criado sem esses recursos.
+	Needs a newer Java	Precisa de um Java mais novo
+	No AI (built-in engines only)	Sem IA (apenas engines integradas)
+	No AI brain is set up, so answers come straight from the built-in engines. Add one any time for plain-words explanations.	Nenhuma IA está configurada; as respostas vêm diretamente das engines integradas. Adicione uma a qualquer momento para obter explicações em linguagem simples.
+	No AI for now	Sem IA por enquanto
+	No AI is set up yet. The built-in engines still work; an AI adds plain-words answers.	Nenhuma IA está configurada. As engines integradas continuam funcionando; uma IA acrescenta respostas em linguagem simples.
+	No builder available for a new run.	Nenhum agente disponível para uma nova execução.
+	No coding agent was found on this computer yet.	Ainda não foi encontrado nenhum agente de programação neste computador.
+	No saved findings yet	Nenhuma descoberta salva ainda
+	No sign-in was saved, so there was nothing to forget.	Nenhum login estava salvo, então não havia nada para esquecer.
+	No targets	Nenhum alvo
+	No tool named {tool}	Nenhuma ferramenta chamada {tool}
+	no tools	nenhuma ferramenta
+	Nothing can build yet: install a coding agent such as Claude Code, Codex or Gemini CLI and sign in to it once (many sign in with your own subscription, so no API key is needed), or add an API key below.	Ainda não há nada que possa criar: instale um agente de programação, como Claude Code, Codex ou Gemini CLI, e entre nele uma vez (muitos permitem entrar com a sua própria assinatura, então não é preciso ter uma chave de API), ou adicione uma chave de API abaixo.
+	Nothing found yet. We look for coding agents (Claude Code, Codex, Gemini CLI: many need no API key once you sign in), API keys and local model servers (llama.cpp, LM Studio). One on another port or computer can be added on the Custom endpoint tab.	Nada encontrado ainda. Procuramos agentes de programação (Claude Code, Codex, Gemini CLI: muitos não precisam de chave de API depois que você entra), chaves de API e servidores de modelos locais (llama.cpp, LM Studio). Um servidor em outra porta ou em outro computador pode ser adicionado na aba Endpoint personalizado.
+	Nothing here with these filters.	Nada aqui com estes filtros.
+	Nothing recorded yet	Nada registrado ainda
+	Open a pinned build	Abrir uma criação fixada
+	Open an engine's app	Abrir o aplicativo de uma engine
+	Open another target	Abrir outro alvo
+	Open in its own window	Abrir em janela própria
+	Open in the workbench	Abrir na bancada
+	Open log	Abrir log
+	Other tools	Outras ferramentas
+	Pause the build first, then delete the project.	Pause a criação antes de excluir o projeto.
+	Pause the build first.	Pause a criação primeiro.
+	Pictures and videos	Imagens e vídeos
+	Pin a build	Fixar uma criação
+	Pin a project's build	Fixar uma criação do projeto
+	Pin this build	Fixar esta criação
+	Pinned builds	Criações fixadas
+	pinned builds couldn't be read: {}	não foi possível carregar as criações fixadas: {}
+	Plan connecting agent apps	Planejar a conexão com aplicativos de agentes
+	Plugin added. Read its tools to start using them.	Plugin adicionado. Carregue as ferramentas dele para começar a usá-las.
+	Plugins add tools Craft Anything offers as its own: MCP servers (a command or an address; read their tools after adding) or WebAssembly components (a .wasm file, which can't touch your files or the network).	Plugins acrescentam ferramentas ao Craft Anything: servidores MCP, definidos por um comando ou endereço, ou componentes WebAssembly em um arquivo .wasm, sem acesso aos seus arquivos ou à rede. Depois de adicionar um servidor MCP, carregue as ferramentas dele.
+	Plugins read. Their new tools are offered from the next start.	Ferramentas dos plugins carregadas. Elas estarão disponíveis na próxima inicialização.
+	Projects and builds	Projetos e criações
+	Providers	Provedores
+	Raw agent stream	Fluxo bruto do agente
+	Read AI settings	Consultar configurações de IA
+	Read its tools	Carregar ferramentas do plugin
+	Read pinned builds	Consultar criações fixadas
+	Read the conversation	Ler a conversa
+	Read the plugin's tools	Carregar as ferramentas do plugin
+	Reading the conversation	Lendo a conversa
+	Recreated games are built with the original's own engine when it's here (Unity, Unreal or Godot), else Unity, and Rust as the last resort.	Jogos recriados usam a engine do original quando disponível (Unity, Unreal ou Godot); caso contrário, usam Unity e, em último caso, Rust.
+	Remove a pinned build	Remover uma criação fixada
+	Remove an AI	Remover uma IA
+	Remove the attachment	Remover o anexo
+	Rename a pinned build	Renomear uma criação fixada
+	Requests per minute	Solicitações por minuto
+	Reset UI scale	Redefinir a escala da interface
+	Retry these words while the question is still waiting. If it has ended, keep them for your next message.	Tente enviar estas palavras de novo enquanto a pergunta ainda aguarda resposta. Se ela já tiver sido encerrada, guarde-as para a sua próxima mensagem.
+	Run a tool from the command palette (Ctrl/⌘ K), or pick a finding in the Evidence panel.	Execute uma ferramenta pela paleta de comandos (Ctrl/⌘ K) ou selecione uma descoberta no painel Evidências.
+	Run Engine/Build/BatchFiles/Linux/SetupToolchain.sh in the engine folder to install its bundled Clang toolchain. If you built Unreal from source, Setup.sh downloads the native toolchain instead. A system Clang may not match the engine's version.	Execute Engine/Build/BatchFiles/Linux/SetupToolchain.sh na pasta da engine para instalar a toolchain Clang incluída. Se você compilou o Unreal a partir do código-fonte, o Setup.sh baixa a toolchain nativa. A versão do Clang do sistema pode ser diferente da exigida pela engine.
+	Runs its tools without asking	Executa suas ferramentas sem perguntar

@@ -1349,7 +1349,7 @@
 	Wiggly	Oscilante
 	Window Graphics	Gráficos da janela
 	Window Graphics applies from the next launch. When the graphics driver stops EffectCraft as its window opens, the next launch switches to OpenGL.	A opção Gráficos da janela vale a partir do próximo início. Quando o driver gráfico interrompe o EffectCraft na abertura da janela, o próximo início muda para OpenGL.
-	Wireframe	Wireframe
+	Wireframe	Aramado
 	With Layered Comp	Com composição em camadas
 	Word Wrap	Quebra automática de linha
 	Work Area	Área de trabalho

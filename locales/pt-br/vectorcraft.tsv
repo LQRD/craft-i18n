@@ -6043,8 +6043,8 @@ liquify-kind	meshes	malhas
 @msg	minPpi must be from 1 to 9600	minPpi deve ser de 1 a 9600
 	Mint Halo	Halo menta
 	Mint Layers	Camadas de menta
-	Minus Back	Minus Back
-	Minus Front	Minus Front
+	Minus Back	Subtrair o fundo
+	Minus Front	Subtrair a frente
 	Mirror & Cut	Espelhar e cortar
 	Mirror & Cut Tool	Ferramenta Espelhar e cortar
 	Mirror Horizontally	Espelhar horizontalmente
@@ -12092,7 +12092,7 @@ liquify-tool	Warp	Distorcer
 	Web 1920×1080	Web 1920×1080
 	Web Safe 216	Web Safe 216
 	Web Safe RGB	RGB Web Safe
-	Web Shift	Web Shift
+	Web Shift	Ajuste para a Web
 	Web Snap:	Web snap:
 	WebP	WebP
 @msg	WebP colour profile: {e}	perfil de cores WebP: {e}

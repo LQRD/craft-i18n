@@ -251,7 +251,6 @@
 	Not found: {path}
 	Not in Dictionary:
 @msg	not JSON: {e}
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	not the SVG options
 @msg	not type on a path outside perspective
 	Notes
@@ -391,7 +390,6 @@ digits	Odia
 @msg	onto, above, below, icon and a column place belong to window.panel.float and window.panel.dock
 @msg	onto, above, below, icon and a column place take no anchor, side, zone or before
 @msg	onto, above, below, icon and a column place take no x, y, width or height
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 	Opacity mask thumbnails
 	Opacity Masks
 @msg	opacity must be a number
@@ -531,7 +529,6 @@ shape	Open
 @msg	paths entry {i} needs path and ids (object ids no other entry has)
 @msg	paths must be strings
 	Paths: {paths}. Cut: {cut} mm. Travel: {travel} mm. About {minutes} min at {speed} mm/s.
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 	Pattern fills and strokes transform with the art, unless a transform or the Transform panel's menu chooses otherwise.
 	Pattern Objects
 @msg	pattern transform out of range
@@ -671,7 +668,6 @@ file-filter	Preferences
 	Preview Warichu Settings as Values Change
 	Preview:
 @msg	previewMode must be a DocumentPreviewMode value
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	previewMode must be default, pixel or overprint
 @msg	print settings: {e}
 @msg	print's options must be a PrintOptions object
@@ -811,7 +807,6 @@ liquify-tool	Pucker
 	Remove Graphic
 	Remove Language Pack
 	Remove Redundant Points
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 	Remove Unused Texts
 	Remove {count} Assets
 @msg	remove: this is not a ScriptUI window or control
@@ -951,7 +946,6 @@ liquify-kind	repeats
 @msg	rulerPAR must be from 0.1 to 10
 	Run
 	Run on its own when the selection, a document or a layer changes
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 	Run Script
 	Run Startup Scripts
 	Run these commands on the document: {ids}
@@ -1090,7 +1084,6 @@ preflight-output	Screen
 @msg	select an image with a color mask
 @msg	select an image, or pass id
 @msg	select an object (or pass `id`)
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	select an object with a 3D effect
 @msg	select an object with a 3D effect (or give its ids)
 @msg	select an object with a 3D effect, or give its id in ids
@@ -1230,7 +1223,6 @@ preflight-output	Screen
 @msg	settings is an object of document.exportForScreens params
 @msg	settings must be an object
 	Several menu items match. Choose one from the list.
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 	Shadow Bounds
 @msg	shadow must be true or false
 @msg	shadowPosition must be behind or below
@@ -1370,7 +1362,6 @@ antiAlias	Sharp
 @msg	Some islands could not be joined to the area around the art
 @msg	some raster effects were not made into images: they would take more than 1,024 images or 256 megapixels in all
 	Some scripts were not listed
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	some text is hidden or locked, so its font wasn't replaced
 @msg	sort `{x}`: name, kind, status or size
 	Sort By:
@@ -1510,7 +1501,6 @@ antiAlias	Sharp
 	Switch Selection Tools Keeps the Drawing Tool During a Ctrl Hold
 	Sword
 	Symbol Instance Appearance
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 	Symbol Instances
 	Symbol Set Density
 	Symbol Type:
@@ -1650,7 +1640,6 @@ digits	Telugu
 @msg	the circle is too small to draw at these coordinates
 @msg	the circle that matches the path there would reach past the canvas
 @msg	the circles are too far apart for this gap
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	the circles are too far apart for this gap: raise the gap
 @msg	the circles are too far apart for this radius
 @msg	the circles are too far apart for this radius: raise the radius
@@ -1790,7 +1779,6 @@ digits	Telugu
 @msg	the file is not an image
 @msg	the file is not an XMP metadata template
 @msg	the file is too large
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	the file isn't valid SVG: {e}
 @msg	the file names no plate
 @msg	the file was saved by a newer version of VectorCraft (version {v})
@@ -1930,7 +1918,6 @@ digits	Telugu
 @msg	the linked image shows its preview: embed or relink it first
 @msg	the list of Language packs hasn't been fetched
 	The list of Language packs hasn't been fetched yet: Refresh List gets it.
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	the list {_1} has no item {k}
 @msg	the main script engine is new for each run and is never kept, so it cannot be dropped
 @msg	the manifest in the `{MANIFEST_SECTION}` custom section must give `abi` as {ABI_VERSION}, the ABI version this host implements
@@ -2070,7 +2057,6 @@ digits	Telugu
 	The Print Tiling tool placed the pages (uncheck to place them with the placement again)
 @msg	The printer {_1} is no longer installed: the script's print jobs were not sent
 @msg	The printer's paper sizes are still loading; try Print again in a moment.
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	the profile question changed since it was asked: answer the question it asks now
 	The profile's file is a link or a folder, so new documents get the default settings
 @msg	the program runs too long
@@ -2210,7 +2196,6 @@ digits	Telugu
 @msg	the styles of a text range cannot be added or removed
 @msg	the subpath has no ends to extend (it is closed or a single point)
 @msg	the subpath is closed
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	the subpath is closed or too short to close
 @msg	the superclass is not a constructor
 @msg	the surface has no map
@@ -2350,7 +2335,6 @@ digits	Telugu
 	There is no window to show Proof Setup in.
 	There is no window to show the dialog in
 @msg	There is no window to show the dialog in.
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 	These changes belong to the document this dialog was opened for.
 	These checks do not certify an exported file.
 	These machine settings have not been checked on the machine itself.
@@ -2490,7 +2474,6 @@ digits	Telugu
 @msg	toolbar name can't be empty
 	Toolbar: Add Command
 	Toolbar: Remove Command
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 	Toolbar: Rename Button
 	Toolpaths on the media
 	Top Left Corner
@@ -2630,7 +2613,6 @@ variable-kind	Unknown
 @msg	unknown attribute `{k}`
 @msg	unknown axis `{other}` (vertical|horizontal|free)
 @msg	unknown blend mode `{b}`
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	unknown blend mode {b}
 @msg	unknown blending mode; `blend` is one of {_1}
 @msg	unknown brush type `{o}`
@@ -2770,7 +2752,6 @@ variable-kind	Unknown
 font-technology	Variable
 @msg	variable `{_1}` is already defined
 @msg	variable `{_1}` starts or ends with white space or holds a control character, which a variable library can't hold
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	variable `{name}` can't be saved in a variable library: rename it to start with a letter or `_`, without spaces or symbols other than `-`, `_` and `.`
 @msg	variable `{name}` is a {_1} variable, and this slot takes a {_2} variable
 @msg	variable `{name}` is already defined
@@ -2910,7 +2891,6 @@ variable-list-two	{0}, {1}
 @msg	{_1} can't be read, or changed since it was read: relink or update it first
 @msg	{_1} can't build solids from art nested more than {MAX_DEPTH} levels deep
 @msg	{_1} can't build solids from this art: its symbol instances, blends and clipping groups hold too many objects
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	{_1} can't go beside the source object
 @msg	{_1} can't go into {into}
 @msg	{_1} can't limit printing to low resolution: choose PDF 1.4 or later, or allow high-resolution printing
@@ -3050,7 +3030,6 @@ variable-list-two	{0}, {1}
 @msg	{key}: give color, none, swatch or gradient
 @msg	{key}: U+{_1} is a control or space character
 @msg	{key}: unknown setting `{k}` (a paint takes {_1})
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	{kind} files have no transparency, and the file would have {what}: flatten it first (object.flattenTransparency)
 @msg	{kind} images can't be opened (see document.formats)
 @msg	{kind} options: {e}
@@ -3190,7 +3169,6 @@ variable-list-two	{0}, {1}
 @msg	{source} is not a gradient
 @msg	{std} files are CMYK, and the file would have colours in {_1}
 @msg	{std} files embed their fonts, and the file would have one that isn't
-# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
 @msg	{target} is the file this document was read from, and reading it left things out ({what}): writing over it would lose them for good. Write another file instead, or pass acknowledgeLoss: true to replace it anyway
 	{text} - see all results
 @msg	{title}: not saved, so not closed

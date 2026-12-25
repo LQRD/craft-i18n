@@ -7669,34 +7669,100 @@ file-filter	Templates	Modelos
 	There is no window to show Proof Setup in.	Não há janela em que mostrar Configuração de prova.
 	There is no window to show the dialog in	Não há janela em que mostrar a caixa de diálogo
 @msg	There is no window to show the dialog in.	Não há janela em que mostrar a caixa de diálogo.
+	These changes belong to the document this dialog was opened for.	Estas alterações pertencem ao documento para o qual esta caixa de diálogo foi aberta.
+	These checks do not certify an exported file.	Estas verificações não certificam um arquivo exportado.
 	These fonts aren't available. Their text shows in another font.	Estas fontes não estão disponíveis. O texto delas aparece em outra fonte.
+	These machine settings have not been checked on the machine itself.	Estas configurações de máquina não foram verificadas na própria máquina.
 	These options take effect when View › Snap to Pixel is on.	Essas opções têm efeito quando Exibir › Ajustar ao pixel está ativado.
+@msg	these paths are too degenerate for Shaper	estes caminhos são degenerados demais para o Formador
+	These settings aren't available yet.	Estas configurações ainda não estão disponíveis.
+	These settings can't be applied yet.	Estas configurações ainda não podem ser aplicadas.
+	These settings can't be applied: {error}	Não é possível aplicar estas configurações: {error}
+@msg	these shapes are too small to measure	estas formas são pequenas demais para medir
+@msg	these shapes take too long to search	a busca demora demais para estas formas
+	Thicken	Engrossar
+@msg	thickness must be from 0.01 to 5000 pt	thickness deve estar entre 0.01 e 5000 pt
+	Thin	Afinar
 	Thin Space	Espaço fino
 	Third Point by Dragging	Terceiro ponto arrastando
+	Third Point Sets Direction	O terceiro ponto indica a direção
 	Third Space	Espaço de terço
 	Third Vanishing Point:	Terceiro ponto de fuga:
+@msg	this `ratio` changes the star's anchors, so it can't be set with `radius` or `kind`: set the corners in a call of their own	este `ratio` altera os pontos de ancoragem da estrela, por isso não pode ser definido junto com `radius` ou `kind`: defina os cantos em uma chamada própria
+	This adjustment can only apply to the document where it was opened.	Este ajuste só pode ser aplicado ao documento em que foi aberto.
+	This artboard was removed.	Esta prancheta foi removida.
+@msg	this binary DXF file is damaged or cut short	este arquivo DXF binário está danificado ou incompleto
+@msg	this build doesn't read display profiles	esta versão não lê perfis de monitor
+@msg	this built-in cannot be subclassed	não é possível criar subclasses deste objeto nativo
+@msg	this CDR drawing can't be read ({why})	não é possível ler este desenho do CDR ({why})
+@msg	this CMX file can't be read ({why})	não é possível ler este arquivo CMX ({why})
+	This desktop draws the window's title bar with this option on or off while VectorCraft Title Bar on Every Desktop is off.	Enquanto Barra de título do VectorCraft em todos os ambientes de desktop estiver desativada, esta área de trabalho desenha a barra de título da janela com esta opção ativada ou desativada.
+	This dialog was opened in a different document.	Esta caixa de diálogo foi aberta em outro documento.
 	This document already has a swatch named “{name}” with another color.	Este documento já tem uma amostra chamada “{name}” com outra cor.
 	This family comes from a source you added. Craft doesn't review it.	Esta família vem de uma origem que você adicionou. A Craft não a revisa.
+@msg	This effect	Este efeito
+@msg	this export dialog is no longer open	esta caixa de diálogo de exportação não está mais aberta
+	This file is not the plug-in installed before with this ID. It gets the settings and cache kept for that ID.	Este arquivo não é o plug-in instalado antes com este ID. Ele recebe as configurações e o cache guardados para esse ID.
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	este arquivo foi salvo sem compatibilidade com PDF e seus dados de edição não podem ser lidos ({why})
 @msg	this file's PostScript couldn't be read ({why}): {what}	não foi possível ler o PostScript deste arquivo ({why}): {what}
 @msg	this format holds one artboard: export several as PDF or with document.exportForScreens	este formato comporta uma prancheta: exporte várias como PDF ou com document.exportForScreens
+@msg	this function's script run has ended	a execução do script desta função terminou
+	This graph design belongs to the document that opened the dialog.	Este projeto do gráfico pertence ao documento que abriu a caixa de diálogo.
+	This graphic style belongs to the document that opened the dialog.	Este estilo gráfico pertence ao documento que abriu a caixa de diálogo.
+@msg	this host takes no effects here	este host não aceita efeitos aqui
+@msg	this is a compiled script, which cannot be run; use its source text	este é um script compilado, que não pode ser executado; use seu texto-fonte
 @msg	this is a DWG drawing, which can't be read: save it from the CAD app as an ASCII DXF and open that	este é um desenho DWG, que não pode ser lido: salve-o no aplicativo de CAD como DXF ASCII e abra esse arquivo
 @msg	this is a PostScript file (an .ai saved in an older format or without PDF compatibility, or an EPS file), not a PDF: File › Open and File › Place read it as EPS	este é um arquivo PostScript (um .ai salvo em formato mais antigo ou sem compatibilidade com PDF, ou um arquivo EPS), não um PDF: Arquivo › Abrir e Arquivo › Colocar o leem como EPS
 @msg	this is a PostScript file (an .ai saved in an older format or without PDF compatibility, or an EPS file), which can't be opened yet: save it as PDF, PDF-compatible .ai or SVG	este é um arquivo PostScript (um .ai salvo em formato anterior ou sem compatibilidade com PDF, ou um arquivo EPS), que ainda não pode ser aberto: salve-o como PDF, .ai compatível com PDF ou SVG
+@msg	this is not a CharacterStyles	isto não é um CharacterStyles
+@msg	this is not a collection of text	isto não é uma coleção de texto
+@msg	this is not a DocumentPreset	isto não é um DocumentPreset
+@msg	this is not a page item	isto não é um item de página
+@msg	this is not a PathItem	isto não é um PathItem
+@msg	this is not a PathItems	isto não é um PathItems
+@msg	this is not a PathPoint	isto não é um PathPoint
+@msg	this is not a PathPoints	isto não é um PathPoints
+@msg	this is not a PlacedItem	isto não é um PlacedItem
+@msg	this is not a PluginItem	isto não é um PluginItem
 @msg	this is not a PostScript file	este não é um arquivo PostScript
+@msg	this is not a Preferences object	isto não é um objeto Preferences
+@msg	this is not a Printer	isto não é um Printer
+@msg	this is not a Story	isto não é um Story
+@msg	this is not a SymbolItem	isto não é um SymbolItem
+@msg	this is not a Tag	isto não é um Tag
+@msg	this is not a Tags collection	isto não é uma coleção Tags
+@msg	this is not a TextFrame	isto não é um TextFrame
+@msg	this is not a View	isto não é um View
+@msg	this is not a {_1}	isto não é um {_1}
+@msg	this is not a {class}	isto não é um {class}
+@msg	this is not a {cls}	isto não é um {cls}
+@msg	this is not a {c}	isto não é um {c}
+@msg	this is not a {name}	isto não é um {name}
+@msg	this is not a {what}	isto não é um {what}
+@msg	this is not an HP-GL export	isto não é uma exportação HP-GL
 @msg	this isn't a flat-colour logo ({_1}% of its solid areas match a few flat colours), so Flat Logo mode would turn its gradients into patches: use Color mode instead	este não é um logotipo de cores chapadas ({_1}% de suas áreas sólidas correspondem a poucas cores chapadas), então o modo Logotipo plano transformaria seus gradientes em manchas: use o modo Cor
 @msg	this kind of brush has no options dialog yet	este tipo de pincel ainda não possui uma caixa de diálogo de opções
+@msg	this library cannot add items to a drawing	esta biblioteca não pode adicionar itens a um desenho
 	This library is empty	Esta biblioteca está vazia
 	This library is empty.	Esta biblioteca está vazia.
+@msg	This name can't be used.	Não é possível usar este nome.
 	This panel is on the roadmap (see the parity plan).	Este painel está no roadmap (veja o plano de paridade).
+	This plug-in is no longer installed.	Este plug-in não está mais instalado.
 @msg	this PostScript file can't be read ({why}): save it as PDF or SVG in the app that made it	este arquivo PostScript não pode ser lido ({why}): salve-o como PDF ou SVG no aplicativo que o criou
+@msg	this question has no such choice	esta pergunta não tem essa opção
+	This script has added a great many objects. Continue, or stop it and undo what it did?	Este script adicionou muitíssimos objetos. Continuar, ou pará-lo e desfazer o que ele fez?
 @msg	This shortcut file is in a form VectorCraft can't read.	Este arquivo de atalhos está em um formato que o VectorCraft não consegue ler.
+	This symbol belongs to the document that opened the dialog.	Este símbolo pertence ao documento que abriu a caixa de diálogo.
 	This system has no screen color sampler	Este sistema não tem coletor de cores da tela
 @msg	this system has no screen color sampler	este sistema não tem coletor de cores da tela
 @msg	this trace would make more than {max} anchor points, more than the document can show smoothly: raise Noise, lower Paths or Colors, or pick a lower-fidelity preset	este traçado geraria mais de {max} pontos de ancoragem, mais do que o documento consegue exibir com fluidez: aumente Ruído, reduza Caminhos ou Cores, ou escolha uma predefinição de menor fidelidade
 @msg	this warp's points can't be edited: use Reset with Mesh first	os pontos desta deformação não podem ser editados: use Redefinir com malha primeiro
+	This workspace file is too large	Este arquivo de espaço de trabalho é grande demais
+	This workspace is too large to export	Este espaço de trabalho é grande demais para exportar
+	This workspace name is not available	Este nome de espaço de trabalho não está disponível
 	Thread Text	Encadear texto
 	Threaded Text	Texto encadeado
+@msg	threaded type can't be numbered: its frames share one story	o texto encadeado não pode ser numerado: os quadros dele compartilham um único texto
 	Threads	Fios
 	Three Point	Três pontos
 	Three Point Perspective	Perspectiva de três pontos
@@ -7705,16 +7771,31 @@ file-filter	Templates	Modelos
 	Three Point Perspective Preset 3	Predefinido de perspectiva de três pontos 3
 	Three Point Perspective Preset 4	Predefinido de perspectiva de três pontos 4
 	Three Point Perspective Preset 5	Predefinido de perspectiva de três pontos 5
+@msg	three shapes set the radius themselves: leave `radius` out	três formas definem o raio sozinhas: omita `radius`
+	Three-Point Arc	Arco por três pontos
+	Three-Point Arc Tool	Ferramenta Arco por três pontos
 	Three-Quarter	Três quartos
 	Threshold	Limite
+@msg	through applies to scope "connected"	through se aplica ao escopo "connected"
+@msg	through must be an array of at most 4096 edge ids	through deve ser uma matriz com no máximo 4096 ids de arestas
+@msg	through: {id} is not an edge of {g}, or is given twice	through: {id} não é uma aresta de {g}, ou foi informado duas vezes
 	Thumbnail View	Exibição em miniatura
 @msg	thumbnail: no page {n} (the file has 1)	miniatura: nenhuma página {n} (o arquivo tem 1)
+@msg	thumbnail: no page {v} (the {what} has {count})	miniatura: nenhuma página {v} ({what} tem {count})
 	Thumbnails:	Miniaturas:
+	Thunder	Trovão
+	Tick a target or a line of text.	Marque um destino ou uma linha de texto.
+	Tick at least one kind of container.	Marque pelo menos um tipo de contêiner.
 	Tick Marks	Marcas de escala
 	Tick Marks per Division	Marcas por divisão
 	Tick Values	Valores das marcas
+	Tick Width or Height.	Marque Largura ou Altura.
+	Tide	Maré
+	Tide Crest	Crista da onda
 	TIFF (8-bit Color)	TIFF (cor de 8 bits)
 	TIFF (Black & White)	TIFF (preto e branco)
+@msg	TIFF colour profile: {e}	Perfil de cor TIFF: {e}
+@msg	TIFF encoding failed: the pixel buffer doesn't match the image size	Falha na codificação TIFF: o buffer de pixels não corresponde ao tamanho da imagem
 	Tile All Horizontally	Todos em bloco na horizontal
 	Tile All Vertically	Todos em bloco na vertical
 	Tile Edge Color	Cor da borda do bloco
@@ -7723,38 +7804,96 @@ file-filter	Templates	Modelos
 	Tile Imageable Areas	Dividir áreas imprimíveis
 	Tile Range:	Intervalo de blocos:
 	Tile Size	Tamanho do ladrilho
+	Tile Spacing:	Espaçamento dos ladrilhos:
 	Tile Type:	Tipo de bloco:
 	tile {number}	bloco {number}
+@msg	tileRange of {what}: {e}	tileRange de {what}: {e}
+	Tiles	Blocos
 	Tiles are numbered across, then down; leave the range empty for every tile.	Os blocos são numerados horizontalmente, depois para baixo; deixe o intervalo vazio para cada bloco.
+@msg	tiling	divisão em blocos
 	Time (hhmmss)	Hora (hhmmss)
+@msg	time budget	orçamento de tempo
+	time unavailable	tempo indisponível
 	Tint	Tom
+@msg	tintReduction must be from 0 to 100 %	tintReduction deve estar entre 0 e 100 %
 	Tints	Matizes
 	Tints and Shades	Matizes e sombras
 	Tiny Handles	Alças minúsculas
 	Tiny Lens	Lente minúscula
+	Tip	Ponta
 	Tip extends past the end point	A ponta se estende além do ponto final
 	Tip on the end point	Ponta no ponto final
 	Tips	Dicas
+@msg	title can't be empty	title não pode ficar vazio
 	Title Case	Tipo de título
+@msg	title must be a string	title deve ser uma string
 	Titling Alternates	Variantes de titulação
 	to	para
+@msg	to (the new name) is required	to (o novo nome) é obrigatório
 	To Center	Para o centro
 	To Edge	Para a borda
+	To link a script here, enter its URL.	Para vincular um script aqui, digite a URL dele.
+@msg	to must be fill or stroke	to deve ser fill ou stroke
+@msg	to must be smooth or corner	to deve ser smooth ou corner
+	To:	Até:
+@msg	toExponential() digits must be between 0 and 20	os dígitos de toExponential() devem estar entre 0 e 20
+@msg	toFixed() digits must be between 0 and 20	os dígitos de toFixed() devem estar entre 0 e 20
 	Toggle Fill/Stroke Focus	Alternar foco de preenchimento/traçado
 	Toggle Line Composer	Alternar compositor de linhas
 	Toggle RGB Percent	Alternar RGB em porcentagem
 	Toggle Selection	Alternar seleção
 	Toggle single/double column	Alternar coluna única/dupla
+@msg	toISOString is not a function	toISOString não é uma função
+@msg	tolerance must be 0 or more	tolerance deve ser 0 ou mais
+@msg	tolerance must be a number from 0 to 0.05	tolerance deve ser um número de 0 a 0.05
+	Tone 1	Tom 1
+	Tone 2	Tom 2
+	Tone 3	Tom 3
+	Tone 4	Tom 4
+	Tones	Tons
+@msg	too large for a zip archive: package to a folder	grande demais para um arquivo zip: empacote em uma pasta
 	Too large to check	Grande demais para verificar
+@msg	too many `points` (at most 100000)	`points` demais (no máximo 100000)
+@msg	too many anchor points (limit {MAX_ANCHORS})	pontos de ancoragem demais (limite {MAX_ANCHORS})
+@msg	too many arguments	argumentos demais
+@msg	Too many breaks to remove at once	Quebras demais para remover de uma vez
+@msg	too many characters: at most {MAX_CHARS}	caracteres demais: no máximo {MAX_CHARS}
+@msg	too many classes	classes demais
+@msg	too many dots for this size: lower the frequency	pontos demais para este tamanho: reduza a frequência
+@msg	too many filters over one file	filtros demais sobre um único arquivo
+@msg	too many groups	grupos demais
+@msg	too many layers for PSD (at most 32767)	camadas demais para PSD (no máximo 32767)
 @msg	too many library panels were opened in this session	foram abertos painéis de biblioteca demais nesta sessão
+@msg	too many numbers or placeholders to replace: at most {MAX_MATCHES}	há números ou espaços reservados demais para substituir: no máximo {MAX_MATCHES}
+@msg	too many objects selected (at most 20000)	objetos demais selecionados (no máximo 20000)
+@msg	too many overlapping paths for Shaper	caminhos sobrepostos demais para o Formador
+@msg	Too many pieces to make at once	Partes demais para criar de uma vez
+@msg	too many promises to combine	há promessas demais para combinar
+@msg	too many quantifiers	quantificadores demais
+@msg	Too many Revolve faces for visibility evaluation	Faces de Revolver demais para avaliar a visibilidade
+@msg	too many saved clips	recortes salvos demais
+@msg	too many saved graphics states	estados gráficos salvos demais
+@msg	too many Shaper edits	edições demais do Formador
+@msg	too many swatch exchange blocks	blocos de intercâmbio de amostras demais
+@msg	Too many type objects to change at once	Objetos de texto demais para alterar de uma vez
+@msg	too many type objects: at most {MAX_TEXTS}	há objetos de texto demais: no máximo {MAX_TEXTS}
 @msg	tool (a tool id) is required	tool (um id de ferramenta) é obrigatório
+	Tool Condition:	Condição da ferramenta:
+	Tool Icons	Ícones de ferramentas
 	Tool Option	Opção de ferramenta
 	Tool Options	Opções de ferramenta
 	Tool Options…	Opções de ferramenta…
+	tool shortcuts must be a single key (optionally with Shift)	os atalhos de ferramenta devem ser uma única tecla (opcionalmente com Shift)
 @msg	tool shortcuts must be a single key (optionally with Shift)	os atalhos de ferramenta devem ser uma única tecla (opcionalmente com Shift)
+	Tool:	Ferramenta:
 	Toolbar	Barra de ferramentas
+@msg	toolbar (a toolbar's name) is required: only toolbars made with New Toolbar hold commands	toolbar (o nome de uma barra de ferramentas) é obrigatório: só barras criadas com Nova barra de ferramentas contêm comandos
+@msg	toolbar (a toolbar's name) must be a string	toolbar (o nome de uma barra de ferramentas) deve ser uma string
+@msg	toolbar name can't be empty	o nome da barra de ferramentas não pode ficar vazio
+	Toolbar: Add Command	Barra de ferramentas: Adicionar comando
 	Toolbar: Add Tool	Barra de ferramentas: Adicionar ferramenta
 	Toolbar: Advanced / Basic	Barra de ferramentas: Avançada / básica
+	Toolbar: Remove Command	Barra de ferramentas: Remover comando
 	Toolbar: Remove Tool	Barra de ferramentas: Remover ferramenta
 	Toolbar: Reset	Barra de ferramentas: Redefinir
 	Toolbar: Show Controls	Barra de ferramentas: Mostrar controles

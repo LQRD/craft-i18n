@@ -2350,3 +2350,143 @@ digits	Telugu
 	There is no window to show Proof Setup in.
 	There is no window to show the dialog in
 @msg	There is no window to show the dialog in.
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+	These changes belong to the document this dialog was opened for.
+	These checks do not certify an exported file.
+	These machine settings have not been checked on the machine itself.
+@msg	these paths are too degenerate for Shaper
+	These settings aren't available yet.
+	These settings can't be applied yet.
+	These settings can't be applied: {error}
+@msg	these shapes are too small to measure
+@msg	these shapes take too long to search
+	Thicken
+@msg	thickness must be from 0.01 to 5000 pt
+	Thin
+	Third Point Sets Direction
+@msg	this `ratio` changes the star's anchors, so it can't be set with `radius` or `kind`: set the corners in a call of their own
+	This adjustment can only apply to the document where it was opened.
+	This artboard was removed.
+@msg	this binary DXF file is damaged or cut short
+@msg	this build doesn't read display profiles
+@msg	this built-in cannot be subclassed
+@msg	this CDR drawing can't be read ({why})
+@msg	this CMX file can't be read ({why})
+	This desktop draws the window's title bar with this option on or off while VectorCraft Title Bar on Every Desktop is off.
+	This dialog was opened in a different document.
+@msg	This effect
+@msg	this export dialog is no longer open
+	This file is not the plug-in installed before with this ID. It gets the settings and cache kept for that ID.
+@msg	this function's script run has ended
+	This graph design belongs to the document that opened the dialog.
+	This graphic style belongs to the document that opened the dialog.
+@msg	this host takes no effects here
+@msg	this is a compiled script, which cannot be run; use its source text
+@msg	this is not a CharacterStyles
+@msg	this is not a collection of text
+@msg	this is not a DocumentPreset
+@msg	this is not a page item
+@msg	this is not a PathItem
+@msg	this is not a PathItems
+@msg	this is not a PathPoint
+@msg	this is not a PathPoints
+@msg	this is not a PlacedItem
+@msg	this is not a PluginItem
+@msg	this is not a Preferences object
+@msg	this is not a Printer
+@msg	this is not a Story
+@msg	this is not a SymbolItem
+@msg	this is not a Tag
+@msg	this is not a Tags collection
+@msg	this is not a TextFrame
+@msg	this is not a View
+@msg	this is not a {_1}
+@msg	this is not a {class}
+@msg	this is not a {cls}
+@msg	this is not a {c}
+@msg	this is not a {name}
+@msg	this is not a {what}
+@msg	this is not an HP-GL export
+@msg	this library cannot add items to a drawing
+@msg	This name can't be used.
+	This plug-in is no longer installed.
+@msg	this question has no such choice
+	This script has added a great many objects. Continue, or stop it and undo what it did?
+	This symbol belongs to the document that opened the dialog.
+	This workspace file is too large
+	This workspace is too large to export
+	This workspace name is not available
+@msg	threaded type can't be numbered: its frames share one story
+@msg	three shapes set the radius themselves: leave `radius` out
+	Three-Point Arc
+	Three-Point Arc Tool
+@msg	through applies to scope "connected"
+@msg	through must be an array of at most 4096 edge ids
+@msg	through: {id} is not an edge of {g}, or is given twice
+@msg	thumbnail: no page {v} (the {what} has {count})
+	Thunder
+	Tick a target or a line of text.
+	Tick at least one kind of container.
+	Tick Width or Height.
+	Tide
+	Tide Crest
+@msg	TIFF colour profile: {e}
+@msg	TIFF encoding failed: the pixel buffer doesn't match the image size
+	Tile Spacing:
+@msg	tileRange of {what}: {e}
+	Tiles
+@msg	tiling
+@msg	time budget
+	time unavailable
+@msg	tintReduction must be from 0 to 100 %
+	Tip
+@msg	title can't be empty
+@msg	title must be a string
+@msg	to (the new name) is required
+	To link a script here, enter its URL.
+@msg	to must be fill or stroke
+@msg	to must be smooth or corner
+	To:
+@msg	toExponential() digits must be between 0 and 20
+@msg	toFixed() digits must be between 0 and 20
+@msg	toISOString is not a function
+@msg	tolerance must be 0 or more
+@msg	tolerance must be a number from 0 to 0.05
+	Tone 1
+	Tone 2
+	Tone 3
+	Tone 4
+	Tones
+@msg	too large for a zip archive: package to a folder
+@msg	too many `points` (at most 100000)
+@msg	too many anchor points (limit {MAX_ANCHORS})
+@msg	too many arguments
+@msg	Too many breaks to remove at once
+@msg	too many characters: at most {MAX_CHARS}
+@msg	too many classes
+@msg	too many dots for this size: lower the frequency
+@msg	too many filters over one file
+@msg	too many groups
+@msg	too many layers for PSD (at most 32767)
+@msg	too many numbers or placeholders to replace: at most {MAX_MATCHES}
+@msg	too many objects selected (at most 20000)
+@msg	too many overlapping paths for Shaper
+@msg	Too many pieces to make at once
+@msg	too many promises to combine
+@msg	too many quantifiers
+@msg	Too many Revolve faces for visibility evaluation
+@msg	too many saved clips
+@msg	too many saved graphics states
+@msg	too many Shaper edits
+@msg	too many swatch exchange blocks
+@msg	Too many type objects to change at once
+@msg	too many type objects: at most {MAX_TEXTS}
+	Tool Condition:
+	Tool Icons
+	tool shortcuts must be a single key (optionally with Shift)
+	Tool:
+@msg	toolbar (a toolbar's name) is required: only toolbars made with New Toolbar hold commands
+@msg	toolbar (a toolbar's name) must be a string
+@msg	toolbar name can't be empty
+	Toolbar: Add Command
+	Toolbar: Remove Command

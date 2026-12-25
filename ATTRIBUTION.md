@@ -741,6 +741,18 @@ native-speaker review of these rows is recorded. All 103 rows are listed in `dra
 - Keys, placeholders, escapes and trailing ellipses are preserved; technical terms stay in English. Written from the meaning of the English, without consulting another product's localisation.
 - These rows do not wire Craft Anything to craft-i18n or update its release pin. They become visible only after the app adopts/syncs this catalog through the upstream workflow.
 
+## PhotoCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-24)
+
+102 rows of `locales/pt-br/photocraft.tsv`, from `Same as Source` to `{what}: {n} Image Assets output failed`.
+The English was checked against `photocraft@f1707fe6`, and for 10 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 10 keep the wording of
+[photocraft#10573](https://github.com/storytold/photocraft/pull/10573)
+(`photocraft@8ba85cde6506f03d5c819e910edb96908f2949e7`), under MIT OR Apache-2.0, by RicSchonfelder,
+AI-assisted. The other 92 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
+meaning of the English (clean-room), AI-assisted. 1 older row that still held the English text is translated the
+same way. No native-speaker review of these rows is recorded. All 103 rows are listed in
+`drafts/pt-br/photocraft.tsv`.
+
 ## DesignCraft: Adjust Layout (designcraft#2811)
 
 Adds `locales/<code>/designcraft.tsv` for DesignCraft's 15 non-English interface locales

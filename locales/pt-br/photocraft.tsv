@@ -3180,9 +3180,13 @@ cameraRaw	Roundness	Arredondamento
 	Ruler Units	Unidades da régua
 	Rulers  (⌘R)	Réguas  (⌘R)
 	Rulers & Grids	Réguas e grades
+	Same as Source	Igual à origem
 	Same folder	Mesma pasta
+	Sample	Amostra
 	Sample a pixel anywhere on the screen	Amostrar um pixel em qualquer lugar da tela
 	Sample All Layers	Usar amostra de todas as camadas
+	Sample all layers	Usar amostra de todas as camadas
+	Sample content from all visible layers	Usar amostra do conteúdo de todas as camadas visíveis
 	Sample content from part of the image and use it to fill a small area	Amostra o conteúdo de parte da imagem para preencher uma área pequena
 	Sample Size:	Tamanho da amostra:
 	Sample:	Amostra:
@@ -3190,6 +3194,7 @@ cameraRaw	Roundness	Arredondamento
 	Sample: foreground colour	Amostra: cor de primeiro plano
 	Sampled Colors	Cores da amostra
 	Sampler	Amostrador
+	Sampling	Amostragem
 	Sampling Area	Área de amostragem
 	Sampling Area Options	Opções da área de amostragem
 	Sampling Area Overlay	Sobreposição da área de amostragem
@@ -3207,7 +3212,10 @@ cameraRaw	Saturation	Saturação
 	Save a Copy	Salvar uma cópia
 	Save a list of these shortcuts as a web page	Salvar uma lista destes atalhos como página da web
 	Save Actions…	Salvar ações…
+	Save as JPEG	Salvar como JPEG
 	Save As Preset	Salvar como predefinição
+	Save as PSD	Salvar como PSD
+	Save as TIFF	Salvar como TIFF
 	Save before closing?	Salvar antes de fechar?
 	Save canceled	Salvamento cancelado
 	Save cancelled	Salvamento cancelado
@@ -3229,6 +3237,7 @@ cameraRaw	Saturation	Saturação
 	Save selection as channel	Salvar seleção como canal
 	Save Selection…	Salvar seleção…
 	Save Settings…	Salvar configurações…
+cameraRaw	Save Settings…	Salvar configurações…
 	Save Set…	Salvar conjunto…
 	Save the changes to this set	Salvar as alterações neste conjunto
 	Save the settings to each raw's sidecar without opening it	Salvar as configurações no arquivo sidecar de cada raw sem abri-lo
@@ -3247,15 +3256,18 @@ smartSvg	Save to the opened SVG file. Each saved change becomes one undo step in
 @plural	Saved {n} action to {file}|Saved {n} actions to {file}	{n} ação salva em {file}|{n} ações salvas em {file}
 @plural	Saved {n} color to {file}|Saved {n} colors to {file}	{n} cor salva em {file}|{n} cores salvas em {file}
 	Saved {path}; image assets: {n} in {dir}	Salvo: {path}; recursos de imagem: {n} em {dir}
+	Saving	Salvando
 	Saving brush presets… Keep this tab open until saving finishes.	Salvando predefinições de pincel… Mantenha esta aba aberta até o salvamento terminar.
 	Saving {name}	Salvando {name}
 	Saving {percent}	Salvando {percent}
 	Saving…	Salvando…
 	Sawtooth 1	Dente de serra 1
+	Scale (%)	Escala (%)
 	Scale Effects	Dimensionar efeitos
 	Scale Effects…	Dimensionar efeitos…
 	Scale Factor	Fator de escala
 	Scale Horizontally	Dimensionar horizontalmente
+	Scale Layer Effects	Dimensionar efeitos de camada
 	Scale or rotate the moved area, then press {key}	Dimensione ou gire a área movida e pressione {key}
 	Scale to Fit Media	Dimensionar para ajustar à mídia
 	Scale Units	Unidades de escala
@@ -3292,6 +3304,7 @@ smartSvg	Save to the opened SVG file. Each saved change becomes one undo step in
 	Second Color Readout	Segunda leitura de cor
 	seconds	segundos
 	Seed	Semente
+	Select a data set to apply.	Selecione um conjunto de dados para aplicar.
 	Select a preset aspect ratio or crop size	Escolher uma proporção ou um tamanho de corte predefinido
 	Select a type layer or click into text to insert glyphs	Selecione uma camada de texto ou clique no texto para inserir glifos
 	Select a type layer to edit its character and paragraph settings.	Selecione uma camada de texto para editar as configurações de caractere e parágrafo.
@@ -3321,9 +3334,11 @@ smartSvg	Save to the opened SVG file. Each saved change becomes one undo step in
 	Select Top Layer	Selecionar camada superior
 @id	select.all	Selecionar tudo
 	Selected	Selecionadas
+	Selected Adjustments	Ajustes selecionados
 	Selected Areas	Áreas selecionadas
 	Selected Artboards	Pranchetas selecionadas
 	Selected at launch: {backend}	Selecionado ao iniciar: {backend}
+	Selected Layer	Camada selecionada
 	Selection Edges	Bordas da seleção
 	Selection Preview:	Visualização da seleção:
 	Selections	Seleções
@@ -3339,7 +3354,29 @@ fontWeight	SemiBold	Seminegrito
 	Sepia	Sépia
 	Serif	Com serifa
 	Sessions only	Somente sessões
+	Set 	Conjunto 
+	Set 1	Conjunto 1
+	Set 10	Conjunto 10
+	Set 11	Conjunto 11
+	Set 12	Conjunto 12
+	Set 13	Conjunto 13
+	Set 14	Conjunto 14
+	Set 15	Conjunto 15
+	Set 16	Conjunto 16
+	Set 17	Conjunto 17
+	Set 18	Conjunto 18
+	Set 19	Conjunto 19
+	Set 2	Conjunto 2
+	Set 20	Conjunto 20
+	Set 3	Conjunto 3
+	Set 4	Conjunto 4
+	Set 5	Conjunto 5
+	Set 6	Conjunto 6
+	Set 7	Conjunto 7
+	Set 8	Conjunto 8
+	Set 9	Conjunto 9
 	Set additional Crop options	Definir opções adicionais de corte
+	Set additional options	Definir opções adicionais
 	Set additional smoothing options	Definir opções adicionais de suavização
 	Set as default	Definir como padrão
 	Set background color	Definir cor de fundo
@@ -3373,6 +3410,7 @@ fontWeight	SemiBold	Seminegrito
 	Sgray	sGray
 	Shadow Amount	Intensidade das sombras
 	Shadow Clipping Warning (U)	Aviso de corte de sombras (U)
+cameraRaw	Shadow Clipping Warning (U)	Aviso de corte de sombras (U)
 	Shadow Color	Cor das sombras
 	Shadow Intensity	Intensidade da sombra
 	Shadow Mode	Modo de sombras
@@ -3389,6 +3427,7 @@ cameraRaw	Shadows	Sombras
 	Shape Blur…	Desfoque de forma…
 	Shape Dynamics	Dinâmica da forma
 	Shape Layer	Camada de forma
+	Shape properties	Propriedades da forma
 	Shapes can't use patterns yet	Formas ainda não podem usar padrões
 	Sharp	Nítido
 	Sharpen Amount	Intensidade da nitidez
@@ -3401,6 +3440,7 @@ cameraRaw	Shadows	Sombras
 	Sharpen Radius	Raio da nitidez
 	Sharpen Tool	Ferramenta Nitidez
 	Sharpening	Nitidez
+cameraRaw	Sharpening	Nitidez
 	Shear	Inclinar
 	Shear…	Cisalhamento…
 	Shell Lower	Concha inferior
@@ -3438,6 +3478,7 @@ cameraRaw	Shadows	Sombras
 	Show in Explorer	Mostrar no Explorador
 	Show in Folder	Mostrar na pasta
 	Show Lab Color Readouts	Mostrar leituras de cor Lab
+cameraRaw	Show Lab Color Readouts	Mostrar leituras de cor Lab
 	Show layer bounds on hover	Mostrar limites da camada ao passar o cursor
 	Show layer mask badges	Mostrar emblemas de máscaras de camada
 	Show Layers	Mostrar camadas
@@ -3449,11 +3490,14 @@ cameraRaw	Shadows	Sombras
 	Show Original	Mostrar original
 	Show Overlay	Mostrar sobreposição
 	Show Red at 3 o'clock	Mostrar vermelho na posição de 3 horas
+cameraRaw	Show Red at 3 o'clock	Mostrar vermelho na posição de 3 horas
 	Show Sampling Area	Mostrar área de amostragem
 	Show Sampling Ring	Mostrar anel de amostragem
 	Show Selected Region	Mostrar região selecionada
+cameraRaw	Show Selected Region	Mostrar região selecionada
 	Show Similar Fonts	Mostrar fontes semelhantes
 	Show Skin Tone Indicator	Mostrar indicador de tom de pele
+cameraRaw	Show Skin Tone Indicator	Mostrar indicador de tom de pele
 	Show slice numbers	Mostrar números das fatias
 	Show Statistics	Mostrar estatísticas
 	Show Styles	Mostrar estilos
@@ -3466,6 +3510,7 @@ cameraRaw	Shadows	Sombras
 	Show transformation values	Mostrar valores de transformação
 	Show Variable Fonts	Mostrar fontes variáveis
 	Show Vectorscope	Mostrar vetorscópio
+cameraRaw	Show Vectorscope	Mostrar vetorscópio
 	Show/Hide All Panels	Mostrar/ocultar todos os painéis
 	Show/Hide Panels	Mostrar/ocultar painéis
 	Shrinkwrap Canvas on Save	Reduzir a tela ao conteúdo ao salvar
@@ -3516,11 +3561,13 @@ curves	Smooth	Suavizar
 	Smudge	Borrar
 	Smudge Stick	Bastão de borrar
 	Smudge Tool	Ferramenta Borrar
+	smudge tool	a ferramenta Borrar
 	Snap	Encaixar
 	Snap To	Encaixar em
 	Snap to Grid	Ajustar à grade
 	Snap to Origin	Ajustar à origem
 	Snap vector tools and transforms to pixel grid	Encaixar ferramentas vetoriais e transformações na grade de pixels
+	Snapped to 45°	Ajustado a 45°
 	Snapshot 1	Instantâneo 1
 	Snapshots	Instantâneos
 	Snowflakes	Flocos de neve
@@ -3542,18 +3589,22 @@ curves	Smooth	Suavizar
 	Solidity:	Solidez:
 	Some brush presets could not be loaded	Não foi possível carregar algumas predefinições de pincel
 	Some layers, pixels or masks could not be read. Do you want to continue opening it?	Não foi possível ler algumas camadas, pixels ou máscaras. Deseja continuar abrindo?
+	Some notes are placed outside the canvas.	Algumas anotações estão posicionadas fora da tela de pintura.
 	Some settings could not be saved; the raws stay open	Não foi possível salvar algumas configurações; os raw continuam abertos
 	Sort	Ordenar
 	Sort By Name	Classificar por nome
 	Source Channel	Canal de origem
 	Source Files	Arquivos de origem
+	Source Folder	Pasta de origem
 	Source Invert	Inverter origem
 	Source Layer	Camada de origem
+	Source Mode	Modo de origem
 	Source1 Channel	Canal da origem 1
 	Source1 Invert	Inverter origem 1
 	Source2 Channel	Canal da origem 2
 	Source2 Invert	Inverter origem 2
 	Source:	Origem:
+	Source: document closed	Origem: documento fechado
 	Source: not set ({key}-click with Clone Stamp)	Origem: não definida ({key}-clique com o Carimbo)
 	Source: set	Origem: definida
 	Source: {name}	Origem: {name}
@@ -3564,6 +3615,7 @@ curves	Smooth	Suavizar
 	Specify Channels:	Especificar canais:
 	Speckle	Salpicado
 	Spell check complete.	Verificação ortográfica concluída.
+	Spherical	Esférico
 	Spherize…	Esferizar…
 	Spin	Giro
 	Spin Blur	Desfoque de giro
@@ -3610,6 +3662,7 @@ curves	Smooth	Suavizar
 	Start X	Início X
 	Start Y	Início Y
 	Starting serial	Número de série inicial
+	Starting Serial Number	Número de série inicial
 	Statistics…	Estatísticas…
 	Status Information	Informações de status
 	Std Dev:	Desvio padrão:
@@ -3622,6 +3675,7 @@ curves	Smooth	Suavizar
 	Stop For Errors	Parar em caso de erros
 	Stop playing/recording	Parar reprodução/gravação
 	Stop Recording	Parar gravação
+	Stop recording or playback before changing the Actions library.	Pare a gravação ou a reprodução antes de alterar a biblioteca de Ações.
 smartSvg	Stop syncing this Smart Object	Parar sincronização deste objeto inteligente
 	Stops	Pontos de parada
 	Straighten	Endireitar
@@ -3632,17 +3686,22 @@ smartSvg	Stop syncing this Smart Object	Parar sincronização deste objeto intel
 	Stroke color	Cor do traçado
 	Stroke Detail	Detalhe do traçado
 	Stroke Direction	Direção do traçado
+	Stroke footprint	Área do traço
 	Stroke Options	Opções de traçado
 	Stroke Path	Traçar demarcador
 	Stroke path with brush	Traçar demarcador com o pincel
 	Stroke Path…	Traçar demarcador…
 	Stroke Pressure	Pressão do traçado
+	Stroke preview	Pré-visualização do traço
 	Stroke Size	Tamanho do traçado
+	Stroke Subpaths…	Traçar subdemarcadores…
+	Stroke Subpath…	Traçar subdemarcador…
 	Stroke Width	Largura do traçado
 	Strokes	Traçados
 	Strokes to remove: {n} (Enter applies, Esc cancels)	Traços a remover: {n} (Enter aplica, Esc cancela)
 	Stroke…	Traçado…
 	Strong	Forte
+	Structure	Estrutura
 	Structure:	Estrutura:
 	Studio (Dark)	Studio (escuro)
 	Studio (Light)	Studio (claro)
@@ -3650,11 +3709,13 @@ smartSvg	Stop syncing this Smart Object	Parar sincronização deste objeto intel
 	Studio light	Studio claro
 	Studio Light Theme	Tema Studio claro
 	Studio Theme	Tema Studio
+	Style Library	Biblioteca de estilos
 	Style Options	Opções de estilo
 	Style Options…	Opções de estilo…
 	Style {name} saved	Estilo {name} salvo
 	Style: Normal	Estilo: Normal
 	Stylistic Alternates	Alternativas estilísticas
+	Stylistic Sets	Conjuntos estilísticos
 	Stylization	Estilização
 	Stylize	Estilização
 	Stylized dabs from a history state	Toques estilizados a partir de um estado do histórico
@@ -3667,6 +3728,7 @@ smartSvg	Stop syncing this Smart Object	Parar sincronização deste objeto intel
 	Subtract from selection  (⌥)	Subtrair da seleção  (⌥)
 	Subtract Front Shape	Subtrair forma frontal
 	Subtract Mask from Selection	Subtrair máscara da seleção
+	Subtract Path from Selection	Subtrair demarcador da seleção
 	Subtract Shapes at Overlap	Subtrair formas na sobreposição
 	Suggestions:	Sugestões:
 	Summarize…	Resumir…
@@ -3688,6 +3750,8 @@ smartSvg	SVG editor opened. Save the SVG to update this Smart Object.	Editor de 
 	System Info…	Informações do sistema…
 	System title bar	Barra de título do sistema
 	Tablet	Mesa digitalizadora
+	Tabular Lining	Alinhado tabular
+	Tabular Oldstyle	Antigo tabular
 	Take the shortcut from the other command and select it	Tirar o atalho do outro comando e selecioná-lo
 	Taper	Afinamento
 	Targa Options	Opções de Targa
@@ -3699,6 +3763,8 @@ smartSvg	SVG editor opened. Save the SVG to update this Smart Object.	Editor de 
 	Target Channel 8	Canal de destino 8
 	Target Channel 9	Canal de destino 9
 	Target Composite Channel	Canal de destino composto
+	Target Layer Mask	Definir máscara de camada como destino
+	Target Mode	Modo de destino
 	Target Path	Demarcador de destino
 	Target X	Alvo X
 	Target Y	Alvo Y
@@ -3712,7 +3778,10 @@ cameraRaw	Temperature	Temperatura
 	Tetrahedral	Tetraédrica
 	Text engine	Mecanismo de texto
 	Text file	Arquivo de texto
+	Text frame	Quadro de texto
 	Text Layer	Camada de texto
+	Text on path	Texto no demarcador
+	Text outline	Contorno do texto
 	Text Position:	Posição do texto:
 	Text Replacement	Substituição de texto
 cameraRaw	Texture	Textura
@@ -3720,13 +3789,22 @@ cameraRaw	Texture	Textura
 	Texture Each Tip	Texturizar cada ponta
 	Texturizer	Texturizador
 	Thaw Mask	Descongelar máscara
+	The actions changed. Request Replace Actions again.	As ações mudaram. Solicite Substituir ações novamente.
+	The Actions file is too large.	O arquivo de Ações é grande demais.
+	The Actions library changed. Choose the command again.	A biblioteca de Ações mudou. Escolha o comando novamente.
 	The active layer has no pixels here — turn on Sample All Layers or select a layer with pixels	A camada ativa não tem pixels aqui — ative Usar amostra de todas as camadas ou selecione uma camada com pixels
+@plural	The brush group “{group}” already has {n} brush of yours.|The brush group “{group}” already has {n} brushes of yours.	O grupo de pincéis “{group}” já tem {n} pincel seu.|O grupo de pincéis “{group}” já tem {n} pincéis seus.
 	The canvas is shown as sRGB. Choose a monitor profile in Edit › Color Settings.	A tela de pintura é exibida como sRGB. Escolha um perfil de monitor em Editar › Configurações de cores.
 	The canvas on {display} is shown as sRGB. Choose a monitor profile in Edit › Color Settings.	A tela de pintura em {display} é exibida como sRGB. Escolha um perfil de monitor em Editar › Configurações de cores.
+	The command permissions changed. Choose the command again.	As permissões do comando mudaram. Escolha o comando novamente.
 	The current gradient (pick one in Window › Gradients)	O degradê atual (escolha um em Janela › Degradês)
+	The destination document is no longer open. Choose another one.	O documento de destino não está mais aberto. Escolha outro.
+	The dialog names no action	A caixa de diálogo não indica nenhuma ação
+	The document changed. Open Count Group Name again.	O documento mudou. Abra Nome do grupo de contagem novamente.
 	The document does not have an embedded colour profile. Working space: {working}.	O documento não tem um perfil de cor incorporado. Espaço de trabalho: {working}.
 	The document has an embedded colour profile that does not match the working space.\nEmbedded: {embedded}\nWorking: {working}	O documento tem um perfil de cor incorporado que não corresponde ao espaço de trabalho.\nIncorporado: {embedded}\nEspaço de trabalho: {working}
 	The document is closed	O documento está fechado
+	The document or selected layers changed. Choose Duplicate Layer again.	O documento ou as camadas selecionadas mudaram. Escolha Duplicar camada novamente.
 	The document or selected layers changed. Please request deletion again.	O documento ou as camadas selecionadas mudaram. Solicite a exclusão novamente.
 	The document or Smart Filter changed. Reopen its dialog.	O documento ou o Filtro Inteligente mudou. Reabra sua caixa de diálogo.
 	The document “{name}” does not have an embedded {mode} profile.	O documento “{name}” não tem um perfil {mode} incorporado.
@@ -3738,11 +3816,13 @@ cameraRaw	Texture	Textura
 	The fill for this layer must be rasterized before proceeding. It will no longer be editable as a fill. Rasterize the fill?	Esta camada de preenchimento precisa ser rasterizada antes de continuar. O conteúdo do preenchimento não poderá mais ser editado. Rasterizar a camada?
 	The frame is locked	A moldura está bloqueada
 	The frame is unavailable	A moldura não está disponível
-	The GPU compositor is still being prepared	The GPU compositor is still being prepared
+	The GPU compositor is still being prepared	O compositor de GPU ainda está sendo preparado
 	The GPU compositor wasn't used: {reason}	O compositor de GPU não foi usado: {reason}
+@plural	The gradient group “{group}” already exists ({n} gradient).|The gradient group “{group}” already exists ({n} gradients).	O grupo de degradês “{group}” já existe ({n} degradê).|O grupo de degradês “{group}” já existe ({n} degradês).
 	The gradient the Gradient tool paints with	O degradê com que a ferramenta Degradê pinta
 	The History Brush source was deleted: set a new source in the History panel	A origem do pincel do histórico foi excluída: defina uma nova origem no painel Histórico
 	The keyboard shortcut set was not imported: {error}	O conjunto de atalhos de teclado não foi importado: {error}
+	The keyboard shortcuts were not saved: {error}	Os atalhos de teclado não foram salvos: {error}
 	The layer or its mask changed. Drag the mask onto the Trash again.	A camada ou a máscara mudou. Arraste a máscara para a Lixeira novamente.
 	The layers need {needed} of GPU memory and may hold {budget}, so edits that redraw the whole document do it on the CPU. Click to set GPU Memory.	As camadas precisam de {needed} de memória da GPU e podem ocupar {budget}, então as edições que redesenham o documento inteiro fazem isso na CPU. Clique para ajustar Memória da GPU.
 	The name in the save dialog was “{name}”.	O nome na caixa de diálogo Salvar era “{name}”.
@@ -3756,12 +3836,14 @@ cameraRaw	Texture	Textura
 	Thin	Fino
 fontWeight	Thin	Fina
 	This adjustment ({key}) is kept as imported and can't be edited yet.	Este ajuste ({key}) é mantido como foi importado e ainda não pode ser editado.
+	This custom shape can't be added to a shape layer with a path operation: choose New Layer	Esta forma personalizada não pode ser adicionada a uma camada de forma com uma operação de demarcador: escolha Nova camada
 	This document's layers need {needed} but may hold {budget}: whole-document redraws use the CPU	As camadas deste documento precisam de {needed} mas podem ocupar {budget}: o documento inteiro é redesenhado na CPU
 	This document's layers: {needed} of {budget} for layers	Camadas deste documento: {needed} de {budget} para camadas
 	This layer must be rasterized before proceeding.	Esta camada precisa ser rasterizada antes de continuar.
 	This Layer:	Esta camada:
 	This redraw took {seconds} s on the CPU.	Este redesenho na CPU levou {seconds} s.
 	This session: {reason}	Nesta sessão: {reason}
+	This shape can't be created	Não é possível criar esta forma
 	This shape layer must be rasterized before proceeding. It will no longer be editable as a shape. Rasterize the shape?	Esta camada de forma precisa ser rasterizada antes de continuar. Ela não poderá mais ser editada como forma. Rasterizar a forma?
 	This smart object must be rasterized before proceeding. Edit Contents will no longer be available. Rasterize the smart object?	Este objeto inteligente precisa ser rasterizado antes de continuar. O conteúdo não poderá mais ser editado. Rasterizar o objeto inteligente?
 	This type layer must be rasterized before proceeding. Its text will no longer be editable. Rasterize the type?	Esta camada de texto precisa ser rasterizada antes de continuar. O texto não poderá mais ser editado. Rasterizar o texto?
@@ -3790,6 +3872,7 @@ fontWeight	Thin	Fina
 cameraRaw	Tint	Tonalidade
 	Tiny	Minúsculo
 	Tiny Lens	Minilente
+	Tip	Ponta
 	Titling Alternates	Alternativas para títulos
 	To Center	Para o centro
 	To drop files, start PhotoCraft under XWayland: `{command}`	Para soltar arquivos, execute o PhotoCraft no XWayland: `{command}`
@@ -3835,6 +3918,7 @@ cameraRaw	Tint	Tonalidade
 	Transparency Shapes Layer	A transparência define a forma da camada
 	Transparency Threshold	Limiar de transparência
 	Transparent (default)	Transparente (padrão)
+	Transport	Transporte
 	Trap	Encaixe
 	Trap…	Trapping…
 	Tree	Árvore
@@ -3842,15 +3926,19 @@ cameraRaw	Tint	Tonalidade
 	Triangle Tool	Ferramenta Triângulo
 	Trilinear	Trilinear
 	Trim	Aparar
+	Trim Layers	Aparar camadas
 	Trim…	Aparar…
 	TrueType font	Fonte TrueType
 	Turn the prompt back on with Ask On Mismatch in Edit › Color Settings.	Reative a pergunta com Ask On Mismatch em Editar › Configurações de cores.
 	Twirl Clockwise	Torcer no sentido horário
 	Twirl Counterclockwise	Torcer no sentido anti-horário
 	Twirl…	Torcer…
+	Type editor	Editor de texto
 	Type Layer	Camada de texto
+	Type mask	Máscara de texto
 	Type Options	Opções de texto
 	Type Styles	Estilos de texto
+	Type transform	Transformação de texto
 	Type units	Unidades de texto
 	UI font size	Tamanho da fonte da interface
 	UI scale	Escala da interface
@@ -3887,11 +3975,13 @@ cameraRaw	Tint	Tonalidade
 	Untitled-1	Sem título-1
 	Update All Modified Content	Atualizar todo o conteúdo modificado
 	Update All Text Layers	Atualizar todas as camadas de texto
+	Update and Restart	Atualizar e reiniciar
 	Update Layer Comp	Atualizar composição de camadas
 	Update layer comp (visibility, position and appearance)	Atualizar composição de camadas (visibilidade, posição e aparência)
 	Update Modified Content	Atualizar conteúdo modificado
 	Update the current brush with these settings	Atualizar o pincel atual com estas configurações
 @plural	Updated {n} linked smart object changed on disk|Updated {n} linked smart objects changed on disk	{n} objeto inteligente vinculado alterado no disco foi atualizado|{n} objetos inteligentes vinculados alterados no disco foram atualizados
+	Updates have not been checked yet.	Ainda não foi verificado se há atualizações.
 smartSvg	Updates wait while another document or an editing dialog is active.	As atualizações aguardam enquanto outro documento ou caixa de diálogo de edição estiver ativa.
 	Upper	Superior
 	Urgency	Urgência
@@ -3911,6 +4001,7 @@ smartSvg	Updates wait while another document or an editing dialog is active.	As 
 	Use Legacy	Usar legado
 	Use legacy free transform	Usar transformação livre legada
 	Use Measurement Scale	Usar escala de medida
+	Use Open Documents	Usar documentos abertos
 	Use Previous Layer to Create Clipping Mask	Usar a camada anterior para criar máscara de corte
 	Use Selection In Source	Usar seleção na origem
 	Use Selection In Target	Usar seleção no destino
@@ -3956,9 +4047,11 @@ cameraRaw	Vibrance	Vibração
 	Vignette Feather	Difusão da vinheta
 	Vignette Highlights	Realces da vinheta
 	Vignette Midpoint	Ponto médio da vinheta
+	Vignette Removal	Remoção de vinheta
 	Vignette Roundness	Arredondamento da vinheta
 	Vignette Style	Estilo da vinheta
 	Vignetting	Vinheta
+cameraRaw	Vignetting	Vinheta
 	Vine Color	Cor da trepadeira
 	Vine With Flowers	Trepadeira com flores
 	Vine With Leaves	Trepadeira com folhas
@@ -3966,10 +4059,13 @@ cameraRaw	Vibrance	Vibração
 	violet	violeta
 	Violet, Orange	Violeta, laranja
 	Visible	Visível
+	Visible Layers Only	Somente camadas visíveis
 	Vulkan	Vulkan
 	W	L
 	W x H x Resolution	L x A x Resolução
+	Wait for the Actions library to load.	Aguarde o carregamento da biblioteca de Ações.
 	Wait for the current job to finish.	Aguarde a conclusão da tarefa atual.
+	Waiting removals	Remoções pendentes
 	Wand	Varinha
 	Warm	Quente
 	Warming Filter (81)	Filtro quente (81)
@@ -4049,6 +4145,7 @@ cameraRaw	Yellow	Amarelo
 	yellow	amarelo
 	Yellow  ·  Blue	Amarelo  ·  Azul
 	Yellows	Amarelos
+	You must save to at least one file type.	Você precisa salvar em pelo menos um tipo de arquivo.
 	Your keyboard shortcut set {set} is in use here: {n} shortcuts differ from the defaults. Edit › Keyboard Shortcuts shows them; Reset All to Defaults undoes this.	Seu conjunto de atalhos de teclado {set} está em uso aqui: {n} atalhos diferem dos padrões. Editar › Atalhos de teclado os mostra; Redefinir tudo para os padrões desfaz isso.
 	ZigZag	Zigue-zague
 	Zigzag	Zigue-zague
@@ -4064,6 +4161,7 @@ navigator	Zoom	Zoom
 	Zoom with scroll wheel	Zoom com a roda de rolagem
 	Zoom with trackpad pinch	Zoom com pinça no trackpad
 	{added}, {removed} subtracted	{added}, {removed} subtraídos
+	{count} stored slices past the first {max} were ignored	{count} fatias armazenadas além das primeiras {max} foram ignoradas
 	{file} is not a style library (.asl)	{file} não é uma biblioteca de estilos (.asl)
 	{index} of {total}	{index} de {total}
 	{key} to subtract	{key} para subtrair
@@ -4084,6 +4182,7 @@ navigator	Zoom	Zoom
 @plural	{n} action file loaded|{n} action files loaded	{n} arquivo de ações carregado|{n} arquivos de ações carregados
 @plural	{n} action|{n} actions	{n} ação|{n} ações
 	{n} commands are not in PhotoCraft.	{n} comandos não existem no PhotoCraft.
+@plural	{n} document|{n} documents	{n} documento|{n} documentos
 @plural	{n} file could not be loaded: {errors}|{n} files could not be loaded: {errors}	Não foi possível carregar {n} arquivo: {errors}|Não foi possível carregar {n} arquivos: {errors}
 @plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	{n} camada registrada por esta composição foi excluída. Atualize a composição ou limpe o aviso.|{n} camadas registradas por esta composição foram excluídas. Atualize a composição ou limpe o aviso.
 @plural	{n} Layer|{n} Layers	{n} camada|{n} camadas
@@ -4098,6 +4197,7 @@ navigator	Zoom	Zoom
 @plural	{n} step has no PhotoCraft equivalent yet|{n} steps have no PhotoCraft equivalent yet	{n} etapa ainda não tem equivalente no PhotoCraft|{n} etapas ainda não têm equivalente no PhotoCraft
 @plural	{n} step with no Photoshop equivalent left out|{n} steps with no Photoshop equivalent left out	{n} etapa sem equivalente no Photoshop foi omitida|{n} etapas sem equivalente no Photoshop foram omitidas
 @plural	{n} step|{n} steps	{n} etapa|{n} etapas
+	{ok} written to {dir}	{ok} gravados em {dir}
 	{path}: the path is not valid Unicode; rename the file and open it again.	{path}: o caminho não é Unicode válido; renomeie o arquivo e abra-o novamente.
 	{path}: the path is not valid Unicode; save under another name.	{path}: o caminho não é Unicode válido; salve com outro nome.
 	{set} (modified)	{set} (modificado)
@@ -4109,6 +4209,8 @@ navigator	Zoom	Zoom
 	{verb} {mask} {layer}	{verb} {mask} {layer}
 @plural	{warning} (+{n} more brush preset warning)|{warning} (+{n} more brush preset warnings)	{warning} (+{n} outro aviso de predefinição de pincel)|{warning} (+{n} outros avisos de predefinição de pincel)
 @plural	{what} with {n} warning|{what} with {n} warnings	{what} com {n} aviso|{what} com {n} avisos
+@plural	{what}: {n} file failed|{what}: {n} files failed	{what}: falha em {n} arquivo|{what}: falha em {n} arquivos
+@plural	{what}: {n} Image Assets output failed|{what}: {n} Image Assets outputs failed	{what}: falha em {n} saída de Recursos de imagem|{what}: falha em {n} saídas de Recursos de imagem
 	{w} px x {h} px ({ppi} ppi)	{w} px x {h} px ({ppi} ppi)
 	{w} {unit} x {h} {unit} ({ppi} ppi)	{w} {unit} x {h} {unit} ({ppi} ppi)
 	{zoom}%	{zoom}%

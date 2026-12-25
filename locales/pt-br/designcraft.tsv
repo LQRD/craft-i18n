@@ -11,10 +11,138 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
+	(Paragraph Font)	(Fonte do parágrafo)
+	+ Add Version	+ Adicionar versão
+	A file per layout	Um arquivo por layout
+	Active Layer	Camada ativa
+	Add Document	Adicionar documento
+	Add Document…	Adicionar documento…
+	Add Hyphenation Exception	Adicionar exceção de hifenização
+	Add Selection	Adicionar seleção
 	Adjust Layout	Ajustar layout
 	Adjust Layout…	Ajustar layout…
 	Adjust font size	Ajustar tamanho da fonte
 	Adjust locked content	Ajustar conteúdo bloqueado
+	Align On:	Alinhar em:
+	Align to Page	Alinhar à página
+	Align to baseline grid	Alinhar à grade de linha de base
+	All Documents	Todos os documentos
+	All Inks	Todas as tintas
+	All Lines in Paragraph	Todas as linhas do parágrafo
+	All Spots to Process	Converter todas as cores especiais em cores de processo
+	All layouts in one PDF	Todos os layouts em um PDF
+	All records	Todos os registros
+	Alternating Row Fills	Preenchimentos de linha alternados
+	Apply Cell Style	Aplicar estilo de célula
+	Apply Object Style	Aplicar estilo de objeto
+	Apply Paragraph Style	Aplicar estilo de parágrafo
+	Apply Parent to Pages	Aplicar página-mestre às páginas
+	Apply Parent to Pages…	Aplicar página-mestre às páginas…
+	Apply Table Style	Aplicar estilo de tabela
+	Apply to Stroke	Aplicar ao traçado
+	At Start/End of Paragraph	No início/fim do parágrafo
+	Auto Leading:	Entrelinha automática:
 	Auto-adjust margins to page size changes	Ajustar margens automaticamente às alterações de tamanho da página
+	Base Color:	Cor base:
+	Baseline Grid	Grade de linha de base
+	Baseline Shift:	Deslocamento da linha de base:
+	Bind to frame	Vincular ao quadro
+	Bleed	Sangria
+	Bleed Marks	Marcas de sangria
+	Bullets and Numbering	Marcadores e numeração
+	Cell Fill	Preenchimento da célula
+	Cell Options	Opções de célula
+	Cell Stroke	Traçado da célula
+	Cell Style	Estilo de célula
+	Cell Style Options…	Opções de estilo de célula…
+	Center in frame	Centralizar no quadro
+	Centered tab	Tabulação centralizada
+	Character Style Options	Opções de estilo de caractere
+	Character Style Options…	Opções de estilo de caractere…
+	Character Style:	Estilo de caractere:
+	Character Styles panel	Painel de estilos de caractere
+	Choose a link.	Escolha um link.
+	Choose at least one layout.	Escolha pelo menos um layout.
+	Clip to Frame	Recortar no quadro
+	Close Book	Fechar livro
+	Collect objects with the Content Collector (B); place them with the Content Placer.	Colete objetos com o Coletor de conteúdo (B); insira-os com o Posicionador de conteúdo.
+	Color Group Options	Opções de grupo de cores
+	Color Group Options…	Opções de grupo de cores…
+	Color Mode:	Modo de cor:
+	Color Type:	Tipo de cor:
+	Colors and Inks	Cores e tintas
+	Colors and Inks: {process} process, {spot} spot	Cores e tintas: processo {process}, especiais {spot}
+	Column Separator	Separador de coluna
+	Column Width	Largura da coluna
+	Column spacing	Espaçamento entre colunas
+	Columns first	Colunas primeiro
+	Compress images	Compactar imagens
+	Conditional Text	Texto condicional
+	Convert to Text	Converter em texto
+	Conveyor	Esteira
+	Create Merged Document…	Criar documento mesclado…
+	Create New Layer	Criar nova camada
+	Create Printing Instructions	Criar instruções de impressão
+	Create Table	Criar tabela
+	Create Table…	Criar tabela…
+	Crop Marks	Marcas de corte
+	Current Page Number	Número da página atual
+	Custom Tracking/Kerning	Espaçamento/kerning personalizados
+	Delete Column	Excluir coluna
+	Delete Condition	Excluir condição
+	Delete Endnote	Excluir nota de fim
+	Delete Footnote	Excluir nota de rodapé
+	Delete Page	Excluir página
+	Delete Pages	Excluir páginas
+	Delete Paragraph Style	Excluir estilo de parágrafo
+	Delete Row	Excluir linha
+	Delete Swatch	Excluir amostra
+	Delete Tab	Excluir tabulação
+	Delete Table	Excluir tabela
+	Delete Unused Layers	Excluir camadas não utilizadas
+	Display Border if Paragraph Splits Across Frames/Columns	Exibir borda se o parágrafo se dividir entre quadros/colunas
+	Do Not Align to Baseline Grid	Não alinhar à grade de linha de base
+	Do not Print or Export	Não imprimir nem exportar
+	Document Endnote Options	Opções de notas de fim do documento
+	Document Endnote Options…	Opções de notas de fim do documento…
+	Document Footnote Options	Opções de notas de rodapé do documento
+	Document Footnote Options...	Opções de notas de rodapé do documento...
+	Document Footnote Options…	Opções de notas de rodapé do documento…
+	Document Preferences	Preferências do documento
+	Document Recovery Data	Dados de recuperação do documento
+	Document…	Documento…
+	Draw Missing Glyphs from Fallback Fonts	Desenhar glifos ausentes com fontes substitutas
+	Duplicate Layer "{name}"	Duplicar camada "{name}"
+	Edit Endnote	Editar nota de fim
+	Edit Page	Editar página
+	Edit the gradient's stops in the Gradient panel.	Edite as paradas do gradiente no painel Gradiente.
+	Em Box Bottom	Base do quadratim
+	Em Box Top	Topo do quadratim
+	Embedded images: {embedded}	Imagens embutidas: {embedded}
+	Entire Publication	Publicação inteira
+	Files to export: {n}	Arquivos a exportar: {n}
+	Fill proportionally	Preencher proporcionalmente
+	First Baseline	Primeira linha de base
+	Fit Page in Window	Ajustar página na janela
+	Fit content to frame	Ajustar conteúdo ao quadro
+	Fit proportionally	Ajustar proporcionalmente
+	Font Style	Estilo da fonte
+	Fonts in Document	Fontes no documento
+	Fonts: {used} in use, {missing} unavailable	Fontes: {used} em uso, {missing} indisponíveis
+	Footer Rows	Linhas de rodapé
+	Footnote Formatting	Formatação de notas de rodapé
+	Footnote Options	Opções de notas de rodapé
+	Footnote Reference	Referência da nota de rodapé
+	Footnote Reference Number in Text	Número da referência da nota de rodapé no texto
+	Footnote Text	Texto da nota de rodapé
+	Footnotes	Notas de rodapé
+	Full-Width Line-End Punctuation	Pontuação de largura total no fim da linha
+	Gap Color:	Cor do espaço:
+	Gap Tint:	Tonalidade do espaço:
+	Glyph Scaling:	Escala de glifos:
+	Glyphs…	Glifos…
+	Go To	Ir para
+	Go To First Page	Ir para a primeira página
+	Go To Last Page	Ir para a última página
 	Max:	Máx.:
 	Set font size limits	Definir limites de tamanho da fonte

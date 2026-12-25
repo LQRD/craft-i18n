@@ -3331,3 +3331,143 @@ liquify-kind	meshes
 @msg	no script dialog waits
 	No script has kept file access.
 @msg	no selected object fits on the sheet
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+	Dash:
+	Dashed Arrow
+@msg	dashOffset needs a dash pattern
+@msg	data key `{k}`: letters, digits, -, _ and . (not name or vc-…)
+@msg	data must be an object of key: value, not {v}
+@msg	Data Recovery can't keep copies in {path}: {e}
+@msg	data set `{name}` holds a control character, which a variable library can't hold
+@msg	data set `{name}` holds a graph value for `{var}` with {_1}
+@msg	data set `{name}` holds a graph value for `{var}` without rows or series
+@msg	data set `{name}` holds an image value for `{var}` that isn't a file's absolute path
+@msg	data set `{name}` starts or ends with white space, which a variable library can't hold
+@msg	data set `{set}` holds a graph value for `{var}` with {_1}
+	Data Set Name
+@msg	data takes at most {MAX_DATA} keys at once
+@msg	dataBase64 is not base64
+@msg	dataset `{name}` already exists
+@msg	dataset `{to}` already exists
+@msg	DataView must be called with new
+@msg	DataView.prototype.{name} was called on a value that is not a DataView
+@msg	date `{d}`: YYYY-MM-DD
+@msg	Date.prototype method called on a value that is not a Date object
+@msg	Date.prototype[Symbol.toPrimitive] was called on a value that is not an object
+@msg	Date.prototype[Symbol.toPrimitive] was given a hint that is not "string", "number" or "default"
+	Dawn
+@msg	DCS files can only be placed linked: use File › Place with Link on
+@msg	decoded data is too large
+	Decrease Arc Size
+	Deep
+@msg	default is not one of the options
+@msg	defaultStrokeCap must be a StrokeCap value
+@msg	defaultStrokeDashOffset must be from -1000000 to 1000000 points
+@msg	defaultStrokeDashOffset needs defaultStrokeDashes first
+@msg	defaultStrokeJoin must be a StrokeJoin value
+@msg	defaultStrokeMiterLimit must be from 1 to 500
+@msg	defaultStrokeWidth must be from 0 to 1000 points
+	Defend
+@msg	define a variable first
+	Define Grid can only change the document where it was opened.
+	Delete Brushes
+	Delete Effect
+	Delete Effects
+	Delete Fill
+	Delete from Custom Dictionary
+	Delete Gradient Preset
+	Delete Items
+	Delete Raster
+	Delete Set
+	Delete Stroke
+	Delete SVG Filter
+	Delete Symbols
+	Delete the selected brushes?
+	Delete the selected items and their artwork?
+	Delete the selected symbol?
+	Delete the selected symbols?
+	Delete this layer and its artwork?
+@plural	Delete this {n} swatch or group?|Delete these {n} swatches and groups?
+	Denominator
+	Dense Hatching
+	Dense Stipple
+	Deny
+	Deselect any selected blends before applying the options for new blends.
+	Detach
+@msg	detect must be true or false
+	Devanagari
+digits	Devanagari
+	Dew
+@msg	Dialog unavailable
+	Dialogue UI
+	Diamond gradient
+	Diamonds
+@msg	did not finish loading within {secs} s
+@msg	different horizontalScale and verticalScale are not available yet
+	Digits:
+@msg	Dimension is locked or hidden
+	Dimension Lines
+@msg	Dimension mode does not match its source
+	Dimension Text
+	Dimension Type
+@msg	direct-select anchor points of a path
+	Direct-select anchor points to edit them.
+@msg	direct-select the anchor points to remove
+@msg	direct-select two or three anchor points, or give `points`
+	Disable Listed Plug-ins and Continue
+	Disabled plug-ins
+	Display Bitmaps as Anti-Aliased Images
+	Display Bitmaps as Anti-Aliased Images in Pixel Preview
+	Distance from Object
+	Distance from the media's top edge.
+@msg	distance must be > 0
+	Distribute Evenly
+	Dither Amount:
+	Divide and Outline Will Remove Unpainted Artwork
+	Divide into Dashes
+	Divide into Dashes…
+	Divider
+	Divisions
+	Do you want to reset profiles?
+	Document Color Profile
+	Document colors
+	Document Setup can only change the document where it was opened.
+	Document Tabs
+@msg	document.setup reported no settings
+@msg	DocumentPreset.{key} must be {kind}
+@msg	DocumentPreset.{k} is not available yet
+@msg	DocumentPreviewMode.PixelPreview is not available yet
+	Documents (VectorCraft, PDF, .ai, EPS): on, one locked object updated when the file changes; off, an editable copy of the art.
+	Don't Color Manage This Document
+	Don't show again
+@msg	doScript needs the action's name and its set's name
+@msg	doScript needs the action's name and its set's name, as strings
+@msg	doScript takes an action's name, its set's name and dialogs
+@msg	doScript's dialogs must be true or false
+	Double-Click Adds Anchor Points
+	Double-click to edit
+	Double-click to insert {base} (U+{code}) instead: a presentation form does not join, the letter does.
+	Double-Click to Isolate
+	Double-click to replace
+	Double-clicking a path segment with the Direct Selection tool adds an anchor point there.
+	Downloading is off. Install or Refresh List turns it on, for every Craft app.
+	Drag a face, an edge or the ring to rotate. Shift turns about one screen axis.
+	Drag a light to move it. The arrow keys move the focused light; Shift steps 15°.
+	Drag Direction
+	Dragging sideways on a numeric field's label changes the field's value.
+	Draw Dashed Lines as Solid Lines
+	Draw Inner Paths First
+	Draw the Nearest Path Next
+	Drawing
+	Drawing a rectangle, ellipse, polygon, star or line opens the Transform panel if it is closed.
+	Drawing and Editing Paths
+	Drawing tools show a crosshair pointer instead of their icon; Caps Lock does the same while it is on.
+	Draws ellipses and circles.
+	Draws guides as solid lines or as dots, including the guides already in the document.
+	Draws paths point by point, with straight segments and smooth curves.
+	Draws polygons with sides of equal length.
+	Draws rectangles and squares.
+	Draws rectangles with rounded corners.
+	Draws smooth curves through the points you click.
+	Draws stars.
+	Draws the ends of direction handles as solid dots, hollow dots or larger solid dots.

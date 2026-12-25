@@ -3255,25 +3255,53 @@ swatch	Cyan Green	Verde-ciano
 	Dash Pattern	Padrão de tracejado
 @msg	dash takes at most {MAX_DASHES} lengths	o tracejado aceita no máximo {MAX_DASHES} comprimentos
 	Dash Trail	Rastro tracejado
+	Dash:	Traço:
 	Dashed	Tracejado
+	Dashed Arrow	Seta tracejada
 	Dashed Border	Borda tracejada
 	Dashed Line	Linha tracejada
 	Dashes to Geometry	Traços em geometria
 	Dashes to Geometry…	Traços em geometria…
+@msg	dashOffset needs a dash pattern	dashOffset precisa de um padrão de tracejado
+@msg	data key `{k}`: letters, digits, -, _ and . (not name or vc-…)	chave de dados `{k}`: letras, dígitos, -, _ e . (não name nem vc-…)
+@msg	data must be an object of key: value, not {v}	data deve ser um objeto de chave: valor, não {v}
 	Data Recovery	Recuperação de dados
 @msg	Data Recovery has nowhere to keep copies: set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	A recuperação de dados não tem onde guardar cópias: defina Preferências → Manuseio de arquivos → Recuperação de dados → Pasta (recoveryFolder)
+@msg	Data Recovery can't keep copies in {path}: {e}	A recuperação de dados não pode guardar cópias em {path}: {e}
 	Data Set	Conjunto de dados
+@msg	data set `{name}` holds a control character, which a variable library can't hold	o conjunto de dados `{name}` contém um caractere de controle, que uma biblioteca de variáveis não pode conter
+@msg	data set `{name}` holds a graph value for `{var}` with {_1}	o conjunto de dados `{name}` contém um valor de gráfico para `{var}` com {_1}
+@msg	data set `{name}` holds a graph value for `{var}` without rows or series	o conjunto de dados `{name}` contém um valor de gráfico para `{var}` sem linhas nem séries
+@msg	data set `{name}` holds an image value for `{var}` that isn't a file's absolute path	o conjunto de dados `{name}` contém um valor de imagem para `{var}` que não é o caminho absoluto de um arquivo
+@msg	data set `{name}` starts or ends with white space, which a variable library can't hold	o conjunto de dados `{name}` começa ou termina com espaço em branco, que uma biblioteca de variáveis não pode conter
+@msg	data set `{set}` holds a graph value for `{var}` with {_1}	o conjunto de dados `{set}` contém um valor de gráfico para `{var}` com {_1}
+	Data Set Name	Nome do conjunto de dados
+@msg	data takes at most {MAX_DATA} keys at once	data aceita no máximo {MAX_DATA} chaves por vez
 @msg	data the program reads is damaged or cut short, or the program asks for a position in a file that has none	os dados lidos pelo programa estão corrompidos ou incompletos, ou o programa solicita uma posição inexistente no arquivo
+@msg	dataBase64 is not base64	dataBase64 não é base64
+@msg	dataset `{name}` already exists	o conjunto de dados `{name}` já existe
+@msg	dataset `{to}` already exists	o conjunto de dados `{to}` já existe
+@msg	DataView must be called with new	DataView deve ser chamado com new
+@msg	DataView.prototype.{name} was called on a value that is not a DataView	DataView.prototype.{name} foi chamado em um valor que não é um DataView
 	Data…	Dados…
 	Date (YYYY-MM-DD)	Data (AAAA-MM-DD)
 	Date (YYYYMMDD)	Data (AAAAMMDD)
+@msg	date `{d}`: YYYY-MM-DD	data `{d}`: AAAA-MM-DD
+@msg	Date.prototype method called on a value that is not a Date object	Método de Date.prototype chamado em um valor que não é um objeto Date
+@msg	Date.prototype[Symbol.toPrimitive] was called on a value that is not an object	Date.prototype[Symbol.toPrimitive] foi chamado em um valor que não é um objeto
+@msg	Date.prototype[Symbol.toPrimitive] was given a hint that is not "string", "number" or "default"	Date.prototype[Symbol.toPrimitive] recebeu uma indicação que não é "string", "number" nem "default"
+	Dawn	Amanhecer
+@msg	DCS files can only be placed linked: use File › Place with Link on	Arquivos DCS só podem ser colocados como vinculados: use Arquivo › Colocar com Vincular ativado
 	De-Interlace…	Desentrelaçar…
 	Decimal-Justified Tab	Parada de tabulação decimal
 	Decimal:	Decimal:
 @msg	decimals must be {_1}–{_2} (got {_3})	as casas decimais devem estar entre {_1} e {_2} (recebido {_3})
+@msg	decoded data is too large	os dados decodificados são grandes demais
 	Decorative	Decorativo
+	Decrease Arc Size	Diminuir tamanho do arco
 	Decrease Font Size	Diminuir tamanho da fonte
 	Decrease Font Size by Five Steps	Diminuir tamanho da fonte em cinco incrementos
+	Deep	Profundas
 	Deep Amber	Âmbar profundo
 	Deep Azure	Azul-celeste profundo
 	Deep Blue	Azul profundo
@@ -3293,12 +3321,22 @@ swatch	Cyan Green	Verde-ciano
 	Default Fill and Stroke	Preenchimento e traçado padrão
 	Default Fill and Stroke (D)	Preenchimento e traçado padrão (D)
 	Default Graphic Style	Estilo gráfico padrão
+@msg	default is not one of the options	o valor padrão não é uma das opções
 	Default Language	Idioma padrão
 	Default Position	Posição padrão
 	Default Printer	Impressora padrão
 	Default Swatches	Amostras padrão
+@msg	defaultStrokeCap must be a StrokeCap value	defaultStrokeCap deve ser um valor de StrokeCap
+@msg	defaultStrokeDashOffset must be from -1000000 to 1000000 points	defaultStrokeDashOffset deve ser de -1000000 a 1000000 pontos
+@msg	defaultStrokeDashOffset needs defaultStrokeDashes first	defaultStrokeDashOffset precisa de defaultStrokeDashes primeiro
+@msg	defaultStrokeJoin must be a StrokeJoin value	defaultStrokeJoin deve ser um valor de StrokeJoin
+@msg	defaultStrokeMiterLimit must be from 1 to 500	defaultStrokeMiterLimit deve ser de 1 a 500
+@msg	defaultStrokeWidth must be from 0 to 1000 points	defaultStrokeWidth deve ser de 0 a 1000 pontos
+	Defend	Defesa
 	Deferred Effects	Efeitos adiados
 	Define a variable first	Defina uma variável primeiro
+@msg	define a variable first	defina uma variável primeiro
+	Define Grid can only change the document where it was opened.	Definir grade só pode alterar o documento em que foi aberto.
 	Define Grid…	Definir grade…
 	Define Perspective Grid	Definir grade de perspectiva
 	Define Perspective Grid…	Definir grade de perspectiva…
@@ -3313,14 +3351,20 @@ swatch	Cyan Green	Verde-ciano
 	Delete Artboard	Excluir prancheta
 	Delete Artboards	Excluir pranchetas
 	Delete Brush	Excluir pincel
+	Delete Brushes	Excluir pincéis
 	Delete Character Style	Excluir estilo de caractere
 	Delete Color	Excluir cor
 	Delete Data Set	Excluir conjunto de dados
 	Delete Data Sets	Excluir conjuntos de dados
 	Delete Design	Excluir design
+	Delete Effect	Excluir efeito
+	Delete Effects	Excluir efeitos
 	Delete Empty Artboards	Excluir pranchetas vazias
 	Delete Export Preset	Excluir predefinição de exportação
+	Delete Fill	Excluir preenchimento
 	Delete Freeform Point	Excluir ponto livre
+	Delete from Custom Dictionary	Excluir do dicionário personalizado
+	Delete Gradient Preset	Excluir predefinição de gradiente
 	Delete Graphic Style	Excluir estilo gráfico
 	Delete Graphic Style (Alt-click: without asking)	Excluir estilo gráfico (Alt-clique: sem perguntar)
 	Delete Graphic Styles	Excluir estilos gráficos
@@ -3329,6 +3373,7 @@ swatch	Cyan Green	Verde-ciano
 	Delete Guides	Excluir guias
 	Delete Image Trace Preset	Excluir predefinido de traçado de imagem
 	Delete Instances	Excluir instâncias
+	Delete Items	Excluir itens
 	Delete Library	Excluir biblioteca
 	Delete Library Group	Excluir grupo de biblioteca
 	Delete Library Item	Excluir item da biblioteca
@@ -3342,29 +3387,40 @@ swatch	Cyan Green	Verde-ciano
 	Delete Preset	Excluir predefinido
 	Delete Print Preset	Excluir predefinido de impressão
 	Delete Profile	Excluir perfil
+	Delete Raster	Excluir imagem rasterizada
 	Delete Removes Anchor Points and Keeps Paths Joined	Delete remove pontos de ancoragem e mantém os caminhos unidos
 	Delete removes the selected anchor points and refits the curve around each one, instead of opening the path there.	Delete remove os pontos de ancoragem selecionados e reajusta a curva em torno de cada um, em vez de abrir o caminho ali.
 	Delete Save for Web Preset	Excluir predefinido de salvar para a Web
 	Delete Selected Item	Excluir item selecionado
 	Delete Selection	Excluir seleção
+	Delete Set	Excluir conjunto
 	Delete Slice	Excluir fatia
 	Delete Slices	Excluir fatias
 	Delete Spine Point	Excluir ponto de coluna
 	Delete Stop	Excluir parada
+	Delete Stroke	Excluir traçado
 	Delete Style	Excluir estilo
 	Delete Styles	Excluir estilos
+	Delete SVG Filter	Excluir filtro SVG
 	Delete Swatch	Excluir amostra
 	Delete Symbol	Excluir símbolo
+	Delete Symbols	Excluir símbolos
 	Delete Tab	Excluir parada de tabulação
 	Delete the graphic style “{name}”?	Excluir o estilo gráfico “{name}”?
 	Delete the library “{name}”?	Excluir a biblioteca “{name}”?
+	Delete the selected brushes?	Excluir os pincéis selecionados?
+	Delete the selected items and their artwork?	Excluir os itens selecionados e sua arte?
+	Delete the selected symbol?	Excluir o símbolo selecionado?
+	Delete the selected symbols?	Excluir os símbolos selecionados?
 	Delete Theme	Excluir tema
 	Delete theme	Excluir tema
 	Delete these {count} swatches and groups?	Excluir estas {count} amostras e grupos?
 	Delete these {n} graphic styles?	Excluir estes {n} estilos gráficos?
+	Delete this layer and its artwork?	Excluir esta camada e sua arte?
 	Delete this saved preset	Excluir este predefinido salvo
 	Delete this {n} graphic style?	Excluir este {n} estilo gráfico?
 @plural	Delete this {n} graphic style?|Delete these {n} graphic styles?	Excluir este {n} estilo gráfico?|Excluir estes {n} estilos gráficos?
+@plural	Delete this {n} swatch or group?|Delete these {n} swatches and groups?	Excluir esta {n} amostra ou grupo?|Excluir estas {n} amostras e grupos?
 	Delete Toolbar	Excluir barra de ferramentas
 	Delete Transparency Flattener Preset	Excluir predefinido de achatamento de transparência
 	Delete Variable	Excluir variável
@@ -3374,44 +3430,72 @@ swatch	Cyan Green	Verde-ciano
 	Delete Workspace	Excluir espaço de trabalho
 	Delete {kind} Style	Excluir estilo de {kind}
 	Delete “{name}”?	Excluir “{name}”?
+	Denominator	Denominador
 	Dense Flecks	Pintas densas
+	Dense Hatching	Hachuras densas
+	Dense Stipple	Pontilhado denso
+	Deny	Negar
 	Depth:	Profundidade:
 	Descender	Descendente
 	Designed by {designer}	Desenhada por {designer}
+	Deselect any selected blends before applying the options for new blends.	Desmarque as mesclagens selecionadas antes de aplicar as opções para novas mesclagens.
 	Design…	Projeto…
 	Desired	Desejado
 	Destination Folder:	Pasta de destino:
+	Detach	Desanexar
 	Detach Object from Path	Desanexar objeto do caminho
 	Detail	Detalhe
 	Detail:	Detalhe:
+@msg	detect must be true or false	detect deve ser true ou false
+	Devanagari	Devanágari
+digits	Devanagari	Devanágari
 	Device to Simulate:	Dispositivo a simular:
 	Devices	Dispositivos
+	Dew	Orvalho
 	Diagonal Stripes	Listras diagonais
 	Dialog	Diálogo
+@msg	Dialog unavailable	Caixa de diálogo indisponível
+	Dialogue UI	Interface de diálogo
 	Diamond (open)	Losango (aberto)
 	Diamond Gradient	Gradiente em losango
+	Diamond gradient	Gradiente em losango
+	Diamonds	Losangos
+@msg	did not finish loading within {secs} s	não terminou de carregar em {secs} s
 	Differences from [Default]:	Diferenças em relação a [Padrão]:
 	Differences from VectorCraft Default:	Diferenças em relação ao padrão do VectorCraft:
 	Differences from {preset}:	Diferenças de {preset}:
+@msg	different horizontalScale and verticalScale are not available yet	valores diferentes de horizontalScale e verticalScale ainda não estão disponíveis
 	Diffuse	Difuso
 	Diffuse Glow	Brilho difuso
 	Diffuse Glow…	Brilho difuso…
+	Digits:	Dígitos:
 	Dim Copies to:	Atenuar cópias para:
 	Dim Images to:	Esmaecer imagens para:
 	Dimension	Cota
+@msg	Dimension is locked or hidden	A cota está bloqueada ou oculta
+	Dimension Lines	Linhas de cota
+@msg	Dimension mode does not match its source	O modo da cota não corresponde à sua origem
 @msg	Dimension point is outside the canvas	O ponto da cota está fora da tela
 @msg	Dimension size is outside its supported range	O tamanho da cota está fora do intervalo aceito
+	Dimension Text	Texto da cota
 	Dimension Tool	Ferramenta Cota
 	Dimension Tool Options	Opções da ferramenta Cota
+	Dimension Type	Tipo de cota
 	Direct Selection	Seleção direta
 	Direct Selection Tool	Ferramenta Seleção direta
+@msg	direct-select anchor points of a path	selecione diretamente pontos de ancoragem de um caminho
 @msg	direct-select anchor points to cut at (not the end points of open paths)	selecione diretamente os pontos de ancoragem onde cortar (não as extremidades de caminhos abertos)
+	Direct-select anchor points to edit them.	Selecione diretamente pontos de ancoragem para editá-los.
+@msg	direct-select the anchor points to remove	selecione diretamente os pontos de ancoragem a remover
+@msg	direct-select two or three anchor points, or give `points`	selecione diretamente dois ou três pontos de ancoragem ou informe `points`
 	Direction Balance	Equilíbrio de direção
 	Direction Handles	Alças de direção
 	Directives	Diretivas
 	Disable and Continue	Desativar e continuar
 	Disable Auto Add/Delete	Desativar adicionar/excluir automático
+	Disable Listed Plug-ins and Continue	Desativar plug-ins listados e continuar
 	Disable Opacity Mask	Desativar máscara de opacidade
+	Disabled plug-ins	Plug-ins desativados
 	Discard Empty Type	Descartar texto vazio
 	Discard Recovered Documents	Descartar documentos recuperados
 	Discard White Overprint in Output	Descartar sobreimpressão branca na saída
@@ -3422,29 +3506,42 @@ swatch	Cyan Green	Verde-ciano
 	Display All Blacks Accurately	Exibir todos os pretos com precisão
 	Display All Blacks as Rich Black	Exibir todos os pretos como preto rico
 	Display All Blacks as Rich Black shows pure CMYK black (black ink alone at 100%) as RGB black on the canvas; Display All Blacks Accurately converts it through the CMYK working space.	Exibir todos os pretos como preto rico mostra o preto CMYK puro (apenas tinta preta a 100%) como preto RGB na tela; Exibir todos os pretos com precisão o converte pelo espaço CMYK de trabalho.
+	Display Bitmaps as Anti-Aliased Images	Exibir bitmaps como imagens suavizadas
 	Display Bitmaps as Anti-aliased Images in Pixel Preview	Exibir bitmaps como imagens suavizadas na visualização de pixels
+	Display Bitmaps as Anti-Aliased Images in Pixel Preview	Exibir bitmaps como imagens suavizadas na visualização de pixels
 	Display Options	Opções de exibição
 	Display Print Size at 100% Zoom	Exibir tamanho de impressão no zoom de 100%
+	Distance from Object	Distância do objeto
+	Distance from the media's top edge.	Distância da borda superior da mídia.
+@msg	distance must be > 0	distance deve ser > 0
 	Distance:	Distância:
 	Distort & Transform	Distorcer e transformar
 	Distort Appearance	Distorcer aparência
 	Distort Linear Gradients	Distorcer gradientes lineares
 	Distort Pattern Fills	Distorcer preenchimentos de padrão
+	Distribute Evenly	Distribuir uniformemente
 	Distribute Objects:	Distribuir objetos:
 	Distribute Spacing	Distribuir espaçamento
 	Distribute Spacing:	Distribuir espaçamento:
 	Dither	Pontilhado
+	Dither Amount:	Intensidade do pontilhado:
 	Dither:	Dither:
+	Divide and Outline Will Remove Unpainted Artwork	Dividir e Contorno removem a arte sem pintura
 	Divide Horizontally Into	Dividir horizontalmente em
 @msg	divide into 1 to {MAX_PIECES} slices	divida em 1 a {MAX_PIECES} fatias
+	Divide into Dashes	Dividir em traços
+	Divide into Dashes…	Dividir em traços…
 	Divide Objects Below	Dividir objetos abaixo
 @msg	Divide Objects Below: select a path	Dividir objetos abaixo: selecione um caminho
 @msg	Divide Objects Below: select exactly one path	Dividir objetos abaixo: selecione exatamente um caminho
 	Divide Slices	Dividir fatias
 	Divide Slices…	Dividir fatias…
 	Divide Vertically Into	Dividir verticalmente em
+	Divider	Divisor
+	Divisions	Divisões
 	Do Not Move	Não mover
 	Do Not Scale	Não dimensionar
+	Do you want to reset profiles?	Deseja redefinir os perfis?
 	Do you want to save the changes you made to “{name}”?	Deseja salvar as alterações feitas em “{name}”?
 	Dock Control Bar	Encaixar barra de controle
 	Dock Panel	Encaixar painel
@@ -3455,7 +3552,9 @@ swatch	Cyan Green	Verde-ciano
 	Dock Toolbar	Encaixar barra de ferramentas
 @msg	docking action contains an unknown panel or an excessive split path	a ação de encaixe contém um painel desconhecido ou um caminho de divisão excessivo
 	Document Color Mode	Modo de cor do documento
+	Document Color Profile	Perfil de cor do documento
 	Document Colors	Cores do documento
+	Document colors	Cores do documento
 	Document Health Check	Verificação de integridade do documento
 	Document Info	Informações do documento
 	Document Ink Options	Opções de tinta do documento
@@ -3470,16 +3569,29 @@ swatch	Cyan Green	Verde-ciano
 	Document Raster Effects Settings Dialog	Diálogo de Configurações de efeitos de raster do documento
 	Document Raster Effects Settings…	Configurações de efeitos de raster do documento…
 	Document Setup	Configuração do documento
+	Document Setup can only change the document where it was opened.	Configuração do documento só pode alterar o documento em que foi aberto.
 	Document Setup…	Configuração do documento…
 	Document Swatches	Amostras do documento
+	Document Tabs	Guias de documentos
 	Document Title:	Título do documento:
 	Document Tools	Ferramentas de documento
+@msg	document.setup reported no settings	document.setup não informou nenhuma configuração
+@msg	DocumentPreset.{key} must be {kind}	DocumentPreset.{key} deve ser {kind}
+@msg	DocumentPreset.{k} is not available yet	DocumentPreset.{k} ainda não está disponível
+@msg	DocumentPreviewMode.PixelPreview is not available yet	DocumentPreviewMode.PixelPreview ainda não está disponível
+	Documents (VectorCraft, PDF, .ai, EPS): on, one locked object updated when the file changes; off, an editable copy of the art.	Documentos (VectorCraft, PDF, .ai, EPS): ativado, um objeto bloqueado atualizado quando o arquivo muda; desativado, uma cópia editável da arte.
 	Documents you create appear here.	Os documentos que você criar aparecem aqui.
+	Don't Color Manage This Document	Não gerenciar as cores deste documento
 	Don't include profiles	Não incluir perfis
 	Don't Relink	Não revincular
 	Don't Save	Não salvar
+	Don't show again	Não mostrar novamente
 	Don't Show Center	Não mostrar centro
 	Done Editing Pattern	Concluir edição de padrão
+@msg	doScript needs the action's name and its set's name	doScript precisa do nome da ação e do nome do conjunto dela
+@msg	doScript needs the action's name and its set's name, as strings	doScript precisa do nome da ação e do nome do conjunto dela, como strings
+@msg	doScript takes an action's name, its set's name and dialogs	doScript aceita o nome de uma ação, o nome do conjunto dela e dialogs
+@msg	doScript's dialogs must be true or false	dialogs de doScript deve ser true ou false
 	Dot Color from Art	Cor dos pontos da arte
 	Dot Gain 15%	Ganho de ponto de 15%
 	Dot on Bar	Ponto na barra
@@ -3494,11 +3606,17 @@ swatch	Cyan Green	Verde-ciano
 	Double Right Quotation Marks	Aspas direitas duplas
 	Double Rule	Fio duplo
 	Double Slash	Barra inclinada dupla
+	Double-Click Adds Anchor Points	Clique duplo adiciona pontos de ancoragem
+	Double-click to edit	Clique duplo para editar
 	Double-click to edit the characters' paint	Clique duplo para editar a pintura dos caracteres
 	Double-click to insert	Clique duplo para inserir
+	Double-click to insert {base} (U+{code}) instead: a presentation form does not join, the letter does.	Clique duplo para inserir {base} (U+{code}) no lugar: uma forma de apresentação não se une, a letra sim.
+	Double-Click to Isolate	Clique duplo para isolar
 	Double-click to rename	Clique duplo para renomear
+	Double-click to replace	Clique duplo para substituir
 	Double-click to target the contents	Clique duplo para direcionar o conteúdo
 	Double-clicking a group, path or image with the Selection tool opens it in isolation mode.	Clicar duas vezes em um grupo, caminho ou imagem com a ferramenta Seleção o abre no modo de isolamento.
+	Double-clicking a path segment with the Direct Selection tool adds an anchor point there.	Clicar duas vezes em um segmento de caminho com a ferramenta Seleção direta adiciona um ponto de ancoragem ali.
 	Down (right reading)	Para baixo (leitura correta)
 	Download from {source}?	Baixar de {source}?
 	Download:	Baixar:
@@ -3510,12 +3628,16 @@ swatch	Cyan Green	Verde-ciano
 	Downloading the sources…	Baixando as origens…
 	Downloads are off	Os downloads estão desativados
 	Downloads stay allowed until you turn them off.	Os downloads continuam permitidos até você desativá-los.
+	Downloading is off. Install or Refresh List turns it on, for every Craft app.	Os downloads estão desativados. Instalar ou Atualizar lista os ativa, para todos os apps Craft.
 	Drag	Arrastar
+	Drag a face, an edge or the ring to rotate. Shift turns about one screen axis.	Arraste uma face, uma aresta ou o anel para girar. Shift gira em torno de um eixo da tela.
 	Drag a handle	Arraste uma alça
+	Drag a light to move it. The arrow keys move the focused light; Shift steps 15°.	Arraste uma luz para movê-la. As teclas de seta movem a luz em foco; Shift a move de 15° em 15°.
 	Drag an item here, or right-click one, to put it in this group.	Arraste um item para cá ou clique com o botão direito em um deles para colocá-lo neste grupo.
 	Drag art here, or select it and click +. Hold Alt for one asset of several objects.	Arraste a arte para cá, ou selecione-a e clique em +. Mantenha Alt pressionado para um ativo de vários objetos.
 	Drag art or swatches here, or use + to add the selection's colors and text styles.	Arraste arte ou amostras para cá, ou use + para adicionar as cores e os estilos de texto da seleção.
 	Drag art, colors and text styles here to reuse them across documents. Libraries are stored on this machine — no account required.	Arraste artes, cores e estilos de texto para cá a fim de reutilizá-los entre documentos. As bibliotecas são salvas nesta máquina — nenhuma conta é necessária.
+	Drag Direction	Direção do arrasto
 	Drag onto art to apply this appearance	Arraste sobre a arte para aplicar esta aparência
 	Drag out from a circle or arc for its radius, inwards for its diameter.	Arraste para fora de um círculo ou arco para o raio, para dentro para o diâmetro.
 	Drag out from a corner, or click two straight lines, then click to place.	Arraste a partir de um canto, ou clique em duas retas, e depois clique para posicionar.
@@ -3530,22 +3652,39 @@ swatch	Cyan Green	Verde-ciano
 	Drag to move out of the set	Arraste para tirar do conjunto
 	Drag to the window's left edge to dock	Arraste até a borda esquerda da janela para encaixar
 	Drag values or labels. Double-click a value to type.	Arraste os valores ou rótulos. Clique duas vezes em um valor para digitá-lo.
+	Dragging sideways on a numeric field's label changes the field's value.	Arrastar para os lados sobre o rótulo de um campo numérico muda o valor do campo.
 	Draw (Pencil)	Desenhar (lápis)
 	Draw Behind	Desenhar atrás
+	Draw Dashed Lines as Solid Lines	Desenhar linhas tracejadas como linhas contínuas
 	Draw Filled Lines	Desenhar linhas preenchidas
 	Draw Hidden Faces	Desenhar faces ocultas
 	Draw in Perspective	Desenhar em perspectiva
+	Draw Inner Paths First	Desenhar primeiro os caminhos internos
 	Draw Inside	Desenhar dentro
 @msg	Draw Inside needs exactly one selected path, compound path or text	Desenhar dentro precisa de exatamente um caminho, caminho composto ou texto selecionado
 	Draw Mode Controls	Controles de modo de desenho
 	Draw Normal	Desenhar normal
+	Draw the Nearest Path Next	Desenhar em seguida o caminho mais próximo
 	Draw Tick Marks Between Labels	Desenhar marcas entre rótulos
 	Draw:	Desenhar:
 	Drawer menu	Menu da gaveta
+	Drawing	Desenho
 	Drawing : real size — 1:10 labels 1 unit on the page as 10.	Desenho : tamanho real — 1:10 rotula 1 unidade na página como 10.
+	Drawing a rectangle, ellipse, polygon, star or line opens the Transform panel if it is closed.	Desenhar um retângulo, uma elipse, um polígono, uma estrela ou uma linha abre o painel Transformar se ele estiver fechado.
+	Drawing and Editing Paths	Desenho e edição de caminhos
 	Drawing Mode	Modo de desenho
 	Draws the grid as lines, or as dots along the major gridlines at each subdivision.	Desenha a grade como linhas, ou como pontos ao longo das linhas principais em cada subdivisão.
 	Draws the grid behind the artwork; off, the grid is drawn over it.	Desenha a grade atrás da arte; desativada, a grade é desenhada sobre ela.
+	Drawing tools show a crosshair pointer instead of their icon; Caps Lock does the same while it is on.	As ferramentas de desenho mostram um ponteiro em cruz em vez do ícone; o Caps Lock faz o mesmo enquanto está ativado.
+	Draws ellipses and circles.	Desenha elipses e círculos.
+	Draws guides as solid lines or as dots, including the guides already in the document.	Desenha as guias como linhas contínuas ou como pontos, inclusive as guias que já estão no documento.
+	Draws paths point by point, with straight segments and smooth curves.	Desenha caminhos ponto a ponto, com segmentos retos e curvas suaves.
+	Draws polygons with sides of equal length.	Desenha polígonos com lados de mesmo comprimento.
+	Draws rectangles and squares.	Desenha retângulos e quadrados.
+	Draws rectangles with rounded corners.	Desenha retângulos com cantos arredondados.
+	Draws smooth curves through the points you click.	Desenha curvas suaves que passam pelos pontos em que você clica.
+	Draws stars.	Desenha estrelas.
+	Draws the ends of direction handles as solid dots, hollow dots or larger solid dots.	Desenha as pontas das alças de direção como pontos cheios, pontos vazados ou pontos cheios maiores.
 	Driftwood	Madeira flutuante
 	Drop	Gota
 	Drop Artwork	Soltar arte

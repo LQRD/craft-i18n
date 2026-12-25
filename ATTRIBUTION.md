@@ -544,6 +544,14 @@ these rows is recorded. 125 are listed in `drafts/pt-br/encodercraft.tsv`.
 
 @tlomts-dev contributed seven Arabic (`ar`) rows to `locales/ar/wordcraft.tsv` (`Run`, `Corporate Author`, `Language data`, `Language Packs`, `Install Language Pack`, `Remove Language Pack`, `Custom Document Properties`) for labels that showed in English in the Arabic interface, AI-assisted with Claude Code and written from the plain meaning of the English, in the terminology the file already uses (`Author`, `Properties`, `Remove`, `Language`, and `Run` as in the PdfCraft catalog). No other product's localisation was consulted. @salehnemari-max, the catalog's Arabic author and a native speaker, read the seven rows and approved them as they are; they match the terms already in the catalog.
 
+## encoderCraft: Brazilian Portuguese rows, part 4 of 5 (2026-12-24)
+
+125 rows of `locales/pt-br/encodercraft.tsv`, from `of {total}` to `Set In (I)`. The English was checked against
+`encoderCraft@51d14bfe`, and for 5 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 125 are listed in `drafts/pt-br/encodercraft.tsv`.
+
 ## WordCraft: Arabic rows for 23 command and ribbon labels
 
 @tlomts-dev contributed 23 Arabic (`ar`) rows to `locales/ar/wordcraft.tsv` for labels that showed in English in the Arabic interface (the Paragraph Tools group and its commands, Fit One Page, Missing Fonts, Emphasis Mark, the View › Window commands, Delete Previous Sentence, Screen Paper Color, Item Color, Paste as Nested Table, Select Canvas Member, Strict Export Report and `100%`), AI-assisted with Claude Code and written from the plain meaning of the English, in the terminology the file already uses (`Indent`, `Sentence`, `Line Break`, `Blank`, `Drawing Tools`, `AutoFit`, `Arrange

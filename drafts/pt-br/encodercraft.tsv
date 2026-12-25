@@ -374,3 +374,128 @@
 	None yet
 	Not assigned
 	Not currently encoding.
+	of {total}
+	Off (progressive)
+	Open Encoding Activity Log (Cmd+L)
+	Open Folder
+	Open Folder failed: {error}
+	Open Folder returned no folder path.
+	Operating system
+	Opus Application:
+	Out {number}
+	OUTPUT
+	Output Destination
+	Output File
+	Output Name:
+	Output Path
+	Output Preview with Target Scaling
+	Output Target Presets (1-to-N Routing):
+	Page Range
+	Pages {first}–{last}
+	Parallel render concurrency:
+	Parent folder
+	Pause active encode
+	Pause Queue
+	Paused
+	Pictures
+	Pixel Format & Depth:
+	Planar YUV 4:2:0 (8-bit Standard)
+	Planar YUV 4:2:0 10-bit (HDR10/HEVC Main 10)
+	Planar YUV 4:2:2 (8-bit Broadcast)
+	Planar YUV 4:2:2 10-bit (ProRes 422/Broadcast)
+	Planar YUV 4:4:4 12-bit (ProRes 4444 Master)
+	Play chime when finished encoding
+	Play in Default Media Player
+	Post-Action
+	Post-Encode Action:
+	Prefix:
+	Preset Browser
+	Preset bundle
+	Preset is incompatible with the selected source media.
+	Preset list returned invalid data: {error}
+	Preset Name
+	Press a key…
+	Prevent overwriting by appending incremental suffix
+	Preview Monitor
+	Proceed Anyway
+	Profile:
+	Provider Directories
+	Publish
+	Publish & Post-Encode Actions
+	Pure Rust · Memory Safe · Parity Ready
+	Queue
+	Queue Columns
+	Queue item '{job}' is no longer available.
+	Queue: {jobs} jobs ({finished} finished) · Watch Folders: {watching} active
+	Queued
+	Queued {queued} of {count} settled files; {failed} could not be queued. First error: {error}
+	Quit encoderCraft
+	R:
+	Range: 0 – frame {last}
+	Range: Entire Sequence
+	Range: Frame {first} – Frame {last}
+	Range: In @ frame {frame}
+	Refuse
+	Release Notes
+	Remaining {time}
+	Remove completed items from queue on exit
+	Remove finished jobs from queue
+	Remove from Favorites
+	Remove output target
+	Remove Selected
+	Remove selected job(s) (Delete)
+	Remove selected watch folder
+	Remove target
+	Rename failed: {error}
+	Rename Item
+	Rename Workspace
+	Rename Workspace…
+	Rename… (F2)
+	Renderer Backend:
+	Renderer:
+	Rendering & Hardware Acceleration
+	Replace target preset on selected job(s)
+	Reset Keyboard Shortcuts
+	Reset Range (Alt+X)
+	Reset Selected
+	Reset selected job(s) back to Ready
+	Reset to Default
+	Reset to Default Columns
+	Reset to Defaults
+	Reset Workspace
+	Restart to Update
+	Reveal in File Manager
+	Reveal in Finder / Explorer
+	Reveal Output in File Manager
+	Reveal Source in File Manager
+	RF64 Large File Support (>4GB)
+	Same as source directory
+	Sample Rate:
+	Sample Size / Bit Depth:
+	Save & Apply
+	Save and Update
+	Save or close your open work first; the update restarts the app.
+	Save Workspace As
+	Save Workspace As…
+	Saving your work…
+	Scale filter:
+	Scale mode:
+	Scan error: {error}
+	Scan Now
+	SDR Conform (Tone-map HDR10 / HLG to Rec.709)
+	Search by clip, preset, or status…
+	Search presets…
+	Segment
+	Select All Jobs
+	Select an incoming directory to monitor
+	Select Change, then press the shortcut you want.
+	Select Clips to Stitch Together
+	Select Default Output Directory
+	Select Directory to Watch
+	Select Folder to Add to Queue
+	Select Media Files
+	Select Output Directory
+	Select Target Output Subdirectory
+	Select Watch Folder to Monitor
+	Sequence / Composition
+	Set In (I)

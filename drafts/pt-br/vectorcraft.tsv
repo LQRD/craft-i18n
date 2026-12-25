@@ -391,3 +391,143 @@ digits	Odia
 @msg	onto, above, below, icon and a column place belong to window.panel.float and window.panel.dock
 @msg	onto, above, below, icon and a column place take no anchor, side, zone or before
 @msg	onto, above, below, icon and a column place take no x, y, width or height
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+	Opacity mask thumbnails
+	Opacity Masks
+@msg	opacity must be a number
+@msg	opacity must be from 0 to 100
+shape	Open
+@msg	Open a document before drawing a graph
+	Open a document before drawing a shape
+@msg	Open a document before editing paths.
+@msg	Open a document before using Split Into Grid.
+	Open a document to check it before delivery.
+	Open a document to check it for issues.
+	Open a document to convert lengths.
+	Open a document to draw parametric shapes.
+	Open a document to draw with the Smart Pen.
+	Open a document to edit its anchor points.
+@msg	open a document to look for its linked files
+	Open a document to mark its fold lines.
+	Open a document to preview its folded shape.
+	Open a document to see its properties.
+	Open a drawing to convert its images
+	Open arcs with a slope between 0 and 100, or 0 and −100, leave their ends partly along the line between the ends, so they turn less sharply there and a thick stroke shows less of a hook. When off, each end leaves along its base axis.
+	Open Export As from the drawing you want to export
+@msg	open must be true or false
+	Open the original drawing to continue with Recolor with Preset.
+@msg	open the practice sample of `{id}` first (see learn.openSample)
+	Open {app}
+	Open-source vector illustration in pure Rust.
+	Opening Files
+	Opening the connection…
+	OpenType Features
+@msg	operand too large
+	Optical
+	Optical Effects
+	Optimize to File Size
+@msg	Optimize to File Size: there is no image to measure
+	Optimize to File Size…
+@msg	option: one of {_1}
+@msg	options for {_1} are not available yet
+	Orbit Lines
+@msg	order is a whole number from 0 to {_1}, not `{v}`
+@msg	order is a whole number from 0 to {others}, not `{v}`
+@msg	order must be leftToRight or rightToLeft
+@msg	orientation must be a TextOrientation value
+@msg	orientation must be page or path
+@msg	orientation must be portrait or landscape, not `{o}`
+	Origin:
+	Ornaments
+@msg	Other blanks not shown: {count}
+@msg	other objects
+	Other row height
+@msg	others must be true or false
+	Otherwise they use the selection.
+	Other…
+	Out of fuel
+	Outgoing
+@msg	outlineText {v}: true or false
+@msg	output destinations resolve to the same file
+@msg	output intent profile: {e}
+@msg	output must be pdf, print or screen
+@msg	output size ({what} is {len} bytes, limit {max})
+@msg	output.destination: no RGB or CMYK profile is called “{name}”
+@msg	output.destination: {_1} files are CMYK, and “{name}” is an RGB profile
+@msg	output.inks: no ink is set to print
+@msg	output.outputIntent: no profile is called “{name}”, and a {std} output intent embeds its profile
+@msg	output.outputIntent: no profile is called “{name}”: a {std} output intent embeds a profile, or names a registered printing condition (outputConditionId and registry)
+@msg	output.outputIntent: {std} files print in CMYK, and “{name}” is an RGB profile
+@msg	output.outputIntent: “{name}” is a grey profile, which can't be a {std} output intent
+	Overcast
+	Overcut (mm):
+@msg	overlap: {o} pt is half a tile or more
+@msg	overlapping edits
+@msg	overlapping Shaper paths must be in the same layer or group
+	Overprints
+	Override Per-Document Transparency Grid Settings
+	Package can only save and collect the document where it was opened.
+@plural	Packaged {n} file in {folder}|Packaged {n} files in {folder}
+@plural	Packaged {n} file {note} in {folder}|Packaged {n} files {note} in {folder}
+@plural	Packaged {n} file {note}|Packaged {n} files {note}
+@plural	Packaged {n} file|Packaged {n} files
+	Packs come from a test list: {source}
+	Pad
+@msg	page art conflicts with image data for {key}
+@msg	page art conflicts with pattern {name}
+@msg	page art conflicts with swatch {name}
+@msg	page art is missing image data for {key}
+@msg	page art is missing pattern {name}
+@msg	page art is missing swatch {name}
+	Page Information
+@msg	page must be a whole number from 1
+	Page preview
+@msg	page takes a number
+@msg	page thumbnail: {e}
+@msg	page {page} of the PDF has no objects
+@msg	page {page}: `{file}` has {n} {artboards}
+@msg	page {page}: `{name}` has {n} {pages}
+@msg	pages must be a range such as "2-3" or a page number, not {v}
+	Paint
+	Paint Stops At
+	Paintbrush Click Draws a Dot
+	Pan Without Clicking While Holding Space
+@msg	panel is required
+@msg	panel position must be finite
+	Panels and Tools
+@msg	Panels: {panels}, hinges: {hinges}
+@msg	Panels: {panels}, hinges: {hinges}, errors: {errors}, warnings: {warnings}
+@msg	panicked while loading
+@msg	panicked while loading: {what}
+	Paper Cutouts
+@msg	paper must be a printer driver's paper keyword, such as `Letter` or `CR80`, not {v}
+	Paragraph options
+	Paragraph:
+@msg	parameter `{k}`: {what}
+@msg	parameter `{name}`: {what}
+@msg	parameters must be an object
+@msg	params must be an object
+@msg	params must be an object or null
+@msg	parent must be a layer or group id
+@msg	parts of the drawing nested too deeply, or past the import limits, were left out
+	Party Roles
+	Pass
+@msg	pass `id` or `from`, not both
+@msg	pass newName, registration, exportType, nineSlice, type and/or alignToPixelGrid
+	Passed
+	Passes:
+@msg	passwords can have up to {MAX_PASSWORD} bytes
+	Paste Profile Mismatch
+@msg	Pasting
+@msg	path chunks must share their boundary point
+@msg	path has no open end
+@msg	path is empty
+@msg	path must be a list of child indices
+	Path Only
+@msg	Pathfinder effects are not allowed in returned effects; a piece is one path, with nothing to combine
+@msg	PathPoint.selected = PathPointSelection.NOSELECTION is not available yet on PathItem {_1}: the group or compound path that holds it is selected
+@msg	PathPoint.selected = {s} is not available yet: only anchor points can be selected
+@msg	PathPoints.add takes a path to at most {MAX_POINTS} points
+@msg	paths entry {i} needs path and ids (object ids no other entry has)
+@msg	paths must be strings
+	Paths: {paths}. Cut: {cut} mm. Travel: {travel} mm. About {minutes} min at {speed} mm/s.

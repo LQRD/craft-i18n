@@ -4493,6 +4493,7 @@ file-filter	Flattener presets	Förinställningar för plattning
 	Font Style:	Typsnittsstil:
 	Font Technology	Typsnittsteknik
 @id	fontPicker.classScript	Skrivstil
+@id	fontPicker.formatVariable	Variabelt
 @id	fontPicker.sample	Prov
 	Fonts added in the last 30 days	Typsnitt som lagts till de senaste 30 dagarna
 	Fonts in Document	Typsnitt i dokumentet
@@ -4508,6 +4509,7 @@ file-filter	Flattener presets	Förinställningar för plattning
 	Fonts you install from Browse go here, for every Craft app.	Typsnitt som du installerar från ”Bläddra” hamnar här, för alla Craft-appar.
 @id	fontsBrowse.cardSample	Prov
 @id	fontsBrowse.tabInstalled	Installerade
+@id	fontsBrowse.variable	Variabelt
 @id	fontsPanel.display	Rubriktypsnitt
 	For Fractions	För bråk
 	For Fractions:	För bråkdelar:
@@ -8738,7 +8740,7 @@ swatch	Rust	Rost
 	Same file	Samma fil
 	Same item as a later row	Samma objekt som en senare rad
 	Same size	Samma storlek
-	Sample	Sampla
+	Sample	Prov
 	Sample Color	Ta färgprov
 	Sample Color from Screen	Hämta färg från skärmen
 	Sample Key Color from Brush Preview	Sampla nyckelfärg från förhandsgranskning av pensel

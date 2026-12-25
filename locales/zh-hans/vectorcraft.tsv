@@ -3735,6 +3735,7 @@ file-filter	Flattener presets	拼合预设
 	Font Style:	字体样式：
 	Font Technology	字体技术
 @id	fontPicker.classScript	手写花体
+@id	fontPicker.formatVariable	可变
 	Fonts added in the last 30 days	最近 30 天内添加的字体
 	Fonts in Document	文档中的字体
 	Fonts in Document: {count}	文档中的字体：{count}
@@ -3747,6 +3748,7 @@ file-filter	Flattener presets	拼合预设
 	Fonts whose licence doesn't allow embedding are not copied.	许可证不允许嵌入的字体不会被复制。
 	Fonts you install from Browse go here, for every Craft app.	从“浏览”安装的字体会显示在这里，供所有 Craft 应用使用。
 @id	fontsBrowse.filters	筛选条件
+@id	fontsBrowse.variable	可变
 @id	fontsPanel.display	展示
 	For Fractions:	对于小数部分：
 	For you	为你推荐

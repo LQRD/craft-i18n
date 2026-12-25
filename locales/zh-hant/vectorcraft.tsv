@@ -3675,6 +3675,7 @@ file-filter	Flattener presets	平面化預設集
 	Font Technology	字體技術
 	Font:	字體：
 @id	fontPicker.classScript	手寫花體
+@id	fontPicker.formatVariable	可變
 	Fonts	字體
 	Fonts added in the last 30 days	最近 30 天內新增的字體
 	Fonts in Document	文件中的字體
@@ -3688,6 +3689,7 @@ file-filter	Flattener presets	平面化預設集
 	Fonts whose licence doesn't allow embedding are not copied.	授權不允許嵌入的字體不會複製。
 	Fonts you install from Browse go here, for every Craft app.	從「瀏覽」安裝的字型會顯示在這裡，供每個 Craft 應用程式使用。
 @id	fontsBrowse.filters	篩選條件
+@id	fontsBrowse.variable	可變
 @id	fontsPanel.display	展示
 	For Fractions:	小數部分：
 	For you	為你推薦

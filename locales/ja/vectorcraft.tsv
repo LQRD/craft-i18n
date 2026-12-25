@@ -1385,6 +1385,7 @@ file-filter	Flattener presets	分割・統合プリセット
 	Font store	フォントストア
 	Font Style:	フォントスタイル:
 @id	fontPicker.classScript	スクリプト
+@id	fontPicker.formatVariable	バリアブル
 	Fonts in Document	ドキュメント内のフォント
 	Fonts in Document: {count}	ドキュメントのフォント：{count}
 	fonts not copied: {fonts}	コピーされなかったフォント：{fonts}
@@ -1392,6 +1393,7 @@ file-filter	Flattener presets	分割・統合プリセット
 	Fonts whose licence doesn't allow embedding are not copied.	埋め込みが許可されていないライセンスのフォントはコピーされません。
 	Fonts you install from Browse go here, for every Craft app.	「探す」からインストールしたフォントがここに表示され、すべての Craft アプリで使えます。
 @id	fontsBrowse.tabBrowse	探す
+@id	fontsBrowse.variable	バリアブル
 @id	fontsPanel.display	ディスプレイ
 	For Fractions:	端数の処理:
 	Force	強制

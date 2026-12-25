@@ -1472,6 +1472,7 @@ file-filter	Flattener presets	Предварителни настройки за
 	Font store	Хранилище за шрифтове
 	Font Style:	Стил на шрифта:
 @id	fontPicker.classScript	Калиграфски
+@id	fontPicker.formatVariable	Променлив
 	Fonts in Document	Шрифтове в документа
 	Fonts in Document: {count}	Шрифтове в документа: {count}
 	fonts not copied: {fonts}	некопирани шрифтове: {fonts}
@@ -1479,6 +1480,7 @@ file-filter	Flattener presets	Предварителни настройки за
 	Fonts whose licence doesn't allow embedding are not copied.	Шрифтовете, чийто лиценз не позволява вграждане, не се копират.
 	Fonts you install from Browse go here, for every Craft app.	Тук се появяват шрифтовете, които инсталирате от раздела за разглеждане, за всички приложения Craft.
 @id	fontsBrowse.tabInstalled	Инсталирани
+@id	fontsBrowse.variable	Променлив
 @id	fontsPanel.display	За заглавия
 	For Fractions:	За дробни части:
 	Force	Принудително

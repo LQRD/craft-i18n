@@ -1,4 +1,3 @@
-# Português brasileiro (pt-BR) interface catalog for DeckCraft.
 # Português (Brasil) (pt-br) interface catalog for DeckCraft.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
 #   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other

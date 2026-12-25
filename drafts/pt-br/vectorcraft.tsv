@@ -671,3 +671,143 @@ file-filter	Preferences
 	Preview Warichu Settings as Values Change
 	Preview:
 @msg	previewMode must be a DocumentPreviewMode value
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	previewMode must be default, pixel or overprint
+@msg	print settings: {e}
+@msg	print's options must be a PrintOptions object
+@msg	PrintColorManagementOptions.name must name a color profile for CUSTOMPROFILE
+@msg	PrintCoordinateOptions.{name} above {MAX_PRINT_SCALE} is not available yet
+	Printer's Marks Type:
+	Printers are ready. Selected printer: {printer}.
+@msg	Printing to a printer is not available here: set jobOptions.file to print to a file
+@msg	PrintOptions.printerName names no installed printer: {name}
+@msg	PrintPaperOptions.width and height apply only to custom paper, not {name}
+@msg	procedures nest too deeply
+@msg	procedures nested too deeply
+	Production Preflight
+@msg	profile colour space {other} is not RGB, CMYK or Gray
+	Profile Mismatches:
+	Program
+@msg	Promise must be called with new
+@msg	Promise.prototype.finally was called on a value that is not an object
+@msg	Promise.prototype.{name} was called on a value that is not a promise
+@msg	Promise.{_1}: the constructor's resolve is not a function
+@msg	Promise.{name} was called on a value that is not a constructor
+@msg	properties: give the creation properties as an object
+	Proportional Resizing
+@msg	Proxy must be called with new
+@msg	PSD colour profile: {e}
+@msg	PSD encoding failed: the pixel buffer doesn't match the image size
+	PSD Info
+liquify-tool	Pucker
+	Puffy
+	Pulls the outlines of paths in toward the brush.
+	Punjabi
+	Push In First
+	Push Out First
+	Push Out Only
+	Pushes the outlines of paths in the direction you drag.
+	Pushes the outlines of paths out from the brush.
+@msg	QName.prototype.toString needs a QName
+@msg	quality must be a whole number from 0 to 100, not {v}
+@msg	quality {q}: WebP quality is 0–100
+	Quest Marks
+	Quest Outline
+	Quick Pen
+	Quick Pen Tool
+	Quick skill guide
+	Quilted Squares
+@msg	quotes must be {double?, single?}
+@msg	quotes.{k} must be an opening and a closing quote, e.g. "“”"
+	Radial gradient
+	Rain
+@msg	Ran {name}
+	Randomize Fill Colors
+	Randomize Fill Colors…
+	Randomize Opacity
+	Randomize Opacity…
+@msg	range out of order in character class
+@msg	raster effects on object {object}: requested {requested} ppi, achieved {achieved} ppi due to the 64 million pixel cap
+	Raster Settings
+	Raster Settings…
+@msg	rasterEffectsPpi must be 1–2400 (72 screen, 150 medium, 300 high)
+@msg	rasterize needs at least one page item
+@msg	rasterize needs the source art, a page item or a list of them
+@msg	rasterize takes at most {MAX_LISTED} objects
+@msg	rasterResolution must be a DocumentRasterResolution value
+@msg	rating must be a whole number from 0 to {MAX_RATING}
+	Reach:
+	Read and write file
+	Read and write folder
+	Read file
+	Read files you open in its format and make documents from them
+	Read Proof Setup
+	Read the objects it is given
+@msg	read-only field '{field}' changed
+	Reading the file…
+	Reading the installed fonts…
+	Real-Time Drawing and Editing
+	Rearrange
+	Rearrange Artboards can only change the document where it was opened.
+	Rearrange…
+	Recently Added
+	Recheck
+@msg	Recolor Artwork stayed open
+@msg	Recolor completed; {locked} and {hidden} were left unchanged
+@msg	Recolor completed; {objects} was left unchanged
+@msg	Recolor completed; {objects} were left unchanged
+	Record
+	Recording
+	Recovery Folder
+@msg	rect and {k} contradict each other: give the area or the artboards
+@msg	rect applies to raster formats, not {_1}
+@msg	rect is [x, y, width, height] in points
+@msg	rect is [x, y, width, height] in points, with a width and a height above 0
+@msg	rect must be [x, y, width, height]
+@msg	rect must be [x, y, width, height] with a positive width and height
+@msg	rect must be [x, y, width, height]: {e}
+@msg	rect needs finite numbers and a positive width and height
+@msg	redeclaration of '{ident}'
+	Redos
+@msg	redraw needs id
+@msg	redraw within must be a finite distance of 0 or more
+@msg	reduce of an empty array with no initial value
+	Reduction
+	Reference Point:
+@msg	reflect does not support proxy objects
+@msg	reflect needs an object
+@msg	Reflect.apply: the target is not a function
+@msg	Reflect.construct: newTarget is not a constructor
+@msg	Reflect.construct: the target is not a constructor
+@msg	reflect.find: give the member's name, as a string or a number
+@msg	Reflect.setPrototypeOf: the prototype is neither an object nor null
+@msg	Reflect.{function}: the argument list is not an object
+@msg	Reflect.{function}: the target is not an object
+@msg	reflect: the object has more than {MAX_REFLECTED_MEMBERS} members
+	Refresh List
+@msg	RegExp.prototype.{name} was called on a value that is not a RegExp object
+	Registration Marks
+@msg	registration must be 0..8
+@msg	registrationPoint must be a SymbolRegistrationPoint value
+@msg	regular expression flag '{_1}' given twice
+@msg	regular expression too large
+	Regular-Width Tab Titles
+@msg	relativeObject must be a TextRange or a TextFrame
+@msg	relativeObject must be text of the same text frame
+@msg	release a layer or a group
+	Release All Containers
+@msg	Release All Containers: too many objects to release at once
+	Release All Containers…
+	Release In:
+	Relink can only change links in the document where it was opened.
+	Remove Color
+	Remove Color Tool
+	Remove Command
+	Remove Effects
+	Remove Event
+	Remove from Selection
+	Remove from Toolbar
+	Remove Gaps
+	Remove Graphic
+	Remove Language Pack
+	Remove Redundant Points

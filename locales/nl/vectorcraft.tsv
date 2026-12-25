@@ -307,7 +307,7 @@ swatch	[Registration]	[Passers]
 	All Affected Objects	Alle beïnvloede objecten
 	All Artwork Above	Alle artwork erboven
 	All categories	Alle categorieën
-	All colours are within the CMYK gamut	Alle kleuren vallen binnen het CMYK-gamut
+@msg	All colors are within the CMYK gamut	Alle kleuren vallen binnen het CMYK-gamut
 	All in One Folder	Alles in één map
 	All on Active Artboard	Alles op actieve tekengebied
 	All on Same Layers	Alles op dezelfde lagen

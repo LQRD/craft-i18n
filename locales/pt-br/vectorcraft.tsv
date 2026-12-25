@@ -402,7 +402,7 @@ swatch	[Registration]	[Registro]
 	All Artwork Above	Toda a arte acima
 	All Categories	Todas as categorias
 	All categories	Todas as categorias
-	All colours are within the CMYK gamut	Todas as cores estão dentro do gamut CMYK
+@msg	All colors are within the CMYK gamut	Todas as cores estão dentro do gamut CMYK
 	All in One Folder	Tudo em uma pasta
 	All Instances	Todas as instâncias
 	All Layers	Todas as camadas

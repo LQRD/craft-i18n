@@ -331,7 +331,7 @@ swatch	[Registration]	[Registracija]
 	All Affected Objects	Svi zahvaćeni objekti
 	All Artwork Above	Sav crtež iznad
 	All categories	Sve kategorije
-	All colours are within the CMYK gamut	Sve boje su unutar CMYK gamuta
+@msg	All colors are within the CMYK gamut	Sve boje su unutar CMYK gamuta
 	All in One Folder	Sve u jednom folderu
 	All on Active Artboard	Sve na aktivnoj radnoj ploči
 	All on Same Layers	Sve na istim slojevima

@@ -536,7 +536,8 @@ catalog in craft-i18n#816 does not have. The English was checked against `deckcr
 shared-widget rows against `craft-libs@38fd6de2`. Lucas Batista (@batistalucasv), a native speaker, wrote and
 reviewed them with AI assistance for craft-i18n#644 to craft-i18n#647, from the plain meaning of the English
 (clean-room). 3 of them were corrected afterwards with Claude Code and have not been reviewed since; they are
-listed in `drafts/pt-br/deckcraft.tsv`.
+listed in `drafts/pt-br/deckcraft.tsv`. `Pitch` was also corrected afterwards, with
+wording chosen by Lucas Batista.
 
 ## CADCraft: Hebrew current catalog reconciliation (2026-11-27)
 

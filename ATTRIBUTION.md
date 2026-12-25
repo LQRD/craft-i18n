@@ -828,6 +828,13 @@ other 14 locales are carried over unchanged from [DesignCraft `39651f6603ee2aec7
 MIT OR Apache-2.0; their AI-assistance and native-speaker review status is not recorded here, and
 original wording and contributor credits remain in the upstream DesignCraft history.
 
+## GridCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-25)
+
+571 rows of `locales/pt-br/gridcraft.tsv`, from `Raises a number to a power.` to `— {steps} steps`. The English
+was checked against `gridcraft@04a1d839` and craft-libs. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 571 are listed in `drafts/pt-br/`.
+
 ## DesignCraft: Hungarian release captions (2026-12-10)
 
 Seventeen rows from @macrobi's [DesignCraft #2268](https://github.com/storytold/designcraft/pull/2268)

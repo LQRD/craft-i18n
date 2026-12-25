@@ -1838,7 +1838,7 @@ swatch	Aqua	Aqua
 	Arc too large	Arco grande demais
 	Arc Tool	Ferramenta Arco
 	Arc Upper…	Arco superior…
-	Arch	Arco
+	Arch	Arqueado
 	Arch…	Arco…
 	Arc…	Arco…
 	Area / Path Type	Texto de área / caminho
@@ -5065,7 +5065,7 @@ effect	Horizontal	Horizontal
 	Ignore Fill Areas	Ignorar áreas de preenchimento
 	Ignore White	Ignorar branco
 @msg	image '{key}' has no pixels and was left out	a imagem '{key}' não tem pixels e foi omitida
-	Image Brush	Pincéis de imagem
+	Image Brush	Pincel de imagem
 @msg	image data `{_1}` is missing	os dados da imagem `{_1}` estão ausentes
 @msg	image has no bounds	a imagem não tem limites
 	Image Info	Informações da imagem
@@ -6268,7 +6268,7 @@ liquify-kind	meshes	malhas
 	Move Slices	Mover fatias
 	Move Spine Point	Mover ponto de coluna
 	Move Swatch	Mover amostra
-	Move the pointer to pan while holding Space. When off, hold Space and drag with the primary button.	Move o ponteiro para deslocar a vista enquanto a barra de espaço está pressionada. Quando desativado, segure a barra de espaço e arraste com o botão principal.
+	Move the pointer to pan while holding Space. When off, hold Space and drag with the primary button.	Mova o ponteiro para deslocar a vista enquanto a barra de espaço está pressionada. Quando desativado, segure a barra de espaço e arraste com o botão principal.
 	Move Tile with Art	Mover bloco com a arte
 	Move to Group	Mover para o grupo
 	Move Type on a Path	Mover texto em um caminho

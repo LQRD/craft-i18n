@@ -532,6 +532,14 @@ licence texts from [spdx/license-list-data](https://github.com/spdx/license-list
 | `language-data/en-au/spelling.dic` | Kevin Atkinson (SCOWL, with Australian data by Benjamin Titze); affix file from Geoff Kuenning's Ispell | https://github.com/en-wl/wordlist/releases/tag/rel-2026.02.25 (`hunspell-en_AU-2026.02.25.zip`, SHA-256 `f85471593b9744f64298c02d07fb62d58926bf81fb5e4552e2bac645bfa401e0`; file `en_AU.dic`, SHA-256 `2252ef7866813727361b62017fede34da7888e7ab278163055cb931bcb368189`), bundled unmodified, renamed | LicenseRef-SCOWL (permissive: use, copy, modify, distribute and sell, keeping the notice) AND Benjamin Titze's permissive notice | Embeddable | SCOWL size 60 Australian English word list (~47.5k stems), Hunspell format |
 | `language-data/en-au/LICENCE-SCOWL.txt` | Kevin Atkinson (SCOWL, with Australian data by Benjamin Titze); affix file from Geoff Kuenning's Ispell | https://github.com/en-wl/wordlist/releases/tag/rel-2026.02.25 (`hunspell-en_AU-2026.02.25.zip`, SHA-256 `f85471593b9744f64298c02d07fb62d58926bf81fb5e4552e2bac645bfa401e0`; file `README_en_AU.txt`, SHA-256 `1c1dfb5a2331ec9492b9692917760aff5aaadbb6a4c71dc1fd6eb70a82f185ca`), bundled unmodified, renamed | LicenseRef-SCOWL (permissive: use, copy, modify, distribute and sell, keeping the notice) AND Benjamin Titze's permissive notice AND BSD-3-Clause (Ispell's BSD licence, clause 4 removed with Geoff Kuenning's permission) | Embeddable | The upstream README with the full copyright and licence notices (SCOWL, Ispell BSD, Benjamin Titze); shown in About |
 
+## encoderCraft: Brazilian Portuguese rows, part 3 of 5 (2026-12-24)
+
+125 rows of `locales/pt-br/encodercraft.tsv`, from `Exported {count} preset(s)` to `Not currently encoding.`.
+The English was checked against `encoderCraft@51d14bfe`, and for 2 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 125 are listed in `drafts/pt-br/encodercraft.tsv`.
+
 ## WordCraft: Arabic rows for the Macros, Create Source, Language data and Custom Document Properties labels
 
 @tlomts-dev contributed seven Arabic (`ar`) rows to `locales/ar/wordcraft.tsv` (`Run`, `Corporate Author`, `Language data`, `Language Packs`, `Install Language Pack`, `Remove Language Pack`, `Custom Document Properties`) for labels that showed in English in the Arabic interface, AI-assisted with Claude Code and written from the plain meaning of the English, in the terminology the file already uses (`Author`, `Properties`, `Remove`, `Language`, and `Run` as in the PdfCraft catalog). No other product's localisation was consulted. @salehnemari-max, the catalog's Arabic author and a native speaker, read the seven rows and approved them as they are; they match the terms already in the catalog.

@@ -261,3 +261,128 @@
 	Export user presets as an encoderCraft preset bundle	Exportar as predefinições do usuário como um pacote de predefinições do encoderCraft
 	Export Video	Exportar vídeo
 	Exported job settings to {path}	Configurações da tarefa exportadas para {path}
+	Exported {count} preset(s)	{count} predefinição(ões) exportada(s)
+	External out-of-process codec engines. Providers run in isolated processes with explicit user enablement (ADR 0002).	Mecanismos de codec externos, fora do processo. Os provedores são executados em processos isolados, com ativação explícita pelo usuário (ADR 0002).
+	Failed	Falhou
+	Failed to create folder: {error}	Falha ao criar a pasta: {error}
+	Failure detail: {error}	Detalhe da falha: {error}
+	Favorite Folder failed: {error}	Falha ao favoritar a pasta: {error}
+	Favorite Folder returned invalid data: {error}	Favoritar a pasta retornou dados inválidos: {error}
+	Fill (crop)	Preencher (cortar)
+	Filter:	Filtro:
+	Fit (letterbox)	Ajustar (letterbox)
+	FLAC Compression Level:	Nível de compressão FLAC:
+	Flip:	Inverter:
+	Focus Next Panel	Focar o próximo painel
+	Focus Previous Panel	Focar o painel anterior
+	Folder Name:	Nome da pasta:
+	Format Guard: {warning}	Proteção de formato: {warning}
+	Forward	Avançar
+	Found & queued {count} settled media files.	{count} arquivos de mídia prontos encontrados e enfileirados.
+	Frame Rate	Taxa de quadros
+	Frame Rate (fps):	Taxa de quadros (fps):
+	Frame Size	Tamanho do quadro
+	Frame Width:	Largura do quadro:
+	Frame-rate conversion:	Conversão da taxa de quadros:
+	frames	quadros
+	From F{frame}	A partir de F{frame}
+	Full source	Origem completa
+	General Options	Opções gerais
+	Generate Sidecar File	Gerar arquivo sidecar
+	Genre (xmpDM:genre):	Gênero (xmpDM:genre):
+	GitHub's request limit was reached. Try again later.	O limite de solicitações do GitHub foi atingido. Tente novamente mais tarde.
+	GPU Memory / VRAM Budget:	Orçamento de memória da GPU / VRAM:
+	Hardware Acceleration (VideoToolbox / NVENC / VA-API)	Aceleração por hardware (VideoToolbox / NVENC / VA-API)
+	Hardware codecs	Codecs de hardware
+	Hardware encoder	Codificador de hardware
+	High Contrast	Alto contraste
+	Horizontal (mirror)	Horizontal (espelhar)
+	ICC Profile	Perfil ICC
+	ICC Profile (.icc, .icm):	Perfil ICC (.icc, .icm):
+	Image File (.png, .jpg, .webp):	Arquivo de imagem (.png, .jpg, .webp):
+	Image Layers	Camadas de imagem
+	Image Quality (1-100):	Qualidade da imagem (1-100):
+	Image Watermark Overlay	Sobreposição de marca-d'água em imagem
+	Immediately scan watch folders for settled media files	Verificar imediatamente as pastas monitoradas em busca de arquivos de mídia prontos
+	Import an encoderCraft preset bundle (.json)	Importar um pacote de predefinições do encoderCraft (.json)
+	Import Presets	Importar predefinições
+	Imported {count} preset(s)	{count} predefinição(ões) importada(s)
+	In {number}	Entrada {number}
+	In {time}	Entrada em {time}
+	In/Out Range	Intervalo de entrada/saída
+	In/Out Range: {range}\nTrimmed Duration: {duration}	Intervalo de entrada/saída: {range}\nDuração aparada: {duration}
+	Include Source File Name	Incluir nome do arquivo de origem
+	Includes standard SMPTE timecode & originator metadata	Inclui timecode SMPTE padrão e metadados do originador
+	Increment output file names if file exists	Incrementar os nomes dos arquivos de saída se o arquivo existir
+	Inspect Export Settings	Inspecionar configurações de exportação
+	Inspect Settings…	Inspecionar configurações…
+	Installing…	Instalando…
+	Integrated Target (LUFS):	Alvo integrado (LUFS):
+	Interface Theme:	Tema da interface:
+	Invalid range	Intervalo inválido
+	IRE 100 (Broadcast Legal)	IRE 100 (legal para transmissão)
+	IRE 103 (Permissive Studio)	IRE 103 (estúdio permissivo)
+	ISO 21496-1 HDR Gain Map Tone Mapping	Mapeamento de tons com mapa de ganho HDR ISO 21496-1
+	ISRC Code (xmpDM:ISRC):	Código ISRC (xmpDM:ISRC):
+	Job & Dublin Core / Adobe XMP Metadata	Tarefa e metadados Dublin Core / Adobe XMP
+	Joint Stereo (Standard)	Joint stereo (padrão)
+	Keyboard shortcuts restored to defaults.	Atalhos de teclado restaurados para o padrão.
+	Keyframe Distance (GOP):	Distância entre quadros-chave (GOP):
+	L:	E:
+	Largest frame	Maior quadro
+	Leave in place	Deixar no lugar
+	Lip-Sync / Audio Delay:	Sincronia labial / atraso de áudio:
+	Local Storage	Armazenamento local
+	Lock Aspect Ratio (16:9)	Bloquear proporção (16:9)
+	Log folder	Pasta de registros
+	Lossy conversion approved and queued.	Conversão com perdas aprovada e enfileirada.
+	Lossy conversion approved; job settings updated.	Conversão com perdas aprovada; configurações da tarefa atualizadas.
+	Lower Field First	Campo inferior primeiro
+	Margins:	Margens:
+	Mark in-point for transcode range (I)	Marcar ponto de entrada do intervalo de transcodificação (I)
+	Mark out-point for transcode range (O)	Marcar ponto de saída do intervalo de transcodificação (O)
+	Match Source	Igual à origem
+	Match System	Igual ao sistema
+	Match System ({language})	Igual ao sistema ({language})
+	Matrix Cross-Routing (Output Channels x Input Channels):	Roteamento cruzado em matriz (canais de saída x canais de entrada):
+	Media & Storage	Mídia e armazenamento
+	Media Browser	Navegador de mídia
+	Media Browser Columns	Colunas do navegador de mídia
+	Memory & Performance	Memória e desempenho
+	minutes	minutos
+	Mono (1 Channel)	Mono (1 canal)
+	Move earlier in sequence	Mover para antes na sequência
+	Move failed: {error}	Falha ao mover: {error}
+	Move later in sequence	Mover para depois na sequência
+	Move Selected Down	Mover selecionadas para baixo
+	Move Selected Up	Mover selecionadas para cima
+	Move to /Source/	Mover para /Source/
+	Move to _errors	Mover para _errors
+	Move to _processed	Mover para _processed
+	Move to Parent Folder	Mover para a pasta superior
+	Movies	Filmes
+	Multichannel Audio Stems:	Stems de áudio multicanal:
+	Multichannel Matrix Routing Grid	Grade de roteamento em matriz multicanal
+	Music	Música
+	Name Overlay (Dailies Burn-In)	Sobreposição de nome (gravada nos dailies)
+	Nearest frame	Quadro mais próximo
+	New Folder…	Nova pasta…
+	New Name:	Novo nome:
+	nits (SDR standard: 100)	nits (padrão SDR: 100)
+	No control channel: {error}	Sem canal de controle: {error}
+	No default layout is available for workspace '{name}'.	Nenhum layout padrão está disponível para o espaço de trabalho '{name}'.
+	No external codec providers currently enabled.	Nenhum provedor de codec externo ativado no momento.
+	No job selected for inspection.	Nenhuma tarefa selecionada para inspeção.
+	No layers were found in this source.	Nenhuma camada foi encontrada nesta origem.
+	No matching log entries found for current filter.	Nenhuma entrada de registro corresponde ao filtro atual.
+	No matching presets found.	Nenhuma predefinição correspondente encontrada.
+	No media item is available to add.	Nenhum item de mídia está disponível para adicionar.
+	No pages were found in this source.	Nenhuma página foi encontrada nesta origem.
+	No sequences were found in this source.	Nenhuma sequência foi encontrada nesta origem.
+	No transcode events logged yet.	Nenhum evento de transcodificação registrado ainda.
+	No Watch Folders Configured	Nenhuma pasta monitorada configurada
+	No workspace is available.	Nenhum espaço de trabalho está disponível.
+	None (Master Mix Only)	Nenhum (somente mix principal)
+	None yet	Nenhuma ainda
+	Not assigned	Não atribuído
+	Not currently encoding.	Não há codificação em andamento.

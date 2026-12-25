@@ -283,7 +283,7 @@
 	Duplicate drawing	Duplicar desenho
 	Duplicate Swatch	Duplicar amostra
 	Dynamics for {target}	Dinâmica de {target}
-	Each drawing on {n}s	Cada desenho em {n}s
+	Each drawing on {n}s	Cada desenho por {n} quadros
 	Ease curve	Curva de amortecimento
 	Ease for {n} chosen keys	Amortecimento de {n} quadros-chave escolhidos
 	Ease handles: {a}, {b} and {c}, {d}	Alças de amortecimento: {a}, {b} e {c}, {d}
@@ -972,7 +972,7 @@
 	Set Key	Definir chave
 	Set Loop In Here	Definir início do loop aqui
 	Set Loop Out Here	Definir fim do loop aqui
-	Set Name	Nome do conjunto
+	Set Name	Definir nome
 	Set Out	Definir saída
 	Shadow colour	Cor da sombra
 	Shake the camera for 12 frames from the current frame	Tremer a câmera por 12 quadros a partir do quadro atual
@@ -1025,7 +1025,7 @@
 	Smoothing	Suavização
 	Smoothing for new brushes	Suavização para novos pincéis
 	Smudge	Borrar
-	Smudges	Borra
+	Smudges	Esfumados
 	Snap strokes to grid lines	Ajustar traçados às linhas da grade
 	Snap to grid	Ajustar à grade
 	Soft airbrush	Aerógrafo suave

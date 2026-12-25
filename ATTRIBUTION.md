@@ -1622,11 +1622,11 @@ Fabio D'Alessandro (@fabiodalez-dev) wrote 114 new Italian (`it`) rows in `local
 
 ## Brazilian Portuguese rows left in English in six catalogs (2026-12-25)
 
-19 rows whose translation was still the English text: `cadcraft.tsv` (10), `effectcraft.tsv` (1),
-`filmcraft.tsv` (1), `photocraft.tsv` (3), `vectorcraft.tsv` (3), `wordcraft.tsv` (1). Translated with Claude
+17 rows whose translation was still the English text: `cadcraft.tsv` (10), `effectcraft.tsv` (1),
+`filmcraft.tsv` (1), `photocraft.tsv` (3), `vectorcraft.tsv` (1), `wordcraft.tsv` (1). Translated with Claude
 Code for Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted, reusing
 the terms of the other `pt-br` catalogs. 2 of them were removed instead, because `common.tsv` already has the
-same translation. No native-speaker review of these rows is recorded. 15 are listed in `drafts/pt-br/`.
+same translation. No native-speaker review of these rows is recorded. 13 are listed in `drafts/pt-br/`.
 
 ## VectorCraft: Brazilian Portuguese rows, part 29 of 48 (2026-12-24)
 

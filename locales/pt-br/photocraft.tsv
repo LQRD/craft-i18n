@@ -1209,7 +1209,7 @@ cameraRaw	Contrast	Contraste
 	Could not use the perspective crop tool because the image contains unsupported layers types.	Não foi possível usar a ferramenta Corte demarcado em perspectiva porque a imagem contém tipos de camada não compatíveis.
 	Could not use the spot healing brush because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Não foi possível usar o pincel de recuperação para manchas porque ele não funciona com imagens em Cores indexadas (converta a imagem para o modo Cor RGB para editar).
 	Could not use the type tool because the layer is locked.	Não foi possível usar a ferramenta texto porque a camada está bloqueada.
-	Could not use the {tool} because the target layer is a group.	Não foi possível usar a {tool} porque a camada de destino é um grupo.
+	Could not use the {tool} because the target layer is a group.	Não foi possível usar {tool} porque a camada de destino é um grupo.
 	Could not write {name}: {error}	Não foi possível gravar {name}: {error}
 	Couldn't find an object to select. There might not be enough edge contrast, or the object might be too small.	Não foi possível encontrar um objeto para selecionar. Talvez não haja contraste suficiente nas bordas ou o objeto seja pequeno demais.
 	Couldn't find the text	Não foi possível encontrar o texto
@@ -2677,7 +2677,7 @@ fontWeight	Italic	Itálico
 	Keep proportions	Manter proporções
 	Keep Relative Position During Layer Reordering	Manter a posição relativa ao reordenar camadas
 	Keep the same source offset between strokes	Manter o mesmo deslocamento da origem entre os traçados
-	Keep the smart filters? Yes applies them to the pixels of the converted layers; No discards them.	Manter os filtros inteligentes? Sim os aplica aos pixels das camadas convertidas; Não os descarta.
+	Keep the smart filters? Yes applies them to the pixels of the converted layers; No discards them.	Manter os filtros inteligentes? Sim: aplica-os aos pixels das camadas convertidas. Não: descarta-os.
 	Keep the smart object's transform on the converted layers?	Manter a transformação do objeto inteligente nas camadas convertidas?
 	Keep this tab open to retain your brushes.	Mantenha esta aba aberta para manter seus pincéis.
 	Keep Using CPU	Continuar usando a CPU
@@ -3723,7 +3723,7 @@ smartSvg	PhotoCraft (internal editor)	PhotoCraft (editor interno)
 	Pillow Emboss	Entalhe almofadado
 	Pin bar position	Fixar posição da barra
 	Pin Depth:	Profundidade do alfinete:
-	Pin menu	Fixar menu
+	Pin menu	Menu do pino
 	Pinch	Pinçar
 	Pinch…	Comprimir…
 	Pins	Pinos
@@ -4012,7 +4012,7 @@ layerLabel	Red	Vermelho
 	red	vermelho
 	Red Cyan	Vermelho/Ciano
 	Red Eye	Olhos vermelhos
-	red eye removal tool	ferramenta de remoção de olhos vermelhos
+	red eye removal tool	a ferramenta de remoção de olhos vermelhos
 	Red Eye Tool	Ferramenta Olhos vermelhos
 	Red Eye tool	Ferramenta Olhos vermelhos
 	Red Filter	Filtro vermelho
@@ -4092,7 +4092,7 @@ fontWeight	Regular	Normal
 	Render Video	Renderizar vídeo
 	Render Video…	Renderizar vídeo…
 	Rendering	Renderização
-	Rendering Intent	Intenção de renderização:
+	Rendering Intent	Intenção de renderização
 	Rendering Mode	Modo de renderização
 	Rendering mode	Modo de renderização
 	Rendering…	Renderizando…

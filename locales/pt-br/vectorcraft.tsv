@@ -6044,8 +6044,8 @@ liquify-kind	meshes	malhas
 @msg	minPpi must be from 1 to 9600	minPpi deve ser de 1 a 9600
 	Mint Halo	Halo menta
 	Mint Layers	Camadas de menta
-	Minus Back	Subtrair o fundo
-	Minus Front	Subtrair a frente
+	Minus Back	Minus Back
+	Minus Front	Minus Front
 	Mirror & Cut	Espelhar e cortar
 	Mirror & Cut Tool	Ferramenta Espelhar e cortar
 	Mirror Horizontally	Espelhar horizontalmente

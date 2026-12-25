@@ -726,17 +726,156 @@ swatch	[Registration]	[Registro]
 @msg	`text` must be a string	`text` deve ser uma string
 @msg	`text` must be a string of at most 100 characters	`text` deve ser uma string de no máximo 100 caracteres
 @msg	`text` must be at most {MAX_CHARS} characters	`text` deve ter no máximo {MAX_CHARS} caracteres
+@msg	`text` must be one line, without line breaks or other control characters	`text` deve ter uma só linha, sem quebras de linha nem outros caracteres de controle
+@msg	`text` must not be empty	`text` não pode estar vazio
+@msg	`text` must not hold control characters other than line breaks and tabs	`text` não deve conter caracteres de controle além de quebras de linha e tabulações
+@msg	`textureImage` must be a texture as effect.list gives it	`textureImage` deve ser uma textura como effect.list a fornece
+@msg	`threshold` must be a number from 0 to 1	`threshold` deve ser um número de 0 a 1
 @msg	`tint` applies to global and spot colours	`tint` se aplica a cores globais e spot
 @msg	`tint` goes with a global or spot `swatch`	`tint` acompanha uma `swatch` global ou spot
+@msg	`tint` must be a number (%)	`tint` deve ser um número (%)
 @msg	`tint` needs a global or spot colour	`tint` precisa de uma cor global ou spot
+@msg	`to` is already threaded	`to` já está encadeado
+@msg	`to` is the design's new name	`to` é o novo nome do design
 @msg	`to` must be "corner" or "smooth"	`to` deve ser "corner" ou "smooth"
+@msg	`to` must be [x, y]	`to` deve ser [x, y]
+@msg	`to` must be a closed path, area type or type on a path other than `from`	`to` deve ser um caminho fechado, texto de área ou texto em um caminho diferente de `from`
+@msg	`to` must be a whole number	`to` deve ser um número inteiro
+@msg	`to` must be less than {_1}, the number of profiles after Uniform	`to` deve ser menor que {_1}, o número de perfis depois de Uniforme
+@msg	`to` takes the rows of one object's stack, not aligned rows	`to` aceita as linhas da pilha de um único objeto, não linhas alinhadas
+@msg	`tolerance` must be 0 or more	`tolerance` deve ser 0 ou mais
+@msg	`tolerance` must be from 0 to 100 pt	`tolerance` deve estar entre 0 e 100 pt
+@msg	`tolerance` must be from 0 to 3 pt	`tolerance` deve ser de 0 a 3 pt
+@msg	`tolerance` must be from 1 to 100	`tolerance` deve estar entre 1 e 100
+@msg	`tolerance` must be from {_1} to {_2} pt	`tolerance` deve ser de {_1} a {_2} pt
+@msg	`tool` must be a string	`tool` deve ser uma string
+@msg	`top` and `below` can't both be true	`top` e `below` não podem ser true ao mesmo tempo
+@msg	`translations` gives at most {MAX_LANGUAGES} languages	`translations` dá no máximo {MAX_LANGUAGES} idiomas
+@msg	`type` must be "path" or "compound"	`type` deve ser "path" ou "compound"
+@msg	`unit` must be 1-{MAX_UNIT} printable characters	`unit` deve ter 1-{MAX_UNIT} caracteres imprimíveis
+@msg	`use` is `allSlices`, `eachSlice` or `currentSlice`	`use` é `allSlices`, `eachSlice` ou `currentSlice`
+@msg	`useLab` must be true or false	`useLab` deve ser true ou false
+@msg	`vAlign` must be default, top, middle, baseline or bottom	`vAlign` deve ser default, top, middle, baseline ou bottom
+@msg	`value` must be a number, not {v}	`value` deve ser um número, não {v}
+@msg	`value` needs `spacing` (steps|distance)	`value` precisa de `spacing` (steps|distance)
+@msg	`values` must be a list	`values` deve ser uma lista
+@msg	`values` must be an object	`values` deve ser um objeto
+@msg	`values` must name hex, rgb, cmyk, lab or gray	`values` deve indicar hex, rgb, cmyk, lab ou gray
+@msg	`values` names a kind twice	`values` indica um tipo duas vezes
+@msg	`variations` must list different style ids of job {job}	`variations` deve listar ids de estilo diferentes da tarefa {job}
+@msg	`version` must be 0 or {_1}	`version` deve ser 0 ou {_1}
+@msg	`version` must be 0 or {newest}	`version` deve ser 0 ou {newest}
+@msg	`version`, `description` or `author` is too long	`version`, `description` ou `author` é longo demais
+@msg	`view` is smallThumb, mediumThumb, largeThumb, smallList or largeList	`view` é smallThumb, mediumThumb, largeThumb, smallList ou largeList
+@msg	`view` must be one of {_1}	`view` deve ser um destes: {_1}
+@msg	`view` must be wheel or box	`view` deve ser wheel ou box
+@msg	`visible` must be true or false	`visible` deve ser true ou false
+@msg	`visibleWhen` lists 1 to {MAX_CONDITION_VALUES} values for `{other}`	`visibleWhen` deve listar de 1 a {MAX_CONDITION_VALUES} valores para `{other}`
+@msg	`visibleWhen` names `{other}`, which isn't a parameter declared before this one	`visibleWhen` nomeia `{other}`, que não é um parâmetro declarado antes deste
+@msg	`visibleWhen` names at most {MAX_CONDITIONS} parameters	`visibleWhen` nomeia no máximo {MAX_CONDITIONS} parâmetros
+@msg	`visibleWhen` takes `{other}`'s values, of a checkbox or a choice	`visibleWhen` aceita os valores de `{other}`, de uma caixa de seleção ou de uma escolha
+@msg	`warichuAlign` must be one of {_1}	`warichuAlign` deve ser um de {_1}
+@msg	`warnings` must be a list of strings	`warnings` deve ser uma lista de strings
+@msg	`weight` must be from 0.01 to 1000 pt	`weight` deve estar entre 0.01 e 1000 pt
+@msg	`weights` must be a list of {_1} numbers, one per row (got {v})	`weights` deve ser uma lista de {_1} números, um por linha (recebido {v})
+@msg	`width` must be from {lo} to {hi} pt	`width` deve estar entre {lo} e {hi} pt
+@msg	`with` moves points, not a handle	`with` move pontos, não uma alça
+@msg	`with` must be a list of at most 10000 spine point indexes	`with` deve ser uma lista de no máximo 10000 índices de pontos da coluna
+@msg	`writes` needs the permission `doc.write`	`writes` exige a permissão `doc.write`
+@msg	`xml` must be a string	`xml` deve ser uma string
+@msg	`{_1}` can't be edited or removed	`{_1}` não pode ser editado nem removido
+@msg	`{_1}` can't name a composite font	`{_1}` não pode nomear uma fonte composta
+@msg	`{_1}` can't name a Kinsoku set (1 to {KINSOKU_NAME_MAX} characters, no control characters, not None, Hard or Soft)	`{_1}` não pode ser o nome de um conjunto Kinsoku (de 1 a {KINSOKU_NAME_MAX} caracteres, sem caracteres de controle, diferente de None, Hard ou Soft)
+@msg	`{_1}` has no brushes to apply	`{_1}` não tem pincéis para aplicar
+@msg	`{_1}` has no symbols to place	`{_1}` não tem símbolos para inserir
+@msg	`{_1}` has no text to open	`{_1}` não tem texto para abrir
+@msg	`{_1}` has pattern swatches, which a .vcswatches file can't hold	`{_1}` tem amostras de padrão, que um arquivo .vcswatches não pode conter
+@msg	`{_1}` is a generator: draw its art with plugin.generate {{"id": "{_2}"}}	`{_1}` é um gerador: desenhe a arte dele com plugin.generate {{"id": "{_2}"}}
+@msg	`{_1}` is a live effect: apply it with effect.apply {{"effect": "{_2}"}}	`{_1}` é um efeito dinâmico: aplique-o com effect.apply {{"effect": "{_2}"}}
+@msg	`{_1}` is a plug-in of kind `{_2}`, not a generator	`{_1}` é um plug-in do tipo `{_2}`, não um gerador
+@msg	`{_1}` is a plug-in of kind `{_2}`, not an exporter	`{_1}` é um plug-in do tipo `{_2}`, não um plug-in de exportação
+@msg	`{_1}` is a plug-in of kind `{_2}`, not an importer	`{_1}` é um plug-in do tipo `{_2}`, não um plug-in de importação
+@msg	`{_1}` is an exporter: export with document.export {{"format": "{_2}"}}	`{_1}` é um plug-in de exportação: exporte com document.export {{"format": "{_2}"}}
+@msg	`{_1}` is an importer: open a file with document.open {{"importer": "{_2}"}}	`{_1}` é um plug-in de importação: abra um arquivo com document.open {{"importer": "{_2}"}}
+@msg	`{_1}` is built in and always listed	`{_1}` é integrado e sempre aparece na lista
+@msg	`{_1}` is damaged: it ends inside an RTF group	`{_1}` está danificado: termina dentro de um grupo RTF
 @msg	`{_1}` is no save command	`{_1}` não é um comando de salvar
+@msg	`{_1}` is not a font file the last text.findFontFiles search found	`{_1}` não é um arquivo de fonte encontrado pela última pesquisa de text.findFontFiles
+@msg	`{_1}` is the name of an installed font	`{_1}` é o nome de uma fonte instalada
+@msg	`{_1}` would be overwritten by the package: choose a different folder or name	`{_1}` seria sobrescrito pelo pacote: escolha outra pasta ou outro nome
+@msg	`{_1}`: a character set keeps at most {CUSTOM_CHARS_MAX} characters	`{_1}`: um conjunto de caracteres mantém no máximo {CUSTOM_CHARS_MAX} caracteres
+@msg	`{_1}`: the document has no Kinsoku set named `{f}`	`{_1}`: o documento não tem um conjunto Kinsoku chamado `{f}`
+@msg	`{_1}`: U+{_2} is a control character or past U+FFFF	`{_1}`: U+{_2} é um caractere de controle ou está além de U+FFFF
+@msg	`{_1}`: {_2} is set in `{font}`, a composite font	`{_1}`: {_2} usa `{font}`, uma fonte composta
+@msg	`{action}` is no save command	`{action}` não é um comando de salvar
 @msg	`{area}` is no recovery area name	`{area}` não é o nome de uma área de recuperação
+@msg	`{base}` is larger than {_1} MB	`{base}` tem mais de {_1} MB
+@msg	`{base}` is not in the DCS file's folder	`{base}` não está na pasta do arquivo DCS
 @msg	`{color}` is not a colour (#rrggbb or a preset name)	`{color}` não é uma cor (#rrggbb ou o nome de uma predefinição)
+@msg	`{field}` can't take {value}	`{field}` não aceita {value}
+@msg	`{field}` must be an object of options, not {value}	`{field}` deve ser um objeto de opções, não {value}
+@msg	`{field}` must be one of {_1}	`{field}` deve ser um destes: {_1}
+@msg	`{field}` must be true or false	`{field}` deve ser true ou false
+@msg	`{field}` takes a string	`{field}` aceita uma string
+@msg	`{field}` takes no input now: its row is hidden or disabled	`{field}` não aceita entrada agora: sua linha está oculta ou desativada
+@msg	`{file}` has no art to place	`{file}` não tem arte para colocar
+@msg	`{file}` has no swatches of its own	`{file}` não tem amostras próprias
+@msg	`{file}` is over {_1} MB	`{file}` tem mais de {_1} MB
 @msg	`{file}` isn't a VectorCraft document, a PDF or a PDF-compatible .ai file	`{file}` não é um documento do VectorCraft, um PDF ou um arquivo .ai compatível com PDF
+@msg	`{font}`: `{name}`: a character set keeps at most {CUSTOM_CHARS_MAX} characters	`{font}`: `{name}`: um conjunto de caracteres mantém no máximo {CUSTOM_CHARS_MAX} caracteres
+@msg	`{font}`: `{name}`: characters must be a string	`{font}`: `{name}`: os caracteres devem ser uma string
+@msg	`{font}`: each character set must be {{name, characters, font…}}	`{font}`: cada conjunto de caracteres deve ser {{name, characters, font…}}
+@msg	`{font}`: each character set needs a name	`{font}`: cada conjunto de caracteres precisa de um nome
+@msg	`{font}`: unknown key `{k}` in a character set	`{font}`: chave desconhecida `{k}` em um conjunto de caracteres
+@msg	`{format}` has no color table: use gif or png8	`{format}` não tem tabela de cores: use gif ou png8
+@msg	`{f}` belongs to a VectorCraft that is running	`{f}` pertence a um VectorCraft em execução
+@msg	`{f}` is the copy of a document open now	`{f}` é a cópia de um documento aberto agora
 @msg	`{given}` isn't a library panel (see window.swatchLibrary)	`{given}` não é um painel de biblioteca (consulte window.swatchLibrary)
+@msg	`{GRAPHICS}` entries take symbol, face, x, y, scale and rotation, not `{k}`	as entradas de `{GRAPHICS}` aceitam symbol, face, x, y, scale e rotation, não `{k}`
+@msg	`{GRAPHICS}` face must be front, back or side	face de `{GRAPHICS}` deve ser front, back ou side
+@msg	`{GRAPHICS}` must be an array	`{GRAPHICS}` deve ser uma matriz
+@msg	`{GRAPHICS}` takes at most {MAX_GRAPHICS} graphics	`{GRAPHICS}` aceita no máximo {MAX_GRAPHICS} gráficos
+@msg	`{GRAPHICS}` {key} must be a number from {lo} to {hi}	{key} de `{GRAPHICS}` deve ser um número de {lo} a {hi}
+@msg	`{GROUP_ACTION}` must be "save", "new" or "delete", not {action}	`{GROUP_ACTION}` deve ser "save", "new" ou "delete", não {action}
+@msg	`{GROUP_STORAGE}` must be true or false	`{GROUP_STORAGE}` deve ser true ou false
 @msg	`{id}` has no envelope dialog	`{id}` não tem caixa de diálogo de envelope
+@msg	`{id}` is a tool: toolbar.addTool adds tools	`{id}` é uma ferramenta: toolbar.addTool adiciona ferramentas
+@msg	`{id}` is finished (see learn.resetProgress)	`{id}` está concluído (veja learn.resetProgress)
+@msg	`{id}` is not a colour adjustment	`{id}` não é um ajuste de cor
+@msg	`{id}` is the last tutorial in its skill	`{id}` é o último tutorial da sua habilidade
+@msg	`{id}` isn't a Graphic Styles panel command	`{id}` não é um comando do painel Estilos gráficos
+@msg	`{id}` isn't a library panel command	`{id}` não é um comando do painel de biblioteca
+@msg	`{id}` isn't a loaded library	`{id}` não é uma biblioteca carregada
+@msg	`{id}` needs params, which a click on a button does not give	`{id}` precisa de params, que um clique em um botão não fornece
+@msg	`{ID}`: the reference would be larger than {MAX_BYTES} bytes	`{ID}`: a referência teria mais de {MAX_BYTES} bytes
 @msg	`{keep}` is not a side of this axis	`{keep}` não é um lado deste eixo
+@msg	`{key}` applies to a curved bridge: give `curved` with it	`{key}` se aplica a uma ponte curva: informe `curved` junto
+@msg	`{key}` entry {index} is {value}, not a non-negative integer object id	a entrada {index} de `{key}` é {value}, não um id de objeto (inteiro não negativo)
+@msg	`{KEY}` entry {n} gives the paragraph at byte {start} of {_1} other indents than an entry before it	a entrada {n} de `{KEY}` dá ao parágrafo no byte {start} de {_1} recuos diferentes dos de uma entrada anterior
+@msg	`{KEY}` entry {n} must be an object	a entrada {n} de `{KEY}` deve ser um objeto
+@msg	`{KEY}` entry {n} sets neither `leftIndent` nor `firstLineIndent`	a entrada {n} de `{KEY}` não define `leftIndent` nem `firstLineIndent`
+@msg	`{KEY}` entry {n}: `id` must be an object id	entrada {n} de `{KEY}`: `id` deve ser um id de objeto
+@msg	`{KEY}` entry {n}: `start` must be a byte offset	entrada {n} de `{KEY}`: `start` deve ser um deslocamento em bytes
+@msg	`{KEY}` entry {n}: `{k}` must be a number from -{MAX_PARA} to {MAX_PARA} pt	entrada {n} de `{KEY}`: `{k}` deve ser um número de -{MAX_PARA} a {MAX_PARA} pt
+@msg	`{KEY}` entry {n}: no paragraph of {_1} starts at byte {start}	entrada {n} de `{KEY}`: nenhum parágrafo de {_1} começa no byte {start}
+@msg	`{KEY}` entry {n}: unknown key `{k}`	entrada {n} de `{KEY}`: chave desconhecida `{k}`
+@msg	`{KEY}` entry {n}: {_1} is not a type object	entrada {n} de `{KEY}`: {_1} não é um objeto de texto
+@msg	`{key}` has no colours	`{key}` não tem cores
+@msg	`{key}` holds more than {MAX_EDIT_WORDS} words	`{key}` contém mais de {MAX_EDIT_WORDS} palavras
+@msg	`{key}` is a design name	`{key}` é o nome de um design
+@msg	`{key}` is a design name or a list of them	`{key}` é o nome de um design ou uma lista deles
+@msg	`{key}` is built in and can't be deleted	`{key}` é integrado e não pode ser excluído
+@msg	`{KEY}` is empty	`{KEY}` está vazio
+@msg	`{key}` is longer than {MAX_NAME} characters	`{key}` tem mais de {MAX_NAME} caracteres
+@msg	`{key}` is not a parameter of {_1}	`{key}` não é um parâmetro de {_1}
+@msg	`{key}` is not one of the options: {given}	`{key}` não é uma das opções: {given}
+@msg	`{key}` is out of range	`{key}` está fora do intervalo
+@msg	`{key}` must be 0 or more	`{key}` deve ser 0 ou mais
+@msg	`{key}` must be 0..{max}	`{key}` deve ser 0..{max}
+@msg	`{key}` must be 1-64 printable characters	`{key}` deve ter de 1 a 64 caracteres imprimíveis
+@msg	`{key}` must be 1-{MAX_NAME_CHARS} characters, without control or text direction characters	`{key}` deve ter 1-{MAX_NAME_CHARS} caracteres, sem caracteres de controle nem de direção do texto
+@msg	`{key}` must be [min, desired, max] or {{min?, desired?, max?}}, in percent	`{key}` deve ser [min, desired, max] ou {{min?, desired?, max?}}, em porcentagem
+@msg	`{key}` must be [x, y, width, height]: four finite numbers, width and height not negative	`{key}` deve ser [x, y, width, height]: quatro números finitos, com largura e altura não negativas
 @msg	`{key}` must be `auto` or a language code such as `en` or `zh-hant`	`{key}` deve ser `auto` ou um código de idioma como `en` ou `zh-hant`
 @msg	`{key}` must be a #rrggbb color	`{key}` deve ser uma cor #rrggbb
 @msg	`{key}` must be a #rrggbb colour	`{key}` deve ser uma cor #rrggbb

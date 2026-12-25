@@ -609,6 +609,21 @@ the plain meaning of the English (clean-room), AI-assisted. No native-speaker re
 
 56 original Hebrew CADCraft translations contributed by @nocturney with ChatGPT assistance. Built clean-room from the English source keys with no copying from other localized products. Source keys, unique keys, placeholders and ellipsis validated; independent native-speaker and live RTL CAD UI review pending.
 
+## VectorCraft: Brazilian Portuguese rows, part 5 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from
+`` `text` must be one line, without line breaks or other control characters `` to
+`` `{key}` must be [x, y, width, height]: four finite numbers, width and height not ne… ``. The English was
+checked against `vectorcraft@a12ab85c`. 93 keep the wording of VectorCraft's own `pt-br` catalog, as it stands
+in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 3 more started from that wording and were reworded
+in review, AI-assisted. The other 43 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## CADCraft: Hebrew drawing units, plot and page settings (2026-11-21)
 
 70 original clean-room Hebrew CADCraft translations by @nocturney, AI-assisted (ChatGPT). English source keys from the shared craft-i18n catalogs; placeholders and duplicate keys validated. No independent native-speaker or running RTL GUI QA is claimed.

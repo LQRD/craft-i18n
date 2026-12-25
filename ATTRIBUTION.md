@@ -1329,6 +1329,14 @@ in review, AI-assisted. The other 66 were translated with Claude Code for Lucas 
 the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
+## PhotoCraft: Brazilian Portuguese rows, part 2 of 3 (2026-12-25)
+
+506 rows of `locales/pt-br/photocraft.tsv`, from `File Extension` to `Remove existing scale markers?`. The
+English was checked against `photocraft@28653552` and craft-libs. They were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
+native-speaker review of these rows is recorded. 498 are listed in `drafts/pt-br/`. The other 8 are `@id` rows
+or strings other locales hold in `common.tsv`, which a draft list cannot name.
+
 ## WordCraft recent document dates
 
 OpenAI Codex assisted with four translations in each of the 38 WordCraft catalogs

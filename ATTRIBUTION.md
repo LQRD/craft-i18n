@@ -2082,6 +2082,14 @@ Seven clean-room Hebrew translations authored by ChatGPT for contributor nocturn
 
 One clean-room Hebrew translation authored by ChatGPT for contributor nocturney, from the English label in [PdfCraft #9739](https://github.com/storytold/pdfcraft/pull/9739) at [optimize_ui.rs:425](https://github.com/storytold/pdfcraft/blob/58129601742e03edacaaff37b8d1579b25750a46/crates/ui-egui/src/workflows/optimize_ui.rs#L425). No other product localisation consulted or copied. Independent native-speaker and rendered RTL review remain pending; the key is listed in the PdfCraft draft list.
 
+## WordCraft: Brazilian Portuguese rows (2026-12-25)
+
+559 rows of `locales/pt-br/wordcraft.tsv`, from `+Bin` to `−LOC`. The English was checked against
+`wordcraft@18b29644` and craft-libs. They were translated with Claude Code for Lucas Batista (@batistalucasv)
+from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is
+recorded. 544 are listed in `drafts/pt-br/`. The other 15 are `@id` rows or strings other locales hold in
+`common.tsv`, which a draft list cannot name.
+
 ## FilmCraft: fit oversized media (2026-12-13)
 
 ChatGPT independently drafted this Hebrew row from the English source in FilmCraft at `5254e46e13bbaa9ed9853734c0ee7011a66ef38d` (#6064); @nocturney is the submitting contributor. No other product localization was consulted or copied, and no separate human translator or native-speaker or rendered RTL review is recorded. The row is listed in `drafts/he/filmcraft.tsv`.

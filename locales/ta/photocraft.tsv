@@ -4212,3 +4212,8 @@ cameraRaw	Texture	பரப்பமைப்பு
 	Working Rgb	பணி RGB
 	Working-cmyk	பணி CMYK
 	yellow	மஞ்சள்
+
+# Info panel readout modes and options title (photocraft#9043).
+	Proof Color	சரிபார்ப்பு நிறம்
+	HSL Color	HSL நிறம்
+	Info Panel Options	தகவல் பலக விருப்பங்கள்

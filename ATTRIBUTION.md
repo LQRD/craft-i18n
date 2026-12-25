@@ -610,6 +610,13 @@ Adds 74 original Hebrew translations for active PhotoCraft Preferences UI:
 - 20 `@id` rows: 10 active setting labels and help, the RAW Defaults page title, and 9 built-in preferences framework words. The framework words stay in PhotoCraft’s own catalog so the shared Hebrew vocabulary for other Craft apps is unchanged.
 
 The two active preference alerts already proposed in craft-i18n#473 are intentionally excluded to avoid duplicate rows. English source: `photocraft@fe6b6aef4c7e44bafc8152e521e64edabc16f757` and `craft-libs@a7ad9b7039edd9fdde0fe497af2b24a513a431ac`. PR #675 was used only to identify candidate setting IDs. Translations were written from the plain meaning of the English source; no other product’s localisation or UI was consulted. AI-assisted with ChatGPT (OpenAI) by @nocturney; independent native-speaker review and installed Hebrew RTL UI verification are pending.
+## GridCraft: Brazilian Portuguese rows, part 1 of 3 (2026-12-25)
+
+572 rows of `locales/pt-br/gridcraft.tsv`, from `(password)` to `Fixed-declining-balance depreciation for…`. The
+English was checked against `gridcraft@04a1d839` and craft-libs. They were translated with Claude Code for Lucas
+Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
+review of these rows is recorded. 572 are listed in `drafts/pt-br/`.
+
 ## encoderCraft: Brazilian Portuguese rows, part 5 of 5 (2026-12-24)
 
 125 rows of `locales/pt-br/encodercraft.tsv`, from `Set Out (O)` to `✂ Crop Tool`. The English was checked

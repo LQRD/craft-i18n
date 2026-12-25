@@ -21,17 +21,589 @@
 	Greater Than…	Maior que…
 	Clear Rules	Limpar regras
 	Bar	Barras
+	 (password)	 (senha)
+	 (password, unlocked)	 (senha, desbloqueado)
+	$ English (United States)	$ Inglês (Estados Unidos)
 	% Total	% do total
 	Running Total	Total acumulado
+	'{file}' is protected.	'{file}' está protegido.
+	(No suggestions)	(sem sugestões)
+	(unnamed)	(sem nome)
+	0 or left out: exact match. -1: exact match or the next smaller value. 1: exact match or the next larger value. 2: wildcards *, ? and ~.	0 ou omitido: correspondência exata. -1: correspondência exata ou o próximo valor menor. 1: correspondência exata ou o próximo valor maior. 2: caracteres curinga *, ? e ~.
+functionDescription	1 for positive, -1 for negative and 0 for zero.	Retorna 1 para positivo, -1 para negativo e 0 para zero.
+	1 or left out: first to last. -1: last to first. 2: binary search of ascending values. -2: binary search of descending values.	1 ou omitido: do primeiro ao último. -1: do último ao primeiro. 2: pesquisa binária em valores crescentes. -2: pesquisa binária em valores decrescentes.
+	1 or left out: the largest value up to the lookup value (sorted ascending). 0: an exact match. -1: the smallest value from the lookup value up (sorted descending).	1 ou omitido: o maior valor até o valor procurado (em ordem crescente). 0: uma correspondência exata. -1: o menor valor a partir do valor procurado (em ordem decrescente).
+	100% Stacked Area	Área 100% empilhada
+	100% Stacked Bar	Barras 100% empilhadas
+	100% Stacked Column	Colunas 100% empilhadas
+	100% Stacked Line	Linhas 100% empilhadas
+	100% Stacked Line with Markers	Linhas 100% empilhadas com marcadores
+	2-Color Scale	Escala de 2 cores
+	3-Color Scale	Escala de 3 cores
+	\\@char has non-numeric argument {argument}	\\@char tem um argumento não numérico {argument}
+	\\@char with invalid code point {code}	\\@char com ponto de código inválido {code}
+	\\middle must be within \\left and \\right	\\middle precisa estar entre \\left e \\right
+	\\nonumber must appear at the end of the row	\\nonumber precisa aparecer no fim da linha
+	\\tag must appear at the end of the row after the equation body	\\tag precisa aparecer no fim da linha, após o corpo da equação
+	\\tag requires an argument	\\tag exige um argumento
+	\\verb assertion failed	falha na asserção de \\verb
+	A % can't be combined with a link in an equation.	Não é possível combinar um % com um link em uma equação.
+	A calculated field can't use Distinct Count.	Um campo calculado não pode usar Contagem distinta.
+	A condition that is TRUE or FALSE; the first one that is TRUE gives the result.	Uma condição que é TRUE ou FALSE; a primeira que for TRUE fornece o resultado.
+	A condition, value or range that is TRUE or FALSE. AND is TRUE when all of them are.	Uma condição, valor ou intervalo que é TRUE ou FALSE. AND é TRUE quando todos eles são.
+	A condition, value or range that is TRUE or FALSE. OR is TRUE when any of them is.	Uma condição, valor ou intervalo que é TRUE ou FALSE. OR é TRUE quando qualquer um deles é.
+	A CSV file, web page or PDF is a copy: the workbook keeps its own file.	Um arquivo CSV, página da web ou PDF é uma cópia: a pasta de trabalho mantém seu próprio arquivo.
+	A number format as text, such as "0.00", "#,##0" or "yyyy-mm-dd".	Um formato de número como texto, por exemplo "0.00", "#,##0" ou "yyyy-mm-dd".
+	A number, cell or range among which to find the largest number.	Um número, célula ou intervalo no qual encontrar o maior número.
+	A number, cell or range among which to find the smallest number.	Um número, célula ou intervalo no qual encontrar o menor número.
+	A number, cell or range to average. Text, logical values and blank cells in ranges are skipped.	Um número, célula ou intervalo para calcular a média. Texto, valores lógicos e células em branco nos intervalos são ignorados.
+	A number, cell, range or expression to add. Text and logical values in ranges are skipped.	Um número, célula, intervalo ou expressão a somar. Texto e valores lógicos nos intervalos são ignorados.
+functionDescription	A random integer between two bounds, inclusive.	Retorna um número inteiro aleatório entre dois limites, incluindo-os.
+functionDescription	A random number between 0 and 1, recalculated every time.	Retorna um número aleatório entre 0 e 1, recalculado todas as vezes.
+	A range or array whose items are multiplied with those of the others at the same position, then added.	Um intervalo ou matriz cujos itens são multiplicados pelos itens na mesma posição dos demais e depois somados.
+functionDescription	A range or array without its blank outer rows and columns.	Retorna um intervalo ou matriz sem as linhas e colunas externas em branco.
+	A range whose cells are tested against the criteria that follows it.	Um intervalo cujas células são testadas em relação aos critérios que vêm depois dele.
+functionDescription	A reference shifted from a starting point.	Retorna uma referência deslocada a partir de um ponto inicial.
+functionDescription	A statistic of the FORECAST.ETS model: 1 alpha, 2 beta, 3 gamma, 4 MASE, 5 SMAPE, 6 MAE, 7 RMSE, 8 step size.	Retorna uma estatística do modelo FORECAST.ETS: 1 alfa, 2 beta, 3 gama, 4 MASE, 5 SMAPE, 6 MAE, 7 RMSE, 8 tamanho do passo.
+functionDescription	A subtotal that can skip hidden rows.	Calcula um subtotal que pode ignorar linhas ocultas.
+	A text, number or cell to join.	Um texto, número ou célula a unir.
+	A text, number, cell or range to join.	Um texto, número, célula ou intervalo a unir.
+	A to Z	De A a Z
+functionDescription	A value from a PivotTable report, by value field and items.	Retorna um valor de um relatório de tabela dinâmica, por campo de valor e itens.
+	A value or expression that is TRUE or FALSE, to turn the other way round.	Um valor ou expressão que é TRUE ou FALSE, para ser invertido.
+	A value, cell or range whose non-blank entries are counted.	Um valor, célula ou intervalo cujas entradas não vazias são contadas.
+	A value, cell or range whose numbers are counted.	Um valor, célula ou intervalo cujos números são contados.
+	A value, reference or expression to choose from.	Um valor, referência ou expressão entre os quais escolher.
+	About GridCraft	Sobre o GridCraft
+	About\nGridCraft	Sobre o\nGridCraft
+	Above Average	Acima da média
+functionArgument	abs_num	num_absoluto
+functionDescription	Absolute value (modulus) of a complex number.	Retorna o valor absoluto (módulo) de um número complexo.
+functionDescription	Absolute value of a number.	Retorna o valor absoluto de um número.
+	Account	Conta
+	Accounting	Contábil
+	Accounting Number Format	Formato de número contábil
+functionDescription	Accrued interest of a security paying interest at maturity.	Retorna os juros acumulados de um título que paga juros no vencimento.
+functionDescription	Accrued interest of a security paying periodic interest.	Retorna os juros acumulados de um título que paga juros periódicos.
+functionDescription	Accumulates an array into one value.	Acumula uma matriz em um único valor.
+	Action	Ação
+	Action Journal	Registro de ações
+	Action\nJournal	Registro de\nações
+functionArgument	actual_range	intervalo_real
+Paste Special	Add	Somar
+	Add Chart Element	Adicionar elemento ao gráfico
+	Add Chart\nElement	Adicionar elemento\nao gráfico
+	Add footer	Adicionar rodapé
+	Add header	Adicionar cabeçalho
+	Add Level	Adicionar nível
+	Add or Remove Selection	Adicionar ou remover seleção
+	Add subtotal to (columns, e.g. C,D):	Adicionar subtotal a (colunas, ex.: C,D):
+	Add-in and Automation	Suplemento e automação
+functionDescription	Adds all the numbers in the arguments.	Soma todos os números dos argumentos.
+functionDescription	Adds the cells that meet a condition.	Soma as células que atendem a uma condição.
+functionDescription	Adds the cells that meet every condition.	Soma as células que atendem a todas as condições.
+functionDescription	Adds the numbers in a field of the records that meet the criteria.	Soma os números de um campo dos registros que atendem aos critérios.
+functionDescription	Adds the squares of the numbers.	Soma os quadrados dos números.
+	Agent Control	Controle por agente
+	Agent\nControl	Controle por\nagente
+	Aggregate duplicates using	Agregar duplicatas usando
+functionArgument	aggregation	agregação
+	Align with Page Margins	Alinhar com as margens da página
+	All Charts	Todos os gráficos
+	All except borders	Tudo, exceto bordas
+	All sheets	Todas as planilhas
+	Allow	Permitir
+	Allow all users of this sheet to:	Permitir que todos os usuários desta planilha possam:
+	Allow Edit Ranges	Permitir edição de intervalos
+	Allow Edit\nRanges	Permitir edição\nde intervalos
+functionArgument	alpha	alfa
+	Alpha:	Alfa:
+functionDescription	Amount received at maturity for a fully invested security.	Retorna o valor recebido no vencimento por um título totalmente investido.
+functionDescription	An aggregate that can skip hidden rows and errors.	Calcula uma agregação que pode ignorar linhas ocultas e erros.
+	An equation can be at most 4096 bytes long.	Uma equação pode ter no máximo 4096 bytes.
+	An equation can have at most 2500 matrix cells (rows times the widest row).	Uma equação pode ter no máximo 2500 células de matriz (linhas vezes a linha mais larga).
+	Analysis Tools	Ferramentas de análise
+	and:	e:
+functionArgument	angle	ângulo
+	Angle Clockwise	Ângulo no sentido horário
+	Angle Counterclockwise	Ângulo no sentido anti-horário
+functionDescription	Angle of a complex number in radians.	Retorna o ângulo de um número complexo em radianos.
+functionDescription	Angle of the point (x, y) from the x-axis in radians.	Retorna o ângulo do ponto (x, y) em relação ao eixo x, em radianos.
+	Animations	Animações
+functionDescription	Annual yield of a discounted security.	Retorna o rendimento anual de um título com desconto.
+functionDescription	Annual yield of a security paying interest at maturity.	Retorna o rendimento anual de um título que paga juros no vencimento.
+	Anova: Single Factor	Anova: fator único
+	Any value	Qualquer valor
+functionDescription	Applies a LAMBDA to each column.	Aplica um LAMBDA a cada coluna.
+functionDescription	Applies a LAMBDA to each row.	Aplica um LAMBDA a cada linha.
+functionDescription	Applies a LAMBDA to each value.	Aplica um LAMBDA a cada valor.
+	applies to	aplica-se a
+functionDescription	Approximate lookup in a sorted vector or the first row/column of an array.	Faz uma procura aproximada em um vetor classificado ou na primeira linha/coluna de uma matriz.
+functionDescription	Arccosine in radians.	Retorna o arco cosseno em radianos.
+functionDescription	Arccotangent in radians (0 to pi).	Retorna o arco cotangente em radianos (de 0 a pi).
+functionDescription	Arcsine in radians.	Retorna o arco seno em radianos.
+functionDescription	Arctangent in radians.	Retorna o arco tangente em radianos.
+functionArgument	area_num	num_da_área
+functionArgument	argument	argumento
+functionDescription	Arithmetic mean of the numbers.	Retorna a média aritmética dos números.
+functionArgument	array	matriz
+functionArgument	array_x	matriz_x
+functionArgument	array_y	matriz_y
+	Assign Action…	Atribuir ação…
+	At each change in (column letter):	A cada alteração em (letra da coluna):
+	Auto Fill Options	Opções de Preenchimento Automático
+	AutoFit Column Width	Ajustar largura da coluna automaticamente
+	AutoFit Row Height	Ajustar altura da linha automaticamente
+	Automatic Except for Data Tables	Automático, exceto em tabelas de dados
+	AutoSum	Soma automática
+functionDescription	Average absolute deviation from the mean.	Retorna o desvio absoluto médio em relação à média.
+functionDescription	Average of the cells that meet a condition.	Calcula a média das células que atendem a uma condição.
+functionDescription	Average of the cells that meet every condition.	Calcula a média das células que atendem a todas as condições.
+functionArgument	average_range	intervalo_da_média
+functionDescription	Averages the numbers in a field of the records that meet the criteria.	Calcula a média dos números de um campo dos registros que atendem aos critérios.
+	Back	Voltar
+	Background Color:	Cor do plano de fundo:
+functionDescription	Base-10 logarithm of a complex number.	Retorna o logaritmo de base 10 de um número complexo.
+functionDescription	Base-10 logarithm.	Retorna o logaritmo de base 10.
+functionDescription	Base-2 logarithm of a complex number.	Retorna o logaritmo de base 2 de um número complexo.
+functionArgument	basis	base_de_contagem
+	Before sheet (position, 0 = first):	Antes da planilha (posição, 0 = primeira):
+	Below Average	Abaixo da média
+functionDescription	Bessel function of the first kind, J_n(x).	Retorna a função de Bessel de primeira espécie, J_n(x).
+functionDescription	Bessel function of the second kind, Y_n(x).	Retorna a função de Bessel de segunda espécie, Y_n(x).
+functionDescription	Beta distribution density or probability.	Retorna a densidade ou a probabilidade da distribuição beta.
+	between	entre
+functionDescription	Binomial probability.	Retorna a probabilidade binomial.
+functionArgument	bins_array	matriz_de_classes
+functionDescription	Bitwise AND of two non-negative integers.	Retorna o AND bit a bit de dois números inteiros não negativos.
+functionDescription	Bitwise exclusive OR of two non-negative integers.	Retorna o OR exclusivo bit a bit de dois números inteiros não negativos.
+functionDescription	Bitwise OR of two non-negative integers.	Retorna o OR bit a bit de dois números inteiros não negativos.
+	Blank workbook	Pasta de trabalho em branco
+	Blanks	Vazios
+functionDescription	Bond-equivalent yield of a Treasury bill.	Retorna o rendimento de uma letra do Tesouro equivalente ao de um título.
+functionArgument	bottom	inferior
+	Bottom Align	Alinhar embaixo
+	Bottom Margin	Margem inferior
+	Bottom margin (in):	Margem inferior (pol.):
+	Bottom\nAlign	Alinhar\nembaixo
+	Breaks	Quebras
+functionDescription	Breaks a row or column into columns of the given length.	Divide uma linha ou coluna em colunas do comprimento informado.
+functionDescription	Breaks a row or column into rows of the given length.	Divide uma linha ou coluna em linhas do comprimento informado.
+functionDescription	Builds a cell address as text from row and column numbers.	Monta um endereço de célula como texto a partir dos números de linha e coluna.
+functionDescription	Builds a complex number as text from real and imaginary parts.	Monta um número complexo como texto a partir das partes real e imaginária.
+functionDescription	Builds a date serial number from a year, month and day.	Monta o número de série de uma data a partir de ano, mês e dia.
+functionDescription	Builds a summary table grouping values by row and column fields.	Monta uma tabela de resumo que agrupa valores por campos de linha e de coluna.
+functionDescription	Builds a time (a fraction of a day) from hours, minutes and seconds.	Monta um horário (uma fração de um dia) a partir de horas, minutos e segundos.
+functionDescription	Builds an array from a LAMBDA.	Monta uma matriz a partir de um LAMBDA.
+functionDescription	Builds an array of evenly stepped numbers.	Monta uma matriz de números em passos regulares.
+functionDescription	Builds an array of random numbers in a range.	Monta uma matriz de números aleatórios em um intervalo.
+	Button	Botão
+	By Changing Variable Cells:	Alterando células variáveis:
 	By Column	Por coluna
 	By Row	Por linha
+functionArgument	by_array	matriz_de_classificação
+functionArgument	by_col	por_coluna
+functionDescription	Byte version of FIND.	Executa a versão de FIND baseada em bytes.
+functionDescription	Byte version of LEFT (same as LEFT for single-byte text).	Executa a versão de LEFT baseada em bytes (igual a LEFT para texto de byte único).
+functionDescription	Byte version of LEN (same as LEN for single-byte text).	Executa a versão de LEN baseada em bytes (igual a LEN para texto de byte único).
+functionDescription	Byte version of MID (same as MID for single-byte text).	Executa a versão de MID baseada em bytes (igual a MID para texto de byte único).
+functionDescription	Byte version of REPLACE.	Executa a versão de REPLACE baseada em bytes.
+functionDescription	Byte version of RIGHT (same as RIGHT for single-byte text).	Executa a versão de RIGHT baseada em bytes (igual a RIGHT para texto de byte único).
+functionDescription	Byte version of SEARCH.	Executa a versão de SEARCH baseada em bytes.
+functionArgument	calc_method	método_de_cálculo
+	Calculate Now (F9)	Calcular agora (F9)
+	Calculate Sheet	Calcular planilha
+	Calculate Sheet (⇧F9)	Calcular planilha (⇧F9)
+functionArgument	calculation	cálculo
+	Calculation Options	Opções de cálculo
+	Calculation settings are saved with the workbook.	As configurações de cálculo são salvas com a pasta de trabalho.
+	Calculation\nOptions	Opções de\ncálculo
+	Can't use function '{function}' in math mode	Não é possível usar a função '{function}' no modo matemático
+	Can't use function '{function}' in text mode	Não é possível usar a função '{function}' no modo de texto
+	Cannot use both \\tag and \\nonumber in the same row	Não é possível usar \\tag e \\nonumber na mesma linha
+functionDescription	Capitalises the first letter of each word and lower-cases the rest.	Coloca em maiúscula a primeira letra de cada palavra e em minúscula as demais.
+functionArgument	caption	legenda
+functionArgument	case_sensitivity	diferenciação_de_maiúsculas
+	Cell Color	Cor da célula
+	Cell Editor	Editor de células
+	Cell Styles	Estilos de célula
+	Cell Values	Valores das células
+	Cell\nStyles	Estilos de\ncélula
+	Center Across Selection	Centralizar na seleção
+	Change Chart Type	Alterar tipo de gráfico
+	Change File Type	Alterar tipo de arquivo
+	Change\nChart Type	Alterar tipo\nde gráfico
+	Chart	Gráfico
+	Chart Design	Design do gráfico
+	Chart Title	Título do gráfico
+	Chart\nTitle	Título do\ngráfico
+	Check Accessibility	Verificar acessibilidade
+	Check\nAccessibility	Verificar\nacessibilidade
+	Checkbox	Caixa de seleção
+functionDescription	Chi-squared density or left-tailed probability.	Retorna a densidade ou a probabilidade de cauda esquerda da distribuição qui-quadrado.
+functionDescription	Chi-squared test of independence.	Executa o teste qui-quadrado de independência.
+	Choose a PNG or JPEG no larger than 16 MB.	Escolha um PNG ou JPEG com no máximo 16 MB.
+	Circle Invalid Data	Circular dados inválidos
+	Circular References	Referências circulares
+	Circular References: {cell}	Referências circulares: {cell}
+	Clear Comments and Notes	Limpar comentários e notas
+	Clear Contents	Limpar conteúdo
+	Clear Filter	Limpar filtro
+	Clear Formats	Limpar formatos
+	Clear Hyperlinks	Limpar hiperlinks
+	Clear Print Area	Limpar área de impressão
+	Clear Rules from Entire Sheet	Limpar regras da planilha inteira
+	Clear Rules from Selected Cells	Limpar regras das células selecionadas
+	Clear Validation	Limpar validação
+	Click to add data	Clique para adicionar dados
+	Close the Sort dialog before switching or changing worksheets.	Feche a caixa de diálogo Classificar antes de trocar ou alterar planilhas.
+	Clustered Bar	Barras agrupadas
+functionArgument	coefficients	coeficientes
+functionArgument	col_delimiter	delimitador_de_coluna
+functionArgument	col_fields	campos_de_coluna
+functionArgument	col_index_num	num_índice_coluna
+functionArgument	col_num	num_coluna
+functionArgument	col_sort_order	ordem_de_classificação_das_colunas
+functionArgument	col_total_depth	profundidade_de_totais_das_colunas
+	Collapse dialog	Recolher caixa de diálogo
+	Color Scales	Escalas de cor
+functionArgument	cols	colunas
 	Column	Coluna
 	Win/Loss	Ganho/perda
 	Green Data Bars	Barras de dados verdes
 	Blue-White-Red Scale	Escala azul-branco-vermelho
 	White-Green Scale	Escala branco-verde
+Sort	Column	Coluna
+	Column chart	Gráfico de colunas
+functionDescription	Column number of a reference.	Retorna o número da coluna de uma referência.
+	Column or Bar	Colunas ou barras
+	Column Width	Largura da coluna
+	Column width (characters):	Largura da coluna (caracteres):
+	Column Width…	Largura da coluna…
+	Column {letters}	Coluna {letters}
+functionArgument	column_num	num_coluna
+functionArgument	columns	colunas
+	Columns (blank = all, e.g. A,C):	Colunas (em branco = todas, ex.: A,C):
+	Combo	Combinação
+	Comma	Separador de milhares
+Text to Columns	Comma	Vírgula
+	Comma Style	Estilo de separador de milhares
+	Command\nPalette	Paleta de\ncomandos
+	Comment:	Comentário:
+	Comments and notes (C)	Comentários e notas (C)
+	Comments pane	Painel de comentários
+functionDescription	Compares an expression with a list of values and returns the result paired with the first match.	Compara uma expressão com uma lista de valores e retorna o resultado associado à primeira correspondência.
+functionDescription	Complementary error function, 1 - ERF(x).	Retorna a função erro complementar, 1 - ERF(x).
+functionDescription	Complex conjugate of a complex number.	Retorna o conjugado complexo de um número complexo.
+	Conditional formats	Formatos condicionais
+	Conditional Formatting	Formatação condicional
+	Conditional Formatting Rules Manager	Gerenciador de regras de formatação condicional
+	Conditional\nFormatting	Formatação\ncondicional
+	Confidence interval	Intervalo de confiança
+functionDescription	Confidence interval half-width using Student's t distribution.	Retorna a meia largura do intervalo de confiança usando a distribuição t de Student.
+functionDescription	Confidence interval half-width using the normal distribution.	Retorna a meia largura do intervalo de confiança usando a distribuição normal.
+	Confidence level (%):	Nível de confiança (%):
+	Confidence Level (%):	Nível de confiança (%):
+functionArgument	confidence_level	nível_de_confiança
+functionArgument	connection	conexão
+functionArgument	const	constante
+	Constant is Zero	Constante é zero
+	Constants	Constantes
+	Convert Text to Columns	Converter texto em colunas
+	Convert the last ink stroke to a shape	Converter o último traço à tinta em uma forma
+	Convert to Comments	Converter em comentários
+	Convert to Number	Converter em número
+	Convert to Range	Converter em intervalo
+	Convert\nto Range	Converter\nem intervalo
+functionDescription	Converts a binary number to decimal.	Converte um número binário em decimal.
+functionDescription	Converts a binary number to hexadecimal.	Converte um número binário em hexadecimal.
+functionDescription	Converts a binary number to octal.	Converte um número binário em octal.
+functionDescription	Converts a date written as text into a date serial number.	Converte uma data escrita como texto em um número de série de data.
+functionDescription	Converts a decimal number to binary.	Converte um número decimal em binário.
+functionDescription	Converts a decimal number to hexadecimal.	Converte um número decimal em hexadecimal.
+functionDescription	Converts a decimal number to octal.	Converte um número decimal em octal.
+functionDescription	Converts a decimal price to fractional notation.	Converte um preço decimal em notação fracionária.
+functionDescription	Converts a fractional price notation to a decimal number.	Converte um preço em notação fracionária em um número decimal.
+functionDescription	Converts a hexadecimal number to binary.	Converte um número hexadecimal em binário.
+functionDescription	Converts a hexadecimal number to decimal.	Converte um número hexadecimal em decimal.
+functionDescription	Converts a hexadecimal number to octal.	Converte um número hexadecimal em octal.
+functionDescription	Converts a measurement from one unit to another.	Converte uma medida de uma unidade para outra.
+functionDescription	Converts a number to Roman numerals in one of five styles.	Converte um número em algarismos romanos em um de cinco estilos.
+functionDescription	Converts a time written as text into a fraction of a day.	Converte um horário escrito como texto em uma fração de um dia.
+functionDescription	Converts a value to a number: numbers stay, TRUE is 1, everything else is 0.	Converte um valor em número: números permanecem, TRUE é 1 e todo o resto é 0.
+functionDescription	Converts an array to text, either as a comma list or as a strict array constant.	Converte uma matriz em texto, como uma lista separada por vírgulas ou como uma constante de matriz estrita.
+functionDescription	Converts an octal number to binary.	Converte um número octal em binário.
+functionDescription	Converts an octal number to decimal.	Converte um número octal em decimal.
+functionDescription	Converts an octal number to hexadecimal.	Converte um número octal em hexadecimal.
+functionDescription	Converts any value to text, optionally in strict (quoted) form.	Converte qualquer valor em texto, opcionalmente na forma estrita (entre aspas).
+functionDescription	Converts between the euro and the former euro member currencies at the fixed rates.	Converte entre o euro e as antigas moedas dos países-membros do euro com as taxas fixas.
+functionDescription	Converts degrees to radians.	Converte graus em radianos.
+functionDescription	Converts full-width characters to half-width (no change for single-byte text).	Converte caracteres de largura total em meia largura (sem alteração em texto de byte único).
+functionDescription	Converts half-width characters to full-width (no change in this locale).	Converte caracteres de meia largura em largura total (sem alteração nesta localidade).
+functionDescription	Converts radians to degrees.	Converte radianos em graus.
+functionDescription	Converts Roman numerals to a number.	Converte algarismos romanos em um número.
+functionDescription	Converts text that looks like a number, date or time into a number.	Converte em número um texto que se pareça com um número, data ou horário.
+functionDescription	Converts text to a number using the given decimal and group separators.	Converte texto em número usando os separadores decimal e de grupo informados.
+functionDescription	Converts text to lower case.	Converte texto em minúsculas.
+functionDescription	Converts text to upper case.	Converte texto em maiúsculas.
+	Copy Cells	Copiar células
+	Copy Level	Copiar nível
+	Correlation	Correlação
+functionDescription	Correlation coefficient of two data sets.	Retorna o coeficiente de correlação de dois conjuntos de dados.
+functionDescription	Cosecant of a complex number.	Retorna a cossecante de um número complexo.
+functionDescription	Cosecant of an angle in radians.	Retorna a cossecante de um ângulo em radianos.
+functionDescription	Cosine of a complex number.	Retorna o cosseno de um número complexo.
+functionDescription	Cosine of an angle in radians.	Retorna o cosseno de um ângulo em radianos.
+functionArgument	cost	custo
+functionDescription	Cotangent of a complex number.	Retorna a cotangente de um número complexo.
+functionDescription	Cotangent of an angle in radians.	Retorna a cotangente de um ângulo em radianos.
+	Count	Contagem
+	CountA	Contar valores
+functionDescription	Counts days between two dates on a 360-day year (US or European method).	Conta os dias entre duas datas em um ano de 360 dias (método dos EUA ou europeu).
+functionDescription	Counts empty cells and empty text in a range.	Conta as células vazias e os textos vazios em um intervalo.
+functionDescription	Counts how many values fall into each bin, as a vertical array.	Conta quantos valores caem em cada classe, como uma matriz vertical.
+functionDescription	Counts non-blank cells in a field of the matching records (or the matching records).	Conta as células não vazias de um campo dos registros correspondentes (ou os próprios registros correspondentes).
+functionDescription	Counts numeric cells in a field of the matching records (or the matching records).	Conta as células numéricas de um campo dos registros correspondentes (ou os próprios registros correspondentes).
+functionDescription	Counts the cells that meet a condition.	Conta as células que atendem a uma condição.
+functionDescription	Counts the cells that meet every condition.	Conta as células que atendem a todas as condições.
+functionDescription	Counts the characters in a text.	Conta os caracteres de um texto.
+functionDescription	Counts the columns in an array or range.	Conta as colunas de uma matriz ou intervalo.
+functionDescription	Counts the items in a cube set (no cube connections; #N/A).	Conta os itens de um conjunto de cubo (sem conexões de cubo; #N/A).
+functionDescription	Counts the non-empty values.	Conta os valores não vazios.
+functionDescription	Counts the numbers.	Conta os números.
+functionDescription	Counts the rows in an array or range.	Conta as linhas de uma matriz ou intervalo.
+functionDescription	Counts whole years, months or days between two dates. unit: Y, M, D, MD, YM or YD.	Conta os anos, meses ou dias completos entre duas datas. unit: Y, M, D, MD, YM ou YD.
+functionDescription	Counts working days (Monday to Friday) between two dates, excluding holidays.	Conta os dias úteis (de segunda a sexta) entre duas datas, excluindo feriados.
+functionDescription	Counts working days between two dates with a custom weekend, excluding holidays.	Conta os dias úteis entre duas datas com um fim de semana personalizado, excluindo feriados.
+functionArgument	coupon	cupom
+	Covariance	Covariância
+	Create a copy	Criar uma cópia
+	Create Forecast Worksheet	Criar planilha de previsão
+	Create from Selection	Criar a partir da seleção
+	Create PDF	Criar PDF
+	Create Sparklines	Criar minigráficos
+functionDescription	Creates a link; the cell shows the friendly name, or the link itself.	Cria um link; a célula mostra o nome amigável ou o próprio link.
+functionDescription	Creates a reusable custom function.	Cria uma função personalizada reutilizável.
+functionArgument	criteria	critérios
+functionArgument	criteria_range	intervalo_de_critérios
+	Cube	Cubo
+functionArgument	cumulative	cumulativo
+	Cumulative %	% cumulativa
+functionDescription	Cumulative beta probability.	Retorna a probabilidade beta cumulativa.
+functionDescription	Cumulative lognormal probability.	Retorna a probabilidade lognormal cumulativa.
+	Cumulative Percentage	Porcentagem cumulativa
+	Currency	Moeda
+	Current Date	Data atual
+	Current region	Região atual
+	Current\nDate	Data\natual
+	Current\nTime	Hora\natual
+	Custom (%):	Personalizado (%):
+	Custom Margins…	Margens personalizadas…
+	Custom Sort	Classificação personalizada
+	Custom Sort…	Classificação personalizada…
+functionDescription	Cuts off the fractional part of a number at the given digits.	Corta a parte fracionária de um número nas casas informadas.
+	Damping factor:	Fator de amortecimento:
+	dashed	tracejada
+	Data Analysis	Análise de dados
+	Data Bars	Barras de dados
+	Data Labels: None	Rótulos de dados: nenhum
+	Data Labels: Show	Rótulos de dados: mostrar
+	Data Range:	Intervalo de dados:
+	Data Table…	Tabela de dados…
+	Data Validation	Validação de dados
+	Data validation	Validação de dados
+	Data Validation…	Validação de dados…
+	Data\nAnalysis	Análise de\ndados
+	Data\nValidation	Validação de\ndados
+functionArgument	data_all	todos_os_dados
+functionArgument	data_array	matriz_de_dados
+functionArgument	data_completion	preenchimento_de_dados
+functionArgument	data_field	campo_de_dados
+functionArgument	data_subset	subconjunto_de_dados
+	Database	Banco de dados
+functionArgument	database	banco_de_dados
+functionArgument	date	data
+	Date & Time	Data e hora
+	Date unit	Unidade de data
+functionArgument	date_purchased	data_de_compra
+functionArgument	date_text	texto_da_data
+functionArgument	dates	datas
+	Day	Dia
+functionArgument	day	dia
+functionArgument	days	dias
+functionDescription	Days from settlement to the next coupon date.	Retorna os dias da liquidação até a data do próximo cupom.
+functionDescription	Days from the start of the coupon period to settlement.	Retorna os dias do início do período do cupom até a liquidação.
+functionDescription	Days in the coupon period that contains settlement.	Retorna os dias do período do cupom que contém a liquidação.
+functionArgument	decimal_dollar	preço_decimal
+functionArgument	decimal_separator	separador_decimal
+functionArgument	decimals	casas_decimais
+functionDescription	Declining-balance depreciation over any span of periods, switching to straight line.	Calcula a depreciação de saldo decrescente em qualquer faixa de períodos, mudando para o método linear.
+	Decorative Text	Texto decorativo
+	Decrease Decimal	Diminuir casas decimais
+	Decrease Indent	Diminuir recuo
+	Default Width…	Largura padrão…
+functionArgument	default_or_value	padrão_ou_valor
+	Define Name	Definir nome
+	Define Name…	Definir nome…
+functionDescription	Defines a set of cube members (no cube connections; #N/A).	Define um conjunto de membros de cubo (sem conexões de cubo; #N/A).
+functionArgument	deg_freedom	graus_de_liberdade
+	Delete Cells…	Excluir células…
+	Delete chart	Excluir gráfico
+	Delete Comment	Excluir comentário
+	Delete Level	Excluir nível
+	Delete rows	Excluir linhas
+	Delete Sheet	Excluir planilha
+	Delete Sheet Columns	Excluir colunas da planilha
+	Delete Sheet Rows	Excluir linhas da planilha
+	Delete\nChart	Excluir\ngráfico
+functionArgument	delimiter	delimitador
+functionArgument	denominator	denominador
+	Description (optional):	Descrição (opcional):
+	Descriptive Statistics	Estatística descritiva
+functionDescription	Determinant of a square matrix.	Retorna o determinante de uma matriz quadrada.
+	Diagram	Diagrama
+functionDescription	Difference of two complex numbers.	Retorna a diferença de dois números complexos.
+	Different First Page	Primeira página diferente
+	Different Odd & Even Pages	Páginas ímpares e pares diferentes
+functionArgument	dimension	dimensão
+functionArgument	discount	desconto
+functionDescription	Discount rate of a security.	Retorna a taxa de desconto de um título.
+	Display options for this workbook	Opções de exibição desta pasta de trabalho
+	Display:	Texto exibido:
+	Distinct Count	Contagem distinta
+	Distributed	Distribuído
+	dotted	pontilhada
+	Double	Dupla
+	double	dupla
+	Double Accounting	Contábil duplo
+functionDescription	Double factorial of a number.	Retorna o fatorial duplo de um número.
+	Double subscript	Subscrito duplo
+	Double superscript	Sobrescrito duplo
+	Double Underline	Sublinhado duplo
+functionDescription	Double-declining-balance (or other factor) depreciation for a period.	Calcula a depreciação de um período pelo saldo decrescente duplo (ou outro fator).
+	Doughnut	Rosca
+	Doughnut hole size	Tamanho do orifício da rosca
+	Down, then over	Para baixo e depois para o lado
+	Drag to freeze columns	Arraste para congelar colunas
+	Drag to freeze rows	Arraste para congelar linhas
+	Draw a button that runs a macro or a command	Desenha um botão que executa uma macro ou um comando
+	Draw a slider that sets a whole number in a linked cell	Desenha um controle deslizante que define um número inteiro em uma célula vinculada
+	Draw a spin button that steps a whole number in a linked cell	Desenha um botão de rotação que altera em passos um número inteiro em uma célula vinculada
+	Draw with ink	Desenhar à tinta
 	Duplicate Values	Valores duplicados
 	Clustered Column	Colunas agrupadas
+functionDescription	e raised to the given power.	Eleva e à potência informada.
+	e.g. lookup, average, date	ex.: procura, média, data
+	Edit chart title	Editar título do gráfico
+	Edit Formatting Rule	Editar regra de formatação
+	Edit Hyperlink	Editar hiperlink
+	Edit Hyperlink…	Editar hiperlink…
+	Edit Name	Editar nome
+	Edit Text	Editar texto
+	Edit the Rule Description	Editar a descrição da regra
+Options	Editing	Edição
+functionArgument	effect_rate	taxa_efetiva
+functionDescription	Effective annual rate from a nominal rate and compounding periods.	Retorna a taxa anual efetiva a partir de uma taxa nominal e dos períodos de capitalização.
+	Enable AutoComplete for cell values	Ativar o Preenchimento Automático para valores de célula
+	Enable iterative calculation	Ativar cálculo iterativo
+functionArgument	end_date	data_final
+functionArgument	end_period	período_final
+	Engineering	Engenharia
+	Entire column	Coluna inteira
+	Entire row	Linha inteira
+	equal to	igual a
+	Equation	Equação
+	Equations can nest at most 32 levels deep.	As equações podem ter no máximo 32 níveis de aninhamento.
+functionDescription	Equivalent interest rate for the growth of an investment.	Retorna a taxa de juros equivalente ao crescimento de um investimento.
+	Erase ink strokes	Apagar traços à tinta
+	Error at character {position}: {message}	Erro no caractere {position}: {message}
+	Error Checking	Verificação de erros
+	Error checking options	Opções de verificação de erros
+functionDescription	Error function integrated from 0 to a limit, or between two limits.	Retorna a função erro integrada de 0 até um limite ou entre dois limites.
+functionDescription	Error function integrated from 0 to x.	Retorna a função erro integrada de 0 até x.
+	Error message:	Mensagem de erro:
+	Error style	Estilo de erro
+functionArgument	error_val	valor_do_erro
+	Errors	Erros
+	Evaluate Formula	Avaliar fórmula
+	Every command run in this session (replayable)	Todos os comandos executados nesta sessão (podem ser reproduzidos)
+functionArgument	exactly_once	exatamente_uma_vez
+	Excel Workbook (*.xlsx)	Pasta de trabalho do Excel (*.xlsx)
+functionDescription	Excess kurtosis of a sample.	Retorna o excesso de curtose de uma amostra.
+	Expand dialog	Expandir caixa de diálogo
+	Expand formula bar	Expandir barra de fórmulas
+	Expected & or \\\\ or \\cr or \\end, got '{got}'	Esperado & ou \\\\ ou \\cr ou \\end, mas veio '{got}'
+	Expected '{expected}', got '{got}'	Esperado '{expected}', mas veio '{got}'
+	Expected \\end after environment body	Esperado \\end após o corpo do ambiente
+	Expected \\right after \\left	Esperado \\right após \\left
+	Expected ]	Esperado ]
+	Expected argument for {command}	Esperado um argumento para {command}
+	Expected argument to \\begin{{name}}	Esperado um argumento para \\begin{{name}}
+	Expected color token	Esperado um token de cor
+	Expected column alignment character	Esperado um caractere de alinhamento de coluna
+	Expected delimiter as argument to '{function}'	Esperado um delimitador como argumento de '{function}'
+	Expected group after '{symbol}'	Esperado um grupo após '{symbol}'
+	Expected group as argument to '{function}'	Esperado um grupo como argumento de '{function}'
+	Expected l or c or r	Esperado l, c ou r
+	Expected raw style for \\htmlStyle	Esperado um estilo bruto para \\htmlStyle
+	Expected size for \\raisebox	Esperado um tamanho para \\raisebox
+	Expected size for \\rule height	Esperado um tamanho para a altura de \\rule
+	Expected size for \\rule width	Esperado um tamanho para a largura de \\rule
+	Expected URL	Esperada uma URL
+functionArgument	expected_range	intervalo_esperado
+functionDescription	Exponential curve coefficients and optional regression statistics.	Retorna os coeficientes de uma curva exponencial e estatísticas de regressão opcionais.
+functionDescription	Exponential distribution density or probability.	Retorna a densidade ou a probabilidade da distribuição exponencial.
+functionDescription	Exponential of a complex number.	Retorna a exponencial de um número complexo.
+functionArgument	expression	expressão
+	Extend Selection	Expandir seleção
+	Extra }	} sobrando
+functionDescription	Extracts data from XML with an XPath (not available; returns #VALUE!).	Extrai dados de XML com um XPath (não disponível; retorna #VALUE!).
+functionDescription	Extracts the first match, all matches or the capture groups of a regular expression.	Extrai a primeira correspondência, todas as correspondências ou os grupos de captura de uma expressão regular.
+functionDescription	F distribution density or left-tailed probability.	Retorna a densidade ou a probabilidade de cauda esquerda da distribuição F.
+	F-Test Two-Sample for Variances	Teste F: duas amostras para variâncias
+functionArgument	factor	fator
+functionDescription	Factorial of a number.	Retorna o fatorial de um número.
+	FALSE finds an exact match. TRUE or left out finds the closest smaller value, which needs the first column sorted ascending.	FALSE encontra uma correspondência exata. TRUE ou omitido encontra o valor menor mais próximo, o que exige a primeira coluna em ordem crescente.
+	FALSE finds an exact match. TRUE or left out finds the closest smaller value, which needs the first row sorted ascending.	FALSE encontra uma correspondência exata. TRUE ou omitido encontra o valor menor mais próximo, o que exige a primeira linha em ordem crescente.
+functionDescription	Fetches data from a web service (not available; returns #VALUE!).	Busca dados de um serviço da web (não disponível; retorna #VALUE!).
+functionArgument	field	campo
+functionArgument	field_headers	cabeçalhos_de_campo
+functionArgument	field_relationship	relação_entre_campos
+	File Path	Caminho do arquivo
+	File\nName	Nome do\narquivo
+	File\nPath	Caminho do\narquivo
+Format Cells	Fill	Preenchimento
+	Fill Color	Cor de preenchimento
+	Fill Days	Preencher dias
+	Fill Formatting Only	Preencher somente a formatação
+	Fill missing points using	Preencher pontos ausentes usando
+	Fill Months	Preencher meses
+	Fill Series	Preencher série
+	Fill Weekdays	Preencher dias da semana
+	Fill Without Formatting	Preencher sem formatação
+	Fill Years	Preencher anos
+	Filter by Selected Cell's Value	Filtrar pelo valor da célula selecionada
+functionArgument	filter_array	matriz_de_filtro
+functionArgument	finance_rate	taxa_de_financiamento
+	Financial	Financeiro
+	Find & Select	Localizar e selecionar
+	Find &\nSelect	Localizar e\nselecionar
+	Find All	Localizar tudo
+	Find what:	Localizar:
+functionArgument	find_text	texto_procurado
+functionDescription	Finds a value in the first column of a table and returns the value in the same row of another column.	Procura um valor na primeira coluna de uma tabela e retorna o valor na mesma linha de outra coluna.
+functionDescription	Finds a value in the first row of a table and returns the value in the same column of another row.	Procura um valor na primeira linha de uma tabela e retorna o valor na mesma coluna de outra linha.
+functionDescription	Finds the position of one text in another (case-sensitive).	Localiza a posição de um texto dentro de outro (diferencia maiúsculas de minúsculas).
+functionDescription	Finds the position of one text in another, ignoring case and allowing wildcards.	Localiza a posição de um texto dentro de outro, ignorando maiúsculas e minúsculas e permitindo caracteres curinga.
+	First slice angle	Ângulo da primeira fatia
+functionArgument	first_coupon	primeiro_cupom
+functionArgument	first_interest	primeiros_juros
+functionArgument	first_period	primeiro_período
+functionDescription	Fisher transformation.	Retorna a transformação de Fisher.
+	Fit selection	Ajustar à seleção
+	Fit Sheet on One Page	Ajustar planilha em uma página
+	Fits inside the selected cell and moves with its content.	Cabe dentro da célula selecionada e se move com o conteúdo dela.
+functionDescription	Fixed-declining-balance depreciation for a period.	Calcula a depreciação de um período pelo método de saldo decrescente fixo.
 	Pie	Pizza
 	Recommended Charts	Gráficos recomendados
 	Scatter	Dispersão

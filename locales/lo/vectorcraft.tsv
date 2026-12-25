@@ -1465,6 +1465,7 @@ axis	Both	ທັງສອງດ້ານ
 	Font store	ຄັງຟອນ
 	Font:	ຟອນຕ໌:
 @id	fontPicker.classScript	ຕົວຂຽນ
+@id	fontPicker.formatVariable	ປ່ຽນແປງໄດ້
 	Fonts	ຟອນຕ໌
 	Fonts in Document	ຟອນຕ໌ໃນເອກະສານ
 	Fonts in Document: {count}	ຟອນຕ໌ໃນເອກະສານ: {count}
@@ -1472,6 +1473,7 @@ axis	Both	ທັງສອງດ້ານ
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	ຟອນທີ່ຍັງບໍ່ໄດ້ຕິດຕັ້ງຈະສະແດງຕົວຢ່າງເມື່ອທ່ານເປີດເບິ່ງຕົວຢ່າງ. ຈະບໍ່ມີຫຍັງຖືກດາວໂຫຼດຈົນກວ່າທ່ານຈະອະນຸຍາດ.
 	Fonts whose licence doesn't allow embedding are not copied.	ຟອນຕ໌ທີ່ໃບອະນຸຍາດບໍ່ອະນຸຍາດໃຫ້ຝັງຈະບໍ່ຖືກສຳເນົາ.
 	Fonts you install from Browse go here, for every Craft app.	ຟອນທີ່ທ່ານຕິດຕັ້ງຈາກ “ເລືອກເບິ່ງ” ຈະຢູ່ບ່ອນນີ້ ແລະ ໃຊ້ໄດ້ໃນທຸກແອັບ Craft.
+@id	fontsBrowse.variable	ປ່ຽນແປງໄດ້
 @id	fontsPanel.display	ສຳລັບຫົວຂໍ້
 	Force	ບັງຄັບ
 	Forced Line Break	ບັງຄັບຂຶ້ນແຖວໃໝ່

@@ -1484,12 +1484,14 @@ file-filter	Flattener presets	Afvlakvoorinstellingen
 	Font store	Lettertypeopslag
 	Font Style:	Letterstijl:
 @id	fontPicker.classScript	Schrijfletter
+@id	fontPicker.formatVariable	Variabel
 	Fonts in Document	Lettertypen in document
 	Fonts in Document: {count}	Lettertypen in document: {count}
 	fonts not copied: {fonts}	niet gekopieerde lettertypen: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Lettertypen die niet geïnstalleerd zijn, tonen een voorbeeldtekst zodra je er een voorbeeld van bekijkt. Er wordt niets gedownload totdat je dat toestaat.
 	Fonts whose licence doesn't allow embedding are not copied.	Lettertypen waarvan de licentie insluiten niet toestaat, worden niet gekopieerd.
 	Fonts you install from Browse go here, for every Craft app.	Lettertypen die je via „Bladeren” installeert, komen hier te staan, voor elke Craft-app.
+@id	fontsBrowse.variable	Variabel
 @id	fontsPanel.display	Voor koppen
 	For Fractions:	Voor breuken:
 	Force	Forceren

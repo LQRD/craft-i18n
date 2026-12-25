@@ -824,6 +824,18 @@ Drafts in `drafts/<locale>/vectorcraft.tsv`. A draft list can't name the other
 128, which await review too: 97 `@id` rows, and 31 `Browse`, `Category`,
 `Source` and `System` rows, which are shared strings.
 
+## VectorCraft: variable fonts in the Fonts panel (2026-12-25)
+
+32 new rows and one corrected row in `vectorcraft.tsv` by @dotCooCoo,
+AI-assisted. The new rows are `fontsBrowse.variable` and
+`fontPicker.formatVariable` in `bg`, `bs`, `cs`, `de`, `fi`, `ja`, `ko`, `lo`,
+`nl`, `ru`, `sv`, `ta`, `uk`, `vi`, `zh-hans` and `zh-hant`, where the plain
+`Variable` row means a data variable or does not agree with the word for a font.
+They use the word each language already has for variable fonts, except in `lo`,
+which had none. The correction is `Sample` in `sv`, which was a verb. No native
+speaker has reviewed them. `Sample` stays listed as a Draft in
+`drafts/sv/vectorcraft.tsv`; a draft list can't name the 32 `@id` rows.
+
 ## Japanese Up and Down
 
 One corrected and three new `ja` rows: the shared `Down` ("下へ", the pair of `Up` "上へ"), the names of the

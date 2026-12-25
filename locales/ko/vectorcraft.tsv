@@ -1448,12 +1448,14 @@ file-filter	Flattener presets	병합 프리셋
 	Font store	글꼴 저장소
 	Font Style:	글꼴 스타일:
 @id	fontPicker.classScript	필기체
+@id	fontPicker.formatVariable	가변
 	Fonts in Document	문서의 글꼴
 	Fonts in Document: {count}	문서의 글꼴: {count}
 	fonts not copied: {fonts}	복사되지 않은 글꼴: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	설치되지 않은 글꼴은 미리 보기를 하면 견본이 표시됩니다. 허용하기 전에는 아무것도 다운로드하지 않습니다.
 	Fonts whose licence doesn't allow embedding are not copied.	라이선스상 포함이 허용되지 않는 글꼴은 복사되지 않습니다.
 	Fonts you install from Browse go here, for every Craft app.	‘찾아보기’에서 설치한 글꼴이 여기에 표시되며 모든 Craft 앱에서 사용할 수 있습니다.
+@id	fontsBrowse.variable	가변
 @id	fontsPanel.display	제목용
 	For Fractions:	나머지 처리:
 	Force	강제

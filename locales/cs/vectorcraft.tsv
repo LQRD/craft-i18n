@@ -1458,6 +1458,7 @@ file-filter	Flattener presets	Přednastavení sloučení průhlednosti
 	Font store	Úložiště písem
 	Font Style:	Řez písma:
 @id	fontPicker.classScript	Psací
+@id	fontPicker.formatVariable	Variabilní
 	Fonts in Document	Písma v dokumentu
 	Fonts in Document: {count}	Písma v dokumentu: {count}
 	fonts not copied: {fonts}	nezkopírovaná písma: {fonts}
@@ -1465,6 +1466,7 @@ file-filter	Flattener presets	Přednastavení sloučení průhlednosti
 	Fonts whose licence doesn't allow embedding are not copied.	Písma, jejichž licence nepovoluje vkládání, se nekopírují.
 	Fonts you install from Browse go here, for every Craft app.	Sem se ukládají písma, která nainstalujete z karty Procházet, pro všechny aplikace Craft.
 @id	fontsBrowse.tabInstalled	Nainstalovaná
+@id	fontsBrowse.variable	Variabilní
 @id	fontsPanel.display	Akcidenční
 	For Fractions:	Pro zlomky:
 	Force	Vynutit

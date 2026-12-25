@@ -1450,6 +1450,7 @@ file-filter	Flattener presets	Litistyksen esiasetukset
 	Font store	Fonttivarasto
 	Font Style:	Fonttityyli:
 @id	fontPicker.classScript	Kaunokirjoitus
+@id	fontPicker.formatVariable	Muuttuva
 	Fonts in Document	Asiakirjan fontit
 	Fonts in Document: {count}	Asiakirjan fontit: {count}
 	fonts not copied: {fonts}	fontteja ei kopioitu: {fonts}
@@ -1457,6 +1458,7 @@ file-filter	Flattener presets	Litistyksen esiasetukset
 	Fonts whose licence doesn't allow embedding are not copied.	Fontteja, joiden lisenssi ei salli upottamista, ei kopioida.
 	Fonts you install from Browse go here, for every Craft app.	Selaa-välilehdeltä asentamasi fontit tulevat tänne kaikkien Craft-sovellusten käyttöön.
 @id	fontsBrowse.tabInstalled	Asennetut
+@id	fontsBrowse.variable	Muuttuva
 @id	fontsPanel.display	Otsikkofontit
 	For Fractions:	Murto-osille:
 	Force	Pakota

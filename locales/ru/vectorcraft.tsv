@@ -1360,6 +1360,7 @@ file-filter	Flattener presets	Наборы объединения
 	Font store	Хранилище шрифтов
 	Font Style:	Начертание:
 @id	fontPicker.classScript	Каллиграфические
+@id	fontPicker.formatVariable	Вариативный
 	Fonts in Document	Шрифты в документе
 	Fonts in Document: {count}	Шрифты в документе: {count}
 	fonts not copied: {fonts}	шрифты не скопированы: {fonts}
@@ -1367,6 +1368,7 @@ file-filter	Flattener presets	Наборы объединения
 	Fonts whose licence doesn't allow embedding are not copied.	Шрифты, лицензия которых не допускает внедрение, не копируются.
 	Fonts you install from Browse go here, for every Craft app.	Здесь появляются шрифты, установленные на вкладке «Обзор». Они доступны всем приложениям Craft.
 @id	fontsBrowse.tabInstalled	Установленные
+@id	fontsBrowse.variable	Вариативный
 @id	fontsPanel.display	Акцидентные
 	For Fractions:	Для дробных частей:
 	Force	Принудительно

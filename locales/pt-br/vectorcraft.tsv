@@ -1206,21 +1206,97 @@ swatch	[Registration]	[Registro]
 @msg	a layer's form has no dictionary	o formulário de uma camada não tem dicionário
 @msg	a layer's name cannot be empty	o nome de uma camada não pode estar vazio
 @msg	a layer's name has at most {MAX_LAYER_NAME} characters	o nome de uma camada tem no máximo {MAX_LAYER_NAME} caracteres
+@msg	a layer's relative object must be a layer or a document	o objeto relativo de uma camada deve ser uma camada ou um documento
 	A legacy .ai file holds one artboard: each artboard you check is saved as a separate file.	Um arquivo .ai legado contém uma prancheta: cada prancheta marcada é salva como um arquivo separado.
+@msg	a legend draws at most {MAX_CHIPS} swatches	uma legenda desenha no máximo {MAX_CHIPS} amostras
+@msg	a line can't run from a point to itself	uma linha não pode ir de um ponto até ele mesmo
+@msg	a line names at most {MAX_INKS} spot inks	uma linha indica no máximo {MAX_INKS} tintas spot
+@msg	a line needs at least two points	uma linha precisa de pelo menos dois pontos
 @msg	a line or other open path that encloses no area contributes no area to the compound shape; to include it, apply Object › Path › Outline Stroke to it first	uma linha ou outro caminho aberto que não envolve nenhuma área não acrescenta nenhuma área à forma composta; para incluí-lo, aplique primeiro Objeto › Caminho › Contornar traçado a ele
 @msg	a line or other open path that encloses no area does not change the result's shape; to include it, apply Object › Path › Outline Stroke to it first	uma linha ou outro caminho aberto que não envolve nenhuma área não altera a forma do resultado; para incluí-lo, aplique primeiro Objeto › Caminho › Contornar traçado a ele
+	A linked color swatch can only be applied in its own document.	Uma amostra de cor vinculada só pode ser aplicada no próprio documento.
 @msg	a linked image can't become a gradient mesh: embed it first	uma imagem vinculada não pode virar uma malha de degradê: incorpore-a primeiro
+@msg	a linked image file is outside the read roots	um arquivo de imagem vinculado está fora das raízes de leitura
+@msg	a linked JavaScript file is outside the read roots	um arquivo JavaScript vinculado está fora das raízes de leitura
+@msg	a list	uma lista
+@msg	a list of numbers	uma lista de números
+@msg	a list of object ids	uma lista de IDs de objeto
+@msg	a list of {min_items} to {max_items} numbers	uma lista de {min_items} a {max_items} números
+@msg	a list's `value` must be an item index or null	o `value` de uma lista deve ser um índice de item ou null
+@msg	a live effect runs while the document is drawn, so it can't be `heavy`	um efeito dinâmico é executado enquanto o documento é desenhado, então não pode ser `heavy`
+@msg	a Live Paint group's sources group stays in the group: move the paths in it instead	o grupo de origens de um grupo de pintura dinâmica permanece no grupo: em vez disso, mova os caminhos que estão nele
 	A live rectangle's properties show one Corner Radius field for all four corners; off, each corner has its own field.	As propriedades de um retângulo dinâmico mostram um só campo Raio do canto para os quatro cantos; desativada, cada canto tem seu próprio campo.
 	A lower value follows the stroke closely; a higher one gives fewer points and smoother curves.	Um valor menor segue o traçado de perto; um valor maior gera menos pontos e curvas mais suaves.
 @msg	a mask has more than one art block	uma máscara contém mais de um bloco de arte
+@msg	a mask that covers several layers comes in as a clipping group in each layer it covers	uma máscara que cobre várias camadas entra como um grupo de recorte em cada camada que cobre
+@msg	a method is not a constructor	um método não é um construtor
+@msg	a module namespace object is not extensible	um objeto de namespace de módulo não é extensível
+@msg	a module namespace object is read-only	um objeto de namespace de módulo é somente leitura
+@msg	a multi-layer mask needs one clipping path	uma máscara de várias camadas precisa de um caminho de recorte
+@msg	a multi-layer mask's operators are out of order	os operadores de uma máscara de várias camadas estão fora de ordem
+@msg	a name names one asset: give multiple: false, or one object	um nome indica um único ativo: informe multiple: false, ou um único objeto
+@msg	a namespace declaration uses a reserved prefix or URI	uma declaração de namespace usa um prefixo ou URI reservado
+@msg	a namespace with an empty URI cannot have a prefix	um namespace com URI vazio não pode ter prefixo
+@msg	a negative `aspect` applies to conic gradients	um `aspect` negativo se aplica a gradientes cônicos
+@msg	a negative gap must be smaller than the width or height it is between	um espaçamento negativo deve ser menor que a largura ou altura entre as quais ele está
+@msg	a new document cannot have the units {s}	um novo documento não pode ter as unidades {s}
+@msg	a new document has no artboard	um novo documento não tem prancheta
+@msg	a new document refuses this file because of these variables: {names}	um novo documento recusa este arquivo por causa destas variáveis: {names}
+@msg	a new document won't read these variables back with their kind: {names}	um novo documento não lerá essas variáveis de volta com o tipo delas: {names}
+@msg	a new object needs a `path`	um objeto novo precisa de um `path`
 	A new preset starting from the selected one	Um novo predefinido a partir do selecionado
+@msg	a nullish jump that drops no values	um salto de nulidade que não descarta nenhum valor
+@msg	a number	um número
+@msg	a number ({_1})	um número ({_1})
+@msg	a number < {_1}	um número < {_1}
+@msg	a number < {_1} ({_2})	um número < {_1} ({_2})
+@msg	a number <= {_1}	um número <= {_1}
+@msg	a number <= {_1} ({_2})	um número <= {_1} ({_2})
+@msg	a number > {_1}	um número > {_1}
+@msg	a number > {_1} ({_2})	um número > {_1} ({_2})
+@msg	a number > {_1} and < {_2}	um número > {_1} e < {_2}
+@msg	a number > {_1} and < {_2} ({_3})	um número > {_1} e < {_2} ({_3})
+@msg	a number > {_1} and <= {_2}	um número > {_1} e <= {_2}
+@msg	a number > {_1} and <= {_2} ({_3})	um número > {_1} e <= {_2} ({_3})
+@msg	a number >= {_1}	um número >= {_1}
+@msg	a number >= {_1} ({_2})	um número >= {_1} ({_2})
+@msg	a number >= {_1} and < {_2}	um número >= {_1} e < {_2}
+@msg	a number >= {_1} and < {_2} ({_3})	um número >= {_1} e < {_2} ({_3})
+@msg	a number cannot be read	um número não pode ser lido
+@msg	a number has no digits	um número não tem dígitos
+@msg	a number is out of range (limit ±{MAX_COORD})	um número está fora do intervalo (limite ±{MAX_COORD})
+@msg	a number {_1} to {_2}	um número de {_1} a {_2}
+@msg	a number {_1} to {_2} ({_3})	um número de {_1} a {_2} ({_3})
+@msg	a number's exponent has no digits	o expoente de um número não tem dígitos
+@msg	a number's fraction has no digits	a parte fracionária de um número não tem dígitos
+@msg	a one-point grid has no right plane to make active	uma grade de um ponto não tem plano direito para tornar ativo
+@msg	a page can't be read	não é possível ler uma página
 @msg	a page is missing	falta uma página
+@msg	a page object is used by something else	um objeto de página é usado por outra coisa
 @msg	a page out of range	uma página fora do intervalo
+@msg	a page thumbnail must be RGB pixels, 1 to {THUMBNAIL_SIZE} a side (got {w} × {h})	uma miniatura de página deve ter pixels RGB, de 1 a {THUMBNAIL_SIZE} de lado (recebido {w} × {h})
 @msg	a page tree kid isn't a reference	um filho da árvore de páginas não é uma referência
 @msg	a page tree node has no kids	um nó da árvore de páginas não tem filhos
 @msg	a page's placement is not finite	a posição de uma página não é finita
+@msg	a painted live effect returns only `objects` and `notice`	um efeito dinâmico de pintura retorna apenas `objects` e `notice`
+@msg	a painted live effect's piece has only `path`, `fillRule`, `fills` and `strokes`	uma peça de um efeito dinâmico de pintura tem apenas `path`, `fillRule`, `fills` e `strokes`
+@msg	a painted live effect's piece has only `path`, `fillRule`, `fills`, `strokes`, `opacity`, `blend` and `effects`	uma peça de um efeito dinâmico de pintura tem apenas `path`, `fillRule`, `fills`, `strokes`, `opacity`, `blend` e `effects`
+@msg	A panel is not joined to the rest by a crease.	Um painel não está unido ao restante por nenhuma linha de vinco.
+	A panel opened from its icon closes when you press Esc or click outside it; off, it stays open until you click an icon.	Um painel aberto pelo ícone fecha quando você pressiona Esc ou clica fora dele; desativado, ele fica aberto até você clicar em um ícone.
 @msg	a path has too many points	um caminho tem pontos demais
 @msg	a path inside a compound path, blend, envelope, repeat or Intertwine group can't take objects	um caminho dentro de um caminho composto, mesclagem, envelope, repetição ou grupo entrelaçado não pode receber objetos
+@msg	a pattern layer doesn't end what it starts	uma camada de padrão não termina o que começa
+@msg	a pattern layer's colors hold something else	as cores de uma camada de padrão contêm outra coisa
+@msg	a pattern named `{n}` exists	já existe um padrão chamado `{n}`
+@msg	a PDF presets file with over {_1} presets	um arquivo de predefinições de PDF com mais de {_1} predefinições
+	A pink highlight on the canvas marks glyphs that OpenType features replaced, such as ligatures; it does not print or export.	Um realce rosa na tela de desenho marca os glifos substituídos por recursos OpenType, como as ligaduras; ele não é impresso nem exportado.
+	A pink highlight on the canvas marks text drawn in a substitute font because its font is missing; it does not print or export.	Um realce rosa na tela de desenho marca o texto desenhado com uma fonte substituta porque a fonte dele está ausente; ele não é impresso nem exportado.
+@msg	A plane has one face: map its graphics onto the front	Um plano tem uma única face: mapeie seus gráficos na face frontal
+@msg	a plate	uma placa
+@msg	a plug-in may not call this command	um plug-in não pode chamar este comando
+@msg	a plug-in of kind `{_1}` needs the permission `{_2}`	um plug-in do tipo `{_1}` precisa da permissão `{_2}`
+@msg	a plug-in with id {_1} is already installed	um plug-in com o id {_1} já está instalado
+@msg	a point's pressure must be a number, not {f}	a pressão de um ponto deve ser um número, não {f}
 @msg	a PostScript error ({name} in `{op}`)	um erro de PostScript ({name} em `{op}`)
 @msg	a PostScript error ({name} in `{op}`), in {procs}	um erro de PostScript ({name} em `{op}`), em {procs}
 @msg	a PostScript error ({name} in `{op}`: {at})	um erro de PostScript ({name} em `{op}`: {at})
@@ -1231,19 +1307,82 @@ swatch	[Registration]	[Registro]
 @msg	a PostScript error ({name} in `{op}`; {meaning}), in {procs}	um erro de PostScript ({name} em `{op}`; {meaning}), em {procs}
 @msg	a PostScript error ({name})	um erro de PostScript ({name})
 @msg	a PostScript error ({name}; {meaning})	um erro de PostScript ({name}; {meaning})
+@msg	a preference's key cannot hold control characters	a chave de uma preferência não pode conter caracteres de controle
+@msg	a preference's key must be a string	a chave de uma preferência deve ser uma string
+@msg	a preference's key must have a length of 1 to {MAX_KEY_UNITS} (UTF-16 code units, as `length` counts)	a chave de uma preferência deve ter um comprimento de 1 a {MAX_KEY_UNITS} (unidades de código UTF-16, como `length` conta)
+@msg	a preference's text has at most {MAX_STRING_BYTES} bytes	o texto de uma preferência tem no máximo {MAX_STRING_BYTES} bytes
 @msg	a preset named `{_1}` exists	já existe uma predefinição chamada `{_1}`
+@msg	a preset named `{name}` exists	já existe uma predefinição chamada `{name}`
+@msg	a preset named `{n}` exists	já existe uma predefinição chamada `{n}`
+@msg	A preset with this name already exists.	Já existe uma predefinição com este nome.
+@msg	A print job from an earlier script still waits for approval	Um trabalho de impressão de um script anterior ainda aguarda aprovação
+@msg	a print presets file with over {_1} presets	um arquivo de predefinições de impressão com mais de {_1} predefinições
 @msg	a process color can't colorize a grayscale image with transparency: use a spot color, black or white	uma cor de processo não pode colorir uma imagem em escala de cinza com transparência: use uma cor spot, preto ou branco
+@msg	a profile is already called {n}	já existe um perfil chamado {n}
+@msg	a profile is already called {to}	já existe um perfil chamado {to}
+@msg	A profile supports one Revolve effect. Edit the existing effect's options instead.	Um perfil aceita um único efeito Revolver. Edite as opções do efeito existente.
+@msg	a property descriptor cannot have both a value or writable and a get or set	um descritor de propriedade não pode ter value ou writable junto com get ou set
+@msg	a property descriptor must be an object	um descritor de propriedade deve ser um objeto
+@msg	a property's {name} must be a function or undefined	o {name} de uma propriedade deve ser uma função ou undefined
+@msg	a provider with the id `{id}` is registered already	já há um provedor registrado com o id `{id}`
+@msg	a proxy's handler must be an object	o handler de um proxy deve ser um objeto
+@msg	a proxy's target must be an object	o alvo de um proxy deve ser um objeto
+@msg	a proxy's {what} cannot be a revoked proxy	o {what} de um proxy não pode ser um proxy revogado
+@msg	a raster item cannot be linked by setting embedded to false	um item raster não pode ser vinculado definindo embedded como false
+@msg	a read-only object was left out	um objeto somente leitura foi omitido
+@msg	a recovery copy could not be written, so the script was not run	não foi possível gravar uma cópia de recuperação, portanto o script não foi executado
+@msg	a result carries at most {MAX_RESULT_EFFECTS} effect records	um resultado leva no máximo {MAX_RESULT_EFFECTS} registros de efeito
+@msg	a row can't go into itself	uma linha não pode entrar em si mesma
+@msg	a row's `swatch` must be {{name, library?}} with a name and a library id: {w}	o `swatch` de uma linha deve ser {{name, library?}} com um nome e um id de biblioteca: {w}
+@msg	a ruler guide goes only directly in a layer or sublayer	uma guia de régua só pode ficar diretamente em uma camada ou subcamada
+@msg	a run makes at most {MAX_PENDING} placed items with PlacedItems.add	uma execução cria no máximo {MAX_PENDING} itens colocados com PlacedItems.add
+@msg	a run traces a tracing again at most {MAX_RETRACES} times	uma execução retraça um traçado de imagem no máximo {MAX_RETRACES} vezes
 	A saved copy of the selected preset	Uma cópia salva do predefinido selecionado
+	A script can change the open documents and can write files through the commands it runs. Run only scripts you trust.	Um script pode alterar os documentos abertos e gravar arquivos pelos comandos que executa. Execute apenas scripts em que você confia.
+@msg	a script can hold at most {MAX_HANDLES} {what} objects in one run	um script pode manter no máximo {MAX_HANDLES} objetos {what} em uma execução
+@msg	a script can make at most {MAX_OPTION_OBJECTS} print option objects in a run	um script pode criar no máximo {MAX_OPTION_OBJECTS} objetos de opções de impressão em uma execução
+@msg	a script can make at most {MAX_PRESETS} DocumentPresets	um script pode criar no máximo {MAX_PRESETS} DocumentPresets
+@msg	a script can name at most {MAX_HELD} styles in one run	um script pode nomear no máximo {MAX_HELD} estilos em uma execução
+@msg	a script can print at most {MAX_JOBS} jobs to a printer in a run	um script pode enviar no máximo {MAX_JOBS} trabalhos a uma impressora em uma execução
+@msg	A script is given at most 2,048 files: the files picked after them were left out	Um script recebe no máximo 2.048 arquivos: os arquivos escolhidos depois deles foram deixados de fora
+	A Script Is Running	Um script está em execução
+@msg	a script is running: stop it or wait for it to finish	um script está em execução: pare-o ou aguarde até que termine
+@msg	a script may hold at most {max} swatches, symbols, styles and brushes	um script pode manter no máximo {max} amostras, símbolos, estilos e pincéis
+@msg	a script's printer jobs can hold at most 32 MiB in a run	os trabalhos de impressão de um script podem conter no máximo 32 MiB em uma execução
+@msg	a script's printer jobs can hold at most {MAX_SHEETS} sheets in a run; this job has {pages}	os trabalhos de impressão de um script podem conter no máximo {MAX_SHEETS} folhas em uma execução; este trabalho tem {pages}
+@msg	a ScriptUI dialog opens with show()	uma caixa de diálogo ScriptUI é aberta com show()
 @msg	a selected path has more than 10000 segments	um caminho selecionado tem mais de 10000 segmentos
 @msg	a selected path has no area	um caminho selecionado não tem área
 @msg	a selected path is not convex	um caminho selecionado não é convexo
 @msg	a selected path is open	um caminho selecionado está aberto
+	A selection dragged back to within the Snapping Tolerance of where the drag began goes back to exactly that place; a copy does not.	Uma seleção arrastada de volta para dentro da Tolerância de ajuste em relação ao lugar onde o arrasto começou volta exatamente para aquele lugar; uma cópia não.
+@msg	a selection is a page item, a list of them, null or []	uma seleção é um item de página, uma lista deles, null ou []
+@msg	a selection takes at most {MAX_LISTED} objects	uma seleção aceita no máximo {MAX_LISTED} objetos
+@msg	a series goes on the left or the right value axis	uma série fica no eixo de valores esquerdo ou direito
+@msg	a shape has no outline	uma forma não tem contorno
+@msg	a slice in the slices' descriptor has no bounds	uma fatia no descritor das fatias não tem limites
 @msg	a slice size must be a positive number of points	o tamanho de uma fatia deve ser um número positivo de pontos
 	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	As origens que você adiciona não são revisadas: adicione apenas índices em que você confia. Mesmo assim, cada fonte é conferida com o índice dela antes de ser usada.
+@msg	a slice's bounds in the slices' descriptor aren't numbers	os limites de uma fatia no descritor das fatias não são números
+@msg	a slice's text has more than the {MAX_SLICE_TEXT} characters a PSD file holds	o texto de uma fatia tem mais que os {MAX_SLICE_TEXT} caracteres que um arquivo PSD comporta
+@msg	a slider is only for `number` and `int` parameters	um controle deslizante serve somente para parâmetros `number` e `int`
+@msg	a slider needs `min` below `max`, and an `int` slider a range within ±{EXACT_INT}	um controle deslizante precisa de `min` menor que `max`, e um controle deslizante `int`, de um intervalo dentro de ±{EXACT_INT}
+@msg	a source page item is inside another one, which is listed too	um item de página de origem está dentro de outro, que também está listado
 @msg	a spine keeps at least two points	uma coluna mantém pelo menos dois pontos
+@msg	a Spot stays a spot color; edit it through its Swatch	um Spot continua sendo uma cor spot; edite-o por meio do Swatch dele
+@msg	a spot's color must be an RGBColor, a CMYKColor or a LabColor	a cor de um spot deve ser uma RGBColor, uma CMYKColor ou uma LabColor
+@msg	a star whose outer radius is 0 has no ratio to set	uma estrela cujo raio externo é 0 não tem proporção a definir
+@msg	a start must be an anchor index ≥ 0 or null	um início deve ser um índice de ponto de ancoragem ≥ 0 ou null
+@msg	a stream in it would decode to more than 256 MB, or its decode parameters can't be applied	um fluxo dele seria decodificado em mais de 256 MB, ou os parâmetros de decodificação não podem ser aplicados
 @msg	a stream runs past the end	um fluxo passa do fim
 @msg	a stream's length is wrong	o comprimento de um fluxo está errado
 @msg	a stream's length isn't a number	o comprimento de um fluxo não é um número
+@msg	a string	uma string
+@msg	a string holds a control character	uma string contém um caractere de controle
+@msg	a string holds an escape sequence JSON does not have	uma string contém uma sequência de escape que o JSON não tem
+@msg	a stroke has only `paint`, `width`, `join`, `cap` and `miterLimit`	um traçado tem apenas `paint`, `width`, `join`, `cap` e `miterLimit`
+@msg	a stroke has only `paint`, `width`, `join`, `cap`, `miterLimit`, `opacity`, `blend` and `effects`	um traçado tem apenas `paint`, `width`, `join`, `cap`, `miterLimit`, `opacity`, `blend` e `effects`
+@msg	a style name must be a string	o nome de um estilo deve ser uma string
 @msg	a swatch or color group named `{n}` exists	já existe uma amostra ou um grupo de cores chamado `{n}`
 	A two-finger tap on the canvas undoes, or switches between selection and drawing tools in the Touch workspace, and a three-finger tap redoes; neither works in Presentation Mode.	Um toque com dois dedos na tela de desenho desfaz ou, no espaço de trabalho de toque, alterna entre ferramentas de seleção e de desenho, e um toque com três dedos refaz; nenhum funciona no Modo de apresentação.
 @msg	a value has the wrong type for the operator	um valor tem o tipo incorreto para o operador

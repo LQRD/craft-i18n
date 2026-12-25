@@ -668,6 +668,20 @@ the plain meaning of the English (clean-room), AI-assisted. No native-speaker re
 
 16 clean-room Hebrew translations by @nocturney, AI-assisted (ChatGPT). Each English source/context key checked against the official multilingual catalogs and the existing Hebrew proposal (#42); no duplicate keys. Placeholders and ellipses validated. Independent native-speaker and live RTL GUI testing not recorded.
 
+## VectorCraft: Brazilian Portuguese rows, part 8 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `a layer's relative object must be a layer or a document` to
+`a style name must be a string`. The English was checked against `vectorcraft@a12ab85c`. 88 keep the wording of
+VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 2 more started from that wording and were reworded
+in review, AI-assisted. The other 49 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## FilmCraft, VectorCraft, and CADCraft: Hebrew export, block-library, and menu additions (2026-11-25)
 
 50 clean-room Hebrew additions (9 in FilmCraft from `filmcraft@740adb3`, 10 in VectorCraft from `vectorcraft@01c602d` and `vectorcraft@8b0b808`, and 31 in CADCraft from `cadcraft@0d4b100`) contributed by @nocturney (AI-assisted) and integrated in #42 by @hrb9 with gender-neutral and suite-terminology adjustments (`cadcraft.tsv` block-library instructions and `Keyboard Shortcuts...`). Independent native-speaker review pending.

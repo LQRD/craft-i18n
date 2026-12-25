@@ -1091,3 +1091,143 @@
 @msg	a layer's form has no dictionary
 @msg	a layer's name cannot be empty
 @msg	a layer's name has at most {MAX_LAYER_NAME} characters
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	a layer's relative object must be a layer or a document
+@msg	a legend draws at most {MAX_CHIPS} swatches
+@msg	a line can't run from a point to itself
+@msg	a line names at most {MAX_INKS} spot inks
+@msg	a line needs at least two points
+	A linked color swatch can only be applied in its own document.
+@msg	a linked image file is outside the read roots
+@msg	a linked JavaScript file is outside the read roots
+@msg	a list
+@msg	a list of numbers
+@msg	a list of object ids
+@msg	a list of {min_items} to {max_items} numbers
+@msg	a list's `value` must be an item index or null
+@msg	a live effect runs while the document is drawn, so it can't be `heavy`
+@msg	a Live Paint group's sources group stays in the group: move the paths in it instead
+@msg	a mask that covers several layers comes in as a clipping group in each layer it covers
+@msg	a method is not a constructor
+@msg	a module namespace object is not extensible
+@msg	a module namespace object is read-only
+@msg	a multi-layer mask needs one clipping path
+@msg	a multi-layer mask's operators are out of order
+@msg	a name names one asset: give multiple: false, or one object
+@msg	a namespace declaration uses a reserved prefix or URI
+@msg	a namespace with an empty URI cannot have a prefix
+@msg	a negative `aspect` applies to conic gradients
+@msg	a negative gap must be smaller than the width or height it is between
+@msg	a new document cannot have the units {s}
+@msg	a new document has no artboard
+@msg	a new document refuses this file because of these variables: {names}
+@msg	a new document won't read these variables back with their kind: {names}
+@msg	a new object needs a `path`
+@msg	a nullish jump that drops no values
+@msg	a number
+@msg	a number ({_1})
+@msg	a number < {_1}
+@msg	a number < {_1} ({_2})
+@msg	a number <= {_1}
+@msg	a number <= {_1} ({_2})
+@msg	a number > {_1}
+@msg	a number > {_1} ({_2})
+@msg	a number > {_1} and < {_2}
+@msg	a number > {_1} and < {_2} ({_3})
+@msg	a number > {_1} and <= {_2}
+@msg	a number > {_1} and <= {_2} ({_3})
+@msg	a number >= {_1}
+@msg	a number >= {_1} ({_2})
+@msg	a number >= {_1} and < {_2}
+@msg	a number >= {_1} and < {_2} ({_3})
+@msg	a number cannot be read
+@msg	a number has no digits
+@msg	a number is out of range (limit ±{MAX_COORD})
+@msg	a number {_1} to {_2}
+@msg	a number {_1} to {_2} ({_3})
+@msg	a number's exponent has no digits
+@msg	a number's fraction has no digits
+@msg	a one-point grid has no right plane to make active
+@msg	a page can't be read
+@msg	a page object is used by something else
+@msg	a page thumbnail must be RGB pixels, 1 to {THUMBNAIL_SIZE} a side (got {w} × {h})
+@msg	a painted live effect returns only `objects` and `notice`
+@msg	a painted live effect's piece has only `path`, `fillRule`, `fills` and `strokes`
+@msg	a painted live effect's piece has only `path`, `fillRule`, `fills`, `strokes`, `opacity`, `blend` and `effects`
+@msg	A panel is not joined to the rest by a crease.
+	A panel opened from its icon closes when you press Esc or click outside it; off, it stays open until you click an icon.
+@msg	a pattern layer doesn't end what it starts
+@msg	a pattern layer's colors hold something else
+@msg	a pattern named `{n}` exists
+@msg	a PDF presets file with over {_1} presets
+	A pink highlight on the canvas marks glyphs that OpenType features replaced, such as ligatures; it does not print or export.
+	A pink highlight on the canvas marks text drawn in a substitute font because its font is missing; it does not print or export.
+@msg	A plane has one face: map its graphics onto the front
+@msg	a plate
+@msg	a plug-in may not call this command
+@msg	a plug-in of kind `{_1}` needs the permission `{_2}`
+@msg	a plug-in with id {_1} is already installed
+@msg	a point's pressure must be a number, not {f}
+@msg	a preference's key cannot hold control characters
+@msg	a preference's key must be a string
+@msg	a preference's key must have a length of 1 to {MAX_KEY_UNITS} (UTF-16 code units, as `length` counts)
+@msg	a preference's text has at most {MAX_STRING_BYTES} bytes
+@msg	a preset named `{name}` exists
+@msg	a preset named `{n}` exists
+@msg	A preset with this name already exists.
+@msg	A print job from an earlier script still waits for approval
+@msg	a print presets file with over {_1} presets
+@msg	a profile is already called {n}
+@msg	a profile is already called {to}
+@msg	A profile supports one Revolve effect. Edit the existing effect's options instead.
+@msg	a property descriptor cannot have both a value or writable and a get or set
+@msg	a property descriptor must be an object
+@msg	a property's {name} must be a function or undefined
+@msg	a provider with the id `{id}` is registered already
+@msg	a proxy's handler must be an object
+@msg	a proxy's target must be an object
+@msg	a proxy's {what} cannot be a revoked proxy
+@msg	a raster item cannot be linked by setting embedded to false
+@msg	a read-only object was left out
+@msg	a recovery copy could not be written, so the script was not run
+@msg	a result carries at most {MAX_RESULT_EFFECTS} effect records
+@msg	a row can't go into itself
+@msg	a row's `swatch` must be {{name, library?}} with a name and a library id: {w}
+@msg	a ruler guide goes only directly in a layer or sublayer
+@msg	a run makes at most {MAX_PENDING} placed items with PlacedItems.add
+@msg	a run traces a tracing again at most {MAX_RETRACES} times
+	A script can change the open documents and can write files through the commands it runs. Run only scripts you trust.
+@msg	a script can hold at most {MAX_HANDLES} {what} objects in one run
+@msg	a script can make at most {MAX_OPTION_OBJECTS} print option objects in a run
+@msg	a script can make at most {MAX_PRESETS} DocumentPresets
+@msg	a script can name at most {MAX_HELD} styles in one run
+@msg	a script can print at most {MAX_JOBS} jobs to a printer in a run
+@msg	A script is given at most 2,048 files: the files picked after them were left out
+	A Script Is Running
+@msg	a script is running: stop it or wait for it to finish
+@msg	a script may hold at most {max} swatches, symbols, styles and brushes
+@msg	a script's printer jobs can hold at most 32 MiB in a run
+@msg	a script's printer jobs can hold at most {MAX_SHEETS} sheets in a run; this job has {pages}
+@msg	a ScriptUI dialog opens with show()
+	A selection dragged back to within the Snapping Tolerance of where the drag began goes back to exactly that place; a copy does not.
+@msg	a selection is a page item, a list of them, null or []
+@msg	a selection takes at most {MAX_LISTED} objects
+@msg	a series goes on the left or the right value axis
+@msg	a shape has no outline
+@msg	a slice in the slices' descriptor has no bounds
+@msg	a slice's bounds in the slices' descriptor aren't numbers
+@msg	a slice's text has more than the {MAX_SLICE_TEXT} characters a PSD file holds
+@msg	a slider is only for `number` and `int` parameters
+@msg	a slider needs `min` below `max`, and an `int` slider a range within ±{EXACT_INT}
+@msg	a source page item is inside another one, which is listed too
+@msg	a Spot stays a spot color; edit it through its Swatch
+@msg	a spot's color must be an RGBColor, a CMYKColor or a LabColor
+@msg	a star whose outer radius is 0 has no ratio to set
+@msg	a start must be an anchor index ≥ 0 or null
+@msg	a stream in it would decode to more than 256 MB, or its decode parameters can't be applied
+@msg	a string
+@msg	a string holds a control character
+@msg	a string holds an escape sequence JSON does not have
+@msg	a stroke has only `paint`, `width`, `join`, `cap` and `miterLimit`
+@msg	a stroke has only `paint`, `width`, `join`, `cap`, `miterLimit`, `opacity`, `blend` and `effects`
+@msg	a style name must be a string

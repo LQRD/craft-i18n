@@ -406,6 +406,15 @@ product's localisation consulted. **No native speaker has reviewed these rows.**
 neutral, standard short forms; "Hong Kong SAR" and "Macao SAR" use each locale's word for special
 administrative region.
 
+## EffectCraft: Brazilian Portuguese rows, part 4 of 5 (2026-12-24)
+
+118 rows of `locales/pt-br/effectcraft.tsv`, from `Project color depth: {}` to `Sphere Wrap`; the English was
+checked against `effectcraft@dfa38e92`. 35 carry over the wording of the app's Portuguese tables
+(`crates/ui-egui/src/i18n.rs` and `i18n/ui.rs`) by EffectCraft contributors at `effectcraft@dfa38e92`. The other
+83 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
+(clean-room), AI-assisted. No native-speaker review of these rows is recorded. 118 are listed in
+`drafts/pt-br/effectcraft.tsv`.
+
 ## WordCraft: the Watermark dialog strings (storytold/wordcraft#5735)
 
 Eight rows in `wordcraft.tsv` of every locale that has one (35): "No watermark", "Picture

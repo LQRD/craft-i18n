@@ -662,7 +662,7 @@ axis	Both	ທັງສອງດ້ານ
 	Cmd	Cmd
 	CMYK	CMYK
 	CMYK Color	ສີ CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	ສີ CMYK ຈະພິມດ້ວຍຄ່າຂອງມັນເອງ; ຫາກປິດ, ສີຈະຜ່ານການຕັ້ງຄ່າສີເຊັ່ນກັນ.
+	CMYK colors print with their own values; off, they go through the color settings too.	ສີ CMYK ຈະພິມດ້ວຍຄ່າຂອງມັນເອງ; ຫາກປິດ, ສີຈະຜ່ານການຕັ້ງຄ່າສີເຊັ່ນກັນ.
 	CMYK:	CMYK:
 	Coarse Dots	ຈຸດໃຫຍ່ຫຍາບ
 	Collapse Panels to Icons	ຫຍໍ້ແຜງເປັນໄອຄອນ
@@ -739,7 +739,7 @@ axis	Both	ທັງສອງດ້ານ
 	Compiled script: ask its author for the .jsx file	ສະຄຣິບຖືກຄອມໄພລ໌: ໃຫ້ຂໍໄຟລ໌ .jsx ຈາກຜູ້ຂຽນ
 	Complement	ສີກົງກັນຂ້າມ
 	Complexity:	ຄວາມຊັບຊ້ອນ:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	ສີປະສົມຈະຖືກແປງໄປເປັນໂປຣໄຟລ໌ນີ້; ສ່ວນການແຍກສີຈະແຍກດ້ວຍໂປຣໄຟລ໌ນີ້ເມື່ອເປັນໂປຣໄຟລ໌ CMYK.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	ສີປະສົມຈະຖືກແປງໄປເປັນໂປຣໄຟລ໌ນີ້; ສ່ວນການແຍກສີຈະແຍກດ້ວຍໂປຣໄຟລ໌ນີ້ເມື່ອເປັນໂປຣໄຟລ໌ CMYK.
 	Composite fonts	ຟອນປະສົມ
 	Compound Path	ເສັ້ນພາທປະສົມ (Compound Path)
 @msg	compound paths can only contain paths	ເສັ້ນພາທປະສົມສາມາດບັນຈຸໄດ້ສະເພາະເສັ້ນພາທເທົ່ານັ້ນ
@@ -1683,7 +1683,7 @@ effect	Horizontal	ລວງນອນ
 	Horizontal Plane	ລະນາບແນວນອນ
 	Horizontal Scale %	ອັດຕາສ່ວນລວງນອນ %
 	Horizontal:	ລວງນອນ:
-	How colours outside the press's gamut are separated.	ວິທີແຍກສີທີ່ຢູ່ນອກຂອບເຂດສີຂອງເຄື່ອງພິມ.
+	How colors outside the press's gamut are separated.	ວິທີແຍກສີທີ່ຢູ່ນອກຂອບເຂດສີຂອງເຄື່ອງພິມ.
 	Hue	ໂທນສີ (Hue)
 	Hue Shift	ປ່ຽນໂທນສີ
 	Hue/Saturation…	ໂທນສີ/ຄວາມອີ່ມສີ…

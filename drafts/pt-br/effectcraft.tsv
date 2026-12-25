@@ -901,3 +901,122 @@
 	EffectCraft may use: {} of {}
 	EffectCraft on getartcraft.com
 	Embed footage files
+# Drafts of locales/pt-br/effectcraft.tsv: rows not yet accepted by a Reviewer.
+	Embed up to (MB)
+	Embedded / sRGB
+	Empty Disk Cache
+	Enable Disk Cache
+	Enable JavaScript Debugger
+	Enable Video Preview Output
+	Entire Duration
+	Environment Map
+	Every-line Composer
+	Export Adobe Premiere Pro Project
+	Export Scene to Blender...
+	Expression Pick Whip Writes Compact English
+	Expressions Editor
+	Expressions use the JavaScript engine. Script errors report their file and line in the Script Console; there is no step debugger.
+	Extended Viewer
+	Extrapolate Motion
+	Eyedropper Fill
+	Face Measurements
+	Face Model
+	Face Track Points
+	Face Tracking
+	Face tracking in the Tracker panel (Outline Only and Detailed Features) uses the model chosen here. Models are open source, downloaded only when you ask, and checked against their published SHA-256.
+	Fast Box Blur
+	Fast Radial Blur
+	Faster
+	Feet + Frames (16mm)
+	Feet + Frames (35mm)
+	File Path
+	Files per Segment
+	Fill Color: Brightness
+	Fill Color: Hue
+	Fill Color: Opacity
+	Fill Color: RGB
+	Fill Color: Saturation
+	Fill Method:
+	Fill Over Stroke
+	Film Burn
+	Find Edges
+	First Frame
+	First sample at (comp seconds)
+	Fit all graphs to view
+	Fit selection to view
+	Floating Window
+	Foam
+	Folders or drives, separated by ;
+	Force alphabetical order
+	Fractal Noise
+	Frame Rate presets
+	Frame rate
+	Frame rate (fps)
+	Frames
+	Frames between key frames (0 = every 2 s)
+	Frames per second
+	Front: Color
+	GPU Acceleration (no GPU: software)
+	GPU Acceleration ({})
+	GPU Information...
+	Gaussian Blur (Legacy)
+	Generate Fill Layer
+	Glass Relief
+	Glass Wipe
+	Go to Time
+	Gradient Ramp
+	Gradient Wipe
+	Grid Wipe
+	Gridline Every
+	Grids & Guides
+	Grow Bounds
+	Guess
+	HDR Compander
+	HDR Highlight Compression
+	HDR on SDR displays and outputs
+	Hands-on tutorials that run inside EffectCraft. Do each step yourself, or press Show me.
+	Hardware Accelerate Composition, Layer and Footage Panels
+	Hexagonal Tiles
+	Horizontal ruler
+	ICC profile (replaces the numbers)
+	If caching, play cached frames
+	Import Kind
+	Imported footage has an unlabeled alpha channel: choose how to interpret it in File ▸ Interpret Footage ▸ Main…
+	In
+	Inner/Outer Key
+	Interpret As Linear Light
+	Interpret Premultiplied - Matted With Color
+	Interpret Straight - Unmatted
+	Invert Alpha
+	Iris Wipe
+	JavaScript with the After Effects scripting object model — try app.project.numItems
+	Kaleidoscope
+	Keyframe Rate:
+	Keys
+	Label of {}: {}
+	Label {} color
+	Label {} name
+	Labels and Colors
+	Last Frame
+	Latin
+	Layer Control
+	Layer Controls
+	Layer Name
+	Layer Settings…
+	Layer Transform
+	Layers Premiere can't show (text, shapes, effects…)
+	Leave all attributes in "{}"
+	Length of Composition
+	Levels (Individual Controls)
+	Levels of Undo
+	Light Rays
+	Light Sweep
+	Light Wipe
+	Lighting Correction:
+	Lightning
+	Light…
+	Limited by free disk space
+	Line Numbers
+	Line Removal
+	Line Sweep
+	Linear Color Key

@@ -316,6 +316,16 @@ locales' `pdfcraft.tsv` to their `common.tsv` unchanged; its credit stays with P
 
 @wojko6 contributed Polish wording for three scanner messages previously shown in English,
 with OpenAI ChatGPT assistance. Independent native-speaker review is pending.
+## EffectCraft: Brazilian Portuguese rows, part 2 of 5 (2026-12-24)
+
+118 rows of `locales/pt-br/effectcraft.tsv`, from `Embed up to (MB)` to `Linear Color Key`. The English was
+checked against `effectcraft@dfa38e92`. 29 keep the wording of the app's Portuguese tables
+(`crates/ui-egui/src/i18n.rs` and `i18n/ui.rs`) at `effectcraft@dfa38e9280a9ca421931f1f651d6f3b1c2763ef2`, under
+MIT OR Apache-2.0, by EffectCraft contributors. AI assistance for these rows is not stated there, and their
+credits stay in that file's history. 1 more started from that wording and was reworded in review, AI-assisted.
+The other 88 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the
+English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 118 are listed in
+`drafts/pt-br/effectcraft.tsv`.
 
 ## PdfCraft: rows from open pull requests (moved after the cutover)
 

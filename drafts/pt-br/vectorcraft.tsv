@@ -531,3 +531,143 @@ shape	Open
 @msg	paths entry {i} needs path and ids (object ids no other entry has)
 @msg	paths must be strings
 	Paths: {paths}. Cut: {cut} mm. Travel: {travel} mm. About {minutes} min at {speed} mm/s.
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+	Pattern fills and strokes transform with the art, unless a transform or the Transform panel's menu chooses otherwise.
+	Pattern Objects
+@msg	pattern transform out of range
+	Patterns
+@msg	PCX files with {bits}-bit pixels in {planes} planes can't be read
+	PDF 1.3 files clip rasterized areas to their regions, and Overprint sets whether overprints are kept.
+@msg	PDF 1.4 has no UserUnit, which a page longer than 14,400 pt (200 in) needs to stay within PDF/A-2's page limit of 14,400 units: the file is written as PDF 1.6
+@msg	PDF 1.5 has no UserUnit, which a page longer than 14,400 pt (200 in) needs to keep its size: the file is written as PDF 1.6
+@msg	PDF content is incomplete or exceeds the reader's limits; no document was imported
+@msg	PDF doesn't take it (see document.formats)
+@msg	PDF flattener: {e}
+@msg	PDF open options require a PDF file
+@msg	PDF options: {e}
+	PDF presets
+@msg	pdfs `single` writes artboards as the pages of one PDF: assets, layers and selection `each` write a PDF each
+@msg	pdfs `{m}`: single or multiple
+	Pearl
+	Pen color
+	Pen Table
+	Pennant Garland
+	Pens:
+@msg	permission `{permission}` needs plug-in API level {PROGRESS_API}: give `api` {PROGRESS_API}
+@msg	permission `{shown}` doesn't apply to a plug-in of kind `{_1}`
+@msg	permission `{shown}` is listed twice
+	Perspective Grid Options…
+file-filter	Perspective grid presets
+	Perspective Plane Options can only change the document where it was opened.
+	Petal
+	Petal Garland
+	Petal Sweep
+	Pewter
+	Pick a graphic above to map it onto the object.
+	Pick an alignment point.
+	Pick Color From
+	Pick from Swatches
+@msg	pickColorFrom is "artwork" or "swatches", not {v}
+	Picked files
+@msg	PICT pictures are at most 32,767 points on a side
+	Pie End Angle
+	Pie Start Angle
+	Pin
+@msg	pins and moved must be non-empty lists of the same length
+@msg	pins must be [[x,y]…]
+@msg	pins must be finite
+	Pivot
+	Pivot:
+	Place By:
+@msg	place is above, below or inside, not `{other}`
+	Place PSD
+	Place:
+@msg	placed art lies outside the canvas
+	Placed Documents
+liquify-kind	placed documents
+@msg	PlacedItem.file is read-only: use relink
+@msg	PlacedItem.file is required
+	Placement
+	Placement Options can only change the document where it was opened.
+	Places dimension lines that show measured lengths.
+@msg	Placing {_1}
+	Plane
+@msg	plane must be left|right|ground
+@msg	plane must be left|right|ground|none
+	Plasma Arc
+	Plastic
+	Platform
+	Platinum
+@msg	plug-in effects are not allowed in returned effects
+@msg	plug-in output: {at}: it reaches more than {MAX_COORD} pt from the origin
+@msg	plug-in parameters must be a JSON object
+@msg	Plug-in “{name}”: {notice}
+@msg	Plug-ins can't be loaded from {path}: {e}
+	Plug-ins loaded on retry: {loaded} of {count}
+	Plug-ins that didn't load: {count}
+	Plug-ins That Didn't Load…
+@msg	plugin.remove: {_1}: {e}: nothing was removed
+@msg	PNG encoding failed: pixel buffer doesn't match the image size
+@msg	PNG encoding failed: the palette image is malformed
+@msg	PNG encoding failed: {e}
+@msg	PNG encoding failed: {width} × {height} pixels is not a valid image size
+@msg	point is outside the mesh
+@msg	point is outside the object
+@msg	point x must be a number
+@msg	point y must be a number
+	Pointer
+@msg	points must be [t, left, right] with non-negative widths
+@msg	points must be [x,y] pairs
+@msg	points must be a non-empty [[x,y,pressure?]…] list
+@msg	points must be a non-empty list of finite [x,y]
+@msg	points must be an array or null
+@msg	points must be finite
+@msg	points must be finite [x,y] pairs
+@msg	points must be finite canvas points
+@msg	points must contain 1–4096 coordinates
+	Points per segment
+anchor	Points:
+@msg	pointType must be a PointType value
+	Poison Tint
+	Polish
+	Polka Dots
+	Pollen
+	Polygonal Lasso
+	Polygonal Lasso Tool
+@msg	position must be normal, superscript or subscript
+@msg	position must be topLeft, topRight, bottomLeft or bottomRight
+@msg	positions must be between 0 and 100000 pt
+@msg	PostScript prints only to a file: set jobOptions.file
+	Potion
+@msg	ppi can't be more than {max} for this image
+@msg	ppi must be a positive number, not {ppi}
+@msg	ppi must be between 1 and 2400
+	Precision
+@msg	precision must be from 0.001 to 10 pt
+file-filter	Preferences
+	Preferences File
+@msg	Preferences imported.
+	Preflight could not complete
+	Preflight Options
+	Preflight updates when the edit finishes.
+	Preparing the image…
+@msg	preserve `{v}` is not transforms|bounds|fileDimensions|fit|fill
+	Preserve Embedded Profiles
+	Preserve Numbers
+	Preserve the color numbers
+@msg	preserveShape must be clippingMask|transparency
+@msg	preserveText writes type layers: it needs layers: true
+@msg	preset `{id}`: mobile or density
+@msg	preset must be standard, diffuse, topLeft or right
+@msg	preset must be the name of a print preset
+@msg	preset {_1} has no name
+@msg	presetCategory needs a preset
+@msg	presetName must be a string
+@msg	presetSettings must be a DocumentPreset
+	Press and hold to view the source image
+	Pressure Sensitive
+	Prev
+	Preview is paused. Return to the document this dialog was opened for.
+	Preview Warichu Settings as Values Change
+	Preview:
+@msg	previewMode must be a DocumentPreviewMode value

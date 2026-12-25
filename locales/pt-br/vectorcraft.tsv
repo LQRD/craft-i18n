@@ -4107,20 +4107,34 @@ imageTrace	Outline	Contorno
 	Pattern Brush	Pincel de padrão
 	Pattern Brush Options	Opções de pincel de padrão
 	Pattern Editing	Edição de padrão
+	Pattern fills and strokes transform with the art, unless a transform or the Transform panel's menu chooses otherwise.	Preenchimentos e traçados de padrão se transformam com a arte, a menos que uma transformação ou o menu do painel Transformar escolha outra coisa.
 @msg	pattern missing	padrão ausente
+	Pattern Objects	Objetos com padrões
 	Pattern Options	Opções de padrão
 	Pattern options are available in pattern editing mode.	As opções de padrão estão disponíveis no modo de edição de padrão.
 	Pattern Swatches	Amostras de padrão
+@msg	pattern transform out of range	transformação do padrão fora do intervalo
+	Patterns	Padrões
 @msg	patterns nested too deeply are filled with mid-grey	padrões aninhados com profundidade excessiva são preenchidos com cinza médio
 	Pause For	Pausar por
+@msg	PCX files with {bits}-bit pixels in {planes} planes can't be read	arquivos PCX com pixels de {bits} bits em {planes} planos não podem ser lidos
 	PDF	PDF
+	PDF 1.3 files clip rasterized areas to their regions, and Overprint sets whether overprints are kept.	Arquivos PDF 1.3 recortam as áreas rasterizadas às suas regiões, e Sobreimpressão define se as sobreimpressões são mantidas.
 	PDF 1.3 files have no transparency: the preset flattens it.	Arquivos PDF 1.3 não têm transparência: o predefinido a achata.
+@msg	PDF 1.4 has no UserUnit, which a page longer than 14,400 pt (200 in) needs to stay within PDF/A-2's page limit of 14,400 units: the file is written as PDF 1.6	o PDF 1.4 não tem UserUnit, de que uma página com mais de 14.400 pt (200 pol) precisa para ficar dentro do limite de página do PDF/A-2, de 14.400 unidades: o arquivo é gravado como PDF 1.6
+@msg	PDF 1.5 has no UserUnit, which a page longer than 14,400 pt (200 in) needs to keep its size: the file is written as PDF 1.6	o PDF 1.5 não tem UserUnit, de que uma página com mais de 14.400 pt (200 pol) precisa para manter seu tamanho: o arquivo é gravado como PDF 1.6
 	PDF 1.7	PDF 1.7
+@msg	PDF content is incomplete or exceeds the reader's limits; no document was imported	O conteúdo do PDF está incompleto ou excede os limites do leitor; nenhum documento foi importado
+@msg	PDF doesn't take it (see document.formats)	PDF não o aceita (consulte document.formats)
 	PDF File	Arquivo PDF
+@msg	PDF flattener: {e}	Achatador de PDF: {e}
 	PDF Info	Informações do PDF
+@msg	PDF open options require a PDF file	as opções de abertura de PDF requerem um arquivo PDF
+@msg	PDF options: {e}	Opções de PDF: {e}
 	PDF Preset	Predefinido de PDF
 	PDF Preset:	Predefinido de PDF:
 	PDF Presets	Predefinidos de PDF
+	PDF presets	Predefinidos de PDF
 file-filter	PDF presets	Predefinidos de PDF
 	PDF Presets…	Predefinidos de PDF…
 	PDF Print	PDF para impressão
@@ -4134,7 +4148,14 @@ file-filter	PDF-compatible .ai	.ai compatível com PDF
 	PDF/X-1a:2001	PDF/X-1a:2001
 	PDF/X-3:2002	PDF/X-3:2002
 	PDF/X-4:2010	PDF/X-4:2010
+@msg	pdfs `single` writes artboards as the pages of one PDF: assets, layers and selection `each` write a PDF each	pdfs `single` grava as pranchetas como páginas de um único PDF: com assets, layers e selection, `each` grava um PDF para cada
+@msg	pdfs `{m}`: single or multiple	pdfs `{m}`: single ou multiple
+	Pearl	Pérola
 	Pearl Flash	Lampejo perolado
+	Pen color	Cor da caneta
+	Pen Table	Tabela de canetas
+	Pennant Garland	Guirlanda de bandeirolas
+	Pens:	Canetas:
 	Pentagram	Pentagrama
 	Pentagram Coral	Coral em pentagrama
 	Pentagram Teal	Verde-azulado em pentagrama
@@ -4145,6 +4166,9 @@ file-filter	PDF-compatible .ai	.ai compatível com PDF
 	Perceptual Scales	Escalas perceptuais
 	Perforation Line	Linha de perfuração
 	Performance & Storage	Desempenho e armazenamento
+@msg	permission `{permission}` needs plug-in API level {PROGRESS_API}: give `api` {PROGRESS_API}	a permissão `{permission}` exige o nível de API de plug-in {PROGRESS_API}: informe `api` {PROGRESS_API}
+@msg	permission `{shown}` doesn't apply to a plug-in of kind `{_1}`	a permissão `{shown}` não se aplica a um plug-in do tipo `{_1}`
+@msg	permission `{shown}` is listed twice	a permissão `{shown}` aparece duas vezes
 	Permissions	Permissões
 	Permissions password:	Senha de permissões:
 	Persistent	Persistente
@@ -4152,14 +4176,21 @@ file-filter	PDF-compatible .ai	.ai compatível com PDF
 	Perspective Distort	Distorção de perspectiva
 	Perspective Grid	Grade de perspectiva
 	Perspective Grid Options	Opções da grade de perspectiva
+	Perspective Grid Options…	Opções da grade de perspectiva…
 	Perspective Grid Preset	Predefinido de grade de perspectiva
 	Perspective Grid Presets	Predefinidos de grade de perspectiva
 	Perspective grid presets	Predefinidos de grade de perspectiva
+file-filter	Perspective grid presets	Predefinidos de grade de perspectiva
 	Perspective Grid Presets…	Predefinidos de grade de perspectiva…
 	Perspective Grid Settings	Configurações da grade de perspectiva
 	Perspective Grid Tool	Ferramenta Grade de perspectiva
+	Perspective Plane Options can only change the document where it was opened.	A caixa de diálogo Opções de plano de perspectiva só pode alterar o documento em que foi aberta.
 	Perspective Plane Options…	Opções de plano de perspectiva…
 	Perspective Selection Tool	Ferramenta Seleção de perspectiva
+	Petal	Pétala
+	Petal Garland	Guirlanda de pétalas
+	Petal Sweep	Traço de pétalas
+	Pewter	Estanho
 	Phone 360×800	Celular 360×800
 	Phone 375×667	Celular 375×667
 	Phone 375×812	Celular 375×812
@@ -4171,100 +4202,191 @@ file-filter	PDF-compatible .ai	.ai compatível com PDF
 	Photocopy…	Fotocópia…
 	Picas	Picas
 @msg	pick a colour, gradient or pattern to save as a swatch	escolha uma cor, gradiente ou padrão para salvar como amostra
+	Pick a graphic above to map it onto the object.	Escolha um gráfico acima para mapeá-lo no objeto.
+	Pick an alignment point.	Escolha um ponto de alinhamento.
+	Pick Color From	Escolher cor em
 	Pick Color From:	Escolher cor em:
+	Pick from Swatches	Escolher das amostras
+@msg	pickColorFrom is "artwork" or "swatches", not {v}	pickColorFrom é "artwork" ou "swatches", não {v}
 	Picked Colors	Cores escolhidas
+	Picked files	Arquivos escolhidos
+@msg	PICT pictures are at most 32,767 points on a side	imagens PICT têm no máximo 32.767 pontos de lado
+	Pie End Angle	Ângulo final da fatia
 	Pie End Angle:	Ângulo final da fatia:
 	Pie Graph	Gráfico de pizza
 	Pie Graph Tool	Ferramenta Gráfico de pizza
+	Pie Start Angle	Ângulo inicial da fatia
 	Pie Start Angle:	Ângulo inicial da fatia:
 	Pill Badge	Selo pílula
+	Pin	Alfinete
 	Pin Bar Position	Fixar posição da barra
 	Pin Toolbar Position	Fixar posição da barra de ferramentas
 	Pinched Stripes	Listras estranguladas
 swatch	Pink	Rosa
+@msg	pins and moved must be non-empty lists of the same length	pins e moved devem ser listas não vazias do mesmo tamanho
+@msg	pins must be [[x,y]…]	pins deve ser [[x,y]…]
+@msg	pins must be finite	pins deve conter valores finitos
+	Pivot	Pivô
+	Pivot:	Pivô:
 	Pixel Preview	Visualização de pixels
 	Pixel Snapping Options	Opções de ajuste ao pixel
 	Pixel Snapping Options…	Opções de ajuste ao pixel…
 	Place	Colocar
 	Place Brush Art	Colocar arte do pincel
+	Place By:	Posicionar por:
 	Place DXF	Colocar DXF
 	Place from Library	Colocar da biblioteca
 	Place Image	Colocar imagem
+@msg	place is above, below or inside, not `{other}`	place é above, below ou inside, não `{other}`
 	Place onto a new locked, dimmed template layer below the current layer	Colocar em uma nova camada de modelo bloqueada e esmaecida abaixo da camada atual
 	Place Pattern Art	Colocar arte do padrão
 	Place PDF	Colocar PDF
+	Place PSD	Colocar PSD
 	Place Symbol Instance	Colocar instância de símbolo
 	Place the pages with the placement again	Colocar as páginas com o posicionamento novamente
+	Place:	Colocar:
+@msg	placed art lies outside the canvas	a arte colocada está fora da tela
 	Placed Document	Documento colocado
+	Placed Documents	Documentos colocados
+liquify-kind	placed documents	documentos colocados
 	Placed File Info	Informações do arquivo colocado
+@msg	PlacedItem.file is read-only: use relink	PlacedItem.file é somente leitura: use relink
+@msg	PlacedItem.file is required	PlacedItem.file é obrigatório
+	Placement	Posicionamento
 	Placement Options	Opções de posicionamento
+	Placement Options can only change the document where it was opened.	A caixa de diálogo Opções de posicionamento só pode alterar o documento em que foi aberta.
 	Placement Options…	Opções de posicionamento…
 	Placement:	Posicionamento:
+	Places dimension lines that show measured lengths.	Insere linhas de cota que mostram comprimentos medidos.
 	Place…	Colocar…
+@msg	Placing {_1}	Colocando {_1}
+	Plane	Plano
 @msg	plane must be left, right or ground	plane deve ser left, right ou ground
+@msg	plane must be left|right|ground	plane deve ser left|right|ground
+@msg	plane must be left|right|ground|none	plane deve ser left|right|ground|none
+	Plasma Arc	Arco de plasma
 	Plaster	Gesso
 	Plaster…	Gesso…
+	Plastic	Plástico
 	Plastic Wrap	Plastificação
 	Plastic Wrap…	Plastificação…
 	Plates	Placas
+	Platform	Plataforma
 	Platform:	Plataforma:
+	Platinum	Platina
 	Play Action	Reproduzir ação
 	Play Current Selection	Reproduzir seleção atual
 	Play:	Reproduzir:
 	Playback Options	Opções de reprodução
 	Playback Options…	Opções de reprodução…
 @msg	plug-in ABI: {0}	ABI do plug-in: {0}
+@msg	plug-in effects are not allowed in returned effects	efeitos de plug-in não são permitidos em efeitos retornados
 @msg	plug-in exceeded its {0}	o plug-in excedeu seu limite de {0}
 @msg	plug-in failed: {0}	o plug-in falhou: {0}
 	Plug-in Info	Informações do plug-in
 	Plug-in Instruction Budget	Orçamento de instruções de plug-ins
 @msg	plug-in manifest: {0}	manifesto do plug-in: {0}
 @msg	plug-in output: {0}	saída do plug-in: {0}
+@msg	plug-in output: {at}: it reaches more than {MAX_COORD} pt from the origin	saída do plug-in: {at}: ela se estende a mais de {MAX_COORD} pt da origem
 	Plug-in Panel	Painel do plug-in
 	Plug-in Panel Event	Evento do painel do plug-in
+@msg	plug-in parameters must be a JSON object	os parâmetros do plug-in devem ser um objeto JSON
 @msg	plug-in parameters: {0}	parâmetros do plug-in: {0}
 @msg	plug-in trapped: {0}	o plug-in encontrou uma trap: {0}
+@msg	Plug-in “{name}”: {notice}	Do plug-in “{name}”: {notice}
 	Plug-ins & Scratch Disks	Plug-ins e discos de trabalho
+@msg	Plug-ins can't be loaded from {path}: {e}	Não é possível carregar plug-ins de {path}: {e}
+	Plug-ins loaded on retry: {loaded} of {count}	Plug-ins carregados na nova tentativa: {loaded} de {count}
+	Plug-ins that didn't load: {count}	Plug-ins que não foram carregados: {count}
+	Plug-ins That Didn't Load…	Plug-ins que não foram carregados…
 	Plug-in…	Plug-in…
+@msg	plugin.remove: {_1}: {e}: nothing was removed	plugin.remove: {_1}: {e}: nada foi removido
 	Plum and Lime	Ameixa e lima
 	Plum to Olive	Ameixa a oliva
 	Plus	Mais
+@msg	PNG encoding failed: pixel buffer doesn't match the image size	Falha na codificação PNG: o buffer de pixels não corresponde ao tamanho da imagem
+@msg	PNG encoding failed: the palette image is malformed	Falha na codificação PNG: a imagem de paleta está malformada
+@msg	PNG encoding failed: {e}	Falha na codificação PNG: {e}
+@msg	PNG encoding failed: {width} × {height} pixels is not a valid image size	Falha na codificação PNG: {width} × {height} pixels não é um tamanho de imagem válido
+@msg	point is outside the mesh	o ponto está fora da malha
+@msg	point is outside the object	o ponto está fora do objeto
 	Point Sample	Amostra de pontos
 	Point Text	Texto de ponto
 	Point Text Objects	Objetos de texto de ponto
+@msg	point x must be a number	x do ponto deve ser um número
+@msg	point y must be a number	y do ponto deve ser um número
 	Pointed Flat	Chato pontudo
+	Pointer	Ponteiro
 effect	Points	Pontos
+@msg	points must be [t, left, right] with non-negative widths	points deve ser [t, left, right] com larguras não negativas
+@msg	points must be [x,y] pairs	points deve conter pares [x,y]
+@msg	points must be a non-empty [[x,y,pressure?]…] list	points deve ser uma lista não vazia [[x,y,pressure?]…]
+@msg	points must be a non-empty list of finite [x,y]	points deve ser uma lista não vazia de [x,y] finitos
+@msg	points must be an array or null	points deve ser uma matriz ou null
+@msg	points must be finite	points deve conter valores finitos
+@msg	points must be finite [x,y] pairs	points deve conter pares [x,y] finitos
+@msg	points must be finite canvas points	points deve conter pontos finitos da tela
+@msg	points must contain 1–4096 coordinates	points deve conter 1–4096 coordenadas
+	Points per segment	Pontos por segmento
 	Points:	Pontos:
+anchor	Points:	Pontos:
 	Points: clicks add free points	Pontos: cliques adicionam pontos livres
+@msg	pointType must be a PointType value	pointType deve ser um valor de PointType
+	Poison Tint	Veneno
 	Polar Glint	Cintilação polar
 	Polar Grid	Grade polar
 	Polar Grid Tool	Ferramenta Grade polar
 	Polar Grid Tool Options	Opções da ferramenta Grade polar
+	Polish	Polonês
+	Polka Dots	Bolinhas
+	Pollen	Pólen
 	Polygon Properties:	Propriedades do polígono:
+	Polygonal Lasso	Laço poligonal
+	Polygonal Lasso Tool	Ferramenta Laço poligonal
 	Pooling Wash	Aguada com borda
 	Portrait (flipped)	Retrato (invertido)
+@msg	position must be normal, superscript or subscript	position deve ser normal, superscript ou subscript
+@msg	position must be topLeft, topRight, bottomLeft or bottomRight	position deve ser topLeft, topRight, bottomLeft ou bottomRight
 	Position Panel Above Text	Posicionar painel acima do texto
+@msg	positions must be between 0 and 100000 pt	positions deve estar entre 0 e 100000 pt
 	Positive	Positivo
 	Postcard	Cartão-postal
 	Poster 18 × 24 in	Pôster 18 × 24 pol
 	Poster 24 × 36 in	Pôster 24 × 36 pol
 	Poster Edges…	Bordas de pôster…
+@msg	PostScript prints only to a file: set jobOptions.file	PostScript imprime somente em arquivo: defina jobOptions.file
 	PostScript:	PostScript:
+	Potion	Poção
 	Power Saving (integrated)	Economia de energia (integrada)
 	PPI	PPI
+@msg	ppi can't be more than {max} for this image	ppi não pode ser maior que {max} para esta imagem
+@msg	ppi must be a positive number, not {ppi}	ppi deve ser um número positivo, não {ppi}
+@msg	ppi must be between 1 and 2400	ppi deve estar entre 1 e 2400
 	Precise Cursors	Cursores precisos
+	Precision	Precisão
+@msg	precision must be from 0.001 to 10 pt	precision deve estar entre 0.001 e 10 pt
 	Precision:	Precisão:
+file-filter	Preferences	Preferências
+	Preferences File	Arquivo de preferências
+@msg	Preferences imported.	Preferências importadas.
 	Prefix:	Prefixo:
+	Preflight could not complete	Não foi possível concluir a comprovação
+	Preflight Options	Opções de comprovação
+	Preflight updates when the edit finishes.	A comprovação é atualizada quando a edição termina.
+	Preparing the image…	Preparando a imagem…
 	Presentation Attributes	Atributos de apresentação
 	Presentation Mode	Modo de apresentação
 @msg	Presentation Mode hides the toolbars: change the screen mode to show them	o Modo de apresentação oculta as barras de ferramentas: altere o modo de tela para mostrá-las
+@msg	preserve `{v}` is not transforms|bounds|fileDimensions|fit|fill	preserve `{v}` não é transforms|bounds|fileDimensions|fit|fill
 	Preserve Alpha Transparency	Preservar transparência alfa
 	Preserve Appearance	Preservar aparência
 	Preserve Appearance and Overprints	Preservar aparência e sobreimpressões
 	Preserve CMYK Numbers	Preservar números CMYK
 	Preserve Editing Capabilities	Preservar capacidades de edição
 	Preserve editing capabilities	Preservar capacidades de edição
+	Preserve Embedded Profiles	Preservar perfis incorporados
 	Preserve Lightness	Preservar luminosidade
+	Preserve Numbers	Preservar números
 	Preserve Overprints and Spot Colors	Preservar sobreimpressões e cores spot
 	Preserve Paths	Preservar caminhos
 	Preserve Paths or Preserve Appearance and Overprints for the legacy vector clipboard; VectorCraft stores the choice but does not use it yet.	Preservar caminhos ou Preservar aparência e sobreimpressões para a área de transferência vetorial legada; o VectorCraft salva a escolha, mas ainda não a usa.
@@ -4273,21 +4395,34 @@ effect	Points	Pontos
 	Preserve Spot Colors	Preservar cores spot
 	Preserve Text Appearance	Preservar aparência do texto
 	Preserve Text Editability	Preservar editabilidade do texto
+	Preserve the color numbers	Preservar os valores das cores
 	Preserve Tints	Preservar tons
 	Preserve:	Preservar:
+@msg	preserveShape must be clippingMask|transparency	preserveShape deve ser clippingMask|transparency
+@msg	preserveText writes type layers: it needs layers: true	preserveText grava camadas de texto: requer layers: true
+@msg	preset `{id}`: mobile or density	preset `{id}`: mobile ou density
 	PRESET DETAILS	DETALHES DO PREDEFINIDO
+@msg	preset must be standard, diffuse, topLeft or right	preset deve ser standard, diffuse, topLeft ou right
+@msg	preset must be the name of a print preset	preset deve ser o nome de uma predefinição de impressão
 	Preset Name	Nome do predefinido
 	Preset name:	Nome do predefinido:
+@msg	preset {_1} has no name	a predefinição {_1} não tem nome
 	Preset {number}	Predefinido {number}
 	Preset {}	Predefinido {}
 	Preset:	Predefinido:
+@msg	presetCategory needs a preset	presetCategory precisa de uma predefinição
+@msg	presetName must be a string	presetName deve ser uma string
 	Presets	Predefinidos
 	Presets you save with the Save Preset button appear here.	Os predefinidos que você salvar com o botão Salvar predefinido aparecem aqui.
+@msg	presetSettings must be a DocumentPreset	presetSettings deve ser um DocumentPreset
 	Press 	Pressione 
 	Press a key…	Pressione uma tecla…
+	Press and hold to view the source image	Mantenha pressionado para ver a imagem de origem
 	Press Play Current Selection in the Actions panel to go on.	Para continuar, pressione Reproduzir seleção atual no painel Ações.
 	Press Quality	Qualidade gráfica
 	Pressure Pen	Caneta de pressão
+	Pressure Sensitive	Sensível à pressão
+	Prev	Anterior
 	Preview	Visualização
 	Preview (1 inch on the page)	Visualização (1 polegada na página)
 	Preview All Layers	Visualizar todas as camadas
@@ -4295,8 +4430,12 @@ effect	Points	Pontos
 	Preview in Browser	Visualizar no navegador
 	Preview in Browser needs the desktop app (the web downloads files instead)	A visualização no navegador exige o aplicativo para desktop (na web, os arquivos são baixados)
 @msg	Preview in Browser needs the desktop app (the web downloads files instead)	Visualizar no navegador exige o aplicativo para desktop (na web, os arquivos são baixados)
+	Preview is paused. Return to the document this dialog was opened for.	A visualização está pausada. Volte ao documento para o qual esta caixa de diálogo foi aberta.
 	Preview Mode	Modo de visualização
 	Preview the document as it is now	Visualizar o documento como está agora
+	Preview Warichu Settings as Values Change	Visualizar as configurações de Warichu conforme os valores mudam
+	Preview:	Visualização:
+@msg	previewMode must be a DocumentPreviewMode value	previewMode deve ser um valor de DocumentPreviewMode
 	Previous Artboard	Prancheta anterior
 	Previous Data Set	Conjunto de dados anterior
 	Previous Document	Documento anterior

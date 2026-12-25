@@ -144,5 +144,133 @@
 	Go To	Ir para
 	Go To First Page	Ir para a primeira página
 	Go To Last Page	Ir para a última página
+	Go To Next Page	Ir para a próxima página
+	Go To Page	Ir para a página
+	Go To Previous Page	Ir para a página anterior
+	Go to Page…	Ir para página…
+	Half-Width Line-End Punctuation	Pontuação de meia largura no fim da linha
+	Header Rows	Linhas de cabeçalho
+	Hyperlink from the selected text or frames	Hiperlink a partir do texto ou dos quadros selecionados
+	Hyphenate	Hifenizar
+	Hyphenate Across Column	Hifenizar entre colunas
+	Hyphenate Capitalized Words	Hifenizar palavras iniciadas por maiúscula
+	Hyphenate Last Word	Hifenizar última palavra
+	Hyphenation Exceptions	Exceções de hifenização
+	Hyphenation Settings	Configurações de hifenização
+	Hyphenation Zone:	Zona de hifenização:
+	Hyphenation…	Hifenização…
+	In Next Column	Na próxima coluna
+	In Next Frame	No próximo quadro
+	In justified Arabic text	Em texto árabe justificado
+	Include IDML	Incluir IDML
+	Include PDF (Print)	Incluir PDF (impressão)
+	Include document bleed	Incluir sangria do documento
+	Include when exporting	Incluir ao exportar
+	Index Page References	Referências de página do índice remissivo
+	Ink Limit	Limite de tinta
+	Ink Manager	Gerenciador de tintas
+	Insert Column	Inserir coluna
+	Insert Column Left	Inserir coluna à esquerda
+	Insert Column Right	Inserir coluna à direita
+	Insert Endnote	Inserir nota de fim
+	Insert Footnote	Inserir nota de rodapé
+	Insert Page	Inserir página
+	Insert Page After	Inserir página depois
+	Insert Pages	Inserir páginas
+	Insert Pages…	Inserir páginas…
+	Insert Row	Inserir linha
+	Insert Row Above	Inserir linha acima
+	Insert Row Below	Inserir linha abaixo
+	Insert Table…	Inserir tabela…
+	Insert field	Inserir campo
+	Inside Gutter:	Medianiz interna:
+	Keep Lines Together	Manter linhas juntas
+	Keep Options	Opções de manter
+	Keep with Next:	Manter com o próximo:
+	Keep with Previous	Manter com o anterior
+	Layer Options for "{name}"…	Opções da camada "{name}"…
+	Leader:	Caractere de preenchimento:
+	Leading:	Entrelinha:
+	Left-aligned tab	Tabulação alinhada à esquerda
+	Link images	Vincular imagens
+	Link status is unavailable.	O status dos links não está disponível.
+	Linked Stories	Fluxos de texto vinculados
+	Links and Images	Vínculos e imagens
+	Load Swatches…	Carregar amostras…
+	Lock Others	Bloquear outras
+	Marks and Bleeds	Marcas e sangria
 	Max:	Máx.:
+	Merge Consecutive Borders and Shading	Mesclar bordas e sombreamentos consecutivos
+	Merge into Active Layer	Mesclar na camada ativa
+	Merge options	Opções de mesclagem
+	Missing Glyphs	Glifos ausentes
+	Move Pages	Mover páginas
+	Move Pages…	Mover páginas…
+	Move Selection Here	Mover a seleção para cá
+	Move to Color Group	Mover para grupo de cores
+	Multiple records	Vários registros
+	Name with Color Value	Nome com valor da cor
+	New Article from Selection	Novo artigo a partir da seleção
+	New Book	Novo livro
+	New Bookmark for This Page	Novo marcador para esta página
+	New Book…	Novo livro…
+	New Cell Style…	Novo estilo de célula…
+	New Character Style…	Novo estilo de caractere…
+	New Color Group	Novo grupo de cores
+	New Color Group with Swatch	Novo grupo de cores com amostra
+	New Document…	Novo documento…
+	New Library…	Nova biblioteca…
+	New Note at Cursor	Nova nota no cursor
+	New Object Style…	Novo estilo de objeto…
+	New Page Reference	Nova referência de página
+	New Page Reference…	Nova referência de página…
+	New Paragraph Style…	Novo estilo de parágrafo…
+	New Section	Nova seção
+	New Swatch	Nova amostra
+	New Table Style…	Novo estilo de tabela…
+	New condition name	Nome da nova condição
+	Next Document	Próximo documento
+	Next Page Number	Número da próxima página
+	No articles: exports follow page order.	Nenhum artigo: as exportações seguem a ordem das páginas.
+	No book open.	Nenhum livro aberto.
+	No bookmarks. They become the PDF outline.	Nenhum marcador. Eles se tornam o contorno do PDF.
+	No conditions. Create one, then select text and click it to apply.	Nenhuma condição. Crie uma, selecione o texto e clique nela para aplicá-la.
+	No data source	Nenhuma fonte de dados
+	No document.	Nenhum documento.
+	No hyperlinks. Select text or a frame, type a URL and click New.	Nenhum hiperlink. Selecione texto ou um quadro, digite um URL e clique em Novo.
+	No library open.	Nenhuma biblioteca aberta.
+	No notes in this document.	Nenhuma nota neste documento.
+	No placed graphics.	Nenhum gráfico inserido.
+	No spot inks	Nenhuma tinta especial
+	Note	Nota
+	Note text	Texto da nota
+	Notes	Notas
+	Number of Pages	Número de páginas
+	Number of Pages:	Número de páginas:
+	Numbering & Section Options	Opções de numeração e de seção
+	Numbering & Section Options…	Opções de numeração e de seção…
+	Numbering and Formatting	Numeração e formatação
+	Object Styles	Estilos de objeto
+	On Next Even Page	Na próxima página par
+	On Next Odd Page	Na próxima página ímpar
+	On Next Page	Na próxima página
+	One record	Um registro
+	Open Book	Abrir livro
+	Optical Margin Alignment	Alinhamento óptico de margem
+	Optical Margin Size	Tamanho da margem óptica
+	Outside Gutter:	Medianiz externa:
+	Overprint Gap	Sobreimpressão da cor do espaçamento
+	PDF Preset:	Predefinição de PDF:
+	Packaged {count} files into {dir}	{count} arquivo(s) empacotado(s) em {dir}
+	Page Break	Quebra de página
+	Page Information	Informações da página
+	Page Numbering	Numeração de página
+	Page Range	Intervalo de páginas
+	Page Range:	Intervalo de páginas:
+	Page Size	Tamanho da página
+	Page Transition	Transição de página
+	Page Transitions	Transições de página
+	Page · PPI	Página · PPI
+	Pages on Top	Páginas na parte superior
+	Pages:	Páginas:
 	Set font size limits	Definir limites de tamanho da fonte

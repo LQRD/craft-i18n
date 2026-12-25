@@ -171,6 +171,13 @@ storytold/wordcraft#4237) in `ar`, `bg`, `cs`, `da`, `de`, `es`, `et`, `fr`,
 English meaning, using each locale's existing WordCraft terms (its name for the Normal style,
 template, default and Reset). No native-speaker review is recorded.
 
+## AniCraft: Brazilian Portuguese rows, part 2 of 3 (2026-12-25)
+
+515 rows of `locales/pt-br/anicraft.tsv`, from `for` to `Resize the layer names and the frames`. The English was
+checked against `anicraft@a34e95a8` and craft-libs. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 515 are listed in `drafts/pt-br/`.
+
 ## Craft Anything: Brazilian Portuguese rows, part 2 of 3 (2026-12-24)
 
 115 rows of `locales/pt-br/craft-anything.tsv`, from `Disconnect agent apps` to `Runs its tools without asking`.

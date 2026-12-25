@@ -2980,6 +2980,7 @@ file-filter	Composite fonts	Fontes compostas
 	Convert Units	Converter unidades
 	Convert {name} to process	Converter {name} em processo
 	Convert:	Converter:
+@msg	Converting {name}	Convertendo {name}
 	Converts the artwork and artboards on the canvas to the display's color profile where the system does not already do so; off, the canvas is drawn in sRGB.	Converte a arte e as pranchetas na tela para o perfil de cores do monitor onde o sistema ainda não faz isso; desativado, a tela é desenhada em sRGB.
 	Convex	Convexo
 	Cool	Frias
@@ -7304,6 +7305,7 @@ shape	Open	Aberta
 	Opening Files	Abertura de arquivos
 	Opening it left out what VectorCraft can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	Ao abri-lo, ficou de fora o que o VectorCraft ainda não consegue ler ({what}), então substituí-lo perde isso para sempre. Salve com outro nome para mantê-lo.
 	Opening the connection…	Abrindo a conexão…
+@msg	Opening {name}	Abrindo {name}
 	Opens files in other apps	Abre arquivos em outros aplicativos
 	Opens network connections	Abre conexões de rede
 	OpenType Features	Recursos OpenType
@@ -7457,6 +7459,7 @@ imageTrace	Outline	Contorno
 @msg	page takes a number	page aceita um número
 @msg	page thumbnail: {e}	miniatura de página: {e}
 @msg	page {0} does not exist (the PDF has {1})	a página {0} não existe (o PDF tem {1})
+	Page {n} of {total}	Página {n} de {total}
 @msg	page {page} of the PDF has no objects	a página {page} do PDF não tem objetos
 @msg	page {page}: `{file}` has {n} {artboards}	página {page}: `{file}` tem {n} {artboards}
 @msg	page {page}: `{name}` has {n} {pages}	página {page}: `{name}` tem {n} {pages}
@@ -12579,6 +12582,7 @@ variable-list-two	{0}, {1}	{0} e {1}
 	{n} match	{n} correspondência
 	{n} matches	{n} correspondências
 @plural	{n} more export waiting|{n} more exports waiting	Mais {n} exportação aguardando|Mais {n} exportações aguardando
+@plural	{n} more file waiting|{n} more files waiting	mais {n} arquivo aguardando|mais {n} arquivos aguardando
 	{n} more paths follow.	Seguem-se mais {n} caminhos.
 @plural	{n} more rule: Export writes it.|{n} more rules: Export writes every one.	{n} regra a mais: Exportar a escreve.|{n} regras a mais: Exportar escreve cada uma.
 @plural	{n} more save waiting|{n} more saves waiting	Mais {n} salvamento aguardando|Mais {n} salvamentos aguardando

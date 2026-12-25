@@ -1577,6 +1577,17 @@ the plain meaning of the English (clean-room), AI-assisted. No native-speaker re
 4 original Hebrew strings contributed by @nocturney, AI-assisted (ChatGPT).
 Clean-room based on English source text; source keys, placeholders and duplicates checked. No independently verified native-speaker or live RTL GUI review is claimed.
 
+## Smaller additions: Brazilian Portuguese rows (2026-12-25)
+
+324 rows of `locales/pt-br/`: `craft-launcher.tsv` (15), `designcraft.tsv` (9), `effectcraft.tsv` (12),
+`filmcraft.tsv` (55), `fontcraft.tsv` (3), `lightcraft.tsv` (5), `pdfcraft.tsv` (221), `vectorcraft.tsv` (4).
+The English was checked against `craft-launcher@1bd3896b`, `designcraft@aa3b8c14`, `effectcraft@0eb10c0b`,
+`filmcraft@614a4c11`, `fontcraft@891252d3`, `lightcraft@1483b9bb`, `pdfcraft@3901956f`, `vectorcraft@5626fad6`
+and craft-libs. 11 keep the wording of the Portuguese tables in `craft-launcher@1bd3896b`,
+`designcraft@aa3b8c14`, `lightcraft@1483b9bb` by those apps' contributors. The other 313 were translated with
+Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted.
+No native-speaker review of these rows is recorded. 324 are listed in `drafts/pt-br/`.
+
 ## VectorCraft: Brazilian Portuguese rows, part 28 of 48 (2026-12-24)
 
 139 rows of `locales/pt-br/vectorcraft.tsv`, from `Opacity mask thumbnails` to

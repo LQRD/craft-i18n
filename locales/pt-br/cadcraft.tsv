@@ -334,7 +334,7 @@
 	Customize	Personalizar
 	Cut with Base Point	Recortar com ponto base
 	Cylinder	Cilindro
-	Dash	Tracejar
+	Dash	Traço
 	Dashes	Traços
 	Data Extraction...	Extração de dados...
 	Data Link...	Vínculo de dados...
@@ -517,8 +517,8 @@ menu	Draw	Desenho
 	Enter attribute value specification	Digite a especificação do valor do atributo
 	Enter attribute visibility setting	Digite a configuração de visibilidade do atributo
 	Enter block name	Digite o nome do bloco
-	Enter block name or select a block reference	Digite o nome do bloco ou selecionar uma referência de bloco
-	Enter block name or select a block reference [?]	Digite o nome do bloco ou selecionar uma referência de bloco [?]
+	Enter block name or select a block reference	Digite o nome do bloco ou selecione uma referência de bloco
+	Enter block name or select a block reference [?]	Digite o nome do bloco ou selecione uma referência de bloco [?]
 	Enter block name specification	Digite a especificação do nome do bloco
 	Enter block names to extract	Insira os nomes dos blocos a extrair
 	Enter block(s) to list	Digite os blocos a listar
@@ -537,7 +537,7 @@ menu	Draw	Desenho
 	Enter dimension text (<> = measurement)	Digite o texto da cota (<> = medida)
 	Enter dimension value or [name=expression]	Digite o valor da cota ou [nome=expressão]
 	Enter dimension variable name to override	Digite o nome da variável de cota a substituir
-	Enter distance between rows or specify unit cell (---)	Digite a distância entre linhas ou especificar a célula unitária (---)
+	Enter distance between rows or specify unit cell (---)	Digite a distância entre linhas ou especifique a célula unitária (---)
 	Enter file name	Digite o nome do arquivo
 	Enter first angle constraint	Digite a primeira restrição de ângulo
 	Enter first line of annotation text or	Digite a primeira linha do texto de anotação ou
@@ -625,7 +625,7 @@ menu	Draw	Desenho
 	Enter number of columns	Digite o número de colunas
 	Enter number of columns (|||)	Digite o número de colunas (|||)
 	Enter number of data rows	Digite o número de linhas de dados
-	Enter number of digits to right of decimal point (0 to 8)	Digite o número de casas à direita da vírgula decimal
+	Enter number of digits to right of decimal point (0 to 8)	Digite o número de casas à direita da vírgula decimal (0 a 8)
 	Enter number of fractional places for display of angles (0 to 8)	Digite o número de casas fracionárias para exibição de ângulos (0 a 8)
 	Enter number of items	Digite o número de itens
 	Enter number of items along path	Digite o número de itens ao longo do caminho
@@ -658,7 +658,7 @@ menu	Draw	Desenho
 	Enter template file name	Digite o nome do arquivo de modelo
 	Enter text	Digite o texto
 	Enter text (use \\P for new paragraphs)	Digite o texto (use \\P para novos parágrafos)
-	Enter the distance between rows or specify unit cell (---)	Digite a distância entre as linhas ou especificar a célula unitária (---)
+	Enter the distance between rows or specify unit cell (---)	Digite a distância entre as linhas ou especifique a célula unitária (---)
 	Enter the drawing to compare with (an open drawing's name or a file path)	Digite o desenho a comparar (o nome de um desenho aberto ou o caminho de um arquivo)
 	Enter the maximum points for leader line	Digite o número máximo de pontos da linha de chamada
 	Enter the name of the block to replace	Digite o nome do bloco a substituir
@@ -695,7 +695,7 @@ menu	Draw	Desenho
 	Enter viewport arrangement	Digite a disposição dos viewports
 	Enter viewport configuration name	Digite o nome da configuração de viewport
 	Enter what to pick	Digite o que indicar
-	Enter X scale factor, specify opposite corner	Digite o fator de escala X, especificar o canto oposto
+	Enter X scale factor, specify opposite corner	Digite o fator de escala X, especifique o canto oposto
 	Enter xref(s) to list	Digite as referências externas a listar
 	Entire drawing	Desenho inteiro
 	Equal	Igual
@@ -1363,7 +1363,7 @@ menu	Modify	Modificar
 	Save to current style	Salvar no estilo atual
 	Save your work and restart CADCraft. Recovery copies are offered at the next start if needed.	Salve seu trabalho e reinicie o CADCraft. Se necessário, as cópias de recuperação serão oferecidas na próxima inicialização.
 	Save your work. Autosave tries again after the SAVETIME interval; its folder is in Options.	Salve seu trabalho. O salvamento automático tentará novamente após o intervalo SAVETIME; a pasta dele está em Opções.
-	Saved in the plot styles folder. A layout that chooses it takes a copy into the drawing; later changes to the file don't reach that copy.	Salvo na pasta de estilos de plotagem. Um layout que o escolhe copia-o para o desenho; alterações posteriores no arquivo não chegam a essa cópia.
+	Saved in the plot styles folder. A layout that chooses it takes a copy into the drawing; later changes to the file don't reach that copy.	Salva na pasta de estilos de plotagem. Um layout que a escolhe copia-a para o desenho; alterações posteriores no arquivo não chegam a essa cópia.
 	Saved model space configurations to place in this layout	Configurações salvas do espaço do modelo para colocar neste layout
 	Saved Path	Caminho salvo
 	Saving writes {file}	Ao salvar, {file} é gravado
@@ -1604,7 +1604,7 @@ menu	Modify	Modificar
 	Specify chamfer angle from the first line	Especifique o ângulo do chanfro a partir da primeira linha
 	Specify chamfer length on the first line	Especifique o comprimento do chanfro na primeira linha
 	Specify change point	Especifique o ponto de alteração
-	Specify clipping boundary or select invert option	Especifique o contorno de recorte ou selecionar a opção de inversão
+	Specify clipping boundary or select invert option	Especifique o contorno de recorte ou selecione a opção de inversão
 	Specify collected multileader location or [Vertical/Horizontal/Wrap]	Especifique a posição das linhas de chamada múltiplas reunidas ou [Vertical/Horizontal/Wrap]
 	Specify column height	Especifique a altura da coluna
 	Specify column width	Especifique a largura da coluna
@@ -1671,7 +1671,7 @@ menu	Modify	Modificar
 	Specify insertion point of the table	Especifique o ponto de inserção da tabela
 	Specify inside diameter of donut	Especifique o diâmetro interno do anel
 	Specify jog location	Especifique a posição do desvio
-	Specify jog location (or press ENTER)	Especifique a posição do desvio (ou pressionar ENTER)
+	Specify jog location (or press ENTER)	Especifique a posição do desvio (ou pressione ENTER)
 	Specify leader arrowhead location	Especifique a posição da ponta de seta da linha de chamada
 	Specify leader arrowhead location or [Remove leaders]	Especifique a posição da ponta de seta da linha de chamada ou [Remove leaders]
 	Specify leader endpoint	Especifique a extremidade da linha de chamada

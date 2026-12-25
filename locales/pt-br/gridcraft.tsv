@@ -763,7 +763,7 @@ functionArgument	include	incluir
 	Include forecast statistics	Incluir estatísticas da previsão
 	Increase Decimal	Aumentar casas decimais
 	Increase Indent	Aumentar recuo
-	Indent	Aumentar recuo
+	Indent	Recuo
 functionArgument	index_num	num_índice
 functionArgument	info_type	tipo_de_informação
 	Information	Informações

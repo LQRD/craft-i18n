@@ -2121,7 +2121,7 @@ button state	Down	Pressionado
 	Round	Arredondado
 	Round Taper	Afunilamento arredondado
 	Round dots spaced along the stroke.	Pontos redondos espaçados ao longo do traçado.
-	Rounded lips: oh, oo and w	Lábios arredondados: ó, ô e w
+	Rounded lips: oh, oo and w	Lábios arredondados: ó, u e w
 	Row Spacing (Y)	Espaçamento entre linhas (Y)
 	Row X Offset	Deslocamento X da linha
 	Row Y Offset	Deslocamento Y da linha
@@ -2762,7 +2762,7 @@ button state	Down	Pressionado
 	Unpinned point {anchor} from frame {frame}: it shapes the path only. {undo} to undo.	Ponto {anchor} desafixado do quadro {frame}: agora apenas molda o caminho. {undo} para desfazer.
 	Untick one to hide it from this menu	Desmarque um para ocultá-lo deste menu
 	Untitled {n}	Sem título {n}
-button state	Up	Para cima
+button state	Up	Normal
 @plural	Up to {n} picture of {size} from frame {from}, at most {memory} in memory while you edit.|Up to {n} pictures of {size} from frame {from}, at most {memory} in memory while you edit.	Até {n} imagem de {size} a partir do quadro {from}, no máximo {memory} na memória durante a edição.|Até {n} imagens de {size} a partir do quadro {from}, no máximo {memory} na memória durante a edição.
 	Up/Down choose · Enter run · Esc close	Cima/Baixo escolhe · Enter executa · Esc fecha
 	Up: the button as it first shows	Normal: o botão conforme exibido inicialmente

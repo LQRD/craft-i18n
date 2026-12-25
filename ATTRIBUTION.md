@@ -430,8 +430,8 @@ catalogs, with the same AI-assisted origin and no native-speaker review.
 catalog in craft-i18n#816 does not have. The English was checked against `deckcraft@d188f9f8`, and for 4
 shared-widget rows against `craft-libs@38fd6de2`. Lucas Batista (@batistalucasv), a native speaker, wrote and
 reviewed them with AI assistance for craft-i18n#644 to craft-i18n#647, from the plain meaning of the English
-(clean-room). 1 of them was corrected afterwards with Claude Code and has not been reviewed since; it is listed
-in `drafts/pt-br/deckcraft.tsv`.
+(clean-room). 2 of them were corrected afterwards with Claude Code and have not been reviewed since; they are
+listed in `drafts/pt-br/deckcraft.tsv`.
 
 ## PhotoCraft workspace recovery
 

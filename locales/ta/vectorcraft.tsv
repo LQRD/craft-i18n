@@ -283,7 +283,7 @@
 	Alignment Guides	சீரமைப்பு வழிகாட்டிகள்
 	All Affected Objects	பாதிக்கப்பட்ட அனைத்துப் பொருட்களும்
 	All Artwork Above	மேலுள்ள அனைத்து ஓவியங்களும்
-	All colours are within the CMYK gamut	அனைத்து நிறங்களும் CMYK வரம்பிற்குள் உள்ளன
+@msg	All colors are within the CMYK gamut	அனைத்து நிறங்களும் CMYK வரம்பிற்குள் உள்ளன
 	All in One Folder	அனைத்தும் ஒரே கோப்புறையில்
 	All on Active Artboard	செயலில் உள்ள கலைப்பலகையில் அனைத்தும்
 	All on Same Layers	ஒரே அடுக்குகளில் அனைத்தும்
@@ -653,7 +653,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 @msg	closing needs three anchors	மூடுவதற்கு மூன்று நங்கூரப் புள்ளிகள் தேவை
 	Clumped	கொத்தாக
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK நிறங்கள் அவற்றின் சொந்த மதிப்புகளுடன் அச்சிடப்படும்; முடக்கினால், அவையும் வண்ண அமைப்புகள் வழியாகச் செல்லும்.
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK நிறங்கள் அவற்றின் சொந்த மதிப்புகளுடன் அச்சிடப்படும்; முடக்கினால், அவையும் வண்ண அமைப்புகள் வழியாகச் செல்லும்.
 	CMYK Equivalents	CMYK இணையானவை
 	CMYK profile in effect	செயலில் உள்ள CMYK சுயவிவரம்
 	Collapse Panels to Icons	பலகங்களை ஐகான்களாகச் சுருக்கு
@@ -720,7 +720,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Complementary 2	நிரப்பு நிறங்கள் 2
 	Complete	முழுமை
 	Complexity:	சிக்கலின் அளவு:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	கூட்டு நிறங்கள் இதற்கு மாற்றப்படும்; இது ஒரு CMYK சுயவிவரமாக இருக்கும்போது பிரிப்புகள் இதனுடன் பிரியும்.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	கூட்டு நிறங்கள் இதற்கு மாற்றப்படும்; இது ஒரு CMYK சுயவிவரமாக இருக்கும்போது பிரிப்புகள் இதனுடன் பிரியும்.
 	Compound	கூட்டு
 	Compound 2	கூட்டு 2
 	Compound Path	கூட்டுப் பாதை
@@ -1593,7 +1593,7 @@ file-filter	Flattener presets	தட்டையாக்கி முன்ன�
 	Horizontal Plane	கிடைமட்டத் தளம்
 	Horizontal Scale %	கிடைமட்ட அளவு %
 	Horizontal:	கிடைமட்டம்:
-	How colours outside the press's gamut are separated.	அச்சகத்தின் வரம்புக்கு வெளியே உள்ள நிறங்கள் எவ்வாறு பிரிக்கப்படுகின்றன.
+	How colors outside the press's gamut are separated.	அச்சகத்தின் வரம்புக்கு வெளியே உள்ள நிறங்கள் எவ்வாறு பிரிக்கப்படுகின்றன.
 	HTML and Images	HTML மற்றும் படங்கள்
 	Hyphen Limit:	இணைப்புக்குறி வரம்பு:
 	Hyphenate	சொற்பிரிப்பு செய்

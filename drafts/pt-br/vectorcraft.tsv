@@ -2770,3 +2770,143 @@ variable-kind	Unknown
 font-technology	Variable
 @msg	variable `{_1}` is already defined
 @msg	variable `{_1}` starts or ends with white space or holds a control character, which a variable library can't hold
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	variable `{name}` can't be saved in a variable library: rename it to start with a letter or `_`, without spaces or symbols other than `-`, `_` and `.`
+@msg	variable `{name}` is a {_1} variable, and this slot takes a {_2} variable
+@msg	variable `{name}` is already defined
+@msg	variable `{to}` already exists
+	Variable Width Profile: {profile}
+@msg	variablesLocked must be true or false
+	Variations
+	Variations:
+@msg	vc.document{place} is too large for a script
+@msg	vc.log(level, text) takes a level, 0 (error), 1 (warning), 2 (information) or 3 (debug), and a string
+@msg	vc.log: the log of this run is full
+@msg	vc.progress(done, total) takes two numbers
+@msg	vc.run: give a command id, as a string
+@msg	vc.run: takes a command id and an object of parameters
+@msg	vc.run: the parameters must be an object
+@msg	vc.run: the result{place} is too large for a script
+@msg	vc_abi_version returned {v}; this host implements version {ABI_VERSION}
+@msg	vc_alloc returned 0 (out of memory)
+@msg	vc_alloc returned a block outside memory
+@msg	vc_call `{shown}`: the arguments are not a JSON object
+@msg	vc_call `{shown}`: the id or the arguments are not UTF-8
+@msg	vc_call `{shown}`: the id or the arguments lie outside the module's memory
+@msg	vc_call `{shown}`: the manifest's `commandAllowlist` doesn't list it
+@msg	vc_event returned {code}
+@msg	vc_run returned error code {packed}
+	Vector Packs
+	VectorCraft files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.
+	VectorCraft Nightly's updates come from ArtCraft Launcher.
+@msg	VectorCraft reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}
+	VectorCraft stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.
+	VectorCraft Title Bar on Every Desktop
+	VectorCraft Updates
+	VectorCraft Workspace
+	VectorCraft {release} and later (version {n})
+	Vehicle Icons
+	Version: {version}
+	Vertical Gap
+	Vertical Shear
+@msg	videoRulerPixelAspectRatio must be a number from 0.1 to 10
+@msg	view is required
+	View more
+@msg	view must be one of {_1}
+@msg	view.curvatureComb takes no parameters
+@msg	viewed must be true or false
+	Vignette
+variable-kind	Visibility
+	W: {:.1}%\nH: {:.1}%
+	Waiting for the cutter to be ready…
+	Waiting for the cutter to find the registration marks…
+	Warichu Settings
+	Warichu Settings can only change the document where it was opened.
+	Warichu Settings opens with Preview on, so the text shows each change as you make it. When the dialog closes, its Preview box is saved to this setting.
+	Warichu Settings…
+liquify-tool	Warp
+@msg	warpStyle can only edit an applied Warp effect
+	WCAG 2.2 contrast minimums: normal text AA 4.5:1 (1.4.3) and AAA 7:1 (1.4.6), large text AA 3:1 and AAA 4.5:1, graphics and controls AA 3:1 (1.4.11).
+	Weather Icons
+@msg	WebP colour profile: {e}
+@msg	WebP encoding failed: {e}
+	When on, a number typed without a unit into a field in picas is read in points.
+	When Pasting Text
+	When Snap to Grid is on, always use the nearest grid line. Turn this off to snap only within two pixels on screen.
+	When you change the font or font style of text, characters the new font has no glyph for keep the font they had.
+	When you drag a curved segment, both of its handles keep their directions and only change length; a handle pushed through its anchor makes that anchor a corner. Shift-drag overrides this and bends perpendicular to the chord, which can change both handle directions.
+	When you move anchor points, each curve with one moved end keeps its shape relative to its ends.
+	When {app} is closed
+	Where a stroke is wider than a curve is tight, the inside of the stroke stops at the center of the curve, on the canvas, in Outline Stroke and in PDF, EPS and SVG exports.
+	Whether the Selection tool's box selects objects it touches or only those fully inside; Drag Direction selects those inside on a drag to the right. E reverses it mid-drag.
+	Which way the interface is laid out: Language follows the interface language, right to left for Arabic, Hebrew and Persian; Left to Right and Right to Left keep one direction for every language.
+	While Let AI agents use this window and Allow Agent Control are on, AI apps on this computer can use this window through vectorcraft-cli mcp. Agents open and save files only in their agent folders, by default Documents/ArtCraft/Agents/VectorCraft.
+	While you drag a bracket of type on a circle or an ellipse, shows a tick every 5 degrees around it and snaps the bracket to a nearby tick.
+	While you draw, points snap to lines at the chosen Angles through the point the segment or shape starts from.
+	While you hold Cmd/Ctrl with a drawing tool, Switch Selection Tools changes the temporary selection tool. Release Cmd/Ctrl to reset the choice.
+	While you rotate art or guides by dragging, shows a tick every 5° around the pivot and snaps the turn to a tick the pointer comes near.
+	Whole Text
+@msg	width and height must be more than 0 and at most {limit}
+@msg	width and height must be positive
+@msg	width factors must be finite
+@msg	width out of range
+@msg	width/height must be > 0
+	Width: Maximum
+	Width: Mode
+@msg	Window: a palette needs a named engine, which keeps its controls and handlers after the script ends; put a #targetengine line with a name other than main at the top of the script
+	Wireframe
+	With a selection tool, outlines the unselected object under the pointer in its layer color while you are not dragging.
+@msg	with New Art Has Basic Appearance off, new art takes the selected object's appearance: deselect it or turn the option on
+@msg	with no hem and no grommets there is nothing to mark
+	With one symbol instance selected, the Transform panel uses the symbol's registration point as its reference point.
+	With one whole object selected and no key, they use the artboard.
+	With something selected, holding Alt/Option over another object or an artboard shows the distances between it and the selection.
+	With the Selection tool, Cmd/Ctrl-click selects the object under the selected one at the pointer; each further click goes one object deeper.
+	With the Type tool, selecting one character shows a row of its alternate glyphs beside it on the canvas to choose from.
+	Wobble
+	Word Gap
+	Word Spacing
+breakText	Words
+@msg	words of {_1} overlap at byte {a}
+	Work without a window
+	Workspace exported
+	Workspace Options
+	Workspace Options…
+	World Props
+liquify-tool	Wrinkle
+	Write each artboard, or the bounds of all art when off
+	Write pages longer than 200 in at full size in points
+	Write the document as a file in its own format
+	Writes the print-ready PDF to the printer's TCP/IP RAW port, for PCL-only drivers that change the custom page size.
+	Wrote {bytes} bytes to {file}.
+@msg	x and y must be finite numbers
+@msg	x and y must be given together
+@msg	x and y must both be numbers from -1000000 to 1000000
+	X Position
+@msg	x, y, width and height must be finite
+	x-height
+	x-Height
+	XMP metadata templates
+	Y places the cut down from the media's top edge. CAMM-GL III writes Y up from the cut's bottom edge, so Y does not move the cut in the file: the cut starts at the origin set on the machine.
+	Y places the cut down from the media's top edge. HP-GL writes Y up from the media's bottom edge when Media Length is set, else from the cut's bottom edge, so without Media Length Y does not move the cut in the file.
+	Y Position
+	You finished the last tutorial in this skill.
+@msg	You must choose a side pattern.
+	Zigzag
+@msg	zipped 1-bit PSD image data with prediction can't be read
+@msg	zone is tab, center, left, right, top, bottom, above or below, not `{other}`
+@msg	zone needs an anchor: dock beside a panel with anchor, or in a new dock column with side (Start or End)
+	Zoom In and Zoom Out bring the center of the selection to the middle of the view.
+@msg	zoom must be from {min} to {max}
+@msg	zoom must be positive
+	Zoom Presets
+@msg	zOrder needs a ZOrderMethod value
+liquify-list-end	{0}, {1}
+liquify-list-two	{0}, {1}
+variable-list-end	{0}, {1}
+variable-list-two	{0}, {1}
+@msg	{_1} and {_2} must be the same here
+@msg	{_1} bytes of RGBA data for a {width} × {height} image
+@msg	{_1} can't be read, or changed since it was read: relink or update it first
+@msg	{_1} can't build solids from art nested more than {MAX_DEPTH} levels deep
+@msg	{_1} can't build solids from this art: its symbol instances, blends and clipping groups hold too many objects

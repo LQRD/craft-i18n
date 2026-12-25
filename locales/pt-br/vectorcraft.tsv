@@ -8445,18 +8445,44 @@ variable-kind	Unknown	Desconhecido
 font-technology	Variable	Variáveis
 @msg	variable `{_1}` is already defined	a variável `{_1}` já está definida
 @msg	variable `{_1}` starts or ends with white space or holds a control character, which a variable library can't hold	a variável `{_1}` começa ou termina com espaço em branco ou contém um caractere de controle, o que uma biblioteca de variáveis não aceita
+@msg	variable `{name}` can't be saved in a variable library: rename it to start with a letter or `_`, without spaces or symbols other than `-`, `_` and `.`	a variável `{name}` não pode ser salva em uma biblioteca de variáveis: renomeie-a para começar com uma letra ou `_`, sem espaços nem símbolos além de `-`, `_` e `.`
+@msg	variable `{name}` is a {_1} variable, and this slot takes a {_2} variable	a variável `{name}` é do tipo {_1}, e este campo recebe uma variável do tipo {_2}
+@msg	variable `{name}` is already defined	a variável `{name}` já está definida
+@msg	variable `{to}` already exists	a variável `{to}` já existe
 	Variable Font	Fonte variável
 	Variable Options	Opções de variável
 	Variable Options…	Opções de variável…
 	Variable Width Profile	Perfil de largura variável
+	Variable Width Profile: {profile}	Perfil de largura variável: {profile}
 @msg	variables are locked	as variáveis estão bloqueadas
 @msg	variables that aren't text were left out: {kinds}	as variáveis que não são texto foram ignoradas: {kinds}
+@msg	variablesLocked must be true or false	variablesLocked deve ser true ou false
 	Variation	Variação
 	Variation:	Variação:
+	Variations	Variações
+	Variations:	Variações:
+@msg	vc.document{place} is too large for a script	vc.document{place} é grande demais para um script
+@msg	vc.log(level, text) takes a level, 0 (error), 1 (warning), 2 (information) or 3 (debug), and a string	vc.log(level, text) recebe um nível, 0 (erro), 1 (aviso), 2 (informação) ou 3 (depuração), e uma string
+@msg	vc.log: the log of this run is full	vc.log: o registro desta execução está cheio
+@msg	vc.progress(done, total) takes two numbers	vc.progress(done, total) recebe dois números
+@msg	vc.run: give a command id, as a string	vc.run: informe um id de comando, como string
+@msg	vc.run: takes a command id and an object of parameters	vc.run: recebe um id de comando e um objeto de parâmetros
+@msg	vc.run: the parameters must be an object	vc.run: os parâmetros devem ser um objeto
+@msg	vc.run: the result{place} is too large for a script	vc.run: o resultado{place} é grande demais para um script
+@msg	vc_abi_version returned {v}; this host implements version {ABI_VERSION}	vc_abi_version retornou {v}; este host implementa a versão {ABI_VERSION}
+@msg	vc_alloc returned 0 (out of memory)	vc_alloc retornou 0 (sem memória)
+@msg	vc_alloc returned a block outside memory	vc_alloc retornou um bloco fora da memória
+@msg	vc_call `{shown}`: the arguments are not a JSON object	vc_call `{shown}`: os argumentos não são um objeto JSON
+@msg	vc_call `{shown}`: the id or the arguments are not UTF-8	vc_call `{shown}`: o ID ou os argumentos não são UTF-8
+@msg	vc_call `{shown}`: the id or the arguments lie outside the module's memory	vc_call `{shown}`: o ID ou os argumentos estão fora da memória do módulo
+@msg	vc_call `{shown}`: the manifest's `commandAllowlist` doesn't list it	vc_call `{shown}`: o `commandAllowlist` do manifesto não o lista
+@msg	vc_event returned {code}	vc_event retornou {code}
+@msg	vc_run returned error code {packed}	vc_run retornou o código de erro {packed}
 	Vector Effects	Efeitos vetoriais
 	Vector Halftone	Meio-tom vetorial
 	Vector Halftone…	Meio-tom vetorial…
 	Vector illustration — fast, open, scriptable.	Ilustração vetorial — rápida, aberta, scriptável.
+	Vector Packs	Pacotes vetoriais
 	VectorCraft	VectorCraft
 	VectorCraft Coated CMYK (FOGRA51)	CMYK revestido do VectorCraft (FOGRA51)
 	VectorCraft copies the fonts to {folder}.	O VectorCraft copia as fontes para {folder}.
@@ -8467,20 +8493,30 @@ font-technology	Variable	Variáveis
 @msg	VectorCraft doesn't search other apps' or the system's folders: {path}	O VectorCraft não pesquisa pastas de outros aplicativos nem do sistema: {path}
 @msg	VectorCraft doesn't search the Shared or Public folder in Users: {path}	O VectorCraft não pesquisa a pasta Compartilhado ou Público em Usuários: {path}
 @msg	VectorCraft failed to start: {e}	Falha ao iniciar o VectorCraft: {e}
+	VectorCraft files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	Arquivos e modelos do VectorCraft são salvos compactados, ficando menores, a menos que um salvamento diga o contrário; salvamentos para versões que não abrem arquivos compactados ficam sem compactação.
 	VectorCraft Generic CMYK (SWOP-like)	CMYK genérico do VectorCraft (tipo SWOP)
 	VectorCraft Help…	Ajuda do VectorCraft…
 	VectorCraft is in Safe Mode: no plug-ins load or run until it starts normally.	O VectorCraft está no Modo de segurança: nenhum plug-in é carregado ou executado até que ele seja iniciado normalmente.
+	VectorCraft Nightly's updates come from ArtCraft Launcher.	As atualizações do VectorCraft Nightly vêm do ArtCraft Launcher.
 	VectorCraft on getartcraft.com	VectorCraft em getartcraft.com
 	VectorCraft on GitHub	VectorCraft no GitHub
 	VectorCraft read this script without running it.	O VectorCraft leu este script sem executá-lo.
+@msg	VectorCraft reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	O VectorCraft lê no máximo {ASE_MAX_ENTRIES} cores e grupos de um arquivo de intercâmbio de amostras, e esta biblioteca tem {entries}
+	VectorCraft stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	O VectorCraft salva esta escolha, mas Copiar e Recortar ainda não usam um formato de área de transferência vetorial legada.
 	VectorCraft Swatches (.vcswatches)	Amostras do VectorCraft (.vcswatches)
 file-filter	VectorCraft Template	Modelo do VectorCraft
+	VectorCraft Title Bar on Every Desktop	Barra de título do VectorCraft em todos os ambientes de desktop
 	VectorCraft Uncoated CMYK (FOGRA52)	CMYK não revestido do VectorCraft (FOGRA52)
+	VectorCraft Updates	Atualizações do VectorCraft
+	VectorCraft Workspace	Espaço de trabalho do VectorCraft
+	VectorCraft {release} and later (version {n})	VectorCraft {release} e posteriores (versão {n})
 @msg	VectorCraft's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	A pasta Fontes do VectorCraft não está definida aqui: o aplicativo para desktop e o vectorcraft-cli a definem
 	Vectors	Vetores
+	Vehicle Icons	Ícones de veículos
 @msg	version {0} files can't be compressed: only version {COMPRESSED_SINCE} and later open compressed files	arquivos da versão {0} não podem ser compactados: somente a versão {COMPRESSED_SINCE} e posteriores abrem arquivos compactados
 	Version {version} — open-source vector illustration in pure Rust.	Versão {version} — ilustração vetorial de código aberto em Rust puro.
 	Version:	Versão:
+	Version: {version}	Versão: {version}
 axis	Vertical	Vertical
 effect	Vertical	Vertical
 	Vertical %	Vertical %
@@ -8495,9 +8531,11 @@ effect	Vertical	Vertical
 	Vertical Distribute Space	Distribuir espaço verticalmente
 	Vertical Distribute Top	Distribuir verticalmente por cima
 	Vertical Dividers:	Divisores verticais:
+	Vertical Gap	Espaço vertical
 	Vertical Guide	Guia vertical
 	Vertical Scale	Escala vertical
 	Vertical Scale %	Escala vertical %
+	Vertical Shear	Inclinação vertical
 	Vertical Stripes	Listras verticais
 	Vertical Type	Texto vertical
 	Vertical Type on a Path	Texto vertical em um caminho
@@ -8510,18 +8548,26 @@ effect	Vertical	Vertical
 	Video Banner 2560×1440	Banner de vídeo 2560×1440
 	Video Ruler Pixel Aspect Ratio:	Proporção de pixel das réguas de vídeo:
 	Video Thumbnail 1280×720	Miniatura de vídeo 1280×720
+@msg	videoRulerPixelAspectRatio must be a number from 0.1 to 10	videoRulerPixelAspectRatio deve ser um número de 0.1 a 10
 	View Artboard Contents Only	Exibir somente o conteúdo da prancheta
 	View Artboard Only	Exibir somente a prancheta
+@msg	view is required	view é obrigatório
+	View more	Ver mais
+@msg	view must be one of {_1}	view deve ser um de {_1}
 	View Opacity Mask	Exibir máscara de opacidade
 	View PDF after saving	Exibir PDF após salvar
 	View {n}	Visualização {n}
+@msg	view.curvatureComb takes no parameters	view.curvatureComb não aceita parâmetros
 	View:	Exibição:
+@msg	viewed must be true or false	viewed deve ser true ou false
 	Viewing Angle:	Ângulo de visualização:
 	Viewing Distance:	Distância de visualização:
+	Vignette	Vinheta
 swatch	Violet	Violeta
 	Violet Edge	Borda violeta
 	Violet Glow	Brilho violeta
 	Violet to Red	Violeta a vermelho
+variable-kind	Visibility	Visibilidade
 	Visible & Printable Layers	Camadas visíveis e imprimíveis
 	Visible Layers	Camadas visíveis
 	Vivid	Vívidas
@@ -8538,13 +8584,22 @@ swatch	Violet	Violeta
 	Vivid Violet	Violeta vívido
 	Vivid Yellow	Amarelo vívido
 	Volume	Volume
+	W: {:.1}%\nH: {:.1}%	L: {:.1}%\nA: {:.1}%
+	Waiting for the cutter to be ready…	Aguardando a plotter de recorte ficar pronta…
+	Waiting for the cutter to find the registration marks…	Aguardando a plotter de recorte encontrar as marcas de registro…
 swatch	Walnut	Nogueira
+	Warichu Settings	Configurações de Warichu
+	Warichu Settings can only change the document where it was opened.	A caixa de diálogo Configurações de Warichu só pode alterar o documento em que foi aberta.
+	Warichu Settings opens with Preview on, so the text shows each change as you make it. When the dialog closes, its Preview box is saved to this setting.	A caixa de diálogo Configurações de Warichu abre com Visualização ativada, para que o texto mostre cada alteração enquanto você a faz. Quando ela é fechada, o estado da caixa Visualização é salvo nesta configuração.
+	Warichu Settings…	Configurações de Warichu…
 	Warm	Quentes
 	Warm Gray	Cinza quente
 	Warm Grays	Cinzas quentes
+liquify-tool	Warp	Distorcer
 	Warp Options	Opções de distorção
 	Warp Tool	Ferramenta Distorcer
 	Warped Checks	Xadrez deformado
+@msg	warpStyle can only edit an applied Warp effect	warpStyle só pode editar um efeito Distorcer aplicado
 	Washed Blue	Azul lavado
 	Watch 184×224	Relógio 184×224
 	Watch 198×242	Relógio 198×242
@@ -8554,6 +8609,8 @@ swatch	Walnut	Nogueira
 	Watercolor…	Aquarela…
 	Wavy Edge	Borda ondulada
 	Wax Crayon	Giz de cera
+	WCAG 2.2 contrast minimums: normal text AA 4.5:1 (1.4.3) and AAA 7:1 (1.4.6), large text AA 3:1 and AAA 4.5:1, graphics and controls AA 3:1 (1.4.11).	Contraste mínimo da WCAG 2.2: texto normal AA 4.5:1 (1.4.3) e AAA 7:1 (1.4.6), texto grande AA 3:1 e AAA 4.5:1, gráficos e controles AA 3:1 (1.4.11).
+	Weather Icons	Ícones de clima
 	Web 1024×768	Web 1024×768
 	Web 1280×720	Web 1280×720
 	Web 1280×800	Web 1280×800
@@ -8566,7 +8623,9 @@ swatch	Walnut	Nogueira
 	Web Shift	Web Shift
 	Web Snap:	Web snap:
 	WebP	WebP
+@msg	WebP colour profile: {e}	perfil de cores WebP: {e}
 @msg	WebP encoding failed: the image is too large for lossy WebP: lower the resolution or choose Lossless	Falha na codificação WebP: a imagem é grande demais para WebP com perdas: reduza a resolução ou escolha Sem perdas
+@msg	WebP encoding failed: {e}	Falha na codificação WebP: {e}
 	Weed Box and Lines	Caixa e linhas de descasque
 @msg	Weed Box and Lines: no weeding line fits outside the art, and the weed box is off	Caixa e linhas de descasque: nenhuma linha de descasque cabe fora da arte, e a caixa de descasque está desativada
 	Weed Box and Lines…	Caixa e linhas de descasque…
@@ -8577,31 +8636,70 @@ swatch	Walnut	Nogueira
 	Wheel View	Exibição em roda
 	When a document opens, a linked EPS image that shows its saved preview keeps it instead of reading the EPS file again; changed files still follow Update Links.	Ao abrir um documento, uma imagem EPS vinculada que mostra sua visualização salva a mantém em vez de ler o arquivo EPS de novo; arquivos alterados continuam seguindo Atualizar links.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	Quando um arquivo vinculado muda, Automaticamente o lê de novo, Perguntar quando modificado pergunta antes, e Manualmente o deixa como está e mostra um aviso na barra de status.
+	When on, a number typed without a unit into a field in picas is read in points.	Quando ativado, um número digitado sem unidade em um campo em picas é lido em pontos.
 	When pasting text	Ao colar texto
+	When Pasting Text	Ao colar texto
+	When Snap to Grid is on, always use the nearest grid line. Turn this off to snap only within two pixels on screen.	Com Ajustar à grade ativado, usar sempre a linha de grade mais próxima. Desative para ajustar somente a até dois pixels na tela.
+	When you change the font or font style of text, characters the new font has no glyph for keep the font they had.	Ao mudar a fonte ou o estilo da fonte de um texto, os caracteres para os quais a nova fonte não tem glifo mantêm a fonte que tinham.
+	When you drag a curved segment, both of its handles keep their directions and only change length; a handle pushed through its anchor makes that anchor a corner. Shift-drag overrides this and bends perpendicular to the chord, which can change both handle directions.	Quando você arrasta um segmento curvo, as duas alças dele mantêm a direção e só mudam de comprimento; uma alça empurrada através do seu ponto de ancoragem transforma esse ponto em um canto. Shift-arrastar ignora essa regra e curva perpendicularmente à corda, o que pode mudar a direção das duas alças.
+	When you move anchor points, each curve with one moved end keeps its shape relative to its ends.	Ao mover pontos de ancoragem, cada curva com uma extremidade movida mantém sua forma em relação às extremidades.
+	When {app} is closed	Quando o {app} está fechado
+	Where a stroke is wider than a curve is tight, the inside of the stroke stops at the center of the curve, on the canvas, in Outline Stroke and in PDF, EPS and SVG exports.	Onde um traçado é mais largo que o raio de uma curva fechada, o lado interno do traçado para no centro da curva, na tela, em Contornar traçado e nas exportações PDF, EPS e SVG.
+	Whether the Selection tool's box selects objects it touches or only those fully inside; Drag Direction selects those inside on a drag to the right. E reverses it mid-drag.	Se a caixa da ferramenta Seleção seleciona os objetos que toca ou só os totalmente dentro; Direção do arrasto seleciona os de dentro ao arrastar para a direita. A tecla E inverte a regra durante o arrasto.
+	Which way the interface is laid out: Language follows the interface language, right to left for Arabic, Hebrew and Persian; Left to Right and Right to Left keep one direction for every language.	Para que lado a interface é disposta: Idioma segue o idioma da interface, da direita para a esquerda em árabe, hebraico e persa; Da esquerda para a direita e Da direita para a esquerda mantêm uma única direção em todos os idiomas.
+	While Let AI agents use this window and Allow Agent Control are on, AI apps on this computer can use this window through vectorcraft-cli mcp. Agents open and save files only in their agent folders, by default Documents/ArtCraft/Agents/VectorCraft.	Enquanto Permitir que agentes de IA usem esta janela e Permitir controle por agentes estiverem ativados, apps de IA neste computador podem usar esta janela por meio de vectorcraft-cli mcp. Os agentes abrem e salvam arquivos somente nas pastas de agentes, por padrão Documents/ArtCraft/Agents/VectorCraft.
+	While you drag a bracket of type on a circle or an ellipse, shows a tick every 5 degrees around it and snaps the bracket to a nearby tick.	Enquanto você arrasta um colchete de texto em um círculo ou uma elipse, mostra uma marcação a cada 5 graus ao redor e ajusta o colchete a uma marcação próxima.
+	While you draw, points snap to lines at the chosen Angles through the point the segment or shape starts from.	Enquanto você desenha, os pontos se ajustam a linhas nos ângulos escolhidos que passam pelo ponto onde o segmento ou a forma começa.
+	While you hold Cmd/Ctrl with a drawing tool, Switch Selection Tools changes the temporary selection tool. Release Cmd/Ctrl to reset the choice.	Enquanto você mantém Cmd/Ctrl pressionado com uma ferramenta de desenho, Alternar ferramentas de seleção muda a ferramenta de seleção temporária. Solte Cmd/Ctrl para redefinir a escolha.
+	While you rotate art or guides by dragging, shows a tick every 5° around the pivot and snaps the turn to a tick the pointer comes near.	Enquanto você gira arte ou guias arrastando, mostra uma marcação a cada 5° em torno do pivô e ajusta o giro a uma marcação da qual o ponteiro se aproximar.
 swatch	White	Branco
 	White Fade	Esmaecer branco
 	White Intensity	Intensidade do branco
 	White to Black	Branco a preto
 swatch	White, Black	Branco, preto
+	Whole Text	Texto inteiro
 	Whole Word	Palavra inteira
 	Wide Blurry	Largo e desfocado
 	Wide Sharp	Largo e nítido
 	Widget Position:	Posição do widget:
 	Width and Height	Largura e altura
 @msg	width and height are at least 1 pixel	largura e altura têm pelo menos 1 pixel
+@msg	width and height must be more than 0 and at most {limit}	width e height devem ser maiores que 0 e no máximo {limit}
+@msg	width and height must be positive	width e height devem ser positivos
+@msg	width factors must be finite	os fatores de largura devem ser finitos
+@msg	width out of range	largura fora do intervalo
 	Width Point	Ponto de largura
 	Width Point Edit	Edição de ponto de largura
 	Width Point Edit…	Edição de ponto de largura…
 	Width Profile	Perfil de largura
 	Width Profiles	Perfis de largura
 	Width Tool	Ferramenta Largura
+@msg	width/height must be > 0	width/height devem ser > 0
+	Width: Maximum	Largura: máximo
+	Width: Mode	Largura: modo
+@msg	Window: a palette needs a named engine, which keeps its controls and handlers after the script ends; put a #targetengine line with a name other than main at the top of the script	Window: uma paleta precisa de um engine nomeado, que mantém os controles e manipuladores dela depois que o script termina; coloque no início do script uma linha #targetengine com um nome diferente de main
+	Wireframe	Aramado
+	With a selection tool, outlines the unselected object under the pointer in its layer color while you are not dragging.	Com uma ferramenta de seleção, contorna o objeto não selecionado sob o ponteiro com a cor da camada dele enquanto você não arrasta.
 	With Fade Region Outside Artboard on, the area outside the artboards stays dark while you drag with the Artboard tool.	Com Escurecer região fora da prancheta ativado, a área fora das pranchetas continua escura enquanto você arrasta com a ferramenta Prancheta.
+@msg	with New Art Has Basic Appearance off, new art takes the selected object's appearance: deselect it or turn the option on	com a opção Nova arte tem aparência básica desativada, a arte nova recebe a aparência do objeto selecionado: desfaça a seleção dele ou ative a opção
+@msg	with no hem and no grommets there is nothing to mark	sem bainha e sem ilhoses não há nada para marcar
+	With one symbol instance selected, the Transform panel uses the symbol's registration point as its reference point.	Com uma instância de símbolo selecionada, o painel Transformar usa o ponto de registro do símbolo como ponto de referência.
+	With one whole object selected and no key, they use the artboard.	Com um só objeto inteiro selecionado e sem objeto-chave, usam a prancheta.
+	With something selected, holding Alt/Option over another object or an artboard shows the distances between it and the selection.	Com algo selecionado, manter Alt/Option pressionado sobre outro objeto ou uma prancheta mostra as distâncias entre ele e a seleção.
 	With the Direct Selection tool, the anchor under the pointer is highlighted.	Com a ferramenta Seleção direta, o ponto de ancoragem sob o ponteiro é realçado.
+	With the Selection tool, Cmd/Ctrl-click selects the object under the selected one at the pointer; each further click goes one object deeper.	Com a ferramenta Seleção, Cmd/Ctrl+clique seleciona o objeto abaixo do selecionado no ponteiro; cada clique seguinte desce mais um objeto.
+	With the Type tool, selecting one character shows a row of its alternate glyphs beside it on the canvas to choose from.	Com a ferramenta Texto, selecionar um único caractere mostra ao lado dele, na tela de desenho, uma fileira dos seus glifos alternativos para escolher.
 	With this on, guides are locked when VectorCraft starts; changing this option locks or unlocks them at once, and View › Guides › Lock Guides still changes the lock.	Com esta opção ativada, as guias ficam bloqueadas quando o VectorCraft inicia; mudar a opção as bloqueia ou desbloqueia na hora, e Exibir › Guias › Bloquear guias continua mudando o bloqueio.
 	With this on, holding Cmd/Ctrl as you start dragging from a ruler makes a guide on the active artboard only, or a canvas guide with the Artboard tool.	Com esta opção ativada, manter Cmd/Ctrl pressionado ao começar a arrastar de uma régua cria uma guia só na prancheta ativa, ou uma guia de toda a tela de pintura com a ferramenta Prancheta.
 	With XML ID, object names show as XML IDs in the Layers panel, the Variables panel and Layer Options.	Com ID XML, os nomes dos objetos aparecem como IDs XML em Camadas, Variáveis e Opções de camada.
+	Wobble	Tremido
+	Word Gap	Espaço entre palavras
+	Word Spacing	Espaçamento entre palavras
 	Word Spacing:	Espaçamento entre palavras:
+breakText	Words	Palavras
 	Words Longer Than:	Palavras com mais de:
+@msg	words of {_1} overlap at byte {a}	palavras de {_1} se sobrepõem no byte {a}
+	Work without a window	Trabalhar sem janela
 	Working CMYK	CMYK de trabalho
 	Working CMYK (don't tag)	CMYK de trabalho (não marcar)
 	Working CMYK: {name}	CMYK de trabalho: {name}
@@ -8609,29 +8707,52 @@ swatch	White, Black	Branco, preto
 	Working RGB (don't tag)	RGB de trabalho (não marcar)
 	Working RGB: {name}	RGB de trabalho: {name}
 	Workspace	Espaço de trabalho
+	Workspace exported	Espaço de trabalho exportado
 @msg	workspace name can't be empty	o nome do espaço de trabalho não pode estar vazio
+	Workspace Options	Opções do espaço de trabalho
+	Workspace Options…	Opções do espaço de trabalho…
 	Workspace {i}	Espaço de trabalho {i}
+	World Props	Objetos de cenário
 	Wrinkle	Rugas
+liquify-tool	Wrinkle	Rugas
 	Wrinkle Tool	Ferramenta Rugas
+	Write each artboard, or the bounds of all art when off	Gravar cada prancheta, ou os limites de toda a arte quando desativado
 	Write Layers	Escrever camadas
+	Write pages longer than 200 in at full size in points	Gravar páginas com mais de 200 pol em tamanho real, em pontos
+	Write the document as a file in its own format	Gravar o documento como um arquivo em formato próprio
+	Writes the print-ready PDF to the printer's TCP/IP RAW port, for PCL-only drivers that change the custom page size.	Grava o PDF pronto para impressão na porta TCP/IP RAW da impressora, para drivers somente PCL que alteram o tamanho de página personalizado.
 	Writes, moves or deletes files	Grava, move ou exclui arquivos
+	Wrote {bytes} bytes to {file}.	{bytes} bytes gravados em {file}.
 @msg	x and y must be finite	x e y devem ser finitos
+@msg	x and y must be finite numbers	x e y devem ser números finitos
+@msg	x and y must be given together	x e y devem ser informados juntos
 @msg	x and y must be provided together	x e y devem ser informados juntos
 @msg	x and y must both be numbers	x e y devem ser números
+@msg	x and y must both be numbers from -1000000 to 1000000	x e y devem ser números de -1000000 a 1000000
 axis	X Axis	Eixo X
 	x Height	Altura do x
+	X Position	Posição X
+@msg	x, y, width and height must be finite	x, y, width e height devem ser finitos
+	x-height	Altura do x
+	x-Height	Altura do x
 	X11 (XWayland)	X11 (XWayland)
 	X11 (XWayland) When a Pen Is Attached	X11 (XWayland) quando houver uma caneta conectada
 	X:	X:
 	XML ID	ID XML
 	XML literal not closed	Literal XML não fechado
+	XMP metadata templates	Modelos de metadados XMP
 axis	Y Axis	Eixo Y
+	Y places the cut down from the media's top edge. CAMM-GL III writes Y up from the cut's bottom edge, so Y does not move the cut in the file: the cut starts at the origin set on the machine.	Y posiciona o corte a partir da borda superior da mídia, para baixo. O CAMM-GL III grava Y a partir da borda inferior do corte, para cima, por isso Y não move o corte no arquivo: o corte começa na origem definida na máquina.
+	Y places the cut down from the media's top edge. HP-GL writes Y up from the media's bottom edge when Media Length is set, else from the cut's bottom edge, so without Media Length Y does not move the cut in the file.	Y posiciona o corte a partir da borda superior da mídia, para baixo. O HP-GL grava Y a partir da borda inferior da mídia, para cima, quando o comprimento da mídia está definido, e a partir da borda inferior do corte caso contrário; assim, sem o comprimento da mídia, Y não move o corte no arquivo.
+	Y Position	Posição Y
 	Y:	Y:
 	Yards	Jardas
 swatch	Yellow	Amarelo
 	Yellow Glow	Brilho amarelo
 swatch	Yellow Green	Verde-amarelado
 	Yellow to Green	Amarelo a verde
+	You finished the last tutorial in this skill.	Você concluiu o último tutorial desta habilidade.
+@msg	You must choose a side pattern.	Você deve escolher um padrão lateral.
 	Your browser downloads the files (several as one .zip).	Seu navegador baixa os arquivos (vários como um .zip).
 	Your system's fonts folder couldn't be updated: {error}	Não foi possível atualizar a pasta de fontes do seu sistema: {error}
 	Your text	Seu texto
@@ -8639,11 +8760,29 @@ swatch	Yellow Green	Verde-amarelado
 	Zero-Opacity Objects	Objetos com opacidade zero
 	Zig Zag Edge	Borda em zigue-zague
 	Zig Zag…	Zigue-zague…
+	Zigzag	Zigue-zague
+@msg	zipped 1-bit PSD image data with prediction can't be read	dados de imagem PSD de 1 bit compactados em zip com previsão não podem ser lidos
 @msg	zipped 32-bit PSD image data with prediction can't be read	dados de imagem PSD de 32 bits compactados em zip com previsão não podem ser lidos
+@msg	zone is tab, center, left, right, top, bottom, above or below, not `{other}`	zone é tab, center, left, right, top, bottom, above ou below, não `{other}`
 @msg	zone must be a string	zone deve ser uma string
 @msg	zone must be tab, center, left, right, top or bottom	zone deve ser tab, center, left, right, top ou bottom
+@msg	zone needs an anchor: dock beside a panel with anchor, or in a new dock column with side (Start or End)	zone precisa de uma âncora: encaixe ao lado de um painel com anchor, ou em uma nova coluna do dock com side (Start ou End)
+	Zoom In and Zoom Out bring the center of the selection to the middle of the view.	Ampliar e Reduzir levam o centro da seleção ao meio da visualização.
+@msg	zoom must be from {min} to {max}	zoom deve ser de {min} a {max}
+@msg	zoom must be positive	zoom deve ser positivo
+	Zoom Presets	Predefinições de zoom
 	Zoom to Selection	Ampliar para a seleção
 	Zoom with Mouse Wheel	Zoom com a roda do mouse
+@msg	zOrder needs a ZOrderMethod value	zOrder precisa de um valor de ZOrderMethod
+liquify-list-end	{0}, {1}	{0} e {1}
+liquify-list-two	{0}, {1}	{0} e {1}
+variable-list-end	{0}, {1}	{0} e {1}
+variable-list-two	{0}, {1}	{0} e {1}
+@msg	{_1} and {_2} must be the same here	{_1} e {_2} devem ser iguais aqui
+@msg	{_1} bytes of RGBA data for a {width} × {height} image	{_1} bytes de dados RGBA para uma imagem de {width} × {height}
+@msg	{_1} can't be read, or changed since it was read: relink or update it first	{_1} não pode ser lido, ou mudou desde que foi lido: revincule-o ou atualize-o primeiro
+@msg	{_1} can't build solids from art nested more than {MAX_DEPTH} levels deep	{_1} não pode construir sólidos a partir de arte aninhada em mais de {MAX_DEPTH} níveis
+@msg	{_1} can't build solids from this art: its symbol instances, blends and clipping groups hold too many objects	{_1} não pode construir sólidos a partir desta arte: suas instâncias de símbolo, mesclagens e grupos de recorte contêm objetos demais
 @msg	{_1} failed: {e}	{_1} falhou: {e}
 @msg	{_1} files	{_1} arquivos
 @msg	{_1} files are written by file.saveAsTemplate	arquivos {_1} são gravados por file.saveAsTemplate

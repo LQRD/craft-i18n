@@ -1,0 +1,100 @@
+# Drafts of locales/pt-br/filmcraft.tsv: rows not yet accepted by a Reviewer.
+	1 frame ({seconds} s)
+	10-bit color
+	A range marker needs a positive duration
+	Add a mark at the Source playhead; cues the selected candle's source if needed
+	Add and apply
+	Add Another Candle
+	Add color
+	Add Color Grading to clip
+	Add Custom Color
+	Add custom color…
+	Add media to your project. Drop files or folders anywhere in the window, or choose a source below.
+	Add or edit Page on the selected line
+	Add or edit Scene on the selected line
+	Add Script Mark
+	Add Track
+	All Intra
+	Apply Color Grading Preset
+	As Shot
+	As shot: {temperature} K, tint {tint}
+	at the media limit
+	AV1 1920×1080, VBR 1 pass, 14 Mbps target, AAC 320 kbps
+	AV1 3840×2160, VBR 1 pass, 35 Mbps target, AAC 320 kbps
+	Cancel relink
+	Candle Color
+	Candle color
+	Cannot read script as UTF-8 text: {error}
+	Cannot read script: {error}
+	Caption Export Settings
+	Caption Track
+	Center at Cut
+	Change Sequence Settings
+	Change the sequence to match the clip's settings?
+	Chapter
+	Chapter Marker
+	Check for Updates…
+	Checking for updates…
+	Choose a script
+	Choose Color…
+	Choose linked take ({count})
+	Clear Offscreen
+	Click to cue Source; Command/Ctrl-drag to move this mark to another script line
+	Clip Mismatch Warning
+	Clip: {settings}
+	Color Grading
+	Color Grading Preset Thumbnails
+	Color Grading Presets
+	Color Grading Section
+	Color selected markers
+	Command-drag (Mac) or Ctrl-drag (Windows) to adjust candle length
+	Comment Marker
+	Confirm Same Footage and Relink
+	CQP (constant quantizer)
+	Custom Color…
+	Custom Start
+	Decode Quality
+	Delete Line
+	Delete Mark
+	Delete Marker
+	Delete Markers
+	Delete selected markers
+	Delete Track
+	Double-click to edit Page
+	Double-click to edit Scene
+	Drag to change script wrapping
+	Drag to change the script's left margin
+	Edit color
+	Edit Custom Color
+	Edit Line
+	Edit Markers
+	Edit Marker…
+	Editing or removing a swatch leaves assigned colors unchanged.
+	Enable External Video Output
+	Enable hardware two-pass / multipass rate control
+	Enable lookahead frame analysis
+	Enable spatial adaptive quantization
+	End at Cut
+	Enter a positive duration within the supported speed range.
+	Enter six hex digits, for example FF80C0.
+	Every frame a keyframe (edit-friendly, larger files)
+	Exported {path} as {format}, from its file extension
+	Eyedropper: the clip's effects changed; arm it again
+	Fast (bilinear)
+	FilmCraft Updates
+	FilmCraft {version} is currently the newest version available.
+	Find in Project
+	Find in Script
+	For color management parameters, go to the Settings tab in the Color Grading panel.
+	H.264 High 10 (10-bit 4:2:0) at the sequence's size, constant quality CRF 16, AAC 320 kbps; a 10-bit master
+	H.264 High 10 Intra (10-bit 4:2:0, every frame a keyframe), CRF 12, AAC 320 kbps; an edit-friendly intermediate
+	Hex color
+	High (gradient-corrected)
+	Highlights: clipped (highlight recovery is not available yet)
+	Import Captions…
+	Import Text…
+	Insert Line Below
+	integrated GPU
+	Jump to {caption} label
+	Keep Existing Settings
+	Left margin

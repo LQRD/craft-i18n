@@ -42,8 +42,10 @@
 	+ Cmd	+ Cmd
 	+ Opt	+ Opt
 	0 fastest, 8 smallest	0 mais rápido, 8 menor
+	1 frame ({seconds} s)	1 quadro ({seconds} s)
 	10 Bit Black Point	Ponto preto de 10 bits
 	10 Bit White Point	Ponto branco de 10 bits
+	10-bit color	Cor de 10 bits
 	105mm Prime	Lente fixa de 105 mm
 	29.97 fps Drop-Frame	29,97 fps com drop-frame
 	29.97 fps Non Drop-Frame	29,97 fps sem drop-frame
@@ -65,6 +67,7 @@
 	A cut sequence with transitions, effects and music	Uma sequência editada com transições, efeitos e música
 	A file dialog is already open	Uma caixa de diálogo de arquivo já está aberta
 	A news-style line that crawls in from the right and leaves at the left.	Uma linha no estilo de telejornal que entra pela direita e sai pela esquerda.
+	A range marker needs a positive duration	Um marcador de intervalo precisa de uma duração positiva
 	A rounded tag that fits its text, with a status dot.	Uma etiqueta arredondada que se ajusta ao texto, com um ponto de status.
 	A title on a rounded card with a soft shadow.	Um título em um cartão arredondado com uma sombra suave.
 	AAC Audio	Áudio AAC
@@ -80,7 +83,10 @@
 	Action:	Ação:
 	Active Monitor	Monitor ativo
 	Adaptive ({bpp} bits per pixel)	Adaptável ({bpp} bits por pixel)
+	Add a mark at the Source playhead; cues the selected candle's source if needed	Adicionar uma marca no cursor de reprodução da Origem; posiciona a origem da tomada selecionada, se necessário
 	Add a timecode row	Adicionar uma linha de timecode
+	Add and apply	Adicionar e aplicar
+	Add Another Candle	Adicionar outra tomada
 	Add another shortcut	Adicionar outro atalho
 	Add Audio Submix Track	Adicionar faixa de submixagem de áudio
 	Add audio submix tracks	Adicionar faixas de submixagem de áudio
@@ -89,6 +95,10 @@
 	Add caption at playhead	Adicionar legenda no cursor de reprodução
 	Add captions	Adicionar legendas
 	Add Chapter Marker…	Adicionar marcador de capítulo…
+	Add color	Adicionar cor
+	Add Color Grading to clip	Adicionar gradação de cores ao clipe
+	Add Custom Color	Adicionar cor personalizada
+	Add custom color…	Adicionar cor personalizada…
 	Add Edit	Adicionar edição
 	Add Edit to All Tracks	Adicionar edição em todas as faixas
 	Add Flash Cue Marker…	Adicionar marcador de referência Flash…
@@ -100,11 +110,16 @@
 	Add Marker	Adicionar marcador
 	Add Marker (M)	Adicionar marcador (M)
 	Add media to your project. Drop files anywhere in the window, or choose a source below.	Adicione mídia ao projeto. Solte arquivos em qualquer lugar da janela ou escolha uma origem abaixo.
+	Add media to your project. Drop files or folders anywhere in the window, or choose a source below.	Adicione mídia ao projeto. Solte arquivos ou pastas em qualquer lugar da janela ou escolha uma origem abaixo.
 	Add New Caption Track…	Adicionar nova faixa de legendas…
+	Add or edit Page on the selected line	Adicionar ou editar Página na linha selecionada
+	Add or edit Scene on the selected line	Adicionar ou editar Cena na linha selecionada
 	Add Property…	Adicionar propriedade…
 	Add Range Marker	Adicionar marcador de intervalo
 	Add Range Marker to In and Out	Adicionar marcador de intervalo da entrada à saída
+	Add Script Mark	Adicionar marca no roteiro
 	Add to Favorites	Adicionar aos favoritos
+	Add Track	Adicionar faixa
 	Add Tracks	Adicionar faixas
 	Add tracks automatically when editing source clips onto the Timeline	Adicionar faixas automaticamente ao editar clipes de origem na linha do tempo
 	Add Tracks…	Adicionar faixas…
@@ -137,6 +152,7 @@
 	All Categories	Todas as categorias
 	All Empty Tracks	Todas as faixas vazias
 	All Events	Todos os eventos
+	All Intra	Somente intra
 	All lines	Todas as linhas
 	All markers are hidden by the colour filter.	O filtro de cor oculta todos os marcadores.
 	All media is online.	Toda a mídia está online.
@@ -193,6 +209,7 @@
 	Application shortcuts work whatever panel has focus	Os atalhos do aplicativo funcionam em qualquer painel que esteja em foco
 	Apply a cut at each detected cut point	Aplicar um corte em cada ponto de corte detectado
 	Apply Audio Transition	Aplicar transição de áudio
+	Apply Color Grading Preset	Aplicar predefinição de gradação de cores
 	Apply Default Audio Transition	Aplicar a transição de áudio padrão
 	Apply Default Transitions	Aplicar transições padrão
 	Apply Default Transitions to Selection	Aplicar transições padrão à seleção
@@ -206,6 +223,8 @@
 	APV 422-10	APV 422-10
 	APV 422-12	APV 422-12
 	Are you sure you want to discard your changes to '{file}'?	Tem certeza de que deseja descartar as alterações em '{file}'?
+	As Shot	Como capturado
+	As shot: {temperature} K, tint {tint}	Como capturado: {temperature} K, tonalidade {tint}
 	ASC CDL	ASC CDL
 	Aspect	Proporção
 	Assembly	Montagem
@@ -214,6 +233,7 @@
 	Asymmetry	Assimetria
 	At playback end, return to beginning when restarting playback	Ao fim da reprodução, voltar ao início ao reiniciá-la
 	At Startup	Na inicialização
+	at the media limit	no limite da mídia
 	At Unnumbered Markers	Em marcadores não numerados
 	Att	Ataque
 	Attach Proxies…	Anexar proxies…
@@ -296,6 +316,8 @@
 	Automatically transcribe clips	Transcrever clipes automaticamente
 	Automation Keyframe Optimization	Otimização de quadros-chave de automação
 	AV1	AV1
+	AV1 1920×1080, VBR 1 pass, 14 Mbps target, AAC 320 kbps	AV1 1920×1080, VBR 1 passagem, 14 Mbps desejados, AAC 320 kbps
+	AV1 3840×2160, VBR 1 pass, 35 Mbps target, AAC 320 kbps	AV1 3840×2160, VBR 1 passagem, 35 Mbps desejados, AAC 320 kbps
 	AV1 needs a hardware encoder; none was found on this machine, and FilmCraft has no software AV1 encoder yet.	O AV1 precisa de um codificador por hardware; nenhum foi encontrado nesta máquina e o FilmCraft ainda não possui um codificador AV1 por software.
 	Average Data Rate	Taxa de dados média
 	Avid DNxHR	Avid DNxHR
@@ -433,9 +455,16 @@
 	Cameras shown in the Multi-Camera view (uncheck to hide).	Câmeras mostradas na visualização multicâmera (desmarque para ocultar).
 	Cancel Dynamic Trim	Cancelar aparagem dinâmica
 	Cancel Queued Export	Cancelar exportação na fila
+	Cancel relink	Cancelar revinculação
 	Cancelled	Cancelada
+	Candle Color	Cor da tomada
+	Candle color	Cor da tomada
 	Cannot open {dir}: {e}	Não é possível abrir {dir}: {e}
+	Cannot read script as UTF-8 text: {error}	Não é possível ler o roteiro como texto UTF-8: {error}
+	Cannot read script: {error}	Não é possível ler o roteiro: {error}
 	Capitalisation	Uso de maiúsculas
+	Caption Export Settings	Configurações de exportação de legendas
+	Caption Track	Faixa de legendas
 	Caption track options	Opções da faixa de legendas
 	Caption Tracks	Faixas de legendas
 	Captions	Legendas
@@ -453,6 +482,7 @@
 	Cell Pattern	Padrão de células
 	Center Align Text	Centralizar texto
 	Center align text	Centralizar texto
+	Center at Cut	Centralizado no corte
 	Center Channel Pan	Pan do canal central
 	Center Gradient	Gradiente central
 	Center Horizontally	Centralizar horizontalmente
@@ -470,6 +500,8 @@
 	Cerulean	Cerúleo
 	Ch. {n}	Can. {n}
 	Change Mask	Alterar máscara
+	Change Sequence Settings	Alterar configurações da sequência
+	Change the sequence to match the clip's settings?	Alterar a sequência para corresponder às configurações do clipe?
 	Change to Color	Alterar para cor
 	Changes are copied in the background a moment after each edit. If FilmCraft quits unexpectedly, they are offered the next time it starts.	As alterações são copiadas em segundo plano logo após cada edição. Se o FilmCraft fechar inesperadamente, elas serão oferecidas na próxima vez que ele for iniciado.
 	Channel Blur	Desfoque de canal
@@ -478,10 +510,17 @@
 	Channel Volume	Volume do canal
 	Channel {n}	Canal {n}
 	Chaos	Caos
+	Chapter	Capítulo
+	Chapter Marker	Marcador de capítulo
 	Chebyshev	Chebyshev
+	Check for Updates…	Verificar atualizações…
 	Checker Wipe	Cortina xadrez
+	Checking for updates…	Verificando atualizações…
 	Chinese	Chinês
 	Choke	Estreitar
+	Choose a script	Escolha um roteiro
+	Choose Color…	Escolher cor…
+	Choose linked take ({count})	Escolher tomada vinculada ({count})
 	Chorus	Chorus
 	Chorus/Flanger	Chorus/Flanger
 	Chroma	Croma
@@ -505,6 +544,7 @@
 	Clear In and Out	Limpar entrada e saída
 	Clear Markers	Limpar marcadores
 	Clear Muddiness	Remover embolamento
+	Clear Offscreen	Desmarcar fora de quadro
 	Clear Out	Limpar saída
 	Clear Poster Frame	Limpar quadro de pôster
 	Clear Recent Directories	Limpar pastas recentes
@@ -514,6 +554,7 @@
 	Click a command's Shortcut cell and press keys to assign it; + adds another shortcut.	Clique na célula Atalho de um comando e pressione as teclas para atribuí-lo; + adiciona outro atalho.
 	Click a key on the keyboard to see its shortcuts	Clique em uma tecla do teclado para ver seus atalhos
 	Click in the Program monitor to place mask points (drag for curves); click the first point or press Enter to close	Clique no monitor do programa para posicionar pontos de máscara (arraste para curvas); clique no primeiro ponto ou pressione Enter para fechar
+	Click to cue Source; Command/Ctrl-drag to move this mark to another script line	Clique para posicionar a Origem; arraste com Command/Ctrl para mover esta marca para outra linha do roteiro
 	Click to select all clips to the left in all tracks. Shift-click for a single track.	Clique para selecionar todos os clipes à esquerda em todas as faixas. Shift+clique para uma única faixa.
 	Click to select all clips to the right in all tracks. Shift-click for a single track.	Clique para selecionar todos os clipes à direita em todas as faixas. Shift+clique para uma única faixa.
 	Click to select, or click in empty space and drag to marquee select. Use Shift, Alt, and Ctrl for other options.	Clique para selecionar, ou clique em um espaço vazio e arraste para selecionar com um retângulo. Use Shift, Alt e Ctrl para outras opções.
@@ -529,6 +570,7 @@
 	Clip Keyframes	Quadros-chave do clipe
 	Clip Level	Nível do clipe
 	Clip Marker	Marcador de clipe
+	Clip Mismatch Warning	Aviso de incompatibilidade do clipe
 	Clip Name	Nome do clipe
 	Clip Name:	Nome do clipe:
 	Clip Names	Nomes dos clipes
@@ -539,6 +581,7 @@
 	Clip Volume	Volume do clipe
 	Clip {n}	Clipe {n}
 	Clip: {name}	Clipe: {name}
+	Clip: {settings}	Clipe: {settings}
 	Clipping	Clipping
 	Clips	Clipes
 	Clock Wipe	Cortina de relógio
@@ -567,6 +610,10 @@
 	Color Distortion	Distorção de cor
 	Color Dodge	Superexposição de cor
 	Color Emboss	Relevo colorido
+	Color Grading	Gradação de cores
+	Color Grading Preset Thumbnails	Miniaturas de predefinições de gradação de cores
+	Color Grading Presets	Predefinições de gradação de cores
+	Color Grading Section	Seção de gradação de cores
 	Color Key	Chave de cor
 	Color Management · {n} item	Gerenciamento de cores · {n} item
 	Color Management · {n} items	Gerenciamento de cores · {n} itens
@@ -576,6 +623,7 @@
 	Color Matte…	Matte de cor…
 	Color Pass	Passagem de cor
 	Color Replace	Substituição de cor
+	Color selected markers	Alterar a cor dos marcadores selecionados
 	Color Space	Espaço de cores
 	Color Theme	Tema de cores
 	Color To Leave	Cor a manter
@@ -585,6 +633,8 @@
 	Color/Gray	Cor/cinza
 	Colour Space	Espaço de cores
 	Column order	Ordem das colunas
+	Command-drag (Mac) or Ctrl-drag (Windows) to adjust candle length	Arraste com Command (Mac) ou Ctrl (Windows) para ajustar o comprimento da tomada
+	Comment Marker	Marcador de comentário
 	Comments:	Comentários:
 	Comparison View	Visualização de comparação
 	Complexity	Complexidade
@@ -600,6 +650,7 @@
 	Compression Level	Nível de compressão
 	Compressor	Compressor
 	Configure…	Configurar…
+	Confirm Same Footage and Relink	Confirmar que é o mesmo material e revincular
 	Conflict: {key} is assigned to {commands} ({ctx})	Conflito: {key} está atribuída a {commands} ({ctx})
 	Consolidate and Transcode	Consolidar e transcodificar
 	Consolidate Duplicates	Consolidar duplicatas
@@ -624,6 +675,7 @@
 	Count	Contagem
 	Countdown Sound Cues	Bipes de contagem regressiva
 	Counter-clockwise	Sentido anti-horário
+	CQP (constant quantizer)	CQP (quantizador constante)
 	Crash Recovery	Recuperação de falhas
 	Crawl Left	Rastejar para a esquerda
 	Crawl Right	Rastejar para a direita
@@ -667,7 +719,9 @@
 	Custom ({n} points)	Personalizada ({n} pontos)
 	Custom ({ratio})	Personalizado ({ratio})
 	Custom Color	Cor personalizada
+	Custom Color…	Cor personalizada…
 	Custom Setup	Configuração personalizada
+	Custom Start	Início personalizado
 	Cut to Camera 1	Cortar para a câmera 1
 	Cut to Camera 2	Cortar para a câmera 2
 	Cut to Camera 3	Cortar para a câmera 3
@@ -694,6 +748,7 @@
 	days	dias
 	Decay	Decaimento
 	Decay Time (RT60)	Tempo de decaimento (RT60)
+	Decode Quality	Qualidade de decodificação
 	Decoded frames held for the monitors and thumbnails: {used} of {budget}.	Quadros decodificados mantidos para os monitores e miniaturas: {used} de {budget}.
 	Decoders	Decodificadores
 	Decrease Audio Tracks Height	Diminuir a altura das faixas de áudio
@@ -734,6 +789,10 @@
 	Delete files older than	Excluir arquivos com mais de
 	Delete Graphic Layer	Excluir camada de gráfico
 	Delete Guide Template	Excluir modelo de guias
+	Delete Line	Excluir linha
+	Delete Mark	Excluir marca
+	Delete Marker	Excluir marcador
+	Delete Markers	Excluir marcadores
 	Delete Media Cache Files	Excluir arquivos de cache de mídia
 	Delete oldest files when the cache exceeds	Excluir os arquivos mais antigos quando o cache ultrapassar
 	Delete Preset	Excluir predefinição
@@ -742,8 +801,10 @@
 	Delete Render Files In to Out	Excluir arquivos de renderização da entrada à saída
 	Delete Search Bin	Excluir pasta de pesquisa
 	Delete selected captions	Excluir legendas selecionadas
+	Delete selected markers	Excluir os marcadores selecionados
 	Delete the dimmed actions after the current state? They cannot be redone.	Excluir as ações esmaecidas após o estado atual? Elas não poderão ser refeitas.
 	Delete this preset	Excluir esta predefinição
+	Delete Track	Excluir faixa
 	Delete Tracks	Excluir faixas
 	Delete Tracks…	Excluir faixas…
 	Delete Transcript	Excluir transcrição
@@ -809,6 +870,8 @@
 	Done	Concluída
 	Dot Color	Cor do ponto
 	Double-click a sequence in the Project panel to open it here.	Clique duas vezes em uma sequência no painel Projeto para abri-la aqui.
+	Double-click to edit Page	Clique duas vezes para editar Página
+	Double-click to edit Scene	Clique duas vezes para editar Cena
 	Download Speech Model	Baixar modelo de fala
 	DPX	DPX
 	DPX Sequence	Sequência DPX
@@ -820,6 +883,8 @@
 	Drag an edit point to roll it: the out of one clip and the in of the next move together.	Arraste um ponto de edição para rolá-lo: a saída de um clipe e a entrada do seguinte se movem juntas.
 	Drag inward to round the corners	Arraste para dentro para arredondar os cantos
 	Drag the edge of a music clip to remix it to the new duration at musically matching beats.	Arraste a borda de um clipe de música para remixá-lo para a nova duração em batidas musicalmente correspondentes.
+	Drag to change script wrapping	Arraste para mudar a quebra de linha do roteiro
+	Drag to change the script's left margin	Arraste para mudar a margem esquerda do roteiro
 	Drag to scroll the timeline.	Arraste para rolar a linha do tempo.
 	Drag: move · Alt-click: smooth/corner · Cmd-click: delete	Arrastar: mover · Alt+clique: suave/canto · Cmd+clique: excluir
 	Drag: move · Alt-click: smooth/corner · Ctrl-click: delete	Arrastar: mover · Alt+clique: suave/canto · Ctrl+clique: excluir
@@ -862,8 +927,13 @@
 	Edit Cameras	Editar câmeras
 	Edit Cameras…	Editar câmeras…
 	Edit Caption Text	Editar o texto da legenda
+	Edit color	Editar cor
 	Edit Columns	Editar colunas
 	Edit Columns…	Editar colunas…
+	Edit Custom Color	Editar cor personalizada
+	Edit Line	Editar linha
+	Edit Markers	Editar marcadores
+	Edit Marker…	Editar marcador…
 	Edit Narration	Editar narração
 	Edit Offline File	Editar arquivo offline
 	Edit Offline…	Editar offline…
@@ -875,6 +945,7 @@
 	Edit Workspaces…	Editar áreas de trabalho…
 	Editable properties:	Propriedades editáveis:
 	Editing Mode:	Modo de edição:
+	Editing or removing a swatch leaves assigned colors unchanged.	Editar ou remover uma amostra não altera as cores atribuídas.
 	EDL…	EDL…
 	Effect Controls	Controles de efeito
 	Effect presets	Predefinições de efeitos
@@ -883,17 +954,22 @@
 	Empty tracks	Faixas vazias
 	Enable clip and XMP metadata linking	Ativar a vinculação de metadados de clipe e XMP
 	Enable developer mode	Ativar o modo de desenvolvedor
+	Enable External Video Output	Ativar saída de vídeo externa
 	Enable hardware accelerated decoding (requires restart)	Ativar a decodificação acelerada por hardware (requer reinicialização)
+	Enable hardware two-pass / multipass rate control	Ativar controle de taxa de duas passagens / multipassagem por hardware
 	Enable HSL Secondary	Ativar HSL secundário
 	Enable language auto-detection	Ativar a detecção automática de idioma
+	Enable lookahead frame analysis	Ativar análise antecipada de quadros
 	Enable Mercury Transmit	Ativar Mercury Transmit
 	Enable ProRes hardware accelerated encoding, if available	Ativar a codificação ProRes acelerada por hardware, se disponível
 	Enable proxies	Ativar proxies
 	Enable Remix	Ativar remixagem
+	Enable spatial adaptive quantization	Ativar quantização adaptativa espacial
 	Enable track for recording	Ativar faixa para gravação
 	Encapsulate	Encapsular
 	Encoder	Codificador
 	Encoding {n}%	Codificando {n}%
+	End at Cut	Fim no corte
 	End Color	Cor final
 	End Credits	Créditos finais
 	End Credits – Roll	Créditos finais – Rolagem
@@ -904,6 +980,8 @@
 	End: {tc}	Fim: {tc}
 	Ends With	Termina com
 	Enhance Speech	Aprimorar fala
+	Enter a positive duration within the supported speed range.	Insira uma duração positiva dentro do intervalo de velocidade compatível.
+	Enter six hex digits, for example FF80C0.	Digite seis dígitos hexadecimais, por exemplo FF80C0.
 	Entire Source	Toda a origem
 	Enumerate Cameras	Numerar câmeras
 	EQ	Equalizador
@@ -913,6 +991,7 @@
 	EssentialSound	Som essencial
 	Estimated file size: {size}	Tamanho estimado do arquivo: {size}
 	Events	Eventos
+	Every frame a keyframe (edit-friendly, larger files)	Todo quadro é um quadro-chave (fácil de editar, arquivos maiores)
 	Evolution	Evolução
 	Evolution Options	Opções de evolução
 	Exact name matches only	Somente correspondências exatas de nome
@@ -939,6 +1018,7 @@
 	Export: no file chosen (agents: shortcuts.export {path})	Exportar: nenhum arquivo escolhido (agentes: shortcuts.export {path})
 	Exported graphics template to {path}	Modelo de gráficos exportado para {path}
 	Exported {path}	Exportado: {path}
+	Exported {path} as {format}, from its file extension	{path} exportado como {format}, conforme a extensão do arquivo
 	Exporting	Exportando
 	Exporting {path}	Exportando {path}
 	Extend Next Edit To Playhead	Estender a próxima edição até o cursor de reprodução
@@ -954,6 +1034,7 @@
 	Extract selected text	Extrair texto selecionado
 	Eyedropper (pick a color from the Program monitor)	Conta-gotas (capturar uma cor do monitor do programa)
 	Eyedropper: no picture to sample	Conta-gotas: nenhuma imagem para amostrar
+	Eyedropper: the clip's effects changed; arm it again	Conta-gotas: os efeitos do clipe mudaram; ative-o novamente
 	Face Detection (protect skin tones)	Detecção de rostos (protege os tons de pele)
 	Fade	Fade
 	Fade In	Fade de entrada
@@ -964,6 +1045,7 @@
 	Failed: {e}	Falha: {e}
 	Falloff	Atenuação
 	Far Away	Distante
+	Fast (bilinear)	Rápida (bilinear)
 	Faster Motion	Movimento mais rápido
 	Faux Bold	Negrito simulado
 	Faux Italic	Itálico simulado
@@ -1010,13 +1092,17 @@
 	FilmCraft on GitHub	FilmCraft no GitHub
 	FilmCraft Project	Projeto do FilmCraft
 	FilmCraft quit unexpectedly while “{name}” had unsaved changes.	O FilmCraft fechou inesperadamente enquanto “{name}” tinha alterações não salvas.
+	FilmCraft Updates	Atualizações do FilmCraft
 	FilmCraft was closed while “{name}” had unsaved changes.	O FilmCraft foi fechado enquanto “{name}” tinha alterações não salvas.
+	FilmCraft {version} is currently the newest version available.	O FilmCraft {version} é a versão mais recente disponível no momento.
 	Filter and EQ	Filtro e equalizador
 	Filter Frequency	Frequência do filtro
 	Filter Resonance	Ressonância do filtro
 	Final Cut Pro XML…	Final Cut Pro XML…
 	Final Delay	Delay final
 	Find Edges	Localizar bordas
+	Find in Project	Localizar no projeto
+	Find in Script	Localizar no roteiro
 	Find in:	Localizar em:
 	Find Next	Localizar próximo
 	first marker	primeiro marcador
@@ -1047,6 +1133,7 @@
 	Font family	Família de fontes
 	Font Style	Estilo da fonte
 	Fonts used in the project:	Fontes usadas no projeto:
+	For color management parameters, go to the Settings tab in the Color Grading panel.	Para os parâmetros de gerenciamento de cores, vá até a guia Configurações do painel Gradação de cores.
 	For color management parameters, go to the Settings tab in the Lumetri Color panel.	Para os parâmetros de gerenciamento de cores, vá até a guia Configurações do painel Cor Lumetri.
 	Forest	Floresta
 	Format and size	Formato e tamanho
@@ -1197,6 +1284,8 @@
 	H.264 at the sequence's frame size and rate; 0.05 bits per pixel	H.264 com o tamanho e a taxa de quadros da sequência; 0,05 bit por pixel
 	H.264 at the sequence's frame size and rate; 0.1 bits per pixel	H.264 com o tamanho e a taxa de quadros da sequência; 0,1 bit por pixel
 	H.264 at the sequence's frame size and rate; bitrate adapts to the frame size (0.2 bits per pixel)	H.264 com o tamanho e a taxa de quadros da sequência; a taxa de bits se adapta ao tamanho do quadro (0,2 bit por pixel)
+	H.264 High 10 (10-bit 4:2:0) at the sequence's size, constant quality CRF 16, AAC 320 kbps; a 10-bit master	H.264 High 10 (10 bits 4:2:0) com o tamanho da sequência, qualidade constante CRF 16, AAC 320 kbps; um master de 10 bits
+	H.264 High 10 Intra (10-bit 4:2:0, every frame a keyframe), CRF 12, AAC 320 kbps; an edit-friendly intermediate	H.264 High 10 Intra (10 bits 4:2:0, todo quadro é um quadro-chave), CRF 12, AAC 320 kbps; um intermediário fácil de editar
 	H.265 (HEVC)	H.265 (HEVC)
 	H.265 (HEVC) needs a hardware encoder (NVENC on NVIDIA GPUs, VideoToolbox on macOS); none was found on this machine, and FilmCraft has no software H.265 encoder yet. Choose H.264 or ProRes instead.	O H.265 (HEVC) precisa de um codificador por hardware (NVENC em GPUs NVIDIA, VideoToolbox no macOS); nenhum foi encontrado nesta máquina e o FilmCraft ainda não possui um codificador H.265 por software. Escolha H.264 ou ProRes.
 	Half Saturation	Saturação em 50 %
@@ -1220,10 +1309,12 @@
 	Head and Tail	Início e fim
 	Head Size	Tamanho da cabeça
 	Heading	Cabeçalho
+	Hex color	Cor hexadecimal
 	Hide All Caption Tracks	Ocultar todas as faixas de legendas
 	Hide Back Face	Ocultar face traseira
 	Hide FilmCraft	Ocultar FilmCraft
 	High	Alta
+	High (gradient-corrected)	Alta (corrigida por gradiente)
 	High contrast with held highlights and deep shadows	Alto contraste com realces contidos e sombras profundas
 	High Cutoff	Corte de agudos
 	High Frequency Cut	Corte de altas frequências
@@ -1245,6 +1336,7 @@
 	Highlight Threshold	Limiar dos realces
 	Highlight Tint	Tonalidade dos realces
 	Highlights Lightness	Luminosidade dos realces
+	Highlights: clipped (highlight recovery is not available yet)	Realces: cortados (a recuperação de realces ainda não está disponível)
 	Highpass	Passa-altas
 	Hindi digits	Dígitos hindi
 	HLS Vectorscope + Histogram	Vetorscópio HLS + histograma
@@ -1283,11 +1375,13 @@
 	Import a preset file…	Importar um arquivo de predefinição…
 	Import as Image Sequence	Importar como sequência de imagens
 	Import captions file…	Importar arquivo de legendas…
+	Import Captions…	Importar legendas…
 	Import From	Importar de
 	Import from Media Browser	Importar do navegador de mídia
 	Import Image Sequence…	Importar sequência de imagens…
 	Import numbered stills as image sequences	Importar imagens estáticas numeradas como sequências de imagens
 	Import Presets…	Importar predefinições…
+	Import Text…	Importar texto…
 	Import: no file chosen (agents: export.presets.import {path})	Importar: nenhum arquivo escolhido (agentes: export.presets.import {path})
 	Import: no file chosen (agents: shortcuts.import {path})	Importar: nenhum arquivo escolhido (agentes: shortcuts.import {path})
 	Imported “{name}”	“{name}” importado
@@ -1328,11 +1422,13 @@
 	Insert and overwrite sequences as nests or individual clips	Inserir e sobrescrever sequências como aninhadas ou como clipes individuais
 	Insert Edit	Edição de inserção
 	Insert Frame Hold Segment	Inserir segmento de quadro congelado
+	Insert Line Below	Inserir linha abaixo
 	Inset	Inserção
 	Inside Color	Cor interna
 	Install Motion Graphics Template (.fcgt)	Instalar modelo de gráficos de movimento (.fcgt)
 	Install Motion Graphics Template…	Instalar modelo de gráficos de movimento…
 	Install…	Instalar…
+	integrated GPU	GPU integrada
 	Inter	Inter
 	Interior Room Tone	Tom de sala interna
 	Internal Black Point	Ponto preto interno
@@ -1363,8 +1459,10 @@
 	Join Through Edits	Unir edições contíguas
 	JPEG	JPEG
 	JPEG Sequence	Sequência JPEG
+	Jump to {caption} label	Ir para o rótulo {caption}
 	Kaleidoscope	Caleidoscópio
 	Keep a recovery copy of unsaved changes	Manter uma cópia de recuperação das alterações não salvas
+	Keep Existing Settings	Manter configurações atuais
 	Key	Chave
 	Key Color	Cor-chave
 	Key Frame Distance	Distância entre quadros-chave
@@ -1396,6 +1494,7 @@
 	Left Align Text	Alinhar texto à esquerda
 	Left align text	Alinhar texto à esquerda
 	Left channel to device output	Canal esquerdo para a saída do dispositivo
+	Left margin	Margem esquerda
 	Left to right	Da esquerda para a direita
 	Legacy	Legados
 	Legal Range Squeeze	Compressão para a faixa de vídeo

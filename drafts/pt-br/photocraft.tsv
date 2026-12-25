@@ -201,26 +201,154 @@ cameraRaw	RAW Develop isn't open
 	Release Notes
 	Remove area after a single stroke
 	Remove Ghosts
+	Remove tool
+	Remove Tool Presets After Conversion
 	Remove Variable
+	Removes an anchor point from a path.
+	Removes red eye from flash photos with a click.
+	Rename Gradient…
+	Rename Layers
+	Rename Pattern…
+	Render the pattern as paint dabs for an impressionist effect
+	Rendering
+	Rendering Intent
+	Repairs an area with pixels from a source point you pick.
+	Replace Adjustment
+	Replace all missing fonts with the default font
+	Replace current pixel aspect ratios with the default values?
+	Replace Existing Data Sets
+	Replace Layer Mask?
+	Replace sets them in the default font so you can edit now. Manage handles the missing fonts of the whole document.
+	Replace the current tool presets with the default tool presets?
+	Replace the current tool presets with the {set} set?
+	Replace the Shape's Path?
+	Replace Tool Presets…
+	Replace Vector Mask?
+	Replaced Smart Object contents
+	Replaces a selected area with pixels from another area.
+	Report a problem
 	Reposition
+	Reset all strokes
+	Reset All Warning Dialogs
+	Reset Character
+	Reset Depth
 	Reset Essentials
+	Reset layer mask
+	Reset Pixel Aspect Ratios…
+	Reset Preferences On Quit
+	Reset preferences when you next quit PhotoCraft?
+	Reset Tool Presets…
+	Reset {}
 	Resize to Fit
+	Resolution Unit
+	Restore default settings?
+	Restore the defaults for every tool?
+	Results for similar fonts:
+	Retain When Saving
+	Return applies the transform; Escape cancels it.
+	Return this adjustment to its default settings.
+	Reverse Page Order
+	Reverse the order of the gradient's colours
+	Rich Tooltips
+	Rich Tooltips is back to its own setting.
+	Rich Tooltips is off while quiet mode is on.
+	Ring spacing
+	Roman Italics
+	Romanian
+	Rotate Canvas
+	Rotate For Best Fit
+	Rotate pattern
+	Rotate View tool
+	Round Corners…
 	Rounded Rectangle Tool
+	Ruler tool
+	Run
+	Run Action
 	Same as Source
 	Sample
 	Sample all layers
 	Sample content from all visible layers
+	Sample the background color
+	Sample the foreground color
+	Sampled
+	Sampled Brush
 	Sampling
+	Save a Copy will stop adding "copy" to the suggested file name. If the copy has the same file name and folder as another document, saving it can accidentally overwrite that document and cause loss of work.
+	Save All
+	Save all changes to the current set of menus
+	Save All is already saving the open documents
+	Save All is not recorded
+	Save and Close
 	Save as JPEG
 	Save as PSD
 	Save as TIFF
+	Save Contact Sheet Settings
+	Save Dialog File Format Options
+	Save Droplet In
+	Save droplet in (*.pcdroplet)
+	Save Images failed: {error}
+	Save Images stopped. Images saved: {written} of {count}
+	Save Images stopped; the images saved before are kept
 cameraRaw	Save Settings…
+	Save the current dialog settings to disk
+	Save the current tool presets before they are replaced?
+	Save this document to apply your changes to the smart object in "{name}".
+	Save Tool Presets…
+	Saved RGB profile unavailable
+	Saved the Smart Object contents
+	Saved Tool Preset Set
+	Saved tool presets to {file}
+	Saved with notes
 	Saving
+	Saving Image Processor settings is unavailable.
+	Saving {count} images
 	Scale (%)
 	Scale Layer Effects
+	Scale progression
+	Scratch disk order
+	Script Alert
+	Script Files
+	Scrolls the view by dragging.
+	Seamless Tones and Colors
+	Search All Layers
+	Search All Layers is not available while editing type
+	Search for similar fonts first
+	Search for tools, help, and more
+	Search in Application Menus
+	Search in Panel Menus
+	Search in Taskspaces
+	Search in Tools
+	Searching fonts...
+	Second transparency background color
+	Segment Count:
 	Select a data set to apply.
+	Select a tool preset shown in the list first.
+	Select All Pins
+	Select an action first.
+	Select characters within one line
+	Select File…
+	Select folder
+	Select Pixels
+	Select the font style
+	Select the Mixer Brush to change its settings.
 	Selected Adjustments
 	Selected Layer
+	Selected Layer Comps Only
+	Selected Slices
+	Selection Brush tool
+	Selection mode
+	Selection…
+	Selects a freehand shape you draw.
+	Selects a rectangle; hold Shift for a square.
+	Selects a shape made of straight edges, one click per corner.
+	Selects along the edges the pointer follows.
+	Selects an ellipse; hold Shift for a circle.
+	Selects one column of pixels down the image.
+	Selects one row of pixels across the image.
+	Selects pixels of a similar color with one click.
+	Selects the object inside a box or lasso you draw.
+	Separations
+	Serbian
 	Set 
 	Set 1
 	Set 10
@@ -243,69 +371,451 @@ cameraRaw	Save Settings…
 	Set 8
 	Set 9
 	Set additional options
+	Set additional pen and path options
+	Set align type for stroke
+	Set an exposure for every image
+	Set Auto Rotation
+	Set control colors
+	Set Data Points…
+	Set exposure for stroke
+	Set flow rate for stroke
+	Set Frame stroke type
+	Set Frame stroke width
+	Set opacity for fill
+	Set opacity for stroke
+	Set radius of rounded corners
+	Set selection preview overlay opacity.
+	Set smoothing for stroke\nUse higher values to reduce the shakiness of brush strokes
+	Set source for fill area
+	Set text color
+	Set the brush angle
+	Set the brush size
+	Set the non-printing, on-screen display for paths
+	Set warp guide line display options
+	Set your notification preferences.
+	Sets few cache levels and small tiles, for small images with many layers.
+	Sets many cache levels and large tiles, for very large images.
+	Sets the cache levels and tile size of a new install, for images of ordinary size.
 cameraRaw	Shadow Clipping Warning (U)
+	Shape Burst
+	Shape Name
+	Shape preview
 	Shape properties
+	Sharpen Edges Layer
+	Sharpen For
+	Sharpen Layer
+	Sharpen More Layer
+	Sharpen tool
+	sharpen tool
 cameraRaw	Sharpening
+	Shift adds to the selection; with the button up it constrains a straight segment.
+	Shift and Alt change the move options.
+	Shift and Option change the move options.
+	Shift constrains it to 45 degree steps.
+	Shift, Alt and Ctrl change the selection options.
+	Shift, Option and Command change the selection options.
+	Shortcuts For:
+	Show all objects
+	Show all objects (hold N to toggle preview mode)
+	Show All Tool Presets
+	Show Brush Leash While Smoothing
+	Show Contextual Task Bar
+	Show count group
+	Show Crosshair in Brush Tip
+	Show Current Tool Presets
+	Show Group
+	Show guides
+	Show Inactive Artboard Guides
 cameraRaw	Show Lab Color Readouts
+	Show Only Crosshair While Painting
+	Show or hide the painted mask areas
+	Show or hide this adjustment layer.
+	Show overlay
+	Show previously dismissed warning dialogs again?
 cameraRaw	Show Red at 3 o'clock
 cameraRaw	Show Selected Region
 cameraRaw	Show Skin Tone Indicator
 cameraRaw	Show Vectorscope
+	Shows just a crosshair during a stroke, which keeps large brushes responsive.
+	Sidecars
+	Single Column Marquee tool
+	Single Row Marquee tool
+	Size (bytes)
+	Size (pt)
+	Skip All
+	Skip symbol rotation
+	Slice Select tool
+	Slice tool
+	Slovak
+	Slovenian
+	Small List
+	Small Thumbnail
+	Smart Sharpen Layer…
+	Smoothes edge transition
 	smudge tool
+	Smudge tool
 	Snapped to 45°
+	Soft Elliptical
+	Soft Pencil
+	Soft Round
+	Soft Round Large
+	Soft Round Pressure Opacity
+	Soft Round Pressure Opacity and Flow
+	Soft Round Pressure Size
+	Soften the edge of the fill and the stroke
+	Softens the area you paint over.
+	Solarize Layer
+	Some documents were not saved
+	Some file formats cannot be disabled
+	Some fonts in this document are missing. Replace each one with the default font or with a font this document already uses, or replace all of them with the default font. Changes apply to the whole document.
 	Some notes are placed outside the canvas.
+	Some of the text does not fit in its box and will be deleted if you convert to point text. Continue?
+	Sort by Tool
+	Source 1
+	Source 2
 	Source Folder
+	Source Images
 	Source Mode
 	Source: document closed
+	Special Effects Brushes
+	Specify name and choose location for error log file
 	Spherical
+	Spiral
+	Sponge Texture
+	Sponge tool
+	sponge tool
+	spot healing brush
+	Spot Healing Brush tool
+	Square Pixels
+	Square Pixels cannot be deleted.
+	Standard Vertical Roman Alignment
+	Star Ratio
+	Star tool
+	Start At:
 	Starting Serial Number
+	Stipple
+	Stop color
+	Stop color: the selected colour stop's colour; click to pick another
+	Stop for Errors
+	Stop opacity
+	Stop opacity: the selected opacity stop's opacity as grey, black for opaque; click to change it
 	Stop recording or playback before changing the Actions library.
+	Stop recording the action before opening a history copy.
 	Stroke footprint
+	Stroke inside, centered on or outside the outline
 	Stroke preview
 	Stroke Subpaths…
 	Stroke Subpath…
+	Stroke width
+	Strong Blue Filter
+	Strong Red Filter
 	Structure
 	Style Library
 	Stylistic Sets
+	Subtract from brushed area
+	Subtract from mask
+	Subtract from mask areas to remove adjustment from areas of the image
+	Subtract From Selection
+	Subtract Mask From Selection
 	Subtract Path from Selection
+	Subtract Transparency Mask
+	Suppress Color Profile Warnings
+	Suppress File Open Options Dialogs
+	Surface Blur Layer…
+	Swatch color
+	Swedish
+	Switches an anchor point between a corner and a curve.
+	Symmetry Fill
+	Symmetry type
+	System alerts (always active)
+	System Layout
+	System temp folder: {path}
+	Tab Group
+	Table Order
 	Tabular Lining
 	Tabular Oldstyle
+	Tamil
 	Target Layer Mask
 	Target Mode
+	Taskspace Command
+	Taskspaces
+	Telugu
+	Template Folder
+	Text Anti-aliasing
+	Text Engine
+	Text File (*.TXT)
 	Text frame
 	Text on path
+	Text Only
+	Text Orientation
 	Text outline
+	Textures
+	Thai
+	That alternate is not offered
+	The action or insertion command changed. Request Insert Menu Item again.
+	The actions changed. Request Record Again again.
 	The actions changed. Request Replace Actions again.
 	The Actions file is too large.
 	The Actions library changed. Choose the command again.
+	The active document changed while Check Spelling was open
+	The active document changed. Return to the original document or reopen the dialog.
+	the active layer's path is locked or hidden
+	The adjustment target is missing or unavailable.
+	The Background layer changed. Drag it again to convert it.
 @plural	The brush group “{group}” already has {n} brush of yours.|The brush group “{group}” already has {n} brushes of yours.
+	The brush outline marks the whole area the brush covers.
+	The brush outline marks where the brush paints at half strength.
+	The brush presets changed. Please request deletion again.
+	The color of the line that joins a smoothed stroke to the pointer.
+	The color of the preview shown while you edit a brush.
+	The Color Picker's document is no longer active.
+	The command "Color Balance" is not currently available.
+	The command 'Select' is not currently available
 	The command permissions changed. Choose the command again.
+	The command permissions changed. Request Insert Menu Item again.
+	The command permissions changed. Request Record Again again.
+	The current scratch directory ({path}) doesn't report its free space, so PhotoCraft can't stop before it fills up, and large files get no extra room from it without a Scratch Size Limit. This warning applies to the current configuration; changes above take effect on Apply or OK. Set a limit or use a local disk.
 	The destination document is no longer open. Choose another one.
 	The dialog names no action
+	The document changed. Choose Convert to Point Text again.
+	The document changed. Choose the image mode again.
+	The document changed. Drag the mask again to replace it.
 	The document changed. Open Count Group Name again.
+	The document changed. Open New Layer again.
+	The document changed. Open Rename Layers again.
+	The document changed. Place the scale marker again.
+	The document changed. Please choose Clear All again.
+	The document changed. Please convert the smart object again.
+	The document changed. Request Record Again again.
+	the document has only the Background layer
+	The document name must be text.
+	The document or active layer changed. Open Fill again.
+	The document or active layer changed. Open Stroke again.
+	The document or filter layer changed. Reopen its dialog.
+	The document or its notes changed. Please delete the note again.
 	The document or selected layers changed. Choose Duplicate Layer again.
+	The document this question was about is no longer the active document, so nothing was cropped.
+	The Eraser cannot edit this adjustment layer's content directly.
+	The estimate is above 8 GiB and the available memory is unknown, so this process or browser tab may run out of memory. You can still try to open it.
+	The exported brush data could not be read.
+	The exported gradient data could not be read.
+	The file is empty: it has no first line of variable names.
+	The file is reserved by another editor.
+	The file was written. PhotoCraft could not renew its update claim: {error}
+	The filter layer's dialog lost its target. Reopen its dialog.
 	The GPU compositor is still being prepared
 @plural	The gradient group “{group}” already exists ({n} gradient).|The gradient group “{group}” already exists ({n} gradients).
+	The gradients could not be exported.
+	The graphics interface PhotoCraft draws through; Auto picks one that works here. Applies at next launch.
+	The Image Processor settings file is too large.
 	The keyboard shortcuts were not saved: {error}
+	the layer is locked
+	the layer is locked, so Content-Aware Fill cannot fill it
+	The layer is not a filter layer.
+	the layer's group is locked, so Content-Aware Fill cannot add a layer to it
+	The layers don't overlap enough to find an alignment. Images meant to be aligned should overlap by about 40%.
+	The measurement scale changed. Place the scale marker again.
+	The menu set was not saved: {error}
+	The menus were not saved: {error}
+	The most memory each open document may use for its pixels and History, in MB. Applies at once.
+	The name '{name}' is not a variable in the current document.
+	The New Tool Preset dialog is already open for another tool. Close it first.
+	The object 'Layer "{name}"' is not currently available
+	The options bar cannot be undocked while the workspace is locked.
+	The path changed, so the transform wasn't applied.
+	The PDF has {count} pages in the page range; pages {first} to {last} are placed (the page limit is {limit})
+	The picker did not return a data file.
+	The plug-in {id} is not installed.
+	The preference could not be saved: {error}
+	The Record Again command changed.
+	The Ruler tool has been activated while this dialog is open. You may use it to measure the pixel length for use in your scale.
+	The saved RAW color profile is unavailable. The image opened in Display P3.
+	The selected character has no alternates in its font
+	The selected components have no width or height to resize
+	The selected file must be a path or file name.
+	The selected path is not valid Unicode.
+	The settings file name is not valid text.
+	The shortcut '{letter}' is already in use by {command}.
+	The smart object changed before it could be converted.
+	The source document or its history changed. Cancel and open the history copy again.
+	The spacebar switches to the navigation tools.
+	The Spot Healing Brush Tool automatically samples pixels to correct a spot with one step. To manually set the source, use the Healing Brush Tool.
+	The system color picker could not open, so the built-in Color Picker is shown.
+	The text layer “{name}” is hidden and cannot be searched.  Skip hidden layer and continue searching?
+	The text layer “{name}” is locked and cannot be searched.  Skip locked layer and continue searching?
+	The text was selected but not painted: the image layer is hidden or locked, or there is more than one.
+	The tool preset changed. Select it again to delete it.
+	The tool preset list is full. Delete some presets first.
+	The tool presets could not be saved.
+	The Type editor could not paste
+	The type layer “{name}” is hidden, so its spelling cannot be checked. Skip this hidden layer and go on checking?
+	The type layer “{name}” is locked, so its spelling cannot be checked. Skip this locked layer and go on checking?
+	The value entered is not a valid number.
+	The video layer changed before it could be converted.
+	The warp changed before its grid could be changed.
+	There are no measurement data points currently enabled for the {source}.
+	There are no options for this HDR Toning method
+	There is no color to sample at this point in this tile.
+	There is no history state to copy.
+	There is no selection to measure.
+	There were not enough variable names in the first line of the text file.
+	There were too many variable names in the first line of the text file.
+	These tool shortcuts were ignored, because tools can only use A-Z: {keys}
+	This bleed does not fit the print layout.
+	This command is unavailable because the target layer is hidden.
+	This command is unavailable while a Perspective Crop is pending.
 	This custom shape can't be added to a shape layer with a path operation: choose New Layer
+	This file does not contain Image Processor settings.
+	This filter has no settings to change.
+	This filter's record names no plug-in.
+	This key is free, but an action can be given it too, and then the action runs instead of this command.
+	This layer uses a font that is not installed.
+	This line can't be intersected with the shape layer as one piece: choose New Layer
+	This RAW Develop layer can't be edited in the RAW Develop window yet. Its settings can be changed through automation (layer.setAdjustment).
+	This selection isn't available in Quick Mask mode. Leave Quick Mask first.
 	This shape can't be created
+	This step plays with the remembered Content-Aware Fill settings, and their Custom sampling area isn't remembered. Fill once with Auto or Rectangular sampling in Content-Aware Fill, then play it again.
+	this system has no trash
+	This tool has no options.
+	This type layer uses fonts that are not installed:
+	Timing Sensitivity
 	Tip
+	Tip cell
+	To change a shortcut: choose the set to change, or make a copy with New Set. Click the command's shortcut, press the keys, then press Accept or Enter. OK saves the set.
+	To turn off menu colors, go to the Interface Preference panel and uncheck Show Menu Colors.
+	Toggle the Clone Source panel
+	Toggle visibility of count group
+	Tolerance for choosing related colors
+	too large
+	Too many values were listed for data set {set}.
+	Tool Panel Command
+	Tool Preset Name
+	Tool Preset Options
+	Tool Preset Picker
+	Tool preset selection cleared.
+	Tools in Extra Tools do not answer their shortcut keys
+	Top align text
+	Transforming a video layer requires converting it to a smart object layer.
+	Transparency Grid Color
+	Transparency preview
 	Transport
+	Tree can't draw on this layer because the layer is locked.
+	Triangle tool
 	Trim Layers
+	Trims or extends the canvas and can straighten it.
+	Turkish
+	Turn on to ignore adjustment layers when healing
+	Turns the view without changing the image.
 	Type editor
 	Type mask
+	Type Option
+	Type Size Presets
 	Type transform
+	Ukrainian
+	Ungrouped Actions
+	Unsharp Mask Layer…
+	Untitled Brushes.abr
+	Untitled Gradients.GRD
 	Update and Restart
+	Updated linked smart objects changed on disk
+	Updated the Smart Object contents
 	Updates have not been checked yet.
+	Use a folder
+	Use Auto-Spacing
+	Use Black Point Compensation
+	Use Dither (8-bit/channel images)
+	Use Filename as Caption
+	Use First Column For Data Set Names
+	Use Legacy Channel Shortcuts
+	Use Legacy Undo Shortcuts
+	Use merged data to determine areas to erase
 	Use Open Documents
+	Use Open Images
+	Use Pattern
+	Use pattern to fill the selected area and patch it
+	Use PhotoCraft File Picker
+	Use previous layer to create clipping mask
+	Use same offset for each stroke
+	Use Selection in Source to Calculate Colors
+	Use Selection in Target to Calculate Adjustment
+	Use sidecars, write only on Done
+	Use the brush export command with an automation workspace destination.
+	Use the gradient export command with an automation workspace destination.
+	Use the mouse to create a new custom Frame
+	Use the mouse to create a new elliptical Frame
+	Use the mouse to create a new polygonal Frame
+	Use the mouse to create a new rectangular Frame
+	Use the mouse to create a new triangular Frame
+	Use transparency when blending patch
+	Uses the Action's PDF settings, with spot plates
+	Uses the Action's PDF settings, without spot plates
+	Uses the Action's recorded PDF save settings
+	Using the current document from loaded settings.
+	Using the first column for data set names is not supported yet.
+	Variables let each data set control a layer's visibility, text or replacement pixels.
+	Vertical Type Mask tool
+	Vertical Type tool
+	Vietnamese
+	View Mask Properties
+	View previous state
 	Vignette Removal
 cameraRaw	Vignetting
+	Visibility uses the value stored in each data set to show or hide the layer.
 	Visible Layers Only
 	Wait for the Actions library to load.
 	Waiting removals
+	Warp guide lines
+	Watercolor Detail
+	Watercolor Salt
+	Watercolor Wash
+	Watercolor Wet Edges
+	Wax Crayon
+	Weave
+	Web / UI Design
+	Western
+	Western (ISO Latin 1)
+	Western (Mac OS Roman)
+	Wet Media Brushes
+	What should double-clicking a layer mask do?
+	When this option is on, source files will be opened from the source folder only by open steps in the action. If there are no open steps, no files will be opened.
+	Whether to show inactive Artboard guides
+	Which graphics card draws the window and the canvas on a computer with more than one. Applies at next launch.
+	While smoothing makes the stroke trail behind the pointer, a line joins the stroke to the pointer.
+	white
+	White balance
+	Whole Word Only
+	width
+	Width (pixels)
+	Word spacing
+	XML Files (*.xml)
+	Yellow Filter
+	You can change this choice in Tools preferences.
+	You must choose a destination folder.
+	You must choose a source folder.
 	You must save to at least one file type.
+	You must specify a name for the shape.
+	Zoom tool
+	Zooms the view in or out where you click.
+	{char} is an invalid shortcut.  You can only use A-Z for tool shortcuts.
 	{count} stored slices past the first {max} were ignored
+	{error} and {n} more
+	{file} is not a tool preset file.
+	{key} is an invalid shortcut.  Menu commands must include Ctrl and/or an F-key in their shortcuts.
+	{key} is an invalid shortcut.  You can only use A-Z for tool shortcuts.
+	{name} ({w} by {h} pixels)
+	{name} ({w} by {h} pixels, {mode} mode)
+	{name} could not be read as an ICC profile: {error}
+	{name} Folder
+	{name} is not a device link profile.
+	{name} is not an abstract profile.
+	{name} moved to {group}, position {position}.
+	{name} moved to {list}, position {position}.
 @plural	{n} document|{n} documents
+@plural	{n} type style loaded|{n} type styles loaded
+@plural	{n} was kept as the document has it|{n} were kept as the document has them
 	{ok} written to {dir}
+	{position}. {name} (Current)
+@plural	{size} byte on disk|{size} bytes on disk
 @plural	{what}: {n} file failed|{what}: {n} files failed
 @plural	{what}: {n} Image Assets output failed|{what}: {n} Image Assets outputs failed
+	“{name}” was not exported: its replacement file was not found. Export the remaining data sets?

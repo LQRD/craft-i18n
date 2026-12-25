@@ -2771,3 +2771,143 @@ digits	Kannada
 	Lattice Braid
 	Lavender
 @msg	layer `{name}` has no art to export
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	layer must name a layer or sublayer
+	Layer Options can only change the document it was opened for.
+	Layer:
+@msg	layers can't be intertwined: select the objects in them
+@msg	layers go only at the top level or in layers, objects in layers and groups
+@msg	layers in blend modes VectorCraft doesn't have ({modes}) were merged with the layers below them
+@msg	layers must be true or false
+@msg	layers: a linked PSD file is placed as its flat image; leave link out or give link: false
+@msg	layout must be gridByRow, gridByColumn, row or column
+	Leaded Glass
+	Leading in the Character controls shows in this unit. Bare numbers use it unless Numbers Without Units Are Points is on for picas.
+@msg	leading must be a number or "auto"
+@msg	leading must be from 0.1 to 5000 points
+	Leading Zeros
+	Leaf Vine
+	Learn
+@msg	left/right must be non-negative widths
+	Legacy Vector Clipboard
+	Legacy Vector Clipboard (No Transparency)
+@msg	legacyNameEncoding must be one of {_1}
+	Legend
+@msg	length must be a whole number from 0 to {left}
+	Let AI agents use this window
+	Letter Spacing
+@msg	level `{t}`: 2 or 3
+	Level:
+	Lichen
+	Ligatures
+@msg	light behind must be true or false
+@msg	light color must use opaque #rrggbb
+	Light Settings
+@msg	light {key} must be a number from {min} to {max}
+@msg	lightColor must be an opaque RGB color in #rrggbb form
+@msg	lights must contain one to ten lights
+	Limit to Library
+	Line Angle
+	Line Gap
+	Line Gap:
+	Line Length
+@msg	line {line}, column {column}: the graph data file `{path}` for `{var}` gives a graph value longer than {MAX_GRAPH_CSV} bytes
+@msg	line {line}, column {column}: the graph data file `{path}` for `{var}` is a relative path: give `base`, or an absolute path
+@msg	line {line}, column {column}: the graph data file `{path}` for `{var}` is larger than {MAX_GRAPH_DATA_FILE} bytes
+@msg	line {line}, column {column}: the graph data file `{path}` for `{var}` isn't followed: {r}
+@msg	line {line}, column {column}: the graph data file for `{var}` can't be read: {e}
+@msg	line {line}, column {column}: the graph data files hold more than {MAX_GRAPH_FILES_TOTAL} bytes in all
+@msg	line {line}: more than {MAX_CSV_COLS} columns
+@msg	line {line}: unclosed quote
+@msg	line {line}: value for `{var}` is longer than {MAX_GRAPH_CSV} bytes
+@msg	line {line}: value for `{var}` must be true or false
+@msg	line {line}: value for `{var}` must match its variable kind
+	Linear gradient
+@msg	lineEndings `{other}`: lf or crlf
+	Linen
+breakText	Lines
+	Lines:
+	Linked file changed; update it before delivery
+	Linked file is missing
+	Linked files
+@msg	Linked image is missing
+	Linked Images
+	Linked pages show the file's own text.
+@msg	linked pictures with no preview in the file show a placeholder until their files are found: relink them in the Links panel
+@msg	linked type areas past VectorCraft's limits were left out
+@msg	linkPages can't be used with textAs: outlines: linked pages show the file's own type
+@msg	linkPages can't open a file with a password: linked pages are read again without it
+@msg	linkPages must be true or false
+@msg	linkPages needs the file's path: linked pages are read from it
+@msg	linkPages takes true, false or null
+@msg	linkPages: `{file}` is over {_1} MB
+@msg	linkPages: `{file}` isn't a PDF or a PDF-compatible .ai file
+	List Installed Scripts
+	List Script Engines
+	List Script File Permissions
+	List Script Palettes
+	Live corner radii scale with the art, unless the scale chooses otherwise.
+	Live curve fitting
+@msg	Live Paint art can't be restacked here: use the Layers panel
+@msg	Live Paint: {e} to paint
+	Live preview
+	Load All Styles
+	Load CAD Drawing into Clipboard
+	Load Character Styles
+	Load Color Table
+	Load Paragraph Styles
+	Load Proof Setup…
+	Loading color profiles requires a desktop file picker.
+@msg	loading profiles from disk isn't available in the browser
+	Loading scripts…
+	Load…
+@msg	localize: the first argument must be a localization object or a string
+	Locate…
+	Lock All
+	Lock All Except Selected
+	Lock Selected
+	Locked and hidden artwork inside an artboard moves, scales and is copied with the artboard, as the other artwork does.
+	Loot Chests
+	Low Quality
+	Machine:
+	Magnifies or reduces the view.
+	Make Numbers Sequence
+	Make Numbers Sequence…
+	Makes a series of steps between two or more objects.
+	Makes the document tabs taller and their names larger.
+	Makes the interface larger or smaller; art on the canvas keeps its size at the same zoom.
+	Make…
+	Making the Concept to Vector styles
+	Malayalam
+digits	Malayalam
+	Mana Glow
+	Manage Profiles
+	Managed by the launch options (--control).
+@msg	manifest is not UTF-8
+@msg	manifest is too long (limit {MAX_MANIFEST_BYTES} bytes)
+@msg	manifest is {_1} bytes (limit {MAX_MANIFEST_BYTES})
+@msg	manifest is {size} bytes (limit {MAX_MANIFEST_BYTES})
+	Manifest name: {name}
+@msg	manifest: {e}
+@msg	Map Art maps symbols onto Extrude & Bevel (Classic) and Revolve (Classic)
+	Map Art surface
+	Map Graphic
+	Map Markers
+	Mapped graphic
+	Mapped graphics
+	Marathi
+	Margin
+	Margin:
+@msg	margin: a {m} pt margin leaves no imageable area on the paper
+	Mark Bounds of Each
+	Mark Bounds of Each…
+	Marked Missing Links
+	Marquee Selection
+	Match
+@msg	match applies only with scope {scopes}
+@msg	match must be a paint as the document stores it
+	Match Objects
+	Match Objects…
+@msg	Matches replaced: {n}
+	Matching fonts
+	Materials

@@ -449,3 +449,463 @@
 	Foreground
 	Frame all
 	Frame Color
+	Frame description
+	Frame graph
+	Frame title
+	Frames per second
+	Frames titles
+	From file
+	From file...
+	From new resource...
+	Front
+	Function
+	function
+	Function graph
+	Function Graph
+	Function instance
+	Function JSON
+	function nodes
+	Function nodes
+	Function nodes/Comparison
+	Function nodes/Control
+	Function nodes/Operator
+	Function shortcuts also work in processors and parameter graphs that support the node.
+	Functions/Color
+	Functions/Comparison
+	Functions/Constant
+	Functions/Conversion
+	Functions/Easings
+	Functions/Maths
+	Functions/Parity
+	Functions/Random
+	Functions/Various
+	Fuzz
+	FX-Map graph
+	FX-Map nodes
+	FxMap nodes
+	Gaussian
+	Get Boolean
+	Get Float
+	Get Float2
+	Get Float3
+	Get Float4
+	Get Integer
+	Get Integer2
+	Get Integer3
+	Get Integer4
+	Get String
+	Give feedback...
+	Glossiness
+	GPU path tracer
+	GPU ray tracer
+	Gradation
+	Gradient (Dynamic)
+	Gradient input
+	Gradient map
+	Graph
+	Graph context menu
+	Graph instance
+	Graph items
+	Graph menu
+	Graph output
+	Graph path
+	Graph tabs
+	Graph tools
+	Graph type
+	Graph's size
+	Graph...
+	Grayscale conversion
+	Grayscale input
+	Greater
+	Greater or equal
+	Green weight
+	Grid snap size
+	Ground
+	Ground plane
+	Grows white areas of a mask into a distance gradient; with a source, spreads its colors outward.
+	H and V tiling
+	Half bell
+	Half the size
+	Hard light
+	HDRI environments
+	HDRI tools
+	Height (%)
+	Height level
+	Height scale
+	Height technique
+	Hemisphere
+	Hex color
+	High (16 spp)
+	Highlight color
+	Highlight flow
+	Histogram bit depth
+	Histogram channel
+	Histogram plot
+	Hollow box
+	Home screen...
+	Horizontal tiling
+	Hue strip
+	Icons
+	Identifier
+	If
+	If...Else
+	Ignore alpha
+	Image copied to the clipboard
+	Image filtering
+	Image Information
+	Image input
+	Image options
+	Import bitmap...
+	Import SVG...
+	Import vector graphics...
+	Imported
+	in turns
+	Include in Library scans
+	Index of refraction
+	Information
+	Inherit random seed
+	Initial Value
+	Inner box
+	Input
+	Input 1
+	Input 1 alpha
+	Input 1 blue
+	Input 1 green
+	Input 1 red
+	Input 2
+	Input 2 alpha
+	Input 2 blue
+	Input 2 green
+	Input 2 red
+	Input color
+	Input field
+	Input grayscale
+	Input image
+	Input image 0
+	Input parameters
+	Input portal
+	Input previews
+	Input value
+	Input x {factor}
+	Insert a dot on a link
+	Insert reroute dot
+	Install...
+	Instance
+	Instance parameters
+	Integer
+	Integration attributes
+	Intensity input
+	Interface scale
+	Invalid displayed RGBA pixels
+	Invert output
+	Invert zoom in views
+	Is defined
+	Iterate
+	Iterations
+	Keep the width and height the same
+	Keep up to
+	Key
+	Large Icons
+	Last Component
+	Last compute
+	Learn
+	Let AI agents use this window
+	Level in high
+	Level in low
+	Level in mid
+	Level out high
+	Level out low
+	Levels view
+	Library categories
+	Library category
+	Library divider
+	Library entries
+	Library entry
+	Library folder tools
+	Library preview cache
+	Library tools
+	Light angle
+	Light tool
+	Light: drag to move Point Light 1 once created
+	Light: drag to move Point Light 2
+	Lights
+	Lights the input with the relief of a height map.
+	Limit text scaling when zooming out
+	Limit values to Min and Max
+	Linear interpolation
+	Link creation mode
+	Link width and height
+	List Icons
+	LMB
+	Load Background Image
+	Load mesh...
+	Load shader definition...
+	Load State File With Mesh...
+	Load State File...
+	Loaded
+	Lock parent width and height
+	Logarithm
+	Logarithm base 2
+	Logical
+	Loop
+	Low (1 spp)
+	Lower
+	Lower or equal
+	Main toolbar
+	Maintain zoom
+	Make the image fit in the view
+	Manage parameters
+	Managed by the launch options (--control).
+	Maps a grayscale input through the colors of a row of a gradient image.
+	Maps grayscale values to colors along a gradient.
+	Mask generators
+	Mask input
+	Mat ball
+	Match
+	matching node(s)
+	Material exported
+	Material filters
+	Material filters/1-click
+	Material filters/Blending
+	Material filters/Effects
+	Material filters/PBR utilities
+	Material filters/Scan processing
+	Material filters/Transforms
+	Material graph
+	Material Name:
+	Material outputs
+	MaterialCraft lost its graphics device and will close.
+	MaterialCraft material
+	MaterialCraft Material (*.mcmat)
+	MaterialCraft Project (*.mcraft)
+	MaterialCraft tried to save recovery copies in {folder}.
+	MaterialCraft was started with --control; start it normally to change Let AI agents use this window
+	Materials
+	Maths
+	Matte color
+	Matte level
+	Max
+	Max (Lighten)
+	Maximize panel
+	Maximum distance
+	Maximum iterations
+	Maximum stored previews
+	MCF functions
+	MCF functions/Primitives
+	Medium (4 spp)
+	Medium dark
+	Medium Icons
+	Medium light
+	Memory for reusing previous node outputs. Open previews also hold their displayed images.
+	Mesh Info
+	Mesh parts
+	Mesh subset
+	Mesh-based generators
+	Mesh-based generators/Mask generators
+	Mesh-based generators/Utilities
+	Mesh-based generators/Weathering
+	Meshes
+	Metadata entries
+	Metadata key
+	Metadata resource
+	Metadata type
+	Metadata value
+	Metallic
+	Metallic Roughness
+	Metallic Roughness - Coated
+	Metallic Roughness - SSS
+	Metalness
+	Meters per scene unit
+	Min
+	Min (Darken)
+	Min must not exceed Max.
+	Mipmap level
+	Mipmap mode
+	Mirror horizontally
+	Mirror vertically
+	Misc
+	MISSING
+	Missing function operation
+	missing node(s), see the Console
+	Missing resource
+	Mix of the Source Image and the Background Image
+	MMB
+	Modulo
+	More alignment tools
+	More meshes
+	More nodes
+	Move 2D view display bar
+	Move 3D view display bar
+	Move 3D view tools
+	Move a link from an input
+	Move just the frame
+	Move Parent Size toolbar
+	Move quick nodes
+	Move Stack and alignment toolbar
+	Move the active light closer or farther
+	Move the pointer over the image to read its pixels
+	Move without snapping
+	Multi-switch
+	Multiplication
+	Navigation Pin
+	Navigation Pin description
+	Near Clip Plane
+	Nearest
+	Negation
+	New function graph
+	New graph
+	New graph...
+	New package
+	New random seed
+	Next pin
+	Night
+	No graph is open
+	No graph with outputs
+	No matching node
+	No matching nodes
+	No matching shortcuts
+	No plugins are installed. MaterialCraft does not load plugins yet.
+	No presets yet
+	No shadows
+	No tiling
+	Node alignment tools
+	Node colour
+	Node creation shortcuts
+	Node graph
+	Node label
+	Node toolbar
+	Node type
+	node(s) failed
+	node(s) removed from this graph. See Console for details.
+	Node-based procedural materials, built in pure Rust.
+	NODES
+	Noises
+	Normal map
+	Not
+	Not applied: the active graph or package changed while the file dialog was open
+	not available yet
+	Not available yet
+	Not equal
+	Not Equal
+	Not in MaterialCraft yet
+	Not saved yet
+	Not saved:
+	Nothing in this category yet
+	Nothing matches
+	Off: agents can't use this window.
+	OFF: Keep the image size on screen
+	Offset gradation
+	Offsets the input along a direction, by an intensity map.
+	ON: Maintain pixel size
+	Once
+	Only the first 64 mesh groups can be assigned
+	Open a function graph or a processor's function to add this
+	Open a graph
+	Open a graph to add this
+	Open an FX-Map to add this
+	Open dependencies
+	Open graph
+	Open in new tab
+	Open node search
+	Open node search (Tab)
+	Open package...
+	Open recent package
+	Open reference
+	Open the recovered .mcraft files in the subfolders of {folder}
+	Open...
+	Opened
+	Operator
+	Operators
+	Option label
+	Or
+	Orbit the camera
+	Orbit the first light
+	Orthographic
+	Other light
+	Output format
+	Output height
+	Output node
+	Output size
+	Output Size
+	Output width
+	Output's format
+	Outputs
+	Overcast
+	overridden
+	Override Render Resolution
+	Package
+	Package menu
+	packages
+	packages saved
+	Pan
+	Paraboloid
+	Parallax Occlusion
+	Parameter actions
+	Parameters
+	Parent graph
+	Parent height
+	Parent size
+	Parent size:
+	Parent toolbar
+	Parent width
+	Parent x {factor}
+	Parity
+	Paste color
+	Paste without link
+	Path tools
+	Pattern offset
+	Pattern rotation
+	Pattern size
+	Pattern variation
+	Patterns
+	Pavement
+	PBR materials
+	PBR materials/Bricks
+	PBR materials/Ground
+	PBR materials/Paper
+	PBR utilities
+	Per pixel function
+	Phong tessellation
+	Phong tessellation factor
+	physical size
+	Physical size (cm)
+	Pick an image file (a mesh map baked in TextureCraft)
+	Pick color from screen
+	Pin
+	Pinch
+	Pins
+	Pixel processor
+	Pixel ratio
+	Pixel size
+	placeholder node(s) stand in for nodes MaterialCraft doesn't have yet (see the warnings above)
+	Places patterns using Quadrant, Switch and Iterate nodes.
+	Plane
+	Plane (hi-res)
+	Plot the square root of the counts, so small counts stay visible
+	Plugin Manager
+	Plugin Manager...
+	Plugins
+	Plugins are not supported yet
+	Point Light 1
+	Point Light 2
+	Port menu
+	Portals names
+	Power
+	Preferences...
+	Premultiplied
+	Premultiplied image
+	Preset name
+	Press a button…
+	Press a mouse button with up to two keys. Backspace clears one shortcut and Esc cancels.
+	Preview a node in 2D
+	Previews rebuild as they come into view.
+	Previous pin
+	Primitives
+	Procedural material design
+	Project
+	Project:
+	Projection
+	Projects
+	PSD EXPORTER
+	Publish .sbsar file
+	Quadrant

@@ -1,0 +1,406 @@
+# Drafts of locales/pt-br/tooncraft.tsv: rows not yet accepted by a Reviewer.
+	Pressure used when drawing with a mouse
+	Previous / next frame
+	Previous / next frame (timeline: move)
+	Previous colour #{hex}
+	Previous Drawing
+	Previous drawing
+	Previous Frame
+	Previous frame
+	Previous Key Drawing
+	Previous key drawing
+	Previous Marker
+	Previous marker
+	ProRes 4444 with Alpha (MOV)
+	ProRes 4444 with Alpha (MOV)…
+	Pucker (U W Q)
+	Purge Unused Drawings
+	Put the current layer in a new folder inside its folder
+	Put this brush's own settings back (the colour stays)
+	Put this tab's settings back
+	Quarter size
+	Quit
+	Radial, mirrored
+	Re-time Between Keys
+	Re-time Layer
+	Re-time the selected frames (or the whole layer)
+	Re-timed on {n}s; no drawing was deleted
+	Reach
+	Recent colour #{hex}
+	Recent colours
+	Recent shots
+	Recent shots not saved: {error}
+	Recolour Every Drawing of the Layer
+	Recolour Layer
+	Recoloured
+	Recover unsaved work
+	Recovered; save to keep it
+	Rectangle select
+	Redid {action}
+	Redo step
+	Redo up to here
+	Redo {action}
+	Reference
+	Reference image added under the drawing, locked
+	Reference Image…
+	Reload Library
+	Remove All Rulers
+	Remove Area
+	Remove clip {n}
+	Remove clip {n} volume key
+	Remove from Library
+	Remove Key
+	Remove Marker
+	Remove Marker Here
+	Remove opacity key
+	Remove point
+	Remove Sound
+	Remove this ruler
+	Remove this shake
+	Remove Unused Drawings
+	Remove {name}
+	Remove {name} from favourites
+	Remove {name} key
+	Removed {count} unused drawings
+	Rename Brush…
+	Rename Item
+	Rename Item…
+	Rename Layer
+	Rename Layer…
+	Rename Swatch…
+	Repaint
+	Repeat Selected Frames
+	Resampling
+	Reset All Shortcuts
+	Reset Brush
+	Reset Panel
+	Reset Panels
+	Reset Rotation
+	Reset Tool Settings
+	Reset Workspace
+	Reset {what}
+	Resize
+	Resize keeping any part of the picture in place, or crop to the camera
+	Rest
+	Restore Defaults
+	Result blend
+	Reverse Selected Frames
+	Ripple
+	Rotate 90°
+	Rotate 90° Clockwise
+	Rotate 90° clockwise
+	Rotate 90° Counter-clockwise
+	Rotate 90° counter-clockwise
+	Rotate Drawing 90° Clockwise
+	Rotate Drawing 90° Counter-clockwise
+	Rotate Left
+	Rotate Right
+	Rotate view
+	Round
+	Round (O)
+	Ruler move cancelled
+	Rulers on: strokes started near a grid line follow it; right-click Rulers to add a ruler
+	S-curve
+	Safe area
+	Safe Areas
+	Saturation and brightness
+	Saturation jitter
+	Save / save as
+	Save as Preset
+	Save Current Brush Into
+	Save Drawing File…
+	Save Item to My Drawings
+	Save New Version
+	Save new version
+	Save Palette…
+	Save Stack…
+	Save the shot before quitting?
+	Save this layer's effects to a file (.toonfx)
+	Save to Library
+	Save Workspace As…
+	Saved brush {name}
+	Saved to the library as {name}
+	Saved workspace {name}
+	Saved {file}
+	Saved {file} ({size} KB)
+	Scale 200 %
+	Scale 50 %
+	Scale X
+	Scale Y
+	Scatter
+	Scene
+	Scene Settings
+	Scene Settings…
+	Search brushes
+	Search commands
+	Select a range of frames in the exposure sheet first
+	Select everything that is not selected (Ctrl+Shift+I)
+	Select frames
+	Select Layer Above
+	Select Layer Below
+	Select Pixels of This Colour
+	Select something first
+	Select tool, select all
+	Selected frames
+	Selected {n} pixels
+	Set a key at the current frame with the peg's values there
+	Set In
+	Set Key
+	Set Loop In Here
+	Set Loop Out Here
+	Set Name
+	Set Out
+	Shadow colour
+	Shake the camera for 12 frames from the current frame
+	Shakes
+	Shape from tilt
+	Sheet
+	Sheet and timeline
+	Sheet down the page (layers as columns)
+	Shift: 15° lines, squares, circles
+	Shortcut changed
+	Shortcut…
+	Shot
+	Shot colours
+	Shot length
+	Shots you open or save are listed here.
+	Show a mouth drawing at the current frame, then press its “Use” button.
+	Show and edit this value
+	Show Layer
+	Show layers labelled
+	Show onion skin
+	Show pinned frames
+	Show the camera frame
+	Show the next drawing of the layer here
+	Show the previous drawing of the layer here
+	Show the start window when opening with no shot
+	Show this drawing at the current frame, leaving the frames after it as they are
+	Show this layer only where the layer below has paint
+	Show this layer's onion skin (when it is the current layer, or with onion skin on every layer)
+	Show this window at start
+	Show {category} brushes
+	Show {layer}
+	Show {name} here
+	Shows the item's own drawings: drawing on one changes every linked use
+	Shrink
+	Shrink Selection
+	Silence below
+	Similar pixels
+	Size jitter
+	Size preset
+	Skew along x, degrees
+	Skew along y, degrees
+	Slow at both ends
+	Slow end (1s to 3s)
+	Slow start (3s to 1s)
+	Smaller / bigger brush
+	Smaller brush
+	Smallest size
+	Smear fade
+	Smooth lines
+	Smoothing
+	Smoothing for new brushes
+	Smudge
+	Smudges
+	Snap strokes to grid lines
+	Snap to grid
+	Soft airbrush
+	Soft blur
+	Soft eraser
+	Soft light
+	Soft mask
+	Soft pencil
+	Soft smudge
+	Solo {track}
+	Sound
+	Sound {file} added
+	Sound {name}, starts at frame {frame}
+	Sound…
+	Spacing chart: no next drawing
+	Spacing chart: {n} drawings between frames {a} and {b}
+	Split clip {n} here
+	Split opposite
+	Spread under lines
+	Square, 24 fps
+	Standard definition, 25 fps
+	Standard definition, 30 fps
+	Start
+	Start (now)
+	Start Sound Here
+	Starts at frame
+	Steady line (px)
+	Step by
+	Step {n}: {label}
+	Step {n}: {label} (now)
+	Stepping by drawings, show only drawings marked as keys
+	Steps
+	Steps after
+	Steps before
+	Stop Following the Line Layer
+	Straight line from the last stroke
+	Straight ruler
+	Straightened
+	Stroke cancelled
+	Stroke Selection
+	Stroke selection
+	stroke {ms} ms
+	Strokes follow rulers
+	Strokes only recolour paint that is already on the layer
+	Strokes started near a ruler follow it; right-click to add rulers and choose grid snapping
+	Swap colours
+	Swap Drawing
+	Swap the current and previous colours
+	Swap to the previous colour #{hex}
+	Swatch #{hex}
+	Swatch changed
+	Swatch name
+	Swatch {name}, #{hex}
+	Symmetry
+	Teeth on lip (F V)
+	Text dropped
+	Text placed
+	TGA Sequence
+	TGA Sequence…
+	That brush is not in the library
+	The basic palette cannot be changed; add the colour to a palette of the shot
+	The canvas stays in its place
+	The current layer, from this frame
+	The current tool is not a brush of this kind
+	The drawings' own colours
+	the file is too large
+	The flip set holds at most {n} frames
+	The last save of this shot was interrupted and there is no backup.
+	The last save was interrupted and the backup does not open: {error}
+	The layer already hangs from a peg
+	The layer has no other drawing
+	The layer is locked
+	The other tools of this group
+	The picker in a window of its own
+	The selection is too detailed to keep; nothing changed
+	The shot has as many palettes as it can hold
+	The shot has no sound
+	The size changes around the centre; Canvas Size… keeps another part in place. Each change is one undo step.
+	The tool has no brush
+	There is no layer above
+	There is no layer below
+	Thicken lines
+	This frame
+	This layer
+	This layer already has a colour layer; another one follows it too
+	This layer gets its own steps, opacity and colours; the others keep the shot's
+	This layer hangs from no peg: add one from the tool options
+	This tool has no brush settings
+	Three-way
+	TIFF Sequence
+	TIFF Sequence…
+	Timeline options
+	Timing
+	Timing preset
+	Timing: a tall timeline with the timing, peg and camera panels in front
+	Tint after
+	Tint before
+	Tint colour
+	Tinted
+	Tinted before and after
+	Tip
+	Tip angle
+	Tip from Image…
+	Tip shape
+	to
+	Tone curve
+	Tongue (L TH)
+	Too many presets
+	Too many saved workspaces
+	Tool: {tool}
+	ToonCraft found a recovery copy from {when} that is newer than the shot. Open it?
+	ToonCraft shot
+	Top and bottom
+	Touching only
+	Track
+	Track {n}
+	Transform cancelled
+	Transform layer
+	Transform Selection
+	Transform selection
+	Trim start
+	Turbulence
+	Type a frame number to go there
+	Type the text; Ctrl+Enter places it, Escape drops it
+	Undid {action}
+	Undo / redo
+	Undo everything still remembered
+	Undo History
+	Undo memory
+	Undo step
+	Unlock Layer
+	Unlock Transparency
+	Unpin This Frame
+	Update Marker
+	Update paint in this colour
+	Use Brush
+	Use brush {name}
+	Use Colour
+	Use for This Shot
+	Use for {mouth}
+	Vector lines
+	Vertical Exposure Sheet
+	Video (MP4, H.264)
+	Video (MP4, H.264)…
+	View rotation; click to set it back to 0°
+	Vignette
+	Vivid light
+	Watercolour
+	Watercolours
+	Wavelength
+	WebP Image, Current Frame
+	WebP Image, Current Frame…
+	Went to step {n}
+	Wet mixing
+	Wet wash
+	Whole shot (1 to {n})
+	Wide (E)
+	Wide chalk
+	Width and height must be more than zero
+	Window puts it back
+	Wrote {file}
+	XDTS Exposure Sheet with Drawings
+	XDTS Exposure Sheet with Drawings…
+	Zoom blur
+	Zoom in / out
+	Zoom the timeline in
+	Zoom the timeline out
+	Zoom view
+	{done} steps, {undone} to redo
+	{drawings} drawings ({unused} not exposed)
+	{drawing} (held)
+	{fps} fps playback · {ms} ms/frame
+	{f} frames, {v} (Escape cancels)
+	{hint} (changed; right-click to reset)
+	{icon}, on
+	{key} was taken from “{command}”
+	{layer}, frame {frame}
+	{layer}, frame {frame}: {cell}
+	{name} (missing)
+	{name} ({n} frames)
+	{name} and {n} more
+	{name} bar
+	{name} curve: {count} keys
+	{name} is a favourite
+	{name} is no longer a favourite
+	{name}, {category}, favourite
+	{n} brushes
+	{n} frames
+	{n} frames at {w}×{h}
+	{n} images, from frame {frame}
+	{n} keys
+	{panel} is back in its place
+	{panel} panel menu
+	{tool} selected
+	{tool} settings reset
+	{tool}; hold or right-click for the other {group} tools
+	{workspace} back to its first layout
+	{workspace} is back to its first layout
+	{workspace} workspace
+	“{layer}” hangs from
+	“{layer}” hangs from no peg
+	“{name}” has changes that are not saved. Save the shot first?

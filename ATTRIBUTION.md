@@ -2034,6 +2034,14 @@ independent native-speaker and live RTL validation are pending.
 
 18 original Hebrew rows by @nocturney with ChatGPT assistance, written from the plain meaning of the English in FilmCraft at `a8cd4562540f1298bc172e3b51acac5076600852` (source: `crates/ui-egui/src/panels/menu_dialogs.rs` and `crates/ui-egui/src/panels/export_mode/settings.rs`). Coverage lead: craft-i18n#701; no wording from other locales was used. Existing Hebrew wording and credits retained. All added rows are listed as Drafts; independent native-speaker review and installed RTL verification remain pending.
 
+## ToonCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-25)
+
+405 rows of `locales/pt-br/tooncraft.tsv`, from `Pressure used when drawing with a mouse` to `“{name}” has
+changes that are not saved.…`. The English comes from the `de` catalog in this repository; the app source is not
+public, so it was not checked there. They were translated with Claude Code for Lucas Batista (@batistalucasv)
+from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is
+recorded. 405 are listed in `drafts/pt-br/`.
+
 ## FilmCraft: Hebrew effect selection recovery notices (2026-12-10)
 
 Two additional original Hebrew rows by @nocturney (ChatGPT-assisted), from FilmCraft at `a8cd4562540f1298bc172e3b51acac5076600852`: `crates/ui-egui/src/panels/eyedropper.rs` and `crates/ui-egui/src/panels/effect_controls/values.rs`. The app source establishes the meaning; no other locale wording was used. Existing rows retained. Both are listed as Drafts; native-speaker and installed RTL review pending.

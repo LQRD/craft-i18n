@@ -1511,3 +1511,143 @@ file-filter	Applications
 	at the start of a word
 @msg	at/rect lie outside the canvas
 	Attack
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	attribute `{key}` must be average or userDefined, not {v}
+@msg	attribute must be size|leading|tracking|kerning|baselineShift
+	Attribute:
+	Attributes Panel Options
+@msg	attrs must be an object
+	Auto Select GIF/JPEG
+	Auto-Between
+	Auto-Centered
+	Auto-Overlap
+	Auto-Sliced
+@msg	AutoCADColors.TrueColors needs AutoCADRelease18 or a later version
+@msg	AutoCADExportFileFormat.DWG needs AutoCADRelease15 or a later version
+@msg	autoLeading cannot be turned off: the auto leading here is {bad} points, outside 0.1 to 5000
+	Automatic Plane Positioning
+@msg	Automatic Plane Positioning is off: turn on anchorPoint or gridlineIntersection (perspective.widget.options)
+	Automatic Render Threads
+@msg	automaticAlignTo must be true or false
+@msg	automation path rejected: the folder's name isn't valid text
+@msg	automation path rejected: {_1} isn't valid text
+@msg	automation path rejected: {command} writes the Language packs into the font store the Craft apps share, outside the automation roots
+@msg	automation path rejected: {why}: {path}
+	Average & Join
+	Average & Join…
+	Axis Angle
+@msg	axis must be "horizontal", "vertical" or an angle in degrees {range}, not `{given}`
+@msg	axis must be "vertical", "horizontal" or an angle in degrees, not `{given}`
+	Back to skills
+@msg	background {v}: a color such as "#808080"
+@msg	backgroundContents must be transparent or white
+@msg	bad `runs`: {e}
+@msg	bad AES key
+@msg	bad agent setting: {e}
+@msg	bad arrowScale
+@msg	bad base64
+@msg	bad color {c}
+@msg	bad colour
+@msg	bad colour in `colors`
+@msg	bad colour {v}
+@msg	bad colour {v} in groupColors
+@msg	bad cross-reference entry
+@msg	bad cross-reference table
+@msg	bad current colour {v}
+@msg	bad dataBase64
+@msg	bad edit
+@msg	bad fit: {e}
+@msg	bad model {other} (keep, new or document)
+@msg	bad new colour {v}
+@msg	bad object
+@msg	bad object number
+@msg	bad offset
+@msg	bad path data: {e}
+@msg	bad point {v}: expected [x, y]
+@msg	bad point {v}: expected [x, y] or [x, y, pressure]
+@msg	bad range
+@msg	bad reference
+@msg	bad trailer size
+@msg	bad {key} {v}
+@msg	bad {k} colour
+	Bake
+	Baltic
+	Banner Hems and Grommets
+	Banner Hems and Grommets…
+	Based on:
+@msg	basedOnUnits: unknown units `{u}`
+@msg	baseFrame must be a TextFrame
+@msg	baseFrame: a frame of its story is hidden or locked
+@msg	baseFrame: only area type and type on a path can be threaded
+@msg	baseFrame: the frame is in another document
+@msg	baseFrame: type made from a path inside a compound path cannot be threaded
+@msg	baselineShift must be from -1296 to 1296 points
+	Basic Character Formats
+	Basic Paragraph Formats
+@msg	Batch cannot play an action with a stop
+@msg	Batch cannot play an action with a View menu step
+@msg	batches cannot nest
+	Beads
+	Bearing
+	Before Global Edit starts, with the Selection tool active and one object selected, the other objects Start Global Edit would take are outlined, except while a drag edits the document; off, they are outlined only while Global Edit is on.
+	Before Latin Text
+	Behind Object
+	Below Object
+	Bends art by dragging pins placed on it.
+@msg	bevel custom needs {BEVEL_PROFILE}, the bevel's points
+@msg	bevel must be none or one of {_1}, or custom with {BEVEL_PROFILE}
+	Bevels
+@msg	bind something to a variable first
+	Blade Depth:
+	Blade Offset (mm):
+@msg	bleed must be 0–{MAX_BLEED} pt: a number, [top, bottom, left, right] or {{top, bottom, left, right}}
+@msg	blend must be a mode name
+@msg	Blend Options is no longer open
+@msg	blendingMode needs a BlendModes value
+	Blends
+liquify-kind	blends
+liquify-tool	Bloat
+	Bloom
+	Blossom Chain
+@msg	BMP depth {_1}: 1, 4, 8, 16, 24 or 32 bits per pixel
+@msg	BMP encoding failed: {width} × {height} pixels doesn't fit the format or the pixel buffer
+	Bold Stipple
+@msg	Boolean.prototype.{name} was called on a value that is not a Boolean
+	Boss Alert
+	Botanical Sprig
+	Bottom Left Corner
+	Bottom Right Corner
+	Bow
+	Box
+	Brass
+	Brightness Jitter
+	Broken Hatching
+	Browser storage
+@msg	brush must be a name or null
+	Brush Options
+	Brush Preview
+@msg	Brush.name is read-only
+@msg	Brush.remove is not available
+@msg	brushes VectorCraft can't read yet were left out of the Brushes panel ({_1})
+@msg	Brushes.removeAll is not available
+	Buff
+	built in
+	Bulgarian
+	Bullets
+	Bullets and Numbering can only change the document where it was opened.
+	Burlap Sack
+	Burn Aura
+	Burst
+	Burst Ray
+	Bus Lines
+	Button
+	By Columns
+@msg	by must be a number
+	By Rows
+	By Stacking Order
+@msg	byColor can't regroup a trace with a live Pathfinder effect: expand without byColor
+@msg	byColor must be true or false
+@msg	byColor needs the seam fills' group under every path: move it to the bottom or delete it
+@msg	call depth
+@msg	can't add page thumbnails: {why}
+@msg	can't add the editing data for other apps: {why}

@@ -823,3 +823,408 @@
 	Preferences not saved: {error}	Preferências não salvas: {error}
 	Preset name	Nome da predefinição
 	Press a key…	Pressione uma tecla…
+	Pressure used when drawing with a mouse	Pressão usada ao desenhar com o mouse
+	Previous / next frame	Quadro anterior / próximo
+	Previous / next frame (timeline: move)	Quadro anterior / próximo (linha do tempo: mover)
+	Previous colour #{hex}	Cor anterior #{hex}
+	Previous Drawing	Desenho anterior
+	Previous drawing	Desenho anterior
+	Previous Frame	Quadro anterior
+	Previous frame	Quadro anterior
+	Previous Key Drawing	Desenho-chave anterior
+	Previous key drawing	Desenho-chave anterior
+	Previous Marker	Marcador anterior
+	Previous marker	Marcador anterior
+	ProRes 4444 with Alpha (MOV)	ProRes 4444 com alfa (MOV)
+	ProRes 4444 with Alpha (MOV)…	ProRes 4444 com alfa (MOV)…
+	Pucker (U W Q)	Bico (U W Q)
+	Purge Unused Drawings	Limpar desenhos não usados
+	Put the current layer in a new folder inside its folder	Coloca a camada atual em uma nova pasta dentro da pasta dela
+	Put this brush's own settings back (the colour stays)	Restaurar os ajustes próprios deste pincel (a cor permanece)
+	Put this tab's settings back	Restaurar os ajustes desta aba
+	Quarter size	Um quarto do tamanho
+	Quit	Sair
+	Radial, mirrored	Radial, espelhada
+	Re-time Between Keys	Retemporizar entre chaves
+	Re-time Layer	Retemporizar camada
+	Re-time the selected frames (or the whole layer)	Retemporiza os quadros selecionados (ou a camada inteira)
+	Re-timed on {n}s; no drawing was deleted	Retemporizado em {n}s; nenhum desenho foi excluído
+	Reach	Alcance
+	Recent colour #{hex}	Cor recente #{hex}
+	Recent colours	Cores recentes
+	Recent shots	Tomadas recentes
+	Recent shots not saved: {error}	Tomadas recentes não salvas: {error}
+	Recolour Every Drawing of the Layer	Recolorir todos os desenhos da camada
+	Recolour Layer	Recolorir camada
+	Recoloured	Recolorido
+	Recover unsaved work	Recuperar trabalho não salvo
+	Recovered; save to keep it	Recuperado; salve para mantê-lo
+	Rectangle select	Seleção retangular
+	Redid {action}	{action} refeita
+	Redo step	Refazer etapa
+	Redo up to here	Refazer até aqui
+	Redo {action}	Refazer {action}
+	Reference	Referência
+	Reference image added under the drawing, locked	Imagem de referência adicionada sob o desenho, bloqueada
+	Reference Image…	Imagem de referência…
+	Reload Library	Recarregar biblioteca
+	Remove All Rulers	Remover todas as réguas
+	Remove Area	Remover área
+	Remove clip {n}	Remover clipe {n}
+	Remove clip {n} volume key	Remover chave de volume do clipe {n}
+	Remove from Library	Remover da biblioteca
+	Remove Key	Remover chave
+	Remove Marker	Remover marcador
+	Remove Marker Here	Remover marcador aqui
+	Remove opacity key	Remover chave de opacidade
+	Remove point	Remover ponto
+	Remove Sound	Remover som
+	Remove this ruler	Remover esta régua
+	Remove this shake	Remover este tremor
+	Remove Unused Drawings	Remover desenhos não usados
+	Remove {name}	Remover {name}
+	Remove {name} from favourites	Remover {name} dos favoritos
+	Remove {name} key	Remover chave de {name}
+	Removed {count} unused drawings	{count} desenhos não usados removidos
+	Rename Brush…	Renomear pincel…
+	Rename Item	Renomear item
+	Rename Item…	Renomear item…
+	Rename Layer	Renomear camada
+	Rename Layer…	Renomear camada…
+	Rename Swatch…	Renomear amostra…
+	Repaint	Repintar
+	Repeat Selected Frames	Repetir quadros selecionados
+	Resampling	Reamostragem
+	Reset All Shortcuts	Redefinir todos os atalhos
+	Reset Brush	Redefinir pincel
+	Reset Panel	Redefinir painel
+	Reset Panels	Redefinir painéis
+	Reset Rotation	Redefinir rotação
+	Reset Tool Settings	Redefinir ajustes da ferramenta
+	Reset Workspace	Redefinir espaço de trabalho
+	Reset {what}	Redefinir {what}
+	Resize	Redimensionar
+	Resize keeping any part of the picture in place, or crop to the camera	Redimensiona mantendo qualquer parte da imagem no lugar, ou corta no enquadramento da câmera
+	Rest	Repouso
+	Restore Defaults	Restaurar padrões
+	Result blend	Mesclagem do resultado
+	Reverse Selected Frames	Inverter quadros selecionados
+	Ripple	Ondulação
+	Rotate 90°	Girar 90°
+	Rotate 90° Clockwise	Girar 90° no sentido horário
+	Rotate 90° clockwise	Girar 90° no sentido horário
+	Rotate 90° Counter-clockwise	Girar 90° no sentido anti-horário
+	Rotate 90° counter-clockwise	Girar 90° no sentido anti-horário
+	Rotate Drawing 90° Clockwise	Girar desenho 90° no sentido horário
+	Rotate Drawing 90° Counter-clockwise	Girar desenho 90° no sentido anti-horário
+	Rotate Left	Girar para a esquerda
+	Rotate Right	Girar para a direita
+	Rotate view	Girar visualização
+	Round	Redondo
+	Round (O)	Redonda (O)
+	Ruler move cancelled	Movimento da régua cancelado
+	Rulers on: strokes started near a grid line follow it; right-click Rulers to add a ruler	Réguas ativadas: traçados iniciados perto de uma linha da grade a seguem; clique com o botão direito em Réguas para adicionar uma régua
+	S-curve	Curva em S
+	Safe area	Área segura
+	Safe Areas	Áreas seguras
+	Saturation and brightness	Saturação e brilho
+	Saturation jitter	Variação da saturação
+	Save / save as	Salvar / salvar como
+	Save as Preset	Salvar como predefinição
+	Save Current Brush Into	Salvar pincel atual em
+	Save Drawing File…	Salvar arquivo de desenho…
+	Save Item to My Drawings	Salvar item em Meus desenhos
+	Save New Version	Salvar nova versão
+	Save new version	Salvar nova versão
+	Save Palette…	Salvar paleta…
+	Save Stack…	Salvar pilha…
+	Save the shot before quitting?	Salvar a tomada antes de sair?
+	Save this layer's effects to a file (.toonfx)	Salvar os efeitos desta camada em um arquivo (.toonfx)
+	Save to Library	Salvar na biblioteca
+	Save Workspace As…	Salvar espaço de trabalho como…
+	Saved brush {name}	Pincel {name} salvo
+	Saved to the library as {name}	Salvo na biblioteca como {name}
+	Saved workspace {name}	Espaço de trabalho {name} salvo
+	Saved {file}	{file} salvo
+	Saved {file} ({size} KB)	{file} salvo ({size} KB)
+	Scale 200 %	Escala de 200 %
+	Scale 50 %	Escala de 50 %
+	Scale X	Escala X
+	Scale Y	Escala Y
+	Scatter	Dispersão
+	Scene	Cena
+	Scene Settings	Configurações da cena
+	Scene Settings…	Configurações da cena…
+	Search brushes	Pesquisar pincéis
+	Search commands	Pesquisar comandos
+	Select a range of frames in the exposure sheet first	Selecione primeiro um intervalo de quadros na folha de exposição
+	Select everything that is not selected (Ctrl+Shift+I)	Seleciona tudo o que não está selecionado (Ctrl+Shift+I)
+	Select frames	Selecionar quadros
+	Select Layer Above	Selecionar camada acima
+	Select Layer Below	Selecionar camada abaixo
+	Select Pixels of This Colour	Selecionar pixels desta cor
+	Select something first	Selecione algo primeiro
+	Select tool, select all	Ferramenta de seleção, selecionar tudo
+	Selected frames	Quadros selecionados
+	Selected {n} pixels	{n} pixels selecionados
+	Set a key at the current frame with the peg's values there	Cria uma chave no quadro atual com os valores que o pino tem nele
+	Set In	Definir entrada
+	Set Key	Definir chave
+	Set Loop In Here	Definir início do loop aqui
+	Set Loop Out Here	Definir fim do loop aqui
+	Set Name	Nome do conjunto
+	Set Out	Definir saída
+	Shadow colour	Cor da sombra
+	Shake the camera for 12 frames from the current frame	Tremer a câmera por 12 quadros a partir do quadro atual
+	Shakes	Tremores
+	Shape from tilt	Forma pela inclinação
+	Sheet	Folha
+	Sheet and timeline	Folha e linha do tempo
+	Sheet down the page (layers as columns)	Folha na vertical (camadas como colunas)
+	Shift: 15° lines, squares, circles	Shift: linhas a 15°, quadrados, círculos
+	Shortcut changed	Atalho alterado
+	Shortcut…	Atalho…
+	Shot	Tomada
+	Shot colours	Cores da tomada
+	Shot length	Duração da tomada
+	Shots you open or save are listed here.	As tomadas que você abrir ou salvar aparecem aqui.
+	Show a mouth drawing at the current frame, then press its “Use” button.	Mostre um desenho de boca no quadro atual e pressione o botão “Usar” dela.
+	Show and edit this value	Mostrar e editar este valor
+	Show Layer	Mostrar camada
+	Show layers labelled	Mostrar camadas com o rótulo
+	Show onion skin	Mostrar papel vegetal
+	Show pinned frames	Mostrar quadros fixados
+	Show the camera frame	Mostrar o quadro da câmera
+	Show the next drawing of the layer here	Mostrar aqui o próximo desenho da camada
+	Show the previous drawing of the layer here	Mostrar aqui o desenho anterior da camada
+	Show the start window when opening with no shot	Mostrar a janela inicial ao abrir sem uma tomada
+	Show this drawing at the current frame, leaving the frames after it as they are	Mostra este desenho no quadro atual, deixando os quadros seguintes como estão
+	Show this layer only where the layer below has paint	Mostrar esta camada somente onde a camada abaixo tem pintura
+	Show this layer's onion skin (when it is the current layer, or with onion skin on every layer)	Mostrar o papel vegetal desta camada (quando ela for a atual, ou com o papel vegetal em todas as camadas)
+	Show this window at start	Mostrar esta janela ao iniciar
+	Show {category} brushes	Mostrar pincéis de {category}
+	Show {layer}	Mostrar {layer}
+	Show {name} here	Mostrar {name} aqui
+	Shows the item's own drawings: drawing on one changes every linked use	Mostra os desenhos do próprio item: desenhar em um deles altera todos os usos vinculados
+	Shrink	Encolher
+	Shrink Selection	Encolher seleção
+	Silence below	Silêncio abaixo de
+	Similar pixels	Pixels semelhantes
+	Size jitter	Variação do tamanho
+	Size preset	Predefinição de tamanho
+	Skew along x, degrees	Inclinação ao longo de x, em graus
+	Skew along y, degrees	Inclinação ao longo de y, em graus
+	Slow at both ends	Lento nas duas pontas
+	Slow end (1s to 3s)	Final lento (1s a 3s)
+	Slow start (3s to 1s)	Início lento (3s a 1s)
+	Smaller / bigger brush	Pincel menor / maior
+	Smaller brush	Pincel menor
+	Smallest size	Menor tamanho
+	Smear fade	Esmaecimento do borrão de movimento
+	Smooth lines	Suavizar linhas
+	Smoothing	Suavização
+	Smoothing for new brushes	Suavização para novos pincéis
+	Smudge	Borrar
+	Smudges	Borra
+	Snap strokes to grid lines	Ajustar traçados às linhas da grade
+	Snap to grid	Ajustar à grade
+	Soft airbrush	Aerógrafo suave
+	Soft blur	Desfoque suave
+	Soft eraser	Borracha suave
+	Soft light	Luz suave
+	Soft mask	Máscara suave
+	Soft pencil	Lápis macio
+	Soft smudge	Borrão suave
+	Solo {track}	Solo em {track}
+	Sound	Som
+	Sound {file} added	Som {file} adicionado
+	Sound {name}, starts at frame {frame}	Som {name}, começa no quadro {frame}
+	Sound…	Som…
+	Spacing chart: no next drawing	Gráfico de espaçamento: não há próximo desenho
+	Spacing chart: {n} drawings between frames {a} and {b}	Gráfico de espaçamento: {n} desenhos entre os quadros {a} e {b}
+	Split clip {n} here	Dividir clipe {n} aqui
+	Split opposite	Oposta dividida
+	Spread under lines	Espalhar sob as linhas
+	Square, 24 fps	Quadrado, 24 fps
+	Standard definition, 25 fps	Definição padrão, 25 fps
+	Standard definition, 30 fps	Definição padrão, 30 fps
+	Start	Início
+	Start (now)	Início (agora)
+	Start Sound Here	Iniciar som aqui
+	Starts at frame	Começa no quadro
+	Steady line (px)	Linha estável (px)
+	Step by	Avançar por
+	Step {n}: {label}	Etapa {n}: {label}
+	Step {n}: {label} (now)	Etapa {n}: {label} (agora)
+	Stepping by drawings, show only drawings marked as keys	Ao avançar por desenhos, mostrar somente os desenhos marcados como chave
+	Steps	Etapas
+	Steps after	Etapas depois
+	Steps before	Etapas antes
+	Stop Following the Line Layer	Parar de seguir a camada de linhas
+	Straight line from the last stroke	Linha reta a partir do último traçado
+	Straight ruler	Régua reta
+	Straightened	Endireitado
+	Stroke cancelled	Traçado cancelado
+	Stroke Selection	Traçar seleção
+	Stroke selection	Traçar seleção
+	stroke {ms} ms	traçado {ms} ms
+	Strokes follow rulers	Traçados seguem as réguas
+	Strokes only recolour paint that is already on the layer	Os traçados só recolorem a pintura que já está na camada
+	Strokes started near a ruler follow it; right-click to add rulers and choose grid snapping	Traçados iniciados perto de uma régua a seguem; clique com o botão direito para adicionar réguas e escolher o ajuste à grade
+	Swap colours	Trocar cores
+	Swap Drawing	Trocar desenho
+	Swap the current and previous colours	Trocar entre a cor atual e a anterior
+	Swap to the previous colour #{hex}	Trocar para a cor anterior #{hex}
+	Swatch #{hex}	Amostra #{hex}
+	Swatch changed	Amostra alterada
+	Swatch name	Nome da amostra
+	Swatch {name}, #{hex}	Amostra {name}, #{hex}
+	Symmetry	Simetria
+	Teeth on lip (F V)	Dentes no lábio (F V)
+	Text dropped	Texto descartado
+	Text placed	Texto inserido
+	TGA Sequence	Sequência TGA
+	TGA Sequence…	Sequência TGA…
+	That brush is not in the library	Esse pincel não está na biblioteca
+	The basic palette cannot be changed; add the colour to a palette of the shot	A paleta básica não pode ser alterada; adicione a cor a uma paleta da tomada
+	The canvas stays in its place	A tela permanece no lugar
+	The current layer, from this frame	A camada atual, a partir deste quadro
+	The current tool is not a brush of this kind	A ferramenta atual não é um pincel deste tipo
+	The drawings' own colours	As cores dos próprios desenhos
+	the file is too large	o arquivo é grande demais
+	The flip set holds at most {n} frames	O conjunto de folheio comporta no máximo {n} quadros
+	The last save of this shot was interrupted and there is no backup.	O último salvamento desta tomada foi interrompido e não há backup.
+	The last save was interrupted and the backup does not open: {error}	O último salvamento foi interrompido e o backup não abre: {error}
+	The layer already hangs from a peg	A camada já está presa a um pino
+	The layer has no other drawing	A camada não tem outro desenho
+	The layer is locked	A camada está bloqueada
+	The other tools of this group	As outras ferramentas deste grupo
+	The picker in a window of its own	O seletor em uma janela própria
+	The selection is too detailed to keep; nothing changed	A seleção é detalhada demais para ser mantida; nada mudou
+	The shot has as many palettes as it can hold	A tomada já tem o máximo de paletas que comporta
+	The shot has no sound	A tomada não tem som
+	The size changes around the centre; Canvas Size… keeps another part in place. Each change is one undo step.	O tamanho muda em torno do centro; Tamanho da tela… mantém outra parte no lugar. Cada alteração é uma etapa de desfazer.
+	The tool has no brush	A ferramenta não tem pincel
+	There is no layer above	Não há camada acima
+	There is no layer below	Não há camada abaixo
+	Thicken lines	Engrossar linhas
+	This frame	Este quadro
+	This layer	Esta camada
+	This layer already has a colour layer; another one follows it too	Esta camada já tem uma camada de cor; outra também a segue
+	This layer gets its own steps, opacity and colours; the others keep the shot's	Esta camada tem suas próprias etapas, opacidade e cores; as outras mantêm as da tomada
+	This layer hangs from no peg: add one from the tool options	Esta camada não está presa a nenhum pino: adicione um nas opções da ferramenta
+	This tool has no brush settings	Esta ferramenta não tem ajustes de pincel
+	Three-way	Tríade
+	TIFF Sequence	Sequência TIFF
+	TIFF Sequence…	Sequência TIFF…
+	Timeline options	Opções da linha do tempo
+	Timing	Tempo
+	Timing preset	Predefinição de tempo
+	Timing: a tall timeline with the timing, peg and camera panels in front	Tempo: uma linha do tempo alta com os painéis de tempo, pino e câmera à frente
+	Tint after	Tonalidade depois
+	Tint before	Tonalidade antes
+	Tint colour	Cor da tonalidade
+	Tinted	Tonalizado
+	Tinted before and after	Tonalizado antes e depois
+	Tip	Ponta
+	Tip angle	Ângulo da ponta
+	Tip from Image…	Ponta a partir de imagem…
+	Tip shape	Forma da ponta
+	to	até
+	Tone curve	Curva de tons
+	Tongue (L TH)	Língua (L TH)
+	Too many presets	Predefinições demais
+	Too many saved workspaces	Espaços de trabalho salvos demais
+	Tool: {tool}	Ferramenta: {tool}
+	ToonCraft found a recovery copy from {when} that is newer than the shot. Open it?	O ToonCraft encontrou uma cópia de recuperação de {when} mais recente que a tomada. Abri-la?
+	ToonCraft shot	Tomada do ToonCraft
+	Top and bottom	Acima e abaixo
+	Touching only	Somente o que se toca
+	Track	Faixa
+	Track {n}	Faixa {n}
+	Transform cancelled	Transformação cancelada
+	Transform layer	Transformar camada
+	Transform Selection	Transformar seleção
+	Transform selection	Transformar seleção
+	Trim start	Cortar início
+	Turbulence	Turbulência
+	Type a frame number to go there	Digite um número de quadro para ir até ele
+	Type the text; Ctrl+Enter places it, Escape drops it	Digite o texto; Ctrl+Enter o insere, Escape o descarta
+	Undid {action}	{action} desfeita
+	Undo / redo	Desfazer / refazer
+	Undo everything still remembered	Desfazer tudo o que ainda está na memória
+	Undo History	Histórico de desfazer
+	Undo memory	Memória de desfazer
+	Undo step	Etapa de desfazer
+	Unlock Layer	Desbloquear camada
+	Unlock Transparency	Desbloquear transparência
+	Unpin This Frame	Desafixar este quadro
+	Update Marker	Atualizar marcador
+	Update paint in this colour	Atualizar a pintura nesta cor
+	Use Brush	Usar pincel
+	Use brush {name}	Usar pincel {name}
+	Use Colour	Usar cor
+	Use for This Shot	Usar nesta tomada
+	Use for {mouth}	Usar para {mouth}
+	Vector lines	Linhas vetoriais
+	Vertical Exposure Sheet	Folha de exposição vertical
+	Video (MP4, H.264)	Vídeo (MP4, H.264)
+	Video (MP4, H.264)…	Vídeo (MP4, H.264)…
+	View rotation; click to set it back to 0°	Rotação da visualização; clique para voltar a 0°
+	Vignette	Vinheta
+	Vivid light	Luz vívida
+	Watercolour	Aquarela
+	Watercolours	Aquarelas
+	Wavelength	Comprimento de onda
+	WebP Image, Current Frame	Imagem WebP, quadro atual
+	WebP Image, Current Frame…	Imagem WebP, quadro atual…
+	Went to step {n}	Foi para a etapa {n}
+	Wet mixing	Mistura úmida
+	Wet wash	Aguada úmida
+	Whole shot (1 to {n})	Tomada inteira (1 a {n})
+	Wide (E)	Larga (E)
+	Wide chalk	Giz largo
+	Width and height must be more than zero	A largura e a altura devem ser maiores que zero
+	Window puts it back	O menu Janela o traz de volta
+	Wrote {file}	{file} gravado
+	XDTS Exposure Sheet with Drawings	Folha de exposição XDTS com desenhos
+	XDTS Exposure Sheet with Drawings…	Folha de exposição XDTS com desenhos…
+	Zoom blur	Desfoque de zoom
+	Zoom in / out	Aumentar / diminuir zoom
+	Zoom the timeline in	Aumentar o zoom da linha do tempo
+	Zoom the timeline out	Diminuir o zoom da linha do tempo
+	Zoom view	Zoom da visualização
+	{done} steps, {undone} to redo	{done} etapas, {undone} para refazer
+	{drawings} drawings ({unused} not exposed)	{drawings} desenhos ({unused} não expostos)
+	{drawing} (held)	{drawing} (mantido)
+	{fps} fps playback · {ms} ms/frame	reprodução a {fps} fps · {ms} ms/quadro
+	{f} frames, {v} (Escape cancels)	{f} quadros, {v} (Escape cancela)
+	{hint} (changed; right-click to reset)	{hint} (alterado; clique com o botão direito para redefinir)
+	{icon}, on	{icon}, ativado
+	{key} was taken from “{command}”	{key} foi retirada de “{command}”
+	{layer}, frame {frame}	{layer}, quadro {frame}
+	{layer}, frame {frame}: {cell}	{layer}, quadro {frame}: {cell}
+	{name} (missing)	{name} (ausente)
+	{name} ({n} frames)	{name} ({n} quadros)
+	{name} and {n} more	{name} e mais {n}
+	{name} bar	Barra {name}
+	{name} curve: {count} keys	Curva de {name}: {count} chaves
+	{name} is a favourite	{name} é um favorito
+	{name} is no longer a favourite	{name} não é mais um favorito
+	{name}, {category}, favourite	{name}, {category}, favorito
+	{n} brushes	{n} pincéis
+	{n} frames	{n} quadros
+	{n} frames at {w}×{h}	{n} quadros em {w}×{h}
+	{n} images, from frame {frame}	{n} imagens, a partir do quadro {frame}
+	{n} keys	{n} chaves
+	{panel} is back in its place	{panel} voltou ao seu lugar
+	{panel} panel menu	Menu do painel {panel}
+	{tool} selected	{tool} selecionada
+	{tool} settings reset	Ajustes de {tool} redefinidos
+	{tool}; hold or right-click for the other {group} tools	{tool}; segure ou clique com o botão direito para ver as outras ferramentas de {group}
+	{workspace} back to its first layout	{workspace} de volta ao layout inicial
+	{workspace} is back to its first layout	{workspace} voltou ao layout inicial
+	{workspace} workspace	Espaço de trabalho {workspace}
+	“{layer}” hangs from	“{layer}” está presa a
+	“{layer}” hangs from no peg	“{layer}” não está presa a nenhum pino
+	“{name}” has changes that are not saved. Save the shot first?	“{name}” tem alterações não salvas. Salvar a tomada primeiro?

@@ -951,3 +951,142 @@ liquify-kind	repeats
 @msg	rulerPAR must be from 0.1 to 10
 	Run
 	Run on its own when the selection, a document or a layer changes
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+	Run Script
+	Run Startup Scripts
+	Run these commands on the document: {ids}
+@msg	run(input, params) returned no output object
+@msg	Running a script
+	Runs the scripts in the Startup Scripts folder when VectorCraft starts and before each script from File › Scripts; not in Safe Mode.
+	Sample Key Color from Brush Preview
+	Sample Text:
+@msg	sampled text would exceed the canvas (coordinates out of range)
+	Sand
+	Sanskrit
+	Saturation Jitter
+	Save As Preset…
+@msg	Save canceled
+	Save Changes
+	Save Changes to File Automatically
+	Save Color Group to Swatches
+	Save Color Table
+	Save Every
+	Save Files Opened by the Host Page Back Under Their Name
+	Save Gradient Preset
+	Save Gradient Preset…
+	Save Proof Setup…
+	Save sends a document the hosting page opened back to the page under the file's name and in its format; a file VectorCraft can't save back still asks. Off, the first Save asks for a name and a format.
+@msg	save the document first: copy puts the file in its folder
+	Save to File Every
+@msg	saveAs options must be IllustratorSaveOptions, EPSSaveOptions or PDFSaveOptions
+	Saved names can only be edited in the document this dialog was opened for.
+	Saved Proof Setups
+@msg	saved proof setups need the preferences folder, which this run doesn't have
+	Saved Selection
+	Saved View
+@msg	Saved {_1}
+@msg	Saved {name}
+	Scale (%):
+@msg	scale `{s}`: a factor such as 2x, a width (100w), a height (100h) or a resolution (72ppi)
+	Scale by Percentage…
+	Scale mode
+@msg	scale must be a number above 0, at most 64
+@msg	scale must be non-zero
+	Scale Presets
+@msg	scale: give one percentage, or the same width and height, while scale.linked is on (linked: false scales them apart)
+	Scale: Maximum
+	Scale: Mode
+@msg	scale: width ({_1}%) and height ({_2}%) must be equal while scale.linked is on
+@msg	scaleTypeValue must be {range} with ExportForScreensScaleType.{how}
+@msg	scaleX and scaleY must not be 0
+liquify-tool	Scallop
+	Scallops
+@msg	scheme tint needs a `swatch`: a global or spot color swatch
+@msg	scope applies to a click: leave out points
+@msg	scope each and paths go together: paths lists entries of ids and path, in place of ids, path and folder
+@msg	scope missingInFolder takes path: the folder of that file is searched for the other missing links
+@msg	scope must be "one", "connected" or "samePaint"
+@msg	scope must be selection or all (got {other})
+@msg	scope {v} is not each|selected|all|missingInFolder
+	Scratches
+preflight-output	Screen
+	Screen:
+	Screening
+@msg	scribble is too long
+	Script Alert
+	Script Console
+	Script File Access
+@msg	Script file access denied
+@msg	Script file access denied: {_1}
+@msg	Script file access denied: {_1} isn't valid text
+@msg	Script file access denied: {path}
+@msg	Script file access is unavailable on the web
+@msg	Script file access revoked
+@msg	Script file access to the app's own folders is not allowed
+@msg	Script file cannot be decoded
+@msg	Script file cannot encode the text
+@msg	Script file could not be read
+@msg	Script file could not be written
+@msg	Script file dialogs need a person to answer them
+@msg	Script file does not exist
+@msg	Script file exceeds 8 MiB
+@msg	Script file hidden setting cannot be changed
+@msg	Script file is not a regular file
+@msg	Script file is not open
+@msg	Script file is not open for writing
+@msg	script file is not UTF-8 text: {value}
+@msg	Script file is open for writing
+@msg	Script file is read-only
+@msg	script file is too large: {specifier}
+@msg	Script file name is already in use
+@msg	Script file name must be a name without a folder
+@msg	Script file open mode must be r, w, e or a
+@msg	Script file path exceeds 32,767 characters
+@msg	Script file path is not valid UTF-8
+@msg	Script file permission can be kept only for a script run from a file
+@msg	Script file permission could not be saved
+@msg	script file read refused: {specifier}
+@msg	Script files cannot be opened in another application
+@msg	Script files cannot make aliases
+@msg	Script folder has more than 2,048 entries
+@msg	Script folder is a file
+@msg	Script folder is not empty
+@msg	Script folder mask takes too many steps to match
+@msg	Script has 256 files open
+	Script Palette Event
+@msg	script source limit reached (32 MiB)
+	Scroll
+	Scroll Sideways with Command + Wheel
+	Scroll Sideways with Ctrl + Wheel
+	Scrollwork
+	Scrunch:
+	Search commands
+	Search Commands
+	Search commands, tools, panels and effects
+	Search images
+	Search menus
+	Search settings
+@msg	seconds must be a whole number from 1 to 60
+	Seed:
+	Segment Angle
+@msg	segment does not exist
+	Segmented color wheel
+	Select a 3D object to map the graphic onto it.
+@msg	select a blend to set easing or color shift
+	Select a character with the Type tool to see its alternates.
+@msg	select a color group in the Swatches panel, or pass group
+@msg	select a compound shape
+@msg	select a crease, partial cut or perforation line that is neither locked nor hidden
+@msg	Select a dimension first
+@msg	select a flare
+@msg	select a graph
+@msg	select a layer
+	Select a parametric shape to edit it. With none selected, these set the next shape.
+@msg	select a path that is neither locked nor hidden: text, images and symbol instances can't have a fold line role
+@msg	select a path, a compound path or an embedded image
+@msg	select a Shaper group
+@msg	select a text object
+	Select Affected Objects
+@msg	select an image with a color mask
+@msg	select an image, or pass id
+@msg	select an object (or pass `id`)

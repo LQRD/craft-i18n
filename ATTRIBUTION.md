@@ -985,6 +985,20 @@ native-speaker review of these rows is recorded. 139 are listed in `drafts/pt-br
 
 Migrates 41 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 3666f253d356324cf0523bb2cd385209a4505d55); 29 verbatim, 12 terminology or clarity refinements with ChatGPT assistance. English keys corroborated in current German and Arabic source tables at 48f8430dcdd0738dc1355e66dfa9a7a8f7380830. Existing app and shared/pending shared rows excluded. New rows listed as Drafts; no independent native-speaker or live RTL review recorded. No other product localization consulted or copied.
 
+## VectorCraft: Brazilian Portuguese rows, part 32 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `Run Script` to `` select an object (or pass `id`) ``. The
+English was checked against `vectorcraft@a12ab85c`, and for 1 shared-widget row against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 78 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 1 more started from that wording and was reworded
+in review, AI-assisted. The other 60 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## DesignCraft: Hebrew Links panel controls (existing catalog migration)
 
 Migrates 12 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 3666f253d356324cf0523bb2cd385209a4505d55); seven verbatim and five AI-assisted wording refinements for linked text flows, relinking and placed graphics. Exact English keys verified in the current official source at b216db5047b0161b4a3ab6830048fd4532af1727 (crates/ui-egui/src/panels/properties/links.rs) and prior German inventory. Existing app and shared/pending shared rows excluded. Rows are Drafts; independent native-speaker and live RTL review remain pending. No other product localization consulted or copied.

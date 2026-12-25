@@ -4840,9 +4840,16 @@ effect	Regular	Regular
 	Remove “{keyword}”	Remover “{keyword}”
 	Remove…	Remover…
 	Removing	Removendo
+	Remove Unused Texts	Remover textos não usados
+	Remove {count} Assets	Remover {count} ativos
+@msg	remove: this is not a ScriptUI window or control	remove: isto não é uma janela ou um controle do ScriptUI
+@msg	removeAll deletes at most {_1} layers at once	removeAll exclui no máximo {_1} camadas de uma vez
+	Removed SVG event {event}	Evento SVG {event} removido
 	Rename Action	Renomear ação
 	Rename Artboards	Renomear pranchetas
 	Rename Asset	Renomear ativo
+	Rename Button	Renomear botão
+	Rename Button…	Renomear botão…
 	Rename Character Style	Renomear estilo de caractere
 	Rename Data Set	Renomear conjunto de dados
 	Rename Data Set…	Renomear conjunto de dados…
@@ -4851,45 +4858,70 @@ effect	Regular	Regular
 	Rename Group…	Renomear grupo…
 	Rename Library	Renomear biblioteca
 	Rename Library Group	Renomear grupo de biblioteca
+	Rename Library Item	Renomear item da biblioteca
 	Rename Library…	Renomear biblioteca…
 	Rename Paragraph Style	Renomear estilo de parágrafo
 	Rename Preset	Renomear predefinido
+	Rename Profile	Renomear perfil
 	Rename Style	Renomear estilo
 	Rename Toolbar	Renomear barra de ferramentas
 	Rename Variable	Renomear variável
 	Rename View	Renomear visualização
 	Rename Workspace	Renomear espaço de trabalho
 diagnostics	render	renderização
+	Render Settings	Configurações de renderização
+	Render Threads	Threads de renderização
 	Render Threads (-1 = Automatic)	Threads de renderização (-1 = automático)
+	Rendered	Renderizado
 	Rendering intent:	Intenção de renderização:
+	Reopen Apply SVG Filter after reverting the drawing	Reabra Aplicar filtro SVG depois de reverter o desenho
+	Reopen Convert to Indexed Color after reverting the drawing	Reabra Converter para cores indexadas depois de reverter o desenho
+	Reopen Create Object Mosaic after Undo, Redo or a canceled edit.	Reabra Criar mosaico de objetos depois de Desfazer, Refazer ou de uma edição cancelada.
+	Reopen Document Setup after reverting the drawing.	Reabra Configuração do documento depois de reverter o desenho.
+	Reopen File Info after reverting the drawing	Reabra Informações do arquivo depois de reverter o desenho
+	Reopen Placement Options after Undo, Redo or a canceled edit.	Reabra Opções de posicionamento depois de Desfazer, Refazer ou de uma edição cancelada.
+	Reopen Raster Settings after Undo, Redo or a canceled edit.	Reabra Configurações de raster depois de Desfazer, Refazer ou de uma edição cancelada.
+	Reopen Rearrange Artboards after reverting the drawing	Reabra Reorganizar pranchetas depois de reverter o desenho
+	Reopen Symbolism Tools Options after reverting the drawing	Reabra Opções das ferramentas de simbolismo depois de reverter o desenho
+	Reopen the color adjustment after reverting the drawing	Reabra o ajuste de cor depois de reverter o desenho
 	Reorder	Reordenar
 	Reorder Appearance	Reordenar aparência
 	Reorder Appearance Item	Reordenar item de aparência
 	Reorder Artboards	Reordenar pranchetas
+@msg	Reordering a path inside a compound path is not available yet	Reordenar um caminho dentro de um caminho composto ainda não está disponível
 	Repeat Objects	Objetos de repetição
 	Repeat Options	Opções de repetição
 	Repeat Pathfinder	Repetir Pathfinder
 	Repeat Tab	Repetir parada de tabulação
 	Repeat {name}	Repetir {name}
+	Repeater	Repetidor
 	Repeating	Repetido
+	Repeats	Repetições
+liquify-kind	repeats	repetições
 	Replace & Find	Substituir e localizar
 	Replace Actions…	Substituir ações…
 	Replace All	Substituir tudo
 	Replace Brush Art	Substituir arte do pincel
 	Replace Font	Substituir fonte
+	Replace Image	Substituir imagem
 	Replace In	Substituir em
 	Replace it with another file, or ignore it: its images keep showing the preview saved with the document.	Substitua por outro arquivo, ou ignore-o: suas imagens continuam mostrando a pré-visualização salva com o documento.
+@msg	replace keeps the replaced object's place and transform: drop template, at and rect	replace mantém a posição e a transformação do objeto substituído: remova template, at e rect
 	Replace Missing Fonts	Substituir fontes ausentes
 	Replace Missing Fonts…	Substituir fontes ausentes…
 	Replace Pattern Art	Substituir arte do padrão
 	Replace Spine	Substituir coluna
 @msg	Replace Spine: select a blend and a path	Substituir coluna: selecione uma mesclagem e um caminho
 	Replace Symbol	Substituir símbolo
+	Replace the saved presets that have these names?	Substituir os predefinidos salvos que têm esses nomes?
+	Replace the selected 3D objects with the edges of their faces, as stroked paths.	Substitui os objetos 3D selecionados pelas arestas de suas faces, como caminhos com traçado.
 	Replace With Font	Substituir com fonte
 	Replace With Font From	Substituir com fonte de
 	Replace with Top Object	Substituir pelo objeto superior
 	Replace with Top Object…	Substituir pelo objeto superior…
 	Replace “{name}”, the file this document was opened from?	Substituir “{name}”, o arquivo do qual este documento foi aberto?
+@msg	replace: select the one object to replace	replace: selecione o único objeto a substituir
+@msg	replace: the object to replace was changed or deleted	replace: o objeto a ser substituído foi alterado ou excluído
 	Replaces the saved preset of that name.	Substitui o predefinido salvo com esse nome.
 	Replace…	Substituir…
 	Report copied	Relatório copiado
@@ -4898,7 +4930,10 @@ diagnostics	render	renderização
 	Reset Actions	Redefinir ações
 	Reset all	Redefinir tudo
 	Reset all 3D settings to their defaults.	Redefinir todas as configurações 3D para os padrões.
+	Reset all preferences to their defaults?	Redefinir todas as preferências para o padrão?
+	Reset All Preferences…	Redefinir todas as preferências…
 	Reset all Revolve settings to their defaults.	Restaurar os valores padrão de todas as configurações de revolução.
+	Reset All Warning Dialogs	Redefinir todas as caixas de diálogo de aviso
 	Reset Automation	Redefinir Automação
 	Reset Bar Actions	Redefinir ações da barra
 	Reset Bar Position	Redefinir posição da barra
@@ -4917,16 +4952,23 @@ diagnostics	render	renderização
 	Reset Panel	Redefinir painel
 	Reset Preferences	Redefinir preferências
 	Reset Printing and Proofing	Redefinir Impressão e prova
+	Reset Profile	Redefinir perfil
 	Reset Profiles	Redefinir perfis
+	Reset progress	Redefinir progresso
 	Reset Retype Panel	Redefinir painel Redigitar
 	Reset Rotate View	Redefinir visualização girada
 	Reset Ruler Origin	Redefinir origem das réguas
+	Reset Section	Redefinir seção
+	Reset Symbol Instance	Redefinir instância de símbolo
 	Reset Text Transform	Redefinir transformação do texto
 	Reset Text Transform and Scale	Redefinir transformação e escala do texto
 	Reset the rows to the artwork's colors	Redefinir as linhas para as cores da arte
 	Reset to Default	Redefinir para o padrão
 	Reset to default	Restaurar padrão
+	Reset to default: {value}	Redefinir para o padrão: {value}
 	Reset to Defaults	Redefinir para os padrões
+	Reset to Inverse	Redefinir para invertida
+	Reset to Linear	Redefinir para linear
 	Reset to White, Black	Redefinir para branco, preto
 	Reset Toolbar Position	Redefinir posição da barra de ferramentas
 	Reset Tracing	Redefinir Traçado de imagem
@@ -4948,13 +4990,24 @@ diagnostics	render	renderização
 	Reshape Spine Segment	Remodelar segmento da coluna
 	Reshape Tool	Ferramenta Remodelar
 	Reshape Type Area	Remodelar área de texto
+	Reshape Type Path	Remodelar caminho de texto
 	Resize	Redimensionar
 	Resize Artboard	Redimensionar prancheta
 	Resize Slice	Redimensionar fatia
 	Resize Type Area	Redimensionar área de texto
+	Resize Using Percentages	Redimensionar usando porcentagens
+	Resizes objects from a reference point.	Redimensiona objetos a partir de um ponto de referência.
+	Resizing Affects Density	Redimensionamento afeta a densidade
+	Resolution (ppi):	Resolução (ppi):
+	Resolution inside resource art or placed documents is not checked.	A resolução dentro de arte de recursos ou de documentos colocados não é verificada.
+@msg	resolution must be a number or screen|medium|high	resolution deve ser um número ou screen|medium|high
+@msg	resolution must be between 1 and 2400 ppi	resolution deve estar entre 1 e 2400 ppi
+	resolution unavailable	resolução indisponível
 @msg	resolutions must be between 1 and 2400 ppi	as resoluções devem estar entre 1 e 2400 ppi
+	Resource Nodes	Nós de recursos
 	Responsive	Responsivo
 	Restore every preference to its default (applied on OK)	Restaurar toda preferência ao padrão (aplicado em OK)
+	Restore Frame	Restaurar quadro
 	Restore Generated Table	Restaurar tabela gerada
 	Restore Recovered Documents	Restaurar documentos recuperados
 	Restored documents open unsaved: save them to keep them.	Os documentos restaurados abrem sem salvar: salve-os para mantê-los.
@@ -4963,11 +5016,46 @@ diagnostics	render	renderização
 	Restrict printing, editing and other tasks	Restringir impressão, edição e outras tarefas
 	Restricted Colors	Cores restritas
 @msg	result would exceed the canvas (coordinates out of range)	o resultado excederia a tela (coordenadas fora do intervalo)
+	Result:	Resultado:
+@plural	Result: {n}|Results: {n}	Resultado: {n}|Resultados: {n}
 	Reticulation	Reticulação
 	Reticulation…	Reticulação…
 	Retract Handles	Recolher alças
 	Retract Handles…	Recolher alças…
 	Retry	Tentar novamente
+	Retry All	Tentar todos novamente
+	Retry Plug-in	Tentar plug-in novamente
+	Return to the document where this dialog opened.	Volte ao documento em que esta caixa de diálogo foi aberta.
+	Return to the opening drawing, or reopen this dialog after File Revert.	Volte ao desenho em que a caixa de diálogo foi aberta ou reabra esta caixa de diálogo depois de Arquivo › Reverter.
+	Return to the original drawing to apply Blend Options.	Volte ao desenho original para aplicar as Opções de mesclagem.
+	Return to the original drawing to apply the effect	Volte ao desenho original para aplicar o efeito
+	Return to the original drawing to apply the envelope	Volte ao desenho original para aplicar o envelope
+	Return to the original drawing to apply the transform	Volte ao desenho original para aplicar a transformação
+	Return to the original drawing to apply these effects	Volte ao desenho original para aplicar estes efeitos
+	Return to the original drawing to apply Vector Halftone	Volte ao desenho original para aplicar o Meio-tom vetorial
+	Return to the original drawing to change its raster settings.	Volte ao desenho original para alterar as configurações de rasterização dele.
+	Return to the original drawing to change its symbol set density	Volte ao desenho original para alterar a densidade do conjunto de símbolos dele
+	Return to the original drawing to continue	Volte ao desenho original para continuar
+	Return to the original drawing to convert its images	Volte ao desenho original para converter as imagens dele
+	Return to the original drawing to create the mosaic.	Volte ao desenho original para criar o mosaico.
+	Return to the original drawing to create this swatch	Volte ao desenho original para criar esta amostra
+	Return to the original drawing to edit its brush	Volte ao desenho original para editar o pincel dele
+	Return to the original drawing to edit its SVG filters	Volte ao desenho original para editar os filtros SVG dele
+	Return to the original drawing to edit this swatch	Volte ao desenho original para editar esta amostra
+	Return to the original drawing to expand the artwork	Volte ao desenho original para expandir a arte
+	Return to the original drawing to export it	Volte ao desenho original para exportá-lo
+	Return to the original drawing to flatten its transparency	Volte ao desenho original para achatar a transparência dele
+	Return to the original drawing to make the blend.	Volte ao desenho original para criar a mesclagem.
+	Return to the original drawing to make the brush	Volte ao desenho original para criar o pincel
+	Return to the original drawing to place or edit the flare	Volte ao desenho original para inserir ou editar o brilho de lente
+	Return to the original drawing to place the file	Volte ao desenho original para colocar o arquivo
+	Return to the original drawing to print it	Volte ao desenho original para imprimi-lo
+	Return to the original drawing to replace its punctuation	Volte ao desenho original para substituir a pontuação dele
+	Return to the original drawing to save its library	Volte ao desenho original para salvar a biblioteca dele
+@msg	Return to the original drawing to save the PDF or its summary	Volte ao desenho original para salvar o PDF ou o resumo dele
+	Retype	Redigitar
+@msg	Retype failed: internal error: its thread stopped (please report this bug)	Falha ao redigitar: erro interno: a thread parou (relate este bug)
+@msg	Retype finished, but the document or its selection changed meanwhile: run it again	A redigitação terminou, mas o documento ou a seleção mudou nesse meio-tempo: execute-a novamente
 	Retype Preview	Visualização do painel Redigitar
 @msg	Retype: select outlined text (paths or compound paths)	Redigitar: selecione texto contornado (caminhos ou caminhos compostos)
 	Reverse Direction	Inverter direção
@@ -4980,10 +5068,40 @@ diagnostics	render	renderização
 	Reverse Spine	Inverter coluna
 	Reverse Triangle	Triângulo invertido
 	Revert to the saved version of “{name}”?	Reverter para a versão salva de “{name}”?
+	Revoke	Revogar
+	Revoke removes the access kept for every version of the script. A folder's access covers everything in it.	Revogar remove o acesso mantido para cada versão do script. O acesso a uma pasta abrange tudo o que ela contém.
+	Revoke Script File Permissions	Revogar permissões de arquivos de script
+	Revolve	Revolver
+@msg	Revolve	Revolver
 @msg	Revolve (Classic)	Revolver (clássico)
 	Revolve (Classic)…	Revolver (clássico)…
 	Revolve angle	Ângulo de giro
+@msg	Revolve cap must be a boolean	Revolver: cap deve ser um booleano
+@msg	Revolve edge must be left or right	Revolver: edge deve ser left ou right
+@msg	Revolve maps graphics onto its side: map them onto the front	Revolver mapeia os gráficos na sua lateral: mapeie-os na face frontal
+@msg	Revolve on a group renders opaque members in Normal blending only; showing the shaded faces instead	Revolver em um grupo renderiza membros opacos somente com a mesclagem Normal; mostrando as faces sombreadas em vez disso
+@msg	Revolve paint is too complex for this surface; reduce Segments or simplify the gradient	A pintura de Revolver é complexa demais para esta superfície; reduza Segmentos ou simplifique o degradê
+@msg	Revolve profile contains invalid coordinates	O perfil de Revolver contém coordenadas inválidas
+@msg	Revolve profile is too complex	O perfil de Revolver é complexo demais
+@msg	Revolve projection is not finite	A projeção de Revolver não é finita
+@msg	Revolve requires a group holding a shape with a fill or stroke	Revolver requer um grupo que contenha uma forma com preenchimento ou traçado
+@msg	Revolve requires a group holding a shape with at least two anchors	Revolver exige um grupo com uma forma com pelo menos dois pontos de ancoragem
+@msg	Revolve requires a shape with at least two anchors	Revolver exige uma forma com pelo menos dois pontos de ancoragem
+@msg	Revolve requires finite profile coordinates within 100 million points	Revolver exige coordenadas de perfil finitas de até 100 milhões de pontos
+@msg	Revolve surface is too complex; reduce Segments or simplify the profile	A superfície de Revolver é complexa demais; reduza Segmentos ou simplifique o perfil
+@msg	Revolve surface is too complex; simplify the profile	A superfície de Revolver é complexa demais; simplifique o perfil
+@msg	Revolve visibility cannot split the projected boundary	A visibilidade de Revolver não consegue dividir o contorno projetado
+@msg	Revolve visibility creates too many fragments	A visibilidade de Revolver cria fragmentos demais
+@msg	Revolve visibility creates too many vector anchors	A visibilidade de Revolver cria pontos de ancoragem vetoriais demais
+@msg	Revolve visibility exceeds its geometry work limit	A visibilidade de Revolver excede seu limite de trabalho geométrico
+@msg	Revolve visibility exceeds its spatial index limit	A visibilidade de Revolver excede seu limite de índice espacial
+@msg	Revolve visibility has too many boundary crossings	A visibilidade de Revolver tem cruzamentos de contorno demais
+@msg	Revolve visibility has too many input anchors	A visibilidade de Revolver tem pontos de ancoragem de entrada demais
+@msg	Revolve visibility requires convex cap sectors	A visibilidade de Revolver exige setores de tampa convexos
+@msg	Revolve visibility requires finite projected faces	A visibilidade de Revolver exige faces projetadas finitas
 	Revolve…	Revolver…
+	RGB Images	Imagens RGB
+	RGB Policy:	Política RGB:
 	Ridges per segment:	Cristas por segmento:
 	Right Axis	Eixo direito
 	Right Complement	Complemento direito
@@ -4996,6 +5114,7 @@ diagnostics	render	renderização
 	Right-click an item to move it into this group.	Clique com o botão direito em um item para movê-lo para este grupo.
 	Right-Justified Tab	Parada de tabulação à direita
 	Right-to-Left Paragraph Direction	Direção do parágrafo da direita para a esquerda
+	Ring	Anel
 	Rings	Anéis
 	Ripple Lines	Linhas ondulantes
 	Ripple Magnitude	Magnitude da ondulação
@@ -5004,15 +5123,20 @@ diagnostics	render	renderização
 	Role	Tipo de linha
 	Role Swatches	Amostras dos tipos de linha
 	Role Swatches…	Amostras dos tipos de linha…
+	Roll	Rolo
 	Roman	Romano
 	Roman Baseline	Linha de base romana
 	Roman Hanging Punctuation	Pontuação pendurada romana
 	Roman Italics	Itálico romano
 swatch	Rose	Rosê
 	Rose Gold	Ouro rosé
+	Rose Layers	Camadas de rosa
 	Rose Quartz Gleam	Reflexo de quartzo rosa
+	Rosy	Rosado
+@msg	Rotate	Girar
 @msg	Rotate (Classic)	Girar (clássico)
 	Rotate (Classic)…	Girar (clássico)…
+	Rotate 180°	Girar 180°
 	Rotate 90° CW	Girar 90° no sentido horário
 	Rotate Bounding Box	Girar caixa delimitadora
 	Rotate Bounding Box…	Girar caixa delimitadora…
@@ -5021,13 +5145,19 @@ swatch	Rose	Rosê
 	Rotate View to Selection	Girar visualização para a seleção
 	Rotate View Tool	Ferramenta Girar visualização
 	Rotate…	Girar…
+@msg	rotation must be a number of degrees	rotation deve ser um número de graus
+@msg	rotation must be finite	rotation deve ser finito
+@msg	rotation must be from -360 to 360 degrees	rotation deve ser de -360 a 360 graus
+	Rotation relative to	Rotação relativa a
 	Rotation relative to:	Rotação relativa a:
 	Rotation X	Rotação X
 	Rotation Y	Rotação Y
 	Rotation Z	Rotação Z
+	Rough Edges	Bordas irregulares
 	Rough Pastels	Pastéis ásperos
 	Rough Pastels…	Pastéis ásperos…
 	Roughen…	Enrugar…
+	Roughness	Aspereza
 	Round	Arredondado
 	Round Angle	Ângulo redondo
 	Round Badge	Selo redondo
@@ -5036,6 +5166,7 @@ swatch	Rose	Rosê
 	Round Corners…	Cantos arredondados…
 	Round Curve	Curva redonda
 	Round Fan	Leque redondo
+	Round Flow	Fluxo redondo
 	Round Join	Junção redonda
 	Round Pen	Caneta redonda
 	Round Point	Ponta redonda
@@ -5045,14 +5176,22 @@ swatch	Rose	Rosê
 	Rounded Rectangle Tool	Ferramenta Retângulo arredondado
 	Rounded Rectangle…	Retângulo arredondado…
 	Rounded Square	Quadrado arredondado
+	Rounding	Arredondamento
 	Row Size:	Tamanho da linha:
+@msg	rows and cols must be 1..50	rows e cols devem ser 1..50
+@msg	rows and columns must be 1..500	rows e columns devem ser 1..500
+@msg	rows of objects whose appearances differ can't be reordered together	as linhas de objetos com aparências diferentes não podem ser reordenadas juntas
 	Rows:	Linhas:
 	Ruby	Ruby
 	Ruby…	Ruby…
 	Rule:	Regra:
+@msg	ruler guides can't be isolated	guias de régua não podem ser isoladas
 	Ruler Origin	Origem das réguas
+@msg	rulerPAR must be from 0.1 to 10	rulerPAR deve ser de 0.1 a 10
 	Rulers & Grids	Réguas e grades
+	Run	Executar
 	Run Length	Run length
+	Run on its own when the selection, a document or a layer changes	Executar automaticamente quando a seleção, um documento ou uma camada mudar
 	Run Plug-in	Executar plug-in
 	Runs code the checker can't read	Executa código que a verificação não consegue ler
 swatch	Rust	Ferrugem

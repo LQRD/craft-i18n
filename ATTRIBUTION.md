@@ -967,6 +967,20 @@ the plain meaning of the English (clean-room), AI-assisted. No native-speaker re
 
 Migrates 155 previously authored Hebrew rows from [DesignCraft #2670](https://github.com/storytold/designcraft/pull/2670) (head `8176a860ac0dd0fd5dfca40c6242fbccc8f0489f`, @nocturney, AI-assisted), retaining only exact key/value agreements with [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (head `b35df080d747d0f33fa76547063555478d36ae7c`, @hrb9). English keys corroborated in current German and Arabic source tables at `37fac22e965b72896f4c29f47a102c6c20dd2d45`. Shared catalog and pending shared proposals excluded. This is a migration, not new translations; independent native-speaker and live RTL review remain pending.
 
+## VectorCraft: Brazilian Portuguese rows, part 31 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `Remove Unused Texts` to
+`Run on its own when the selection, a document or a layer changes`. The English was checked against
+`vectorcraft@a12ab85c`, and for 3 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 61 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. The other 78 were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
+native-speaker review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## DesignCraft: Hebrew typography and paragraph controls (existing catalog migration)
 
 Migrates 41 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 3666f253d356324cf0523bb2cd385209a4505d55); 29 verbatim, 12 terminology or clarity refinements with ChatGPT assistance. English keys corroborated in current German and Arabic source tables at 48f8430dcdd0738dc1355e66dfa9a7a8f7380830. Existing app and shared/pending shared rows excluded. New rows listed as Drafts; no independent native-speaker or live RTL review recorded. No other product localization consulted or copied.

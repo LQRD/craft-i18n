@@ -3884,7 +3884,11 @@ swatch	Espresso	Espresso
 	Exceptions (comma separated)	Exceções (separadas por vírgula)
 	Exclude	Excluir
 @msg	executeMenuCommand needs a menu command, as a string	executeMenuCommand precisa de um comando de menu, como uma string
+@msg	executeMenuCommand: no command {id}	executeMenuCommand: não há o comando {id}
+@msg	executeMenuCommand: unknown menu command "{name}"	executeMenuCommand: comando de menu desconhecido "{name}"
 	Exit Isolation Mode	Sair do modo de isolamento
+@msg	exit isolation mode before filling artboards	saia do modo de isolamento antes de preencher as pranchetas
+@msg	exit isolation mode first	saia do modo de isolamento primeiro
 	Exit Symbol Editing Mode	Sair do modo de edição de símbolo
 	Expand 1 Selected	Expandir 1 selecionado
 	Expand Appearance	Expandir aparência
@@ -3892,6 +3896,7 @@ swatch	Espresso	Espresso
 @msg	Expand Appearance: a plug-in effect in the selection can't be expanded in Safe Mode	Expandir aparência: um efeito de plug-in na seleção não pode ser expandido no Modo de segurança
 @msg	Expand Appearance: the selection has a basic appearance	Expandir aparência: a seleção tem uma aparência básica
 	Expand applies to compound shapes (Alt-click a shape mode) — on the roadmap	Expandir se aplica a formas compostas (Alt-clique em um modo de forma) — no roadmap
+	Expand as Wireframes	Expandir como aramados
 	Expand Blend	Expandir mesclagem
 	Expand Brush Strokes	Expandir traçados de pincel
 	Expand Compound Shape	Expandir forma composta
@@ -3915,10 +3920,17 @@ swatch	Espresso	Espresso
 @msg	Expand: no gradient fills	Expandir: nenhum preenchimento em gradiente
 @msg	Expand: nothing to expand	Expandir: nada para expandir
 	Expanded Patterns	Padrões expandidos
+@msg	expanded SVG styles exceed the import size limit	os estilos SVG expandidos excedem o limite de tamanho de importação
 	Expand…	Expandir…
+@msg	expected an object of align parameters	era esperado um objeto de parâmetros de align
+@msg	expected {count} paragraph styles, one per paragraph	eram esperados {count} estilos de parágrafo, um por parágrafo
 	Expert Fractions	Frações especiais
 	Export 3D Assets	Exportar ativos 3D
 	Export 3D Object	Exportar objeto 3D
+@msg	export `{name}`: {e}	exportação do módulo `{name}`: {e}
+	Export All Open Documents	Exportar todos os documentos abertos
+	Export All Open Documents as PDF	Exportar todos os documentos abertos como PDF
+	Export All Open Documents as SVG	Exportar todos os documentos abertos como SVG
 	Export All…	Exportar tudo…
 	Export and Clipboard Transparency Flattener Settings	Configurações de achatamento de transparência de exportação e área de transferência
 	Export Artboard	Exportar prancheta
@@ -3927,17 +3939,23 @@ swatch	Espresso	Espresso
 	Export As SVG…	Exportar como SVG…
 	Export Asset	Exportar ativo
 	Export Assets	Exportar ativos
+	Export Asset…	Exportar ativo…
 	Export As…	Exportar como…
 @msg	Export cancelled	Exportação cancelada
+	Export Composite Fonts	Exportar fontes compostas
 	Export CSS	Exportar CSS
 	Export CSS…	Exportar CSS…
+	Export Cut File	Exportar arquivo de corte
 	Export Data Sets…	Exportar conjuntos de dados…
 	Export Document	Exportar documento
 	Export DXF	Exportar DXF
 	Export EPS	Exportar EPS
+	Export Export Presets	Exportar predefinições de exportação
 	Export for Screens	Exportar para telas
+	Export for Screens also shows Export Preset with Save and Delete buttons, Folders in place of Create Sub-folders, Insert for filename tokens, Start at, an example file name and a Preset list for the format rows; off, it shows the standard controls only.	Exportar para telas também mostra Predefinição de exportação com os botões Salvar e Excluir, Pastas no lugar de Criar subpastas, Inserir para tokens de nome de arquivo, Começar em, um exemplo de nome de arquivo e uma lista Predefinição para as linhas de formato; quando desativado, mostra apenas os controles padrão.
 	Export for Screens Settings	Configurações de exportação para telas
 @msg	Export for Screens writes png, png8, jpg, webp, gif, tiff, bmp, tga, psd, svg, svgz, pdf, eps, ai or vectorcraft	Exportar para telas grava png, png8, jpg, webp, gif, tiff, bmp, tga, psd, svg, svgz, pdf, eps, ai ou vectorcraft
+	Export for Screens: Show Extended Options	Exportar para telas: mostrar opções estendidas
 	Export for Screens…	Exportar para telas…
 	Export Image Trace Presets	Exportar predefinidos de traçado de imagem
 	Export Keyboard Shortcuts as Text…	Exportar atalhos de teclado como texto…
@@ -3953,6 +3971,10 @@ swatch	Espresso	Espresso
 	Export Preferences…	Exportar preferências…
 	Export Preset:	Predefinição de exportação:
 	Export Presets	Predefinições de exportação
+	Export presets	Predefinições de exportação
+file-filter	Export presets	Predefinições de exportação
+@msg	export presets file is larger than {MAX_PRESET_FILE_BYTES} bytes	o arquivo de predefinições de exportação tem mais de {MAX_PRESET_FILE_BYTES} bytes
+	Export Preset…	Exportar predefinição…
 	Export Print Presets	Exportar predefinidos de impressão
 	Export Selected Art Only	Exportar somente a arte selecionada
 	Export Selected CSS…	Exportar CSS selecionado…
@@ -3964,6 +3986,7 @@ swatch	Espresso	Espresso
 	Export to:	Exportar para:
 	Export Transparency Flattener Presets	Exportar predefinidos de achatamento de transparência
 	Export Type:	Tipo de exportação:
+	Export {count} Assets…	Exportar {count} ativos…
 	Export {count} Selected	Exportar {count} selecionados
 	Export:	Exportar:
 	Exported {count} file(s) to {folder}	{count} arquivo(s) exportado(s) para {folder}
@@ -3973,65 +3996,138 @@ swatch	Espresso	Espresso
 @msg	Exported {what}	{what} exportado
 @msg	Exported {what} with {_1} note(s): {first}	{what} exportado com {_1} observação(ões): {first}
 	Exported {what} with {} note(s): {first}	{what} exportado com {} observação(ões): {first}
+@msg	exportForScreens has nothing to export: itemToExport names no artboards, no assets and not the document	exportForScreens não tem nada para exportar: itemToExport não indica nenhuma prancheta, nenhum ativo nem o documento
+@msg	exportForScreens needs a Folder	exportForScreens precisa de um Folder
+@msg	ExportForScreensItemToExport.artboards `{r}` is not a range of artboard numbers	ExportForScreensItemToExport.artboards `{r}` não é um intervalo de números de prancheta
 @msg	Exporting {_1}	Exportando {_1}
 	Exporting {}	Exportando {}
+@msg	exportText must be editable or appearance	exportText deve ser editable ou appearance
+@msg	exportType must be movieClip or graphic, not `{s}`	exportType deve ser movieClip ou graphic, não `{s}`
+@msg	ExportType.{other} is not available yet	ExportType.{other} ainda não está disponível
+	Exposure…	Exposição…
+@msg	extend end must be "start" or "end"	a extremidade de extend deve ser "start" ou "end"
+@msg	extend needs id	extend precisa de id
 	Extend Path	Estender caminho
 	Extend Path Tool	Ferramenta Estender caminho
 	Extend Path…	Estender caminho…
+	Extension Lines	Linhas de extensão
+@msg	extension {e} is listed twice	a extensão {e} aparece duas vezes
+@msg	extension {e}: use 1-16 lower-case letters and digits, without the dot	extensão {e}: use 1-16 letras minúsculas e dígitos, sem o ponto
+	External	Externas
+	External References	Referências externas
+	Extrude	Extrusão
 @msg	Extrude & Bevel	Extrusão e bisel
 @msg	Extrude & Bevel (Classic)	Extrusão e bisel (clássico)
 	Extrude & Bevel (Classic)…	Extrusão e bisel (clássico)…
 	Extrude & Bevel…	Extrusão e bisel…
 	Eyedropper Applies:	O conta-gotas aplica:
 	Eyedropper Options	Opções do conta-gotas
+	Eyedropper Options…	Opções do conta-gotas…
 	Eyedropper Picks Up:	O conta-gotas capta:
 	Eyedropper: click the art to sample the key color	Conta-gotas: clique na arte para fazer a amostragem da cor principal
+	Eyedropper: click the art to sample the point's colour	Conta-gotas: clique na arte para capturar a cor do ponto
 	Eyedropper: click the art to sample the stop's colour	Conta-gotas: clique na arte para colher a cor da parada
+	Eyedropper: click the source image to sample the ignored color	Conta-gotas: clique na imagem de origem para capturar a cor ignorada
+	Facet Diamond	Diamante facetado
+	Facet Sweep	Pincelada facetada
 	Fade Region Outside Artboard	Escurecer região fora da prancheta
 	Fade to Transparent	Esmaecer a transparente
 	Families	Famílias
+	Fail	Reprovado
 	Fan Blender	Leque esfumador
+	Fan Sweep	Pincelada em leque
 	Farsi	Farsi
 	Feather	Pena
+arrowhead	Feather	Pena
 	Feathered	Bordas suaves
 	Feather…	Penugem…
+@msg	featureChanges lists at most {MAX_FEATURE_CHANGES} tags	featureChanges lista no máximo {MAX_FEATURE_CHANGES} tags
+@msg	featureChanges must be a list of tags	featureChanges deve ser uma lista de tags
+@msg	features lists at most {max} tags	features aceita no máximo {max} tags
+@msg	features must be a list of tags	features deve ser uma lista de tags
+@msg	feConvolveMatrix's order	order de feConvolveMatrix
 	Feet	Pés
 	Feet & Inches	Pés e polegadas
+@msg	feMorphology's radius	radius de feMorphology
+	Fern	Samambaia
+@msg	feTurbulence's numOctaves is at most {MAX_OCTAVES}	numOctaves de feTurbulence é no máximo {MAX_OCTAVES}
 	Fewer <tspan> Elements	Menos elementos <tspan>
+	ff, fi, ffi Ligatures	Ligações ff, fi, ffi
+	ff, fl, ffl Ligatures	Ligações ff, fl, ffl
+	Fidelity	Fidelidade
+@msg	fidelity must be 0..100	fidelity deve ser 0..100
 	Fidelity:	Fidelidade:
+@msg	field `choice` takes `replace` or `ignore`, got {value}	o campo `choice` aceita `replace` ou `ignore`, recebeu {value}
+@msg	field `picks` takes a list, got {value}	o campo `picks` aceita uma lista, recebeu {value}
+@msg	field `picks` takes {missing} paths or nulls, got {value}	o campo `picks` aceita {missing} caminhos ou nulls, recebeu {value}
+@msg	field `xrefPaths`: external reference names longer than {_1} bytes are not read	campo `xrefPaths`: nomes de referência externa com mais de {_1} bytes não são lidos
+@msg	field `xrefPaths`: the drawing has no external reference `{name}`	campo `xrefPaths`: o desenho não tem a referência externa `{name}`
+@msg	field `xrefPaths`: this request may read fewer files than the dialog, so it can't locate references	campo `xrefPaths`: esta solicitação pode ler menos arquivos que a caixa de diálogo, por isso não consegue localizar referências
+@msg	field `xrefPaths`: two different paths are given for the external reference `{_1}`	campo `xrefPaths`: dois caminhos diferentes foram informados para a referência externa `{_1}`
+@msg	field `{field}` takes a string, got {value}	o campo `{field}` aceita uma string, recebeu {value}
+@msg	field `{field}` takes true or false, got {value}	o campo `{field}` aceita true ou false, recebeu {value}
+@msg	field `{field}`: OK is waiting for its import	campo `{field}`: o OK está aguardando a importação
 	Figure Space	Espaço de figura
 	Figure:	Figura:
+	Figures	Algarismos
 	Filbert	Língua de gato
+	File + Data Set Name	Arquivo + nome do conjunto de dados
+	File + Number	Arquivo + número
 	File Dimensions	Dimensões do arquivo
+@msg	File exceeds scoped read limit	O arquivo excede o limite de leitura do escopo
 	File Format:	Formato do arquivo:
 	File Formats	Formatos de arquivo
 	File Handling	Manuseio de arquivos
 	File Info	Informações do arquivo
+	File Info can only change the document it was opened for.	Informações do arquivo só pode alterar o documento para o qual foi aberto.
 	File Info Dialog	Diálogo de informações do arquivo
 	File Info…	Informações do arquivo…
+	File Name and Date	Nome do arquivo e data
+@msg	file name too long to zip: {_1}	nome de arquivo longo demais para o zip: {_1}
+@msg	file name too long to zip: {name}	nome de arquivo longo demais para o zip: {name}
 	File Name:	Nome do arquivo:
+	File or Device:	Arquivo ou dispositivo:
 	File or URL:	Arquivo ou URL:
+	File SHA-256: {hash}	SHA-256 do arquivo: {hash}
 @msg	file version {0} is newer than this VectorCraft supports ({VERSION})	a versão {0} do arquivo é mais recente do que este VectorCraft suporta ({VERSION})
+	File {n} of {total}	Arquivo {n} de {total}
 	File › Place… brings in an image, linked or embedded.	Arquivo › Colocar… traz uma imagem, vinculada ou incorporada.
 @id	file.close	Fechar arquivo
+@msg	file.info gave no fields	file.info não forneceu nenhum campo
+@msg	File.length: the length must be a finite number, 0 or more	File.length: o comprimento deve ser um número finito, 0 ou mais
+@msg	File.seek: the mode must be 0, 1 or 2	File.seek: o modo deve ser 0, 1 ou 2
+@msg	File.seek: the position must be a finite number	File.seek: a posição deve ser um número finito
+@msg	File: the host gave no path	File: o host não forneceu um caminho
+	Filename Pattern	Padrão de nome de arquivo
+@msg	fileNamePrefix is too long	fileNamePrefix é longo demais
+@msg	fileNamePrefix must be a string	fileNamePrefix deve ser uma string
+@msg	files can't be read here	não é possível ler arquivos aqui
+@msg	files must be {name, dataBase64}	files deve ser {name, dataBase64}
 	Files of a PDF standard can't be password-protected.	Arquivos de um padrão PDF não podem ser protegidos por senha.
 	Files of this standard tag their colours with ICC profiles.	Os arquivos deste padrão etiquetam suas cores com perfis ICC.
+	Filigree Arrow	Seta filigranada
 	Fill & Stroke	Preenchimento e traçado
 	Fill (X), double-click for the Color Picker	Preenchimento (X), clique duas vezes para o seletor de cores
 	Fill and Stroke	Preenchimento e traçado
 	Fill and Stroke Controls	Controles de preenchimento e traçado
 	Fill Arc	Preencher arco
+	Fill Area	Preencher área
 	Fill Area Tool	Ferramenta Preencher área
+@msg	Fill Area: no enclosed area under the pointer	Preencher área: nenhuma área fechada sob o ponteiro
 	Fill Color	Cor de preenchimento
 	Fill Gradient	Gradiente de preenchimento
 	Fill Grid	Preencher grade
+	Fill Line	Preencher linha
 	Fill new strokes	Preencher novos traçados
 	Fill New Type Objects With Placeholder Text	Preencher novos objetos de texto com texto de placeholder
+@msg	fill on a symbol instance must be a solid color or none	o fill de uma instância de símbolo deve ser uma cor sólida ou none
 	Fill Pattern	Padrão de preenchimento
 	Fill Rule	Regra de preenchimento
+	Fill the Artboard	Preencher a prancheta
 	Fill Tint	Tom de preenchimento
 	Fill with Placeholder Text	Preencher com texto de placeholder
 	Fill: click for swatches, Shift-click for the color mixer	Preenchimento: clique para ver as amostras, clique com Shift para o misturador de cores
+	Fill: click to edit the gradient, Shift-click for the color mixer	Preenchimento: clique para editar o gradiente, Shift-clique para o misturador de cores
 	Filled Dot	Ponto preenchido
 	Filled Open Paths	Caminhos abertos preenchidos
 	Filled Square	Quadrado preenchido
@@ -4041,27 +4137,54 @@ swatch	Espresso	Espresso
 	Film Grain…	Granulação de filme…
 	Filter Layers Panel Rows	Filtrar linhas do painel Camadas
 	Filters	Filtros
+@msg	finally table {t} out of range	tabela finally {t} fora do intervalo
 	Find and Replace…	Localizar e substituir…
 	Find Font	Localizar fonte
 	Find Font Files	Localizar arquivos de fontes
 	Find Fonts	Localizar fontes
 	Find Fonts in Folder…	Localizar fontes em uma pasta…
 	Find Font…	Localizar fonte…
+	Find In	Localizar em
 	Find in Folder…	Localizar em uma pasta…
 	Find Linked Files	Localizar arquivos vinculados
 	Find Linked Files in Folder…	Localizar arquivos vinculados na pasta…
 	Find Matching Fonts	Localizar fontes correspondentes
+	Find more font matches	Localizar mais fontes correspondentes
 	Find Nearest Swatch	Localizar amostra mais próxima
 	Find Nearest Swatch…	Localizar amostra mais próxima…
 	Find Next	Localizar próximo
 	Find Objects	Localizar objetos
+	Find the selected colors in the artwork	Localizar as cores selecionadas na arte
 	Find Whole Word	Localizar palavra inteira
+	Finding printers. PDF File and Done are available.	Procurando impressoras. Arquivo PDF e Concluído estão disponíveis.
+	Findings	Ocorrências
 	Fine Dots	Pontos finos
+	Fine Grain	Grão fino
+	Fine Hatching	Hachuras finas
 	Fine Liner	Traço fino
 	Fine Nib	Pena fina
 	Fine noise hides banding in the gradient fill	Ruído fino oculta listras no preenchimento de degradê
 	Fine Pen	Caneta fina
+	Fine Stipple	Pontilhado fino
+@msg	finish `{id}` first (see learn.finish)	conclua primeiro `{id}` (veja learn.finish)
+@msg	finish editing the pattern before filling artboards	conclua a edição do padrão antes de preencher as pranchetas
+@msg	finish editing the pattern first	termine de editar o padrão primeiro
+@msg	finish editing the symbol before filling artboards	conclua a edição do símbolo antes de preencher as pranchetas
+	Finish the active edit before applying Bullets and Numbering.	Conclua a edição ativa antes de aplicar Marcadores e numeração.
+	Finish the active edit before applying Split Into Grid.	Conclua a edição ativa antes de aplicar Dividir em grade.
+@msg	finish the active edit before applying Transform Each	conclua a edição ativa antes de aplicar Transformar cada um
+	Finish the active edit before confirming.	Conclua a edição ativa antes de confirmar.
+	Finish the active edit first.	Primeiro conclua a edição ativa.
+	Finish the current edit before applying Blend Options.	Conclua a edição atual antes de aplicar Opções de mesclagem.
+	Finish the current edit before applying the effect	Conclua a edição atual antes de aplicar o efeito
+	Finish the current edit before applying the effects	Conclua a edição atual antes de aplicar os efeitos
+	Finish the current edit before changing this swatch	Conclua a edição atual antes de alterar esta amostra
+	Finish the current edit before converting its images	Conclua a edição atual antes de converter as imagens dela
+	Finish the current edit before drawing the flare	Conclua a edição atual antes de desenhar o brilho de lente
 	Finish Tutorial	Concluir tutorial
+	Finish tutorial	Concluir tutorial
+	Finished	Concluído
+	Finnish	Finlandês
 	First Artboard	Primeira prancheta
 	First Baseline	Primeira linha de base
 	First Column in Front	Primeira coluna na frente
@@ -4080,20 +4203,26 @@ swatch	Espresso	Espresso
 	Fit Headline	Ajustar manchete
 	Fit in View	Ajustar à janela
 	Fit in Window	Ajustar na janela
+@msg	fit must be none|autoHeight|shrinkText|block, got {id}	fit deve ser none|autoHeight|shrinkText|block, recebido {id}
 	Fit on Screen	Ajustar na tela
 	Fit to Artwork Bounds	Ajustar aos limites da arte
+	Fit to Corners and Ends	Ajustar aos cantos e extremidades
 	Fit to Page	Ajustar à página
 	Fit to Selected Art	Ajustar à arte selecionada
 	Fix All	Corrigir tudo
 	Fix All Issues	Corrigir todos os problemas
 	Fix Issues	Corrigir problemas
 	Fix Selected	Corrigir selecionados
+	Fixed Number of Digits	Número fixo de dígitos
+	Flag	Bandeira
 	Flag Wave	Bandeira ondulada
+@msg	flags cannot be given with a RegExp object	flags não pode ser informado com um objeto RegExp
 	Flag…	Bandeira…
 	Flare	Brilho de lente
 @msg	Flare click coordinates must be finite numbers	As coordenadas do clique do Brilho de lente devem ser números finitos
 	Flare Tool	Ferramenta Brilho de lente
 	Flare Tool Options	Opções da ferramenta Brilho de lente
+	Flat	Plano
 	Flat Angle	Ângulo plano
 	Flat Blunt	Plana romba
 	Flat Curve	Curva plana
@@ -4103,6 +4232,7 @@ swatch	Espresso	Espresso
 @msg	Flat Logo mode does not use keepColors: it traces the colors named in logoColors, or the colors it finds.	O modo Logotipo plano não usa keepColors: ele traça as cores indicadas em logoColors ou as cores que encontra.
 @msg	Flat Logo traced the image at {_1} × {_2} pixels, averaged down from {_3} × {_4}.	O modo Logotipo plano traçou a imagem em {_1} × {_2} pixels, reduzida por média de {_3} × {_4}.
 	Flat Point	Ponta plana
+	Flat Sweep	Pincelada plana
 	Flatness:	Achatamento:
 	Flatten Artwork	Achatar arte-final
 	Flatten Layers to a Single Image	Achatar camadas em uma única imagem
@@ -4110,10 +4240,18 @@ swatch	Espresso	Espresso
 @msg	Flatten Transparency: select objects to flatten	Achatar transparência: selecione os objetos a achatar
 @msg	Flatten Transparency: {e}	Achatar transparência: {e}
 	Flatten Transparency…	Achatar transparência…
+@msg	flattener must be an object of flattener options, not {v}	flattener deve ser um objeto de opções de achatamento, não {v}
+	Flattener options	Opções de achatamento
+	Flattener Preset	Predefinido de achatamento
 	Flattener preset:	Predefinido de achatamento:
 	Flattener presets	Predefinidos de achatamento
 file-filter	Flattener presets	Predefinidos de achatamento
 	Flattener Preview	Visualização do achatamento
+@msg	flattener.{k} is not a flattener option	flattener.{k} não é uma opção de achatamento
+@msg	flattener: {e}	achatamento: {e}
+@msg	flattenerPreset `{name}`: high, medium, low or a saved one (see flattener.presets.list)	flattenerPreset `{name}`: high, medium, low ou uma salva (veja flattener.presets.list)
+@msg	flattens the object to a line or a point	achata o objeto em uma linha ou um ponto
+	Flex Ribbon	Fita flexível
 	Flip Across	Inverter na horizontal
 	Flip Along	Inverter ao longo
 	Flip Along Horizontal Axis	Inverter ao longo do eixo horizontal
@@ -4123,6 +4261,7 @@ file-filter	Flattener presets	Predefinidos de achatamento
 	Flip Row Order	Inverter ordem das linhas
 	Flip Vertical	Espelhar verticalmente
 	Flip:	Inverter:
+@msg	flipProfile must be along|across, got {o}	flipProfile deve ser along|across, recebido {o}
 	Float All in Windows	Flutuar tudo em janelas
 	Float in Window	Flutuar na janela
 	Float Panel	Flutuar painel

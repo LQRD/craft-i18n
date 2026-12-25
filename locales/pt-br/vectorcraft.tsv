@@ -1691,36 +1691,86 @@ swatch	Amber	Âmbar
 @msg	an image whose data is cut short was left out	uma imagem com dados incompletos foi omitida
 @msg	an imported path must include its geometry in `path`	um caminho importado deve incluir sua geometria em `path`
 @msg	an importer always gets an import's budget: leave `budget` out	um plug-in de importação sempre recebe o orçamento de uma importação: omita `budget`
+@msg	an importer declares 1 to {MAX_EXTENSIONS} `extensions`	um plug-in de importação declara de 1 a {MAX_EXTENSIONS} `extensions`
+@msg	an importer returns `objects` and `warnings`, not `{key}`	um plug-in de importação retorna `objects` e `warnings`, não `{key}`
+@msg	an importer returns new paths without `id`	um plug-in de importação retorna caminhos novos sem `id`
+@msg	an index must be a whole number	um índice deve ser um número inteiro
+@msg	an inline graphic has no glyphs	um gráfico em linha não tem glifos
+@msg	an integer	um inteiro
+@msg	an integer <= {_1}	um inteiro <= {_1}
+@msg	an integer >= {_1}	um inteiro >= {_1}
+@msg	an integer {_1} to {_2}	um inteiro de {_1} a {_2}
+@msg	an invisible text form can't be read	não é possível ler um formulário de texto invisível
+@msg	an object	um objeto
 @msg	an object can't be read	não foi possível ler um objeto
+@msg	an object cannot go below a clipping mask	um objeto não pode ficar abaixo de uma máscara de recorte
+@msg	an object cannot go beside a top-level layer	um objeto não pode ficar ao lado de uma camada de nível superior
+@msg	an object cannot go into itself	um objeto não pode entrar em si mesmo
+@msg	an object flattened to a line or a point can't be placed again	um objeto achatado em uma linha ou um ponto não pode ser posicionado de novo
+@msg	an object id (a non-negative integer)	um ID de objeto (um inteiro não negativo)
 @msg	an object in perspective would leave the edited grid	um objeto em perspectiva sairia da grade editada
+@msg	an object is missing	falta um objeto
+@msg	an object lies past what the cross-reference table holds	um objeto está além do que a tabela de referência cruzada comporta
+@msg	an object must be a JSON object	um objeto deve ser um objeto JSON
+@msg	an object selected in a symbol instance has no fill or stroke opacity of its own	um objeto selecionado em uma instância de símbolo não tem opacidade própria de preenchimento ou traçado
 @msg	An object takes one 3D effect. Edit the existing effect's options, or remove it first.	Um objeto aceita apenas um efeito 3D. Edite as opções do efeito existente ou remova-o primeiro.
+@msg	an object's header is missing	falta o cabeçalho de um objeto
+@msg	an overprinting form can't be read	não é possível ler um formulário com sobreimpressão
+@msg	an SVG filter has at most {MAX_PRIMITIVES} primitives	um filtro SVG tem no máximo {MAX_PRIMITIVES} primitivas
+@msg	an SVG filter has no event attributes such as {_1}	um filtro SVG não tem atributos de evento como {_1}
+@msg	an SVG filter is at most {_1} KB	um filtro SVG tem no máximo {_1} KB
+@msg	an SVG filter is named by its id: give `xml` with `name`	um filtro SVG é nomeado pelo seu id: informe `xml` com `name`
+@msg	an SVG filter's elements nest at most {MAX_DEPTH} deep	os elementos de um filtro SVG se aninham em no máximo {MAX_DEPTH} níveis
+@msg	an SVG filter's id is at most {MAX_NAME} characters	o id de um filtro SVG tem no máximo {MAX_NAME} caracteres
+@msg	an SVG filter's images are PNG, JPEG, GIF or WebP data: URLs	as imagens de um filtro SVG são URLs data: em PNG, JPEG, GIF ou WebP
+@msg	an SVG filter's images have at most {MAX_IMAGE_PIXELS} pixels in all	as imagens de um filtro SVG têm no máximo {MAX_IMAGE_PIXELS} pixels no total
+@msg	an unread object has no readable bounds	um objeto não lido não tem limites legíveis
+@msg	an unread object holds a frame of threaded type	um objeto não lido contém uma moldura de texto encadeado
+@msg	an unread object is missing from its layer	um objeto não lido não está na camada dele
+@msg	an XMLList converts to XML only when it has one item	um XMLList só é convertido em XML quando tem um único item
 	Analogous	Análoga
 	Analogous 2	Análoga 2
 	Analogous Coral	Coral análoga
 	Analogous Teal	Verde-azulado análoga
+@msg	anchor [{_1}, {_2}] of object {id} is not a selected anchor point	o ponto de ancoragem [{_1}, {_2}] do objeto {id} não é um ponto de ancoragem selecionado
+@msg	anchor `smooth` must be true or false	`smooth` do ponto de ancoragem deve ser true ou false
+@msg	anchor `{key}` must be [x, y]	`{key}` do ponto de ancoragem deve ser [x, y]
+@msg	anchor `{key}` must be a number	`{key}` do ponto de ancoragem deve ser um número
 	Anchor Eraser Brush	Pincel apagador de pontos de ancoragem
 	Anchor Inspector	Inspetor de pontos de ancoragem
+@msg	anchor is required	anchor é obrigatório
 @msg	anchor must name a registered panel	anchor deve nomear um painel registrado
 	Anchor Point	Ponto de ancoragem
+	Anchor Point of Perspective Artwork	Ponto de ancoragem da arte em perspectiva
 	Anchor Point Tool	Ferramenta Ponto de ancoragem
 	Anchor Points	Pontos de ancoragem
 	Anchor Points, Handle, and Bounding Box Display	Exibição de pontos de ancoragem, alça e caixa delimitadora
+	Anchor Points, Handles, and Bounding Box Display	Exibição de pontos de ancoragem, alças e caixa delimitadora
+	Anchor Size	Tamanho do ponto de ancoragem
 	Anchor/Path Labels	Rótulos de ancoragem/caminho
+@msg	anchorPoint must be true or false	anchorPoint deve ser true ou false
 	Anchors	Pontos de ancoragem
 	Anchors at Standard Positions	Pontos de ancoragem em posições padrão
+	Anchors selected: {count}	Pontos de ancoragem selecionados: {count}
 	Anchors:	Pontos de ancoragem:
+	Angle Ticks for Type on a Path	Marcas de ângulo para texto em um caminho
+	Angle Ticks While Rotating	Marcas de ângulo ao girar
 	Angled Flat	Chato chanfrado
+	Angled Guide	Guia inclinada
 	Angled Round	Redondo chanfrado
 	Angled Strokes	Traçados angulares
 	Angled Strokes…	Traçados angulares…
 	Angles	Ângulos
+@msg	angles must be a list as long as pins (degrees or null)	angles deve ser uma lista do mesmo tamanho que pins (graus ou null)
 @msg	Angles require two straight segments	Ângulos exigem dois segmentos retos
 	Angular Guides	Guias angulares
 	Animated Zoom	Zoom animado
 	Animated Zoom works only while this is on; off, Animated Zoom is dimmed and zooming does not animate.	O Zoom animado só funciona enquanto isto está ativado; desativado, o Zoom animado fica esmaecido e o zoom não é animado.
+	Another edit was canceled. The stop is selected again.	Outra edição foi cancelada. A parada está selecionada novamente.
 	Anti-Alias	Suavização de serrilhado
 	Anti-alias Rasters	Suavizar rasters
 	Anti-aliased Artwork	Arte suavizada
+	Anti-Aliased Artwork	Arte suavizada
 	Anti-aliasing Method	Método de suavização
 	Anti-aliasing:	Suavização:
 @msg	antiAlias `{id}`: none, art or type	antiAlias `{id}`: none, art ou type
@@ -1728,14 +1778,25 @@ swatch	Amber	Âmbar
 	Any Kind	Qualquer tipo
 	Any language	Qualquer idioma
 	Any script	Qualquer escrita
+@msg	app.preferences holds at most {MAX_KEYS} keys	app.preferences contém no máximo {MAX_KEYS} chaves
+@msg	app.preferences holds at most {MAX_TOTAL_BYTES} bytes	app.preferences contém no máximo {MAX_TOTAL_BYTES} bytes
 	Appearance Attribute	Atributo de aparência
 	Appearance Item	Item de aparência
+@msg	appearance must be flat|center|edge	appearance deve ser flat|center|edge
 	Appearance of Black	Aparência do preto
 	Appearance Panel	Painel Aparência
 	Appearance panel	Painel de aparência
+	Append	Anexar
+@msg	Application.printerList is not available here	Application.printerList não está disponível aqui
+@msg	Application.printerList needs an open document	Application.printerList precisa de um documento aberto
+file-filter	Applications	Aplicativos
 	Applied Filters	Filtros aplicados
+	Applies at next launch.	Aplica-se na próxima inicialização.
 	Applies the next time VectorCraft starts.	Aplica na próxima inicialização do VectorCraft.
 	Applies when the linked file is relinked or updated.	Aplica quando o arquivo vinculado é revinculado ou atualizado.
+	Apply a saved preset first	Aplique primeiro uma predefinição salva
+	Apply Alternate	Aplicar alternativo
+	Apply as Filter	Aplicar como filtro
 	Apply Brush	Aplicar pincel
 	Apply Bullets	Aplicar marcadores
 	Apply Character Style	Aplicar estilo de caractere
@@ -1743,14 +1804,19 @@ swatch	Amber	Âmbar
 	Apply Data Set	Aplicar conjunto de dados
 	Apply Effect	Aplicar efeito
 	Apply Fill to Stroke	Aplicar preenchimento ao traçado
+	Apply Font	Aplicar fonte
+	Apply Gradient Preset	Aplicar predefinição de gradiente
 	Apply Graphic Style	Aplicar estilo gráfico
+@msg	apply is "fill" or "stroke", not `{other}`	apply é "fill" ou "stroke", não `{other}`
 	Apply Last Color	Aplicar última cor
 	Apply Last Effect	Aplicar último efeito
+	Apply Last Filter	Aplicar último filtro
 	Apply Last Gradient	Aplicar último gradiente
 	Apply Nearest Swatch	Aplicar amostra mais próxima
 	Apply Numbers	Aplicar numeração
 	Apply Paragraph Style	Aplicar estilo de parágrafo
 	Apply Stroke to Fill	Aplicar traçado ao preenchimento
+	Apply SVG Filter	Aplicar filtro SVG
 	Apply SVG Filter…	Aplicar filtro SVG…
 	Apply the preferences in a file Export Preferences saved	Aplicar as preferências de um arquivo salvo com Exportar preferências
 	Apply to All	Aplicar a todos
@@ -1758,27 +1824,37 @@ swatch	Amber	Âmbar
 @plural	Apply to All ({n} more missing)|Apply to All ({n} more missing)	Aplicar a todos ({n} mais faltando)|Aplicar a todos ({n} mais faltando)
 	Apply to Selected Anchors	Aplicar aos pontos de ancoragem selecionados
 	Apply to Strokes	Aplicar aos traçados
+	Apply To:	Aplicar a:
+@msg	apply was called on a value that is not a function	apply foi chamado em um valor que não é uma função
+	Apply {filter}	Aplicar {filter}
 	Apply {name}	Aplicar estilo “{name}”
+	Applying a graphic style to type removes the characters' own fill or stroke where the style has one, so the style's paint shows.	Aplicar um estilo gráfico a um texto remove o preenchimento ou o traçado próprio dos caracteres onde o estilo tem um, para que a pintura do estilo apareça.
+@msg	applyTo takes a TextRange or a TextFrame	applyTo aceita um TextRange ou um TextFrame
 	Approximate path	Aproximar caminho
 swatch	Aqua	Aqua
 	Arabic	Arábicos
 	Arc Lower…	Arco inferior…
 	Arc Segment Tool Options	Opções da ferramenta Segmento de arco
+	Arc too large	Arco grande demais
 	Arc Tool	Ferramenta Arco
 	Arc Upper…	Arco superior…
+	Arch	Arco
 	Arch…	Arco…
 	Arc…	Arco…
 	Area / Path Type	Texto de área / caminho
 	Area Graph	Gráfico de áreas
 	Area Graph Tool	Ferramenta Gráfico de área
+@msg	area must be a closed polygon of 3 to 100000 [x, y] points	area deve ser um polígono fechado de 3 a 100000 pontos [x, y]
 	Area Text	Texto de área
 	Area Text Objects	Objetos de texto de área
 	Area Type	Texto de área
 @msg	area type in a thread cannot use Dynamic Text: {frames}	o texto de área de um texto encadeado não pode usar Texto dinâmico: {frames}
 @msg	area type in frames too short for a line of the font it shows in got taller frames ({_1}): their type wouldn't show otherwise	o texto de área em molduras baixas demais para uma linha da fonte em que aparece recebeu molduras mais altas ({_1}): senão o texto não apareceria
+@msg	area type needs a path that encloses an area	o texto de área precisa de um caminho que delimite uma área
 	Area Type Options	Opções de texto de área
 	Area Type Options…	Opções de texto de área…
 	Area Type Tool	Ferramenta Texto de área
+@msg	area type {_1} is named twice	o texto de área {_1} é indicado duas vezes
 	Around Object	Ao redor do objeto
 	Arrange by Column	Organizar em coluna
 	Arrange by Row	Organizar em linha
@@ -1788,30 +1864,63 @@ swatch	Aqua	Aqua
 	Arrange Intertwine Area	Organizar área entrelaçada
 	Arrange Tools	Ferramentas de organização
 	Arrange: Bring to Front	Organizar: trazer para frente
+@msg	array literal too long	literal de matriz longo demais
+@msg	array too long	matriz longa demais
+@msg	ArrayBuffer must be called with new	ArrayBuffer deve ser chamado com new
+@msg	ArrayBuffer.prototype.{name} was called on a value that is not an ArrayBuffer	ArrayBuffer.prototype.{name} foi chamado em um valor que não é um ArrayBuffer
 	Arrow (open)	Seta (aberta)
+	Arrow Marks	Marcas de seta
+	Arrow Style	Estilo da seta
+@msg	arrowAlign must be extend|tip, got {o}	arrowAlign deve ser extend|tip, recebido {o}
 	Arrowheads	Pontas de seta
 	Arrowheads:	Pontas de seta:
+@msg	arrowScale must be [start, end]	arrowScale deve ser [start, end]
 	Art	Arte
 	Art & Illustration	Arte e ilustração
 	Art and Bright Colors	Arte e cores brilhantes
+	Art box	Caixa da arte
 	Art Brush	Pincel de arte
 	Art Brush Options	Opções de pincel de arte
 	Art Optimized	Otimizado para arte
+@msg	art painted with `{name}` can't be its tile	uma arte pintada com `{name}` não pode ser o ladrilho dele
 	Art Ribbons	Fitas de arte
 	Art using a deleted global swatch keeps its colour.	A arte que usa uma amostra global excluída mantém sua cor.
 	Artboard Guides with Cmd/Ctrl + Ruler Drag	Guias de prancheta com Cmd/Ctrl + arrastar da régua
+	Artboard Guides with Command + Ruler Drag	Guias de prancheta com Command + arrastar da régua
+	Artboard Guides with Ctrl + Ruler Drag	Guias de prancheta com Ctrl + arrastar da régua
+@msg	artboard is a 0-based index	artboard é um índice com base 0
+	Artboard Layout	Layout das pranchetas
+@msg	artboard must be a 0-based index	artboard deve ser um índice com base 0
+	Artboard Name	Nome da prancheta
 @msg	artboard name `{shown}` is used twice	o nome de prancheta `{shown}` é usado duas vezes
 	Artboard Options	Opções de prancheta
+	Artboard Options can only change the document where it was opened.	A caixa de diálogo Opções de prancheta só pode alterar o documento em que foi aberta.
 	Artboard Options: edit with the Artboard tool	Opções de prancheta: editar com a ferramenta Prancheta
 	Artboard Options…	Opções de prancheta…
 	Artboard or Item Name	Nome da prancheta ou do item
 	Artboard Tool	Ferramenta Prancheta
 @msg	artboard {0} does not exist	a prancheta {0} não existe
+@msg	artboard {i} doesn't print	a prancheta {i} não é impressa
 	Artboard {number}	Prancheta {number}
 	Artboard {n} of {total}	Prancheta {n} de {total}
 	Artboard:	Prancheta:
+@msg	artboardLayout must be a DocumentArtboardLayout value	artboardLayout deve ser um valor de DocumentArtboardLayout
+@msg	artboardLayout must be {layout?, columns?, spacing?, rightToLeft?}	artboardLayout deve ser {layout?, columns?, spacing?, rightToLeft?}
+@msg	artboardLayout.columns must be a whole number from 1 to {MAX_ARTBOARDS}	artboardLayout.columns deve ser um número inteiro de 1 a {MAX_ARTBOARDS}
+@msg	artboardLayout.layout must be gridByRow, gridByColumn, row or column	artboardLayout.layout deve ser gridByRow, gridByColumn, row ou column
+@msg	artboardLayout.rightToLeft must be true or false	artboardLayout.rightToLeft deve ser true ou false
+@msg	artboardLayout.rows must be a whole number from 1 to {MAX_ARTBOARDS}	artboardLayout.rows deve ser um número inteiro de 1 a {MAX_ARTBOARDS}
+@msg	artboardLayout.rows needs the gridByColumn layout	artboardLayout.rows precisa do layout gridByColumn
+@msg	artboardLayout.spacing must be 0–{MAX_SPACING} pt	artboardLayout.spacing deve ser 0–{MAX_SPACING} pt
+@msg	artboardRange `{r}` is not a range of artboard numbers	artboardRange `{r}` não é um intervalo de números de prancheta
+@msg	artboardRowsOrCols must be a whole number from 1 to numArtBoards	artboardRowsOrCols deve ser um número inteiro de 1 a numArtBoards
 	Artboards	Pranchetas
+@msg	artboards must be a non-empty list	artboards deve ser uma lista não vazia
+@msg	artboards must be a whole number from 1 to {MAX_ARTBOARDS}	artboards deve ser um número inteiro de 1 a {MAX_ARTBOARDS}
+	Artboards:	Pranchetas:
 	Artboards: {n}	Pranchetas: {n}
+@msg	artboardSpacing must be from 0 to 100000 points	artboardSpacing deve ser de 0 a 100000 pontos
+	Artistic Brushes	Pincéis artísticos
 	Artwork	Arte
 	Artwork Cleanup	Limpeza de arte
 	Artwork Colors	Cores da arte
@@ -1820,17 +1929,47 @@ swatch	Aqua	Aqua
 	Ascender	Ascendente
 	Ascent	Ascensão
 	Ask For Circle Radius	Perguntar o raio do círculo
+	Ask for each PDF, DXF or text file's import options before placing it; off, use the options chosen last	Pergunta as opções de importação de cada arquivo PDF, DXF ou de texto antes de colocá-lo; desligado: usa as últimas opções escolhidas
+	Ask to open {app}	Pedir para abrir {app}
 	Ask When Modified	Perguntar quando modificado
+	Ask When Opening	Perguntar ao abrir
+	Ask When Pasting	Perguntar ao colar
+	Assamese	Assamês
+@msg	asset `{_1}` has no art to export	o ativo `{_1}` não tem arte para exportar
 	Asset Export	Exportação de ativos
 	Asset Export Settings	Configurações de exportação de ativos
+@msg	asset {id} is a 3D asset: assets.export3D writes it	o ativo {id} é um ativo 3D: assets.export3D o grava
+@msg	asset {id} isn't a 3D asset	o ativo {id} não é um ativo 3D
 	Assets	Ativos
 	Assign Profile	Atribuir perfil
+	Assign profile:	Atribuir perfil:
 	Assign Profile…	Atribuir perfil…
 	Assign:	Atribuir:
+@msg	assigning a {l} is not available yet	atribuir um {l} ainda não está disponível
+@msg	assignment to a constant binding	atribuição a uma vinculação constante
+@msg	assignment to the constant '{ident}'	atribuição à constante '{ident}'
+@msg	assignment to the import '{ident}'	atribuição à importação '{ident}'
+	At 100% zoom, one inch of the document fills an inch of the display, or 96 screen points where the system reports no usable display size.	Com zoom de 100%, uma polegada do documento ocupa uma polegada da tela, ou 96 pontos de tela quando o sistema não informa um tamanho de tela utilizável.
+@msg	at least one row that isn't excluded needs a weight above 0	pelo menos uma linha não excluída precisa de um peso acima de 0
+	At least {sent} of {total} bytes had gone out before the send failed; the cutter may still cut what it received.	Pelo menos {sent} de {total} bytes já tinham sido enviados antes da falha no envio; a plotter de recorte ainda pode cortar o que recebeu.
+@msg	at most {MAX_ALLOWED_COMMANDS} commands in `commandAllowlist`	no máximo {MAX_ALLOWED_COMMANDS} comandos em `commandAllowlist`
+@msg	at most {MAX_COMMANDS} `commands`	no máximo {MAX_COMMANDS} `commands`
+@msg	at most {MAX_KEYWORDS} keywords	no máximo {MAX_KEYWORDS} palavras-chave
+@msg	at most {MAX_MATCHES} matches are kept	no máximo {MAX_MATCHES} correspondências são mantidas
+@msg	at most {MAX_PERMISSIONS} `permissions`	no máximo {MAX_PERMISSIONS} `permissions`
+@msg	at most {MAX_POINTS} points	no máximo {MAX_POINTS} pontos
+@msg	at most {MAX_QUEUE} files	no máximo {MAX_QUEUE} arquivos
+@msg	at most {MAX_UNGROUPED} parameters outside groups: give the others a `group`	no máximo {MAX_UNGROUPED} parâmetros fora de grupos: dê um `group` aos outros
+@msg	at most {max} tab stops	no máximo {max} paradas de tabulação
+@msg	at must be [x, y]	at deve ser [x, y]
+	at the end of a word	no fim de uma palavra
+	at the start of a word	no início de uma palavra
 @msg	at this scale the drawing is {w} × {h} pt, more than the canvas holds: choose a smaller scale or fit it to the artboard	nesta escala o desenho tem {w} × {h} pt, mais do que a tela comporta: escolha uma escala menor ou ajuste-o à prancheta
+@msg	at/rect lie outside the canvas	at/rect ficam fora da tela
 	Attach	Anexar
 	Attach Objects on Path	Anexar objetos ao caminho
 	Attach to Active Plane	Anexar ao plano ativo
+	Attack	Ataque
 	Attributes	Atributos
 	Aurora Foil	Folha aurora
 	Author Title:	Título do autor:

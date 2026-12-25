@@ -1371,3 +1371,143 @@ file-filter	Action sets
 @msg	an image that couldn't be read was left out
 @msg	an imported path must include its geometry in `path`
 @msg	an importer always gets an import's budget: leave `budget` out
+# Drafts of locales/pt-br/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+@msg	an importer declares 1 to {MAX_EXTENSIONS} `extensions`
+@msg	an importer returns `objects` and `warnings`, not `{key}`
+@msg	an importer returns new paths without `id`
+@msg	an index must be a whole number
+@msg	an inline graphic has no glyphs
+@msg	an integer
+@msg	an integer <= {_1}
+@msg	an integer >= {_1}
+@msg	an integer {_1} to {_2}
+@msg	an invisible text form can't be read
+@msg	an object
+@msg	an object cannot go below a clipping mask
+@msg	an object cannot go beside a top-level layer
+@msg	an object cannot go into itself
+@msg	an object flattened to a line or a point can't be placed again
+@msg	an object id (a non-negative integer)
+@msg	an object is missing
+@msg	an object lies past what the cross-reference table holds
+@msg	an object must be a JSON object
+@msg	an object selected in a symbol instance has no fill or stroke opacity of its own
+@msg	an object's header is missing
+@msg	an overprinting form can't be read
+@msg	an SVG filter has at most {MAX_PRIMITIVES} primitives
+@msg	an SVG filter has no event attributes such as {_1}
+@msg	an SVG filter is at most {_1} KB
+@msg	an SVG filter is named by its id: give `xml` with `name`
+@msg	an SVG filter's elements nest at most {MAX_DEPTH} deep
+@msg	an SVG filter's id is at most {MAX_NAME} characters
+@msg	an SVG filter's images are PNG, JPEG, GIF or WebP data: URLs
+@msg	an SVG filter's images have at most {MAX_IMAGE_PIXELS} pixels in all
+@msg	an unread object has no readable bounds
+@msg	an unread object holds a frame of threaded type
+@msg	an unread object is missing from its layer
+@msg	an XMLList converts to XML only when it has one item
+@msg	anchor [{_1}, {_2}] of object {id} is not a selected anchor point
+@msg	anchor `smooth` must be true or false
+@msg	anchor `{key}` must be [x, y]
+@msg	anchor `{key}` must be a number
+@msg	anchor is required
+	Anchor Point of Perspective Artwork
+	Anchor Points, Handles, and Bounding Box Display
+	Anchor Size
+@msg	anchorPoint must be true or false
+	Anchors selected: {count}
+	Angle Ticks for Type on a Path
+	Angle Ticks While Rotating
+	Angled Guide
+@msg	angles must be a list as long as pins (degrees or null)
+	Another edit was canceled. The stop is selected again.
+	Anti-Aliased Artwork
+@msg	app.preferences holds at most {MAX_KEYS} keys
+@msg	app.preferences holds at most {MAX_TOTAL_BYTES} bytes
+@msg	appearance must be flat|center|edge
+	Append
+@msg	Application.printerList is not available here
+@msg	Application.printerList needs an open document
+file-filter	Applications
+	Applies at next launch.
+	Apply a saved preset first
+	Apply Alternate
+	Apply as Filter
+	Apply Font
+	Apply Gradient Preset
+@msg	apply is "fill" or "stroke", not `{other}`
+	Apply Last Filter
+	Apply SVG Filter
+	Apply To:
+@msg	apply was called on a value that is not a function
+	Apply {filter}
+	Applying a graphic style to type removes the characters' own fill or stroke where the style has one, so the style's paint shows.
+@msg	applyTo takes a TextRange or a TextFrame
+	Arc too large
+	Arch
+@msg	area must be a closed polygon of 3 to 100000 [x, y] points
+@msg	area type needs a path that encloses an area
+@msg	area type {_1} is named twice
+@msg	array literal too long
+@msg	array too long
+@msg	ArrayBuffer must be called with new
+@msg	ArrayBuffer.prototype.{name} was called on a value that is not an ArrayBuffer
+	Arrow Marks
+	Arrow Style
+@msg	arrowAlign must be extend|tip, got {o}
+@msg	arrowScale must be [start, end]
+	Art box
+@msg	art painted with `{name}` can't be its tile
+	Artboard Guides with Command + Ruler Drag
+	Artboard Guides with Ctrl + Ruler Drag
+@msg	artboard is a 0-based index
+	Artboard Layout
+@msg	artboard must be a 0-based index
+	Artboard Name
+	Artboard Options can only change the document where it was opened.
+@msg	artboard {i} doesn't print
+@msg	artboardLayout must be a DocumentArtboardLayout value
+@msg	artboardLayout must be {layout?, columns?, spacing?, rightToLeft?}
+@msg	artboardLayout.columns must be a whole number from 1 to {MAX_ARTBOARDS}
+@msg	artboardLayout.layout must be gridByRow, gridByColumn, row or column
+@msg	artboardLayout.rightToLeft must be true or false
+@msg	artboardLayout.rows must be a whole number from 1 to {MAX_ARTBOARDS}
+@msg	artboardLayout.rows needs the gridByColumn layout
+@msg	artboardLayout.spacing must be 0–{MAX_SPACING} pt
+@msg	artboardRange `{r}` is not a range of artboard numbers
+@msg	artboardRowsOrCols must be a whole number from 1 to numArtBoards
+@msg	artboards must be a non-empty list
+@msg	artboards must be a whole number from 1 to {MAX_ARTBOARDS}
+	Artboards:
+@msg	artboardSpacing must be from 0 to 100000 points
+	Artistic Brushes
+	Ask for each PDF, DXF or text file's import options before placing it; off, use the options chosen last
+	Ask to open {app}
+	Ask When Opening
+	Ask When Pasting
+	Assamese
+@msg	asset `{_1}` has no art to export
+@msg	asset {id} is a 3D asset: assets.export3D writes it
+@msg	asset {id} isn't a 3D asset
+	Assign profile:
+@msg	assigning a {l} is not available yet
+@msg	assignment to a constant binding
+@msg	assignment to the constant '{ident}'
+@msg	assignment to the import '{ident}'
+	At 100% zoom, one inch of the document fills an inch of the display, or 96 screen points where the system reports no usable display size.
+@msg	at least one row that isn't excluded needs a weight above 0
+	At least {sent} of {total} bytes had gone out before the send failed; the cutter may still cut what it received.
+@msg	at most {MAX_ALLOWED_COMMANDS} commands in `commandAllowlist`
+@msg	at most {MAX_COMMANDS} `commands`
+@msg	at most {MAX_KEYWORDS} keywords
+@msg	at most {MAX_MATCHES} matches are kept
+@msg	at most {MAX_PERMISSIONS} `permissions`
+@msg	at most {MAX_POINTS} points
+@msg	at most {MAX_QUEUE} files
+@msg	at most {MAX_UNGROUPED} parameters outside groups: give the others a `group`
+@msg	at most {max} tab stops
+@msg	at must be [x, y]
+	at the end of a word
+	at the start of a word
+@msg	at/rect lie outside the canvas
+	Attack

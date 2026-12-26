@@ -265,7 +265,7 @@
 	Dimension Style...	Estilo de cota...
 	Dimension Text Edit	Editar texto de cota
 	Dimension style	Estilo de cota
-	Dimensional Constraint	Restricción dimensional
+	Dimensional Constraint	Restrición dimensional
 	Dimensional Constraint Parameters	Parámetros de restricións dimensionais
 	Dimensional Constraints	Restricións dimensionais
 	Disassociate Dimensions	Desasociar cotas
@@ -401,8 +401,8 @@
 	Freeze/Thaw in the current viewport	Inutilizar/reutilizar na área de visualización actual
 	From Template...	Dende modelo...
 	Geometric Center	Centro xeométrico
-	Geometric Constraint	Restricción xeométrica
-	Geometric Constraints	Restriccións xeométricas
+	Geometric Constraint	Restrición xeométrica
+	Geometric Constraints	Restricións xeométricas
 	Get Variable	Consultar variábel
 	Get View	Consultar vista
 	Get from the Drawing	Obter do debuxo
@@ -831,7 +831,7 @@
 	Select a closed polyline, circle, ellipse or closed spline.	Seleccione unha poliliña pechada, círculo, elipse ou curva spline pechada.
 	Select a closed polyline.	Seleccione unha poliliña pechada.
 	Select a curve as the path.	Seleccione unha curva como traxectoria.
-	Select a dimension constraint type	Seleccione un tipo de restricción dimensional
+	Select a dimension constraint type	Seleccione un tipo de restrición dimensional
 	Select a line object	Seleccione un obxecto de liña
 	Select a line object.	Seleccione un obxecto de liña.
 	Select a line or an arc.	Seleccione unha liña ou un arco.
@@ -1095,7 +1095,7 @@
 	Stretch Vertex	Estirar vértice
 	Style: Standard	Estilo: Standard
 	Surveyor's Units	Unidades topográficas
-	Sweep	Barrido
+	Sweep	Varrido
 	Switch Drawing	Cambiar de debuxo
 	Switch Layout	Cambiar de disposición
 	Switch between model space in a viewport and paper space	Alternar entre o espazo modelo nunha área de visualización e o espazo papel
@@ -1237,8 +1237,8 @@
 	{command} is an unknown command.	{command} é un comando descoñecido.
 	{contributors} · {commits}	{contributors} · {commits}
 	{count} more types	{count} tipos máis
-	{kind} (constraint {id})	{kind} (restricción {id})
-	{kind} constraint {name} = {expression}  (double-click to edit)	Restricción {kind} {name} = {expression}  (dobre clic para editar)
+	{kind} (constraint {id})	{kind} (restrición {id})
+	{kind} constraint {name} = {expression}  (double-click to edit)	Restrición {kind} {name} = {expression}  (dobre clic para editar)
 	{name}: {distance} < {angle}°	{name}: {distance} < {angle}°
 	ƒx  New User Parameter	ƒx  Novo parámetro de usuario
 	ΔLOC	ΔLiñas

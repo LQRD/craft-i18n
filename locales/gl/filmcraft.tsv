@@ -200,11 +200,11 @@
 	APV	APV
 	APV 422-10	APV 422-10
 	APV 422-12	APV 422-12
-	Are you sure you want to discard your changes to '{file}'?	Seguro que queres descartar os cambios en '{file}'?
+	Are you sure you want to discard your changes to '{file}'?	Seguro que quere descartar os cambios en '{file}'?
 	ASC CDL	ASC CDL
 	Aspect	Aspecto
 	Assembly	Ensamblaxe
-	Assign an audio type to the selection:	Asigna un tipo de audio á selección:
+	Assign an audio type to the selection:	Asigne un tipo de audio á selección:
 	Assign {key} to {command}	Asignar {key} a {command}
 	Asymmetry	Asimetría
 	At playback end, return to beginning when restarting playback	Ao rematar a reprodución, volver ao inicio ao reiniciala
@@ -239,10 +239,10 @@
 	Audio Options	Opcións de audio
 	Audio Out	Saída de audio
 	Audio Out Point	Punto de saída de audio
-	Audio output failed: playing without sound (check Settings > Audio Hardware)	A saída de audio fallou: reproducindo sen son (comproba Axustes > Hardware de audio)
-	Audio output failed: playing without sound (check Settings ▸ Audio Hardware)	A saída de audio fallou: reproducindo sen son (comproba Axustes ▸ Hardware de audio)
-	Audio output is not responding: playing without sound (check Settings > Audio Hardware)	A saída de audio non responde: reproducindo sen son (comproba Axustes > Hardware de audio)
-	Audio output is not responding: playing without sound (check Settings ▸ Audio Hardware)	A saída de audio non responde: reproducindo sen son (comproba Axustes ▸ Hardware de audio)
+	Audio output failed: playing without sound (check Settings > Audio Hardware)	A saída de audio fallou: reproducindo sen son (comprobe Axustes > Hardware de audio)
+	Audio output failed: playing without sound (check Settings ▸ Audio Hardware)	A saída de audio fallou: reproducindo sen son (comprobe Axustes ▸ Hardware de audio)
+	Audio output is not responding: playing without sound (check Settings > Audio Hardware)	A saída de audio non responde: reproducindo sen son (comprobe Axustes > Hardware de audio)
+	Audio output is not responding: playing without sound (check Settings ▸ Audio Hardware)	A saída de audio non responde: reproducindo sen son (comprobe Axustes ▸ Hardware de audio)
 	Audio Previews:	Previsualizacións de audio:
 	Audio Samples	Mostras de audio
 	Audio Time Units	Unidades de tempo de audio
@@ -416,7 +416,7 @@
 	Camera Names	Nomes de cámara
 	Camera Shake	Tremor de cámara
 	Camera {n} — {name}	Cámara {n} — {name}
-	Cameras shown in the Multi-Camera view (uncheck to hide).	Cámaras amosadas na vista multicámara (desmarca para ocultar).
+	Cameras shown in the Multi-Camera view (uncheck to hide).	Cámaras amosadas na vista multicámara (desmarque para ocultar).
 	Cancel Dynamic Trim	Cancelar o recorte dinámico
 	Cancel Queued Export	Cancelar a exportación en cola
 	Cancelled	Cancelada
@@ -465,7 +465,7 @@
 	Channel {n}	Canle {n}
 	Chaos	Caos
 	Chebyshev	Chebyshev
-	Checker Wipe	Varrido en damero
+	Checker Wipe	Varrido en taboleiro de xadrez
 	Chinese	Chinés
 	Choke	Estreitar
 	Chorus	Chorus
@@ -610,7 +610,7 @@
 	Crawl Right	Desprazar á dereita
 	Create 4-point polygon mask	Crear máscara de polígono de 4 puntos
 	Create a bin of subclips from each detected cut point	Crear unha bandexa de subclips a partir de cada punto de corte detectado
-	Create a caption track or import a caption file.	Crea unha pista de subtítulos ou importa un ficheiro de subtítulos.
+	Create a caption track or import a caption file.	Cree unha pista de subtítulos ou importe un ficheiro de subtítulos.
 	Create a clip marker at each detected cut point	Crear un marcador de clip en cada punto de corte detectado
 	Create captions	Crear subtítulos
 	Create Captions from Transcript…	Crear subtítulos a partir da transcrición…
@@ -835,7 +835,7 @@
 	Edge Sharpness	Nitidez do bordo
 	Edge Softness	Suavidade do bordo
 	Edge Thin	Adelgazar bordo
-	Edge Threshold	Umbral do bordo
+	Edge Threshold	Limiar do bordo
 	Edge Type	Tipo de bordo
 	Edit Cameras	Editar cámaras
 	Edit Cameras…	Editar cámaras…
@@ -1021,7 +1021,7 @@
 	Font family	Familia de fontes
 	Font Style	Estilo da fonte
 	Fonts used in the project:	Fontes usadas no proxecto:
-	For color management parameters, go to the Settings tab in the Lumetri Color panel.	Para os parámetros de xestión da cor, vai á lapela Axustes do panel Cor Lumetri.
+	For color management parameters, go to the Settings tab in the Lumetri Color panel.	Para os parámetros de xestión da cor, vaia á lapela Axustes do panel Cor Lumetri.
 	Forest	Bosque
 	Format and size	Formato e tamaño
 	Four Scopes (RGB, 8 bit)	Catro ámbitos (RGB, 8 bits)
@@ -1325,7 +1325,7 @@
 	Iris Round	Iris redondo
 	Iris Shape	Forma do iris
 	JetBrains Mono	JetBrains Mono
-	Join the ArtCraft Discord (discord.gg/artcraft)	Únete ao Discord de ArtCraft (discord.gg/artcraft)
+	Join the ArtCraft Discord (discord.gg/artcraft)	Únase ao Discord de ArtCraft (discord.gg/artcraft)
 	Join Through Edits	Unir cortes continuos
 	JPEG	JPEG
 	JPEG Sequence	Secuencia JPEG
@@ -1389,7 +1389,7 @@
 	Lights & Glows	Luces e resplandores
 	Limiter	Limitador
 	Limiter Release	Liberación do limitador
-	Limiter Threshold	Umbral do limitador
+	Limiter Threshold	Limiar do limitador
 	Line Thickness	Grosor da liña
 	Linear Dodge (Add)	Sobreexposición lineal (engadir)
 	Linear keyframe thinning	Redución lineal de fotogramas clave
@@ -1452,7 +1452,7 @@
 	Lumetri Color	Cor Lumetri
 	Lumetri Presets	Predefinicións de Lumetri
 	Lumetri Scopes	Ámbitos Lumetri
-	Luminance Threshold	Umbral de luminancia
+	Luminance Threshold	Limiar de luminancia
 	LUT	LUT
 	Magnify	Ampliar
 	Magnify (Legacy)	Ampliar (herdado)
@@ -1467,7 +1467,7 @@
 	Make Subclip	Crear subclip
 	Make Subclip…	Crear subclip…
 	Make Subsequence	Crear subsecuencia
-	Make {n} selected clip(s) offline. Their clips show the offline slate until you link them again.	Desconectar {n} clip(s) seleccionado(s). Os seus clips amosarán a claqueta sen conexión ata que os volvas vincular.
+	Make {n} selected clip(s) offline. Their clips show the offline slate until you link them again.	Desconectar {n} clip(s) seleccionado(s). Os seus clips amosarán a claqueta sen conexión ata que os volva vincular.
 	Makeup	Compensación
 	Male	Masculina
 	Manage Guides	Xestionar guías
@@ -1675,7 +1675,7 @@
 	Navigate to Previous Word	Ir á palabra anterior
 	Navigate to Start of Segment	Ir ao inicio do segmento
 	Neon Color	Cor neón
-	Neon Wipe	Barrido neón
+	Neon Wipe	Varrido neón
 	Nested Sequence Name	Nome da secuencia aniñada
 	Nest…	Aniñar…
 	Network	Rede
@@ -1706,7 +1706,7 @@
 	Night	Noite
 	Night Exterior	Exterior nocturno
 	No background jobs.	Non hai tarefas en segundo plano.
-	No candidates yet — Search a folder or Locate the file.	Aínda non hai candidatos — Busca nun cartafol ou localiza o ficheiro.
+	No candidates yet — Search a folder or Locate the file.	Aínda non hai candidatos — Busque nun cartafol ou localice o ficheiro.
 	No captions on this track. Press + to add one at the playhead.	Non hai subtítulos nesta pista. Prema + para engadir un na cabeceira de reprodución.
 	no Chinese font is installed on this system; the interface stays in English	non hai ningunha fonte chinesa instalada neste sistema; a interface segue en inglés
 	No contributor data was built into this copy.	Esta copia non inclúe datos de colaboradores.
@@ -1723,7 +1723,7 @@
 	No model credits were built into this copy.	Esta copia non inclúe créditos de modelos.
 	No Motion	Sen movemento
 	No multi-camera clip at the playhead	Non hai ningún clip multicámara na cabeceira de reprodución
-	No plugins are installed. Changes will take effect the next time you start FilmCraft.	Non hai complementos instalados. Os cambios terán efecto a próxima vez que inicies FilmCraft.
+	No plugins are installed. Changes will take effect the next time you start FilmCraft.	Non hai complementos instalados. Os cambios terán efecto a próxima vez que inicie FilmCraft.
 	No saved guide templates.	Non hai modelos de guías gardados.
 	No Scroll	Sen desprazamento
 	No templates match.	Non coincide ningún modelo.
@@ -1799,10 +1799,10 @@
 	On Transparent	Sobre transparente
 	Opacity 0 → 100 % over the first second	Opacidade de 0 a 100 % durante o primeiro segundo
 	Opacity 100 → 0 % over the last second	Opacidade de 100 a 0 % durante o último segundo
-	Open a sequence to export	Abre unha secuencia para exportar
-	Open a sequence to search its graphics	Abre unha secuencia para buscar os seus gráficos
-	Open a sequence to see its transcript	Abre unha secuencia para ver a súa transcrición
-	Open a sequence to work with captions	Abre unha secuencia para traballar con subtítulos
+	Open a sequence to export	Abra unha secuencia para exportar
+	Open a sequence to search its graphics	Abra unha secuencia para buscar os seus gráficos
+	Open a sequence to see its transcript	Abra unha secuencia para ver a súa transcrición
+	Open a sequence to work with captions	Abra unha secuencia para traballar con subtítulos
 	Open Air	Aire libre
 	Open Bin	Abrir bandexa
 	Open Demo Project	Abrir proxecto de demostración
@@ -2009,7 +2009,7 @@
 	Quality (CRF)	Calidade (CRF)
 	Queue ({n})	Cola ({n})
 	Quick Export	Exportación rápida
-	Quick Export: open a sequence first	Exportación rápida: abre primeiro unha secuencia
+	Quick Export: open a sequence first	Exportación rápida: abra primeiro unha secuencia
 	Quick Export: {path}	Exportación rápida: {path}
 	QuickTime (Motion JPEG)	QuickTime (Motion JPEG)
 	QuickTime, APV 422-10 (10-bit 4:2:2), 24-bit 48 kHz PCM	QuickTime, APV 422-10 (10 bits 4:2:2), PCM de 24 bits e 48 kHz
@@ -2456,7 +2456,7 @@
 	Soft Clip	Recorte suave
 	Soft Edges (Best Quality)	Bordos suaves (mellor calidade)
 	Soft Vignette	Viñeta suave
-	Soft Wipe	Barrido suave
+	Soft Wipe	Varrido suave
 	Soften Harshness	Suavizar a aspereza
 	software rendering	renderización por software
 	Solid	Sólido
@@ -2509,7 +2509,7 @@
 	Stack	Apilar
 	Stack Clips	Apilar clips
 	Stages	Etapas
-	Star Wipe	Barrido en estrela
+	Star Wipe	Varrido en estrela
 	Start Angle	Ángulo inicial
 	Start at 0	Comezar en 0
 	Start at 1	Comezar en 1
@@ -2559,7 +2559,7 @@
 	Stretch To Fill	Estirar para encher
 	Stretch to Fit Frame	Estirar para axustar ao fotograma
 	Stretch Width or Height	Estirar largura ou altura
-	Stretch Wipe	Barrido estirado
+	Stretch Wipe	Varrido estirado
 	Stripe	Franxa
 	Stripes	Franxas
 	Strobe Color	Cor estroboscópica
@@ -2641,9 +2641,9 @@
 	The language changed but could not be saved: {e}	O idioma cambiou pero non foi posíbel gardalo: {e}
 	The media cache holds render previews of unsaved projects and other files FilmCraft can recreate. Deleting them is always safe; FilmCraft rebuilds them as needed.	A caché de medios garda previsualizacións renderizadas de proxectos sen gardar e outros ficheiros que FilmCraft pode volver crear. Eliminalos sempre é seguro; FilmCraft reconstrúeos segundo faga falta.
 	The project had not been saved yet.	O proxecto aínda non se gardara.
-	The selected clips have different audio types. Assign one type to edit them together.	Os clips seleccionados teñen diferentes tipos de audio. Asigna un tipo para editalos xuntos.
+	The selected clips have different audio types. Assign one type to edit them together.	Os clips seleccionados teñen diferentes tipos de audio. Asigne un tipo para editalos xuntos.
 	The sequence has no caption track.	A secuencia non ten pista de subtítulos.
-	This build has no speech-to-text; import a transcript with transcript.set.	Esta compilación non inclúe conversión de voz en texto; importa unha transcrición con transcript.set.
+	This build has no speech-to-text; import a transcript with transcript.set.	Esta compilación non inclúe conversión de voz en texto; importe unha transcrición con transcript.set.
 	Thr	Limiar
 	Thumbnail controls for all pointing devices	Controis de miniaturas para todos os dispositivos sinaladores
 	Thumbnail Size Next	Seguinte tamaño de miniatura

@@ -5516,9 +5516,9 @@ digits	Kannada	Canarês
 	Kinsoku Shori Type	Tipo de Kinsoku Shori
 	Kite	Pipa
 	Knife	Faca
-	Knockout Group	Grupo de isolamento
-@msg	knockout groups with brushed strokes over other translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully	grupos de isolamento com traçados de pincel sobre outros elementos translúcidos são gravados como grupos de isolamento do PDF: seus elementos translúcidos ocultam por completo o que cobrem
-@msg	knockout groups with too many overlapping translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully	grupos de isolamento com elementos translúcidos sobrepostos demais são gravados como grupos de isolamento do PDF: seus elementos translúcidos ocultam por completo o que cobrem
+	Knockout Group	Grupo vazado
+@msg	knockout groups with brushed strokes over other translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully	grupos vazados com traçados de pincel sobre outros elementos translúcidos são gravados como grupos vazados do PDF: seus elementos translúcidos ocultam por completo o que cobrem
+@msg	knockout groups with too many overlapping translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully	grupos vazados com elementos translúcidos sobrepostos demais são gravados como grupos vazados do PDF: seus elementos translúcidos ocultam por completo o que cobrem
 @msg	knockout must be "on", "off", "neutral" or a bool, not {v}	knockout deve ser "on", "off", "neutral" ou um booleano, não {v}
 	Konkani	Concani
 	Korean Composition Settings	Configurações de composição coreana
@@ -7206,7 +7206,7 @@ digits	Odia	Oriá
 @msg	onto, above, below, icon and a column place belong to window.panel.float and window.panel.dock	onto, above, below, icon e uma posição de coluna pertencem a window.panel.float e window.panel.dock
 @msg	onto, above, below, icon and a column place take no anchor, side, zone or before	onto, above, below, icon e uma posição de coluna não aceitam anchor, side, zone nem before
 @msg	onto, above, below, icon and a column place take no x, y, width or height	onto, above, below, icon e uma posição de coluna não aceitam x, y, width nem height
-	Opacity & Mask Define Knockout Shape	Opacidade e máscara definem forma de isolamento
+	Opacity & Mask Define Knockout Shape	Opacidade e máscara definem a forma do vazado
 	Opacity Mask	Máscara de opacidade
 	Opacity Mask Info	Informações da máscara de opacidade
 	Opacity Mask Options	Opções da máscara de opacidade
@@ -7450,7 +7450,7 @@ imageTrace	Outline	Contorno
 	Page information	Informações da página
 	Page Information	Informações da página
 	Page Isolated Blending	Isolamento de mesclagem da página
-	Page Knockout Group	Grupo de isolamento da página
+	Page Knockout Group	Grupo vazado da página
 @msg	page must be a whole number from 1	page deve ser um número inteiro a partir de 1
 	Page preview	Visualização da página
 @msg	page size {w} × {h}	tamanho da página {w} × {h}
@@ -10605,8 +10605,8 @@ file-filter	Templates	Modelos
 @msg	the key store can't read or keep the key	o armazenamento de chaves não consegue ler nem manter a chave
 @msg	the key store failed ({e})	o armazenamento de chaves falhou ({e})
 @msg	the key store is locked or can't be reached ({e})	o armazenamento de chaves está bloqueado ou não pode ser acessado ({e})
-@msg	the knockout of 1 layer wasn't applied	o isolamento de 1 camada não foi aplicado
-@msg	the knockout of {n} layers wasn't applied	o isolamento de {n} camadas não foi aplicado
+@msg	the knockout of 1 layer wasn't applied	o vazado de 1 camada não foi aplicado
+@msg	the knockout of {n} layers wasn't applied	o vazado de {n} camadas não foi aplicado
 	The language of the interface; Auto uses the system's language. The dialog switches language as soon as you choose one.	O idioma da interface; Automático usa o idioma do sistema. A caixa de diálogo troca de idioma assim que você escolhe um.
 	The larger budget raises each object filter run's base instructions fivefold and keeps the same allowance per input byte; heavy filters, live effects, exporters and importers keep their own limits.	O orçamento maior quintuplica as instruções básicas de cada execução de um filtro de objeto e mantém a mesma cota por byte de entrada; filtros pesados, efeitos dinâmicos, exportadores e importadores mantêm seus próprios limites.
 	The last launch of VectorCraft stopped while the plug-in {name} was loading. It may not be what stopped it.	A última inicialização do VectorCraft parou enquanto o plug-in {name} era carregado. Ele pode não ser a causa.

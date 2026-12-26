@@ -2382,3 +2382,7 @@ OpenAI Codex drafted 1,995 clean-room Persian rows in `locales/fa/gridcraft.tsv`
 7 rows in `locales/pt-br/vectorcraft.tsv` that rendered "knockout" as "isolamento" (isolation) now use "vazado", the word
 the PhotoCraft and AniCraft catalogs here already use. Corrected with Claude Code, clean-room; no native speaker has
 reviewed them, so they are listed in `drafts/pt-br/vectorcraft.tsv`.
+
+## GridCraft Page Break Preview labels
+
+@LQRD with OpenAI Codex (AI-assisted) translated the English label `Page {page}` for [GridCraft #2129](https://github.com/storytold/gridcraft/pull/2129) from its plain meaning. The 18 rows in cs, de, el, es, fr, it, ja, ko, nl, pl, pt-br, ro, ru, sr-latn, tr, uk, vi, zh-hans are listed as Draft pending native-speaker review.

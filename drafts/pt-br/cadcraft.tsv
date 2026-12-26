@@ -339,6 +339,8 @@
 	Extended Trim
 	Extra Large Icons
 	Fill angle
+	Find All
+	Find what:
 	First point of mid
 	First tracking point
 	Fix any errors detected?
@@ -399,6 +401,7 @@
 	List Fonts
 	Lock the view of viewports?
 	Longer click duration:
+	Match case
 	Lower tolerance
 	Match object
 	Measure angles clockwise?
@@ -436,6 +439,7 @@
 	No file picker available for import.
 	No mark: undo everything?
 	No objects selected and no command running:
+	Nothing found
 	No table: object properties
 	Not stacked
 	Nothing needed autosaving.
@@ -496,7 +500,11 @@
 	Rename {name}
 	Repeat last command
 	Repeat Placement
+	Replace All
+	Replace with:
+	Replacement text
 	Report: {}
+	Results
 	Reset the scale list to the defaults?
 	Right angle
 	Right-Click Customization
@@ -741,6 +749,7 @@
 	Where should the data go?
 	While a command runs, a quick click is Enter and a longer click opens the shortcut menu.
 	While a command runs:
+	Whole words
 	Who Has
 	Windows desktop
 	With

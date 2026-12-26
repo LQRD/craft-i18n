@@ -80,7 +80,8 @@ Rows added from open WordCraft pull requests (the PR branch commit the rows were
 
 ## AniCraft: Brazilian Portuguese rows, part 1 of 3 (2026-12-25)
 
-514 rows of `locales/pt-br/anicraft.tsv`, from `px/turn` to `Follows`. The English was checked against
+514 rows of `locales/pt-br/anicraft.tsv`: in the order of the draft file, `px/turn` to `Follows`, then `and {n} more`
+to `could not write the user guide to {path}: {e}`. The English was checked against
 `anicraft@a34e95a8` and craft-libs. They were translated with Claude Code for Lucas Batista (@batistalucasv)
 from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is
 recorded. 514 are listed in `drafts/pt-br/`.
@@ -1704,7 +1705,8 @@ Fabio D'Alessandro (@fabiodalez-dev) wrote 114 new Italian (`it`) rows in `local
 `filmcraft.tsv` (1), `photocraft.tsv` (3), `vectorcraft.tsv` (1), `wordcraft.tsv` (1). Translated with Claude
 Code for Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted, reusing
 the terms of the other `pt-br` catalogs. 2 of them were removed instead, because `common.tsv` already has the
-same translation. No native-speaker review of these rows is recorded. 13 are listed in `drafts/pt-br/`.
+same translation. No native-speaker review of these rows is recorded. 14 are listed in `drafts/pt-br/`,
+13 of them added here.
 
 ## VectorCraft: Brazilian Portuguese rows, part 29 of 48 (2026-12-24)
 

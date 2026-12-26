@@ -103,16 +103,21 @@ fn parse_row(line: usize, text: &str, forms: usize) -> Result<Row, String> {
 }
 
 /// A word the source text lacks, in the shape machine translation masks `{name}` with: five or more
-/// ASCII capitals, digits and `_`, with a digit inside (`PXXYZ0END`, `__PH0__`).
+/// ASCII capitals, digits and `_`, with a digit inside (`PXXYZ0END`, `__PH0__`). A code the source
+/// spells with other case, spaces or punctuation is not lacking (`BT.2020 nc` has `BT2020NC`).
 fn leaked_token<'a>(source: &str, translation: &'a str) -> Option<&'a str> {
     let in_word = |c: char| c.is_ascii_alphanumeric() || c == '_';
+    let spelled = || {
+        let letters = source.chars().filter(|&c| in_word(c));
+        letters.map(|c| c.to_ascii_uppercase()).collect::<String>()
+    };
     translation.split(|c| !in_word(c)).find(|word| {
         word.len() >= 5
             && !word.contains(|c: char| c.is_ascii_lowercase())
             && word.contains(|c: char| c.is_ascii_digit())
             && !word.starts_with(|c: char| c.is_ascii_digit())
             && !word.ends_with(|c: char| c.is_ascii_digit())
-            && !source.contains(word)
+            && !spelled().contains(word)
     })
 }
 
@@ -266,9 +271,12 @@ mod tests {
             let problems = read_catalog(text, 2).1;
             assert_eq!(problems.len(), 1, "{text:?}: {problems:?}");
         }
-        // A code the English has, and one that ends in its number, are ordinary text.
+        // A code the English has, however spelled, and one that ends in its number, are ordinary
+        // text.
         for text in [
             "\tUse BT2020NC\tUtiliser BT2020NC\n",
+            "\tUse BT.2020 NC\tUtiliser BT2020NC\n",
+            "\tUse yuv420p\tUtiliser YUV420P\n",
             "\tJIS 2004 forms\tJIS2004 字形\n",
         ] {
             assert_eq!(read_catalog(text, 2).1, Vec::<String>::new(), "{text:?}");
